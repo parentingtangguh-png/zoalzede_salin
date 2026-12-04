@@ -1,0 +1,2107 @@
+{
+  "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+  "metode_penilaian": "Bervariasi",
+  "total_soal": 40,
+  "soal": [
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-01",
+      "jenis": "DIA",
+      "no": 1,
+      "benda": "apel",
+      "n": 8,
+      "pembagi": 4,
+      "bagian_per_kelompok": 2,
+      "sama_banyak": false,
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar?",
+      "pilihan": {
+        "a": "Ya, setiap kelompok sama banyak",
+        "b": "Tidak bisa ditentukan",
+        "c": "Tidak, kelompoknya tidak sama banyak"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan 8 apel dibagi ke 4 kelompok TIDAK SAMA BANYAK. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-01",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "apel",
+          "n": 8,
+          "pembagi": 4,
+          "bagian_per_kelompok": 2,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a0b345665467589e4e22f546460fb0428d2bb49bd5b70f1f812c2f2f9b408718"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 8 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "apel",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-02",
+      "jenis": "DIA",
+      "no": 2,
+      "benda": "jeruk",
+      "n": 8,
+      "pembagi": 4,
+      "bagian_per_kelompok": 2,
+      "sama_banyak": true,
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
+      "pilihan": {
+        "a": "Tidak, kelompoknya tidak sama banyak",
+        "b": "Tidak bisa ditentukan",
+        "c": "Ya, setiap kelompok sama banyak (2 jeruk)"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan 8 jeruk dibagi ke 4 kelompok SAMA BANYAK (2 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 jeruk dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-02",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "jeruk",
+          "n": 8,
+          "pembagi": 4,
+          "bagian_per_kelompok": 2,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 jeruk dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3f8085dd85e5ffb1be88890910510a47e85d6fb54189e37ea78bc63beff08d59"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 8 jeruk dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "jeruk",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'jeruk': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-03",
+      "jenis": "DIA",
+      "no": 3,
+      "benda": "bebek",
+      "n": 4,
+      "pembagi": 4,
+      "bagian_per_kelompok": 1,
+      "sama_banyak": true,
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
+      "pilihan": {
+        "a": "Ya, setiap kelompok sama banyak (1 bebek)",
+        "b": "Tidak, kelompoknya tidak sama banyak",
+        "c": "Tidak bisa ditentukan"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan 4 bebek dibagi ke 4 kelompok SAMA BANYAK (1 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-03",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "bebek",
+          "n": 4,
+          "pembagi": 4,
+          "bagian_per_kelompok": 1,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "75dd11fd83c919911f37f9c07cd47e97f046c770172e650b16dbb0fbd43ba505"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 4 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "bebek",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'bebek': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-04",
+      "jenis": "DIA",
+      "no": 4,
+      "benda": "apel",
+      "n": 4,
+      "pembagi": 4,
+      "bagian_per_kelompok": 1,
+      "sama_banyak": false,
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Tidak, kelompoknya tidak sama banyak",
+      "panduan": "Tampilkan 4 apel dibagi ke 4 kelompok TIDAK SAMA BANYAK. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Tidak, kelompoknya tidak sama banyak.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-04",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "apel",
+          "n": 4,
+          "pembagi": 4,
+          "bagian_per_kelompok": 1,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "223838e07932b71aa598641a05e4465abbf2027de9469c05082dc52e5c248337"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 4 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "apel",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-05",
+      "jenis": "DIA",
+      "no": 5,
+      "benda": "jeruk",
+      "n": 8,
+      "pembagi": 4,
+      "bagian_per_kelompok": 2,
+      "sama_banyak": false,
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar?",
+      "pilihan": {
+        "a": "Ya, setiap kelompok sama banyak",
+        "b": "Tidak, kelompoknya tidak sama banyak",
+        "c": "Tidak bisa ditentukan"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan 8 jeruk dibagi ke 4 kelompok TIDAK SAMA BANYAK. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 jeruk dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-05",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "jeruk",
+          "n": 8,
+          "pembagi": 4,
+          "bagian_per_kelompok": 2,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 jeruk dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c3e69fd433f5e88cf7888fc364f7b4632edfec2d8b90fabb853eb63d84291417"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 8 jeruk dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "jeruk",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'jeruk': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-06",
+      "jenis": "DIA",
+      "no": 6,
+      "benda": "mangga",
+      "n": 8,
+      "pembagi": 4,
+      "bagian_per_kelompok": 2,
+      "sama_banyak": false,
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar?",
+      "pilihan": {
+        "a": "Tidak, kelompoknya tidak sama banyak",
+        "b": "Tidak bisa ditentukan",
+        "c": "Ya, setiap kelompok sama banyak"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan 8 mangga dibagi ke 4 kelompok TIDAK SAMA BANYAK. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 mangga dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-06",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "mangga",
+          "n": 8,
+          "pembagi": 4,
+          "bagian_per_kelompok": 2,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 mangga dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9ea6bffa33ee320f030b1239b6241b259a6571e123242ffae45d16575b6c2b6e"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 8 mangga dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "mangga",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'mangga': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-07",
+      "jenis": "DIA",
+      "no": 7,
+      "benda": "pensil",
+      "n": 8,
+      "pembagi": 4,
+      "bagian_per_kelompok": 2,
+      "sama_banyak": false,
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar?",
+      "pilihan": {
+        "a": "Tidak bisa ditentukan",
+        "b": "Tidak, kelompoknya tidak sama banyak",
+        "c": "Ya, setiap kelompok sama banyak"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan 8 pensil dibagi ke 4 kelompok TIDAK SAMA BANYAK. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 pensil dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-07",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pensil",
+          "n": 8,
+          "pembagi": 4,
+          "bagian_per_kelompok": 2,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 pensil dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "50854b3709d74d95a1be797e96eabf4f8aa1a492b0a3d6261fa696eb1aa38c79"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 8 pensil dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pensil",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pensil': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-08",
+      "jenis": "DIA",
+      "no": 8,
+      "benda": "mangga",
+      "n": 4,
+      "pembagi": 4,
+      "bagian_per_kelompok": 1,
+      "sama_banyak": true,
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
+      "pilihan": {
+        "a": "Tidak, kelompoknya tidak sama banyak",
+        "b": "Tidak bisa ditentukan",
+        "c": "Ya, setiap kelompok sama banyak (1 mangga)"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan 4 mangga dibagi ke 4 kelompok SAMA BANYAK (1 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 mangga dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-08",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "mangga",
+          "n": 4,
+          "pembagi": 4,
+          "bagian_per_kelompok": 1,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 mangga dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c79278f23393bed3dae840560fec385d6f2e0011219fd1634801cb86c6a06c79"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 4 mangga dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "mangga",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'mangga': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-09",
+      "jenis": "DIA",
+      "no": 9,
+      "benda": "apel",
+      "n": 8,
+      "pembagi": 4,
+      "bagian_per_kelompok": 2,
+      "sama_banyak": true,
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
+      "pilihan": {
+        "a": "Ya, setiap kelompok sama banyak (2 apel)",
+        "b": "Tidak bisa ditentukan",
+        "c": "Tidak, kelompoknya tidak sama banyak"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan 8 apel dibagi ke 4 kelompok SAMA BANYAK (2 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-09",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "apel",
+          "n": 8,
+          "pembagi": 4,
+          "bagian_per_kelompok": 2,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9a60052bae72c762b96752d17d1abd8edc40965e34e1c669ddedee1a708263b0"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 8 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "apel",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-10",
+      "jenis": "DIA",
+      "no": 10,
+      "benda": "kelereng",
+      "n": 8,
+      "pembagi": 4,
+      "bagian_per_kelompok": 2,
+      "sama_banyak": true,
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
+      "pilihan": {
+        "a": "Tidak bisa ditentukan",
+        "b": "Tidak, kelompoknya tidak sama banyak",
+        "c": "Ya, setiap kelompok sama banyak (2 kelereng)"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan 8 kelereng dibagi ke 4 kelompok SAMA BANYAK (2 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 kelereng dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-10",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kelereng",
+          "n": 8,
+          "pembagi": 4,
+          "bagian_per_kelompok": 2,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 kelereng dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "96eed68df411744e0a6941d843dd4930c5931f25a88c72392ec63424bca16116"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 8 kelereng dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-01",
+      "jenis": "PGT",
+      "no": 1,
+      "benda": "kelereng",
+      "n": 8,
+      "pembagi": 4,
+      "bagian_per_kelompok": 2,
+      "sama_banyak": false,
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Tidak, kelompoknya tidak sama banyak",
+      "panduan": "Tampilkan 8 kelereng dibagi ke 4 kelompok TIDAK SAMA BANYAK. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Seperempat artinya satu benda (atau kumpulan) dibagi menjadi empat bagian yang SAMA BESAR (atau sama banyak). Jika bagian-bagiannya tidak sama, itu bukan seperempat.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 kelereng dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Tidak, kelompoknya tidak sama banyak.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-01",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kelereng",
+          "n": 8,
+          "pembagi": 4,
+          "bagian_per_kelompok": 2,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 kelereng dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a362bf1503ea8a027bec3e949ea6935a46b9b121008916e514c66dafe9c5dcbe"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 8 kelereng dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-02",
+      "jenis": "PGT",
+      "no": 2,
+      "benda": "apel",
+      "n": 12,
+      "pembagi": 4,
+      "bagian_per_kelompok": 3,
+      "sama_banyak": false,
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar?",
+      "pilihan": {
+        "a": "Ya, setiap kelompok sama banyak",
+        "b": "Tidak bisa ditentukan",
+        "c": "Tidak, kelompoknya tidak sama banyak"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan 12 apel dibagi ke 4 kelompok TIDAK SAMA BANYAK. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Seperempat artinya satu benda (atau kumpulan) dibagi menjadi empat bagian yang SAMA BESAR (atau sama banyak). Jika bagian-bagiannya tidak sama, itu bukan seperempat.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-02",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "apel",
+          "n": 12,
+          "pembagi": 4,
+          "bagian_per_kelompok": 3,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "2101413903da62fcfdb06342c7f850913196e9d21922b6c40ba1e21afb020c61"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 12 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "apel",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-03",
+      "jenis": "PGT",
+      "no": 3,
+      "benda": "bebek",
+      "n": 8,
+      "pembagi": 4,
+      "bagian_per_kelompok": 2,
+      "sama_banyak": false,
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar?",
+      "pilihan": {
+        "a": "Ya, setiap kelompok sama banyak",
+        "b": "Tidak, kelompoknya tidak sama banyak",
+        "c": "Tidak bisa ditentukan"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan 8 bebek dibagi ke 4 kelompok TIDAK SAMA BANYAK. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Seperempat artinya satu benda (atau kumpulan) dibagi menjadi empat bagian yang SAMA BESAR (atau sama banyak). Jika bagian-bagiannya tidak sama, itu bukan seperempat.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-03",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "bebek",
+          "n": 8,
+          "pembagi": 4,
+          "bagian_per_kelompok": 2,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9703e08952caa83ccdb2e443c81409951092c464e94812e08eaa0f98962d0525"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 8 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "bebek",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'bebek': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-04",
+      "jenis": "PGT",
+      "no": 4,
+      "benda": "apel",
+      "n": 12,
+      "pembagi": 4,
+      "bagian_per_kelompok": 3,
+      "sama_banyak": true,
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Ya, setiap kelompok sama banyak (3 apel)",
+      "panduan": "Tampilkan 12 apel dibagi ke 4 kelompok SAMA BANYAK (3 tiap kelompok). Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Seperempat artinya satu benda (atau kumpulan) dibagi menjadi empat bagian yang SAMA BESAR (atau sama banyak). Jika bagian-bagiannya tidak sama, itu bukan seperempat.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Ya, setiap kelompok sama banyak (3 apel).",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-04",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "apel",
+          "n": 12,
+          "pembagi": 4,
+          "bagian_per_kelompok": 3,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0fc757c8ea09bfd752a9a5a23c2ac0676bde48da821a03312cbe40a3f322c6cb"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 12 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "apel",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-05",
+      "jenis": "PGT",
+      "no": 5,
+      "benda": "kupu-kupu",
+      "n": 4,
+      "pembagi": 4,
+      "bagian_per_kelompok": 1,
+      "sama_banyak": false,
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar?",
+      "pilihan": {
+        "a": "Tidak, kelompoknya tidak sama banyak",
+        "b": "Tidak bisa ditentukan",
+        "c": "Ya, setiap kelompok sama banyak"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan 4 kupu-kupu dibagi ke 4 kelompok TIDAK SAMA BANYAK. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Seperempat artinya satu benda (atau kumpulan) dibagi menjadi empat bagian yang SAMA BESAR (atau sama banyak). Jika bagian-bagiannya tidak sama, itu bukan seperempat.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 kupu-kupu dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-05",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kupu-kupu",
+          "n": 4,
+          "pembagi": 4,
+          "bagian_per_kelompok": 1,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 kupu-kupu dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "89c3b0dead075c2f6490cbccb856ae500fa4513483b61b8e9480d337195287be"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 4 kupu-kupu dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kupu-kupu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kupu-kupu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-06",
+      "jenis": "PGT",
+      "no": 6,
+      "benda": "kupu-kupu",
+      "n": 12,
+      "pembagi": 4,
+      "bagian_per_kelompok": 3,
+      "sama_banyak": false,
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar?",
+      "pilihan": {
+        "a": "Tidak, kelompoknya tidak sama banyak",
+        "b": "Tidak bisa ditentukan",
+        "c": "Ya, setiap kelompok sama banyak"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan 12 kupu-kupu dibagi ke 4 kelompok TIDAK SAMA BANYAK. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Seperempat artinya satu benda (atau kumpulan) dibagi menjadi empat bagian yang SAMA BESAR (atau sama banyak). Jika bagian-bagiannya tidak sama, itu bukan seperempat.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 kupu-kupu dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-06",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kupu-kupu",
+          "n": 12,
+          "pembagi": 4,
+          "bagian_per_kelompok": 3,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 kupu-kupu dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a571a274277055c0326a3fced8eeafcf658ae1d4bc1cf8048ec4afa4eeeae06a"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 12 kupu-kupu dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kupu-kupu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kupu-kupu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-07",
+      "jenis": "PGT",
+      "no": 7,
+      "benda": "pensil",
+      "n": 8,
+      "pembagi": 4,
+      "bagian_per_kelompok": 2,
+      "sama_banyak": true,
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
+      "pilihan": {
+        "a": "Tidak bisa ditentukan",
+        "b": "Tidak, kelompoknya tidak sama banyak",
+        "c": "Ya, setiap kelompok sama banyak (2 pensil)"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan 8 pensil dibagi ke 4 kelompok SAMA BANYAK (2 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Seperempat artinya satu benda (atau kumpulan) dibagi menjadi empat bagian yang SAMA BESAR (atau sama banyak). Jika bagian-bagiannya tidak sama, itu bukan seperempat.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 pensil dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-07",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pensil",
+          "n": 8,
+          "pembagi": 4,
+          "bagian_per_kelompok": 2,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 pensil dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "347281e22de3715e6ea03da0a58dfc8b97e6341d4f88e0a59da66769083da1bc"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 8 pensil dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pensil",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pensil': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-08",
+      "jenis": "PGT",
+      "no": 8,
+      "benda": "mangga",
+      "n": 12,
+      "pembagi": 4,
+      "bagian_per_kelompok": 3,
+      "sama_banyak": true,
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
+      "pilihan": {
+        "a": "Tidak, kelompoknya tidak sama banyak",
+        "b": "Tidak bisa ditentukan",
+        "c": "Ya, setiap kelompok sama banyak (3 mangga)"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan 12 mangga dibagi ke 4 kelompok SAMA BANYAK (3 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Seperempat artinya satu benda (atau kumpulan) dibagi menjadi empat bagian yang SAMA BESAR (atau sama banyak). Jika bagian-bagiannya tidak sama, itu bukan seperempat.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 mangga dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-08",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "mangga",
+          "n": 12,
+          "pembagi": 4,
+          "bagian_per_kelompok": 3,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 mangga dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b0508c9659ff8c1d762b8f8bbc4e22620ddf7fa2d071de9037a16a5826d953ce"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 12 mangga dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "mangga",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'mangga': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-09",
+      "jenis": "PGT",
+      "no": 9,
+      "benda": "jeruk",
+      "n": 12,
+      "pembagi": 4,
+      "bagian_per_kelompok": 3,
+      "sama_banyak": true,
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
+      "pilihan": {
+        "a": "Tidak bisa ditentukan",
+        "b": "Ya, setiap kelompok sama banyak (3 jeruk)",
+        "c": "Tidak, kelompoknya tidak sama banyak"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan 12 jeruk dibagi ke 4 kelompok SAMA BANYAK (3 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Seperempat artinya satu benda (atau kumpulan) dibagi menjadi empat bagian yang SAMA BESAR (atau sama banyak). Jika bagian-bagiannya tidak sama, itu bukan seperempat.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 jeruk dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-09",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "jeruk",
+          "n": 12,
+          "pembagi": 4,
+          "bagian_per_kelompok": 3,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 jeruk dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a0efab78581c187fda4954c79c20f130e4b5531e829e1e69b35591d5d75512d5"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 12 jeruk dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "jeruk",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'jeruk': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-10",
+      "jenis": "PGT",
+      "no": 10,
+      "benda": "pensil",
+      "n": 12,
+      "pembagi": 4,
+      "bagian_per_kelompok": 3,
+      "sama_banyak": true,
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
+      "pilihan": {
+        "a": "Tidak bisa ditentukan",
+        "b": "Tidak, kelompoknya tidak sama banyak",
+        "c": "Ya, setiap kelompok sama banyak (3 pensil)"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan 12 pensil dibagi ke 4 kelompok SAMA BANYAK (3 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Seperempat artinya satu benda (atau kumpulan) dibagi menjadi empat bagian yang SAMA BESAR (atau sama banyak). Jika bagian-bagiannya tidak sama, itu bukan seperempat.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 pensil dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-10",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pensil",
+          "n": 12,
+          "pembagi": 4,
+          "bagian_per_kelompok": 3,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 pensil dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3f72ec81dd159a9664f970846b10454b1dcf3d461a85bb96abeb39f64dceb072"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 12 pensil dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pensil",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pensil': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-01",
+      "jenis": "PYN",
+      "no": 1,
+      "benda": "kelereng",
+      "n": 4,
+      "pembagi": 4,
+      "bagian_per_kelompok": 1,
+      "sama_banyak": true,
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Ya, setiap kelompok sama banyak (1 kelereng)",
+      "panduan": "Tampilkan 4 kelereng dibagi ke 4 kelompok SAMA BANYAK (1 tiap kelompok). Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Pecahan ada di kehidupan sehari-hari! Seperempat roti, seperempat gelas air, seperempat jam—semuanya adalah pecahan. Kunci utamanya selalu sama: bagian-bagiannya HARUS sama besar.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 kelereng dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Ya, setiap kelompok sama banyak (1 kelereng).",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-01",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kelereng",
+          "n": 4,
+          "pembagi": 4,
+          "bagian_per_kelompok": 1,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 kelereng dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b009baf768ecdf67b0e8bf5484fe60453ee52a33155b091c38c3704c0949e5eb"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 4 kelereng dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-02",
+      "jenis": "PYN",
+      "no": 2,
+      "benda": "kupu-kupu",
+      "n": 8,
+      "pembagi": 4,
+      "bagian_per_kelompok": 2,
+      "sama_banyak": true,
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
+      "pilihan": {
+        "a": "Ya, setiap kelompok sama banyak (2 kupu-kupu)",
+        "b": "Tidak bisa ditentukan",
+        "c": "Tidak, kelompoknya tidak sama banyak"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan 8 kupu-kupu dibagi ke 4 kelompok SAMA BANYAK (2 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Pecahan ada di kehidupan sehari-hari! Seperempat roti, seperempat gelas air, seperempat jam—semuanya adalah pecahan. Kunci utamanya selalu sama: bagian-bagiannya HARUS sama besar.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 kupu-kupu dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-02",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kupu-kupu",
+          "n": 8,
+          "pembagi": 4,
+          "bagian_per_kelompok": 2,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 kupu-kupu dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8ed4fc56e6b8971e6308f309c1dec847eec8070ea4356fe278db7ea0dcc29819"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 8 kupu-kupu dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kupu-kupu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kupu-kupu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-03",
+      "jenis": "PYN",
+      "no": 3,
+      "benda": "kupu-kupu",
+      "n": 4,
+      "pembagi": 4,
+      "bagian_per_kelompok": 1,
+      "sama_banyak": true,
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
+      "pilihan": {
+        "a": "Tidak, kelompoknya tidak sama banyak",
+        "b": "Tidak bisa ditentukan",
+        "c": "Ya, setiap kelompok sama banyak (1 kupu-kupu)"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan 4 kupu-kupu dibagi ke 4 kelompok SAMA BANYAK (1 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Pecahan ada di kehidupan sehari-hari! Seperempat roti, seperempat gelas air, seperempat jam—semuanya adalah pecahan. Kunci utamanya selalu sama: bagian-bagiannya HARUS sama besar.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 kupu-kupu dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-03",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kupu-kupu",
+          "n": 4,
+          "pembagi": 4,
+          "bagian_per_kelompok": 1,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 kupu-kupu dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "36ddad0548c88b35e7eefc04163b4d0b4606e02cb16294a10b5d03bb550ef487"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 4 kupu-kupu dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kupu-kupu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kupu-kupu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-04",
+      "jenis": "PYN",
+      "no": 4,
+      "benda": "pensil",
+      "n": 4,
+      "pembagi": 4,
+      "bagian_per_kelompok": 1,
+      "sama_banyak": false,
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Tidak, kelompoknya tidak sama banyak",
+      "panduan": "Tampilkan 4 pensil dibagi ke 4 kelompok TIDAK SAMA BANYAK. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Pecahan ada di kehidupan sehari-hari! Seperempat roti, seperempat gelas air, seperempat jam—semuanya adalah pecahan. Kunci utamanya selalu sama: bagian-bagiannya HARUS sama besar.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 pensil dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Tidak, kelompoknya tidak sama banyak.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-04",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pensil",
+          "n": 4,
+          "pembagi": 4,
+          "bagian_per_kelompok": 1,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 pensil dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6efa2e173182b6852354275b795c05248f3e7ebc9a261bec907ba37c061c9d79"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 4 pensil dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pensil",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pensil': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-05",
+      "jenis": "PYN",
+      "no": 5,
+      "benda": "kelereng",
+      "n": 4,
+      "pembagi": 4,
+      "bagian_per_kelompok": 1,
+      "sama_banyak": false,
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar?",
+      "pilihan": {
+        "a": "Tidak bisa ditentukan",
+        "b": "Tidak, kelompoknya tidak sama banyak",
+        "c": "Ya, setiap kelompok sama banyak"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan 4 kelereng dibagi ke 4 kelompok TIDAK SAMA BANYAK. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Pecahan ada di kehidupan sehari-hari! Seperempat roti, seperempat gelas air, seperempat jam—semuanya adalah pecahan. Kunci utamanya selalu sama: bagian-bagiannya HARUS sama besar.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 kelereng dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-05",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kelereng",
+          "n": 4,
+          "pembagi": 4,
+          "bagian_per_kelompok": 1,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 kelereng dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "20fbba4831ba4a83e58db6bfdfc439d851ac4843aa52da646388f999d6644863"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 4 kelereng dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-06",
+      "jenis": "PYN",
+      "no": 6,
+      "benda": "bebek",
+      "n": 12,
+      "pembagi": 4,
+      "bagian_per_kelompok": 3,
+      "sama_banyak": false,
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar?",
+      "pilihan": {
+        "a": "Ya, setiap kelompok sama banyak",
+        "b": "Tidak bisa ditentukan",
+        "c": "Tidak, kelompoknya tidak sama banyak"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan 12 bebek dibagi ke 4 kelompok TIDAK SAMA BANYAK. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Pecahan ada di kehidupan sehari-hari! Seperempat roti, seperempat gelas air, seperempat jam—semuanya adalah pecahan. Kunci utamanya selalu sama: bagian-bagiannya HARUS sama besar.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-06",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "bebek",
+          "n": 12,
+          "pembagi": 4,
+          "bagian_per_kelompok": 3,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "bf6eb102a4e285f3ad3661ac113cb959c04fb4adaa9a9ef091eeb7ad4520f464"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 12 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "bebek",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'bebek': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-07",
+      "jenis": "PYN",
+      "no": 7,
+      "benda": "mangga",
+      "n": 16,
+      "pembagi": 4,
+      "bagian_per_kelompok": 4,
+      "sama_banyak": true,
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
+      "pilihan": {
+        "a": "Ya, setiap kelompok sama banyak (4 mangga)",
+        "b": "Tidak bisa ditentukan",
+        "c": "Tidak, kelompoknya tidak sama banyak"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan 16 mangga dibagi ke 4 kelompok SAMA BANYAK (4 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Pecahan ada di kehidupan sehari-hari! Seperempat roti, seperempat gelas air, seperempat jam—semuanya adalah pecahan. Kunci utamanya selalu sama: bagian-bagiannya HARUS sama besar.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 16 mangga dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (4 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-07",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "mangga",
+          "n": 16,
+          "pembagi": 4,
+          "bagian_per_kelompok": 4,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 16 mangga dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (4 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5fc1b017b126edda73c74a4bd2209bf919b1dd6dbcc88547c9afa405d89833c9"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 16 mangga dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (4 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "mangga",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'mangga': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-08",
+      "jenis": "PYN",
+      "no": 8,
+      "benda": "apel",
+      "n": 4,
+      "pembagi": 4,
+      "bagian_per_kelompok": 1,
+      "sama_banyak": true,
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Ya, setiap kelompok sama banyak (1 apel)",
+      "panduan": "Tampilkan 4 apel dibagi ke 4 kelompok SAMA BANYAK (1 tiap kelompok). Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Pecahan ada di kehidupan sehari-hari! Seperempat roti, seperempat gelas air, seperempat jam—semuanya adalah pecahan. Kunci utamanya selalu sama: bagian-bagiannya HARUS sama besar.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Ya, setiap kelompok sama banyak (1 apel).",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-08",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "apel",
+          "n": 4,
+          "pembagi": 4,
+          "bagian_per_kelompok": 1,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3f2ad23f572bed1a3ae0973a4f66b92ee3ca3fe196f70629b3ea60c8ed9a36a9"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 4 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "apel",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-09",
+      "jenis": "PYN",
+      "no": 9,
+      "benda": "bebek",
+      "n": 4,
+      "pembagi": 4,
+      "bagian_per_kelompok": 1,
+      "sama_banyak": false,
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar?",
+      "pilihan": {
+        "a": "Tidak bisa ditentukan",
+        "b": "Tidak, kelompoknya tidak sama banyak",
+        "c": "Ya, setiap kelompok sama banyak"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan 4 bebek dibagi ke 4 kelompok TIDAK SAMA BANYAK. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Pecahan ada di kehidupan sehari-hari! Seperempat roti, seperempat gelas air, seperempat jam—semuanya adalah pecahan. Kunci utamanya selalu sama: bagian-bagiannya HARUS sama besar.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-09",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "bebek",
+          "n": 4,
+          "pembagi": 4,
+          "bagian_per_kelompok": 1,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f75316eaabdc1f15d45fd0506973b2a8faf3a58217649ec0379170fd5f56c74c"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 4 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "bebek",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'bebek': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-10",
+      "jenis": "PYN",
+      "no": 10,
+      "benda": "jeruk",
+      "n": 4,
+      "pembagi": 4,
+      "bagian_per_kelompok": 1,
+      "sama_banyak": false,
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar?",
+      "pilihan": {
+        "a": "Ya, setiap kelompok sama banyak",
+        "b": "Tidak bisa ditentukan",
+        "c": "Tidak, kelompoknya tidak sama banyak"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan 4 jeruk dibagi ke 4 kelompok TIDAK SAMA BANYAK. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Pecahan ada di kehidupan sehari-hari! Seperempat roti, seperempat gelas air, seperempat jam—semuanya adalah pecahan. Kunci utamanya selalu sama: bagian-bagiannya HARUS sama besar.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 jeruk dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-10",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "jeruk",
+          "n": 4,
+          "pembagi": 4,
+          "bagian_per_kelompok": 1,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 jeruk dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0bd53583fb654737b9d8e9515460d00a419d12fd2c854aec3d42d0e3f7268a6d"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 4 jeruk dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "jeruk",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'jeruk': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-01",
+      "jenis": "CU",
+      "no": 1,
+      "benda": "jeruk",
+      "n": 4,
+      "pembagi": 4,
+      "bagian_per_kelompok": 1,
+      "sama_banyak": true,
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
+      "pilihan": {
+        "a": "Tidak bisa ditentukan",
+        "b": "Tidak, kelompoknya tidak sama banyak",
+        "c": "Ya, setiap kelompok sama banyak (1 jeruk)"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan 4 jeruk dibagi ke 4 kelompok SAMA BANYAK (1 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 jeruk dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-01",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "jeruk",
+          "n": 4,
+          "pembagi": 4,
+          "bagian_per_kelompok": 1,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 jeruk dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1829a75d6a8aaa2f522f5c7517009969364f4e2832732af7ffea836ff0106122"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 4 jeruk dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "jeruk",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'jeruk': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-02",
+      "jenis": "CU",
+      "no": 2,
+      "benda": "bebek",
+      "n": 8,
+      "pembagi": 4,
+      "bagian_per_kelompok": 2,
+      "sama_banyak": true,
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
+      "pilihan": {
+        "a": "Tidak bisa ditentukan",
+        "b": "Tidak, kelompoknya tidak sama banyak",
+        "c": "Ya, setiap kelompok sama banyak (2 bebek)"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan 8 bebek dibagi ke 4 kelompok SAMA BANYAK (2 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-02",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "bebek",
+          "n": 8,
+          "pembagi": 4,
+          "bagian_per_kelompok": 2,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "25300bbf634c580af6a3fbbc9698f7f752224077b34b74cdbd92e7bc1be31342"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 8 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "bebek",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'bebek': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-03",
+      "jenis": "CU",
+      "no": 3,
+      "benda": "bebek",
+      "n": 12,
+      "pembagi": 4,
+      "bagian_per_kelompok": 3,
+      "sama_banyak": true,
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
+      "pilihan": {
+        "a": "Tidak bisa ditentukan",
+        "b": "Tidak, kelompoknya tidak sama banyak",
+        "c": "Ya, setiap kelompok sama banyak (3 bebek)"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan 12 bebek dibagi ke 4 kelompok SAMA BANYAK (3 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-03",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "bebek",
+          "n": 12,
+          "pembagi": 4,
+          "bagian_per_kelompok": 3,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "61a96a9e6dccc2b50e3c24f842a64214874d6d9f2264bec6d9bde7006376ff47"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 12 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "bebek",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'bebek': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-04",
+      "jenis": "CU",
+      "no": 4,
+      "benda": "apel",
+      "n": 16,
+      "pembagi": 4,
+      "bagian_per_kelompok": 4,
+      "sama_banyak": false,
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar?",
+      "pilihan": {
+        "a": "Tidak bisa ditentukan",
+        "b": "Tidak, kelompoknya tidak sama banyak",
+        "c": "Ya, setiap kelompok sama banyak"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan 16 apel dibagi ke 4 kelompok TIDAK SAMA BANYAK. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 16 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (4 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-04",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "apel",
+          "n": 16,
+          "pembagi": 4,
+          "bagian_per_kelompok": 4,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 16 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (4 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d98aa0929a110fbe2229f7335754805fd4b1cf0752ab151f6eb49915743ac5ae"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 16 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (4 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "apel",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-05",
+      "jenis": "CU",
+      "no": 5,
+      "benda": "pensil",
+      "n": 4,
+      "pembagi": 4,
+      "bagian_per_kelompok": 1,
+      "sama_banyak": true,
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Ya, setiap kelompok sama banyak (1 pensil)",
+      "panduan": "Tampilkan 4 pensil dibagi ke 4 kelompok SAMA BANYAK (1 tiap kelompok). Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 pensil dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Ya, setiap kelompok sama banyak (1 pensil).",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-05",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pensil",
+          "n": 4,
+          "pembagi": 4,
+          "bagian_per_kelompok": 1,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 pensil dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "51c6d42ac0f8d0b5023d77ba26d6ae015829347966470265e25c238053884dc6"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 4 pensil dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pensil",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pensil': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-06",
+      "jenis": "CU",
+      "no": 6,
+      "benda": "mangga",
+      "n": 4,
+      "pembagi": 4,
+      "bagian_per_kelompok": 1,
+      "sama_banyak": false,
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar?",
+      "pilihan": {
+        "a": "Tidak, kelompoknya tidak sama banyak",
+        "b": "Tidak bisa ditentukan",
+        "c": "Ya, setiap kelompok sama banyak"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan 4 mangga dibagi ke 4 kelompok TIDAK SAMA BANYAK. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 mangga dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-06",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "mangga",
+          "n": 4,
+          "pembagi": 4,
+          "bagian_per_kelompok": 1,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 mangga dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "19411e0b4182c145494ae754bfd5f18f70f3662089cf18216086f7373bb84128"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 4 mangga dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "mangga",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'mangga': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-07",
+      "jenis": "CU",
+      "no": 7,
+      "benda": "bebek",
+      "n": 16,
+      "pembagi": 4,
+      "bagian_per_kelompok": 4,
+      "sama_banyak": false,
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar?",
+      "pilihan": {
+        "a": "Ya, setiap kelompok sama banyak",
+        "b": "Tidak bisa ditentukan",
+        "c": "Tidak, kelompoknya tidak sama banyak"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan 16 bebek dibagi ke 4 kelompok TIDAK SAMA BANYAK. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 16 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (4 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-07",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "bebek",
+          "n": 16,
+          "pembagi": 4,
+          "bagian_per_kelompok": 4,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 16 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (4 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6ef9359c2ea49609915f638c531b1435f6dc88f5a9be0b9bfb0f73c1b52b5a0f"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 16 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (4 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "bebek",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'bebek': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-08",
+      "jenis": "CU",
+      "no": 8,
+      "benda": "bebek",
+      "n": 16,
+      "pembagi": 4,
+      "bagian_per_kelompok": 4,
+      "sama_banyak": true,
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
+      "pilihan": {
+        "a": "Tidak, kelompoknya tidak sama banyak",
+        "b": "Tidak bisa ditentukan",
+        "c": "Ya, setiap kelompok sama banyak (4 bebek)"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan 16 bebek dibagi ke 4 kelompok SAMA BANYAK (4 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 16 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (4 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-08",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "bebek",
+          "n": 16,
+          "pembagi": 4,
+          "bagian_per_kelompok": 4,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 16 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (4 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "730030173cf3c15277e66d9d210a776aeb0cb4c63dd9e9bd2a89acc5c12177d1"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 16 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (4 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "bebek",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'bebek': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-09",
+      "jenis": "CU",
+      "no": 9,
+      "benda": "kupu-kupu",
+      "n": 8,
+      "pembagi": 4,
+      "bagian_per_kelompok": 2,
+      "sama_banyak": false,
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar?",
+      "pilihan": {
+        "a": "Tidak, kelompoknya tidak sama banyak",
+        "b": "Tidak bisa ditentukan",
+        "c": "Ya, setiap kelompok sama banyak"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan 8 kupu-kupu dibagi ke 4 kelompok TIDAK SAMA BANYAK. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 kupu-kupu dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-09",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kupu-kupu",
+          "n": 8,
+          "pembagi": 4,
+          "bagian_per_kelompok": 2,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 kupu-kupu dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9732990cf697980f4c251b18deae2cd7f252d953e8db0c11c2ba8c9cef7adc98"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 8 kupu-kupu dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kupu-kupu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kupu-kupu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-10",
+      "jenis": "CU",
+      "no": 10,
+      "benda": "kelereng",
+      "n": 12,
+      "pembagi": 4,
+      "bagian_per_kelompok": 3,
+      "sama_banyak": true,
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
+      "pilihan": {
+        "a": "Tidak, kelompoknya tidak sama banyak",
+        "b": "Tidak bisa ditentukan",
+        "c": "Ya, setiap kelompok sama banyak (3 kelereng)"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan 12 kelereng dibagi ke 4 kelompok SAMA BANYAK (3 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 kelereng dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-10",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kelereng",
+          "n": 12,
+          "pembagi": 4,
+          "bagian_per_kelompok": 3,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 kelereng dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "428e5ece94f7a711d72c97857e24f10f74188b6def231c6cffa891f0a0b7ca37"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kumpulan benda dalam 4 kelompok: 12 kelereng dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    }
+  ]
+}

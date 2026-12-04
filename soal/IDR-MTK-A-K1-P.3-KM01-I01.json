@@ -1,0 +1,2387 @@
+{
+  "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+  "metode_penilaian": "Bervariasi",
+  "total_soal": 40,
+  "soal": [
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-DIA-01",
+      "jenis": "DIA",
+      "no": 1,
+      "benda_a": "batu",
+      "berat_a": 8,
+      "benda_b": "penghapus",
+      "berat_b": 4,
+      "benda_berat": "batu",
+      "benda_ringan": "penghapus",
+      "selisih": 4,
+      "posisi_lengan": "miring ke sisi batu",
+      "pertanyaan": "Mana yang lebih berat, batu atau penghapus?",
+      "pilihan": {
+        "a": "batu lebih berat",
+        "b": "Sama berat",
+        "c": "penghapus lebih berat"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan neraca miring ke sisi batu: batu di kiri dan penghapus di kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: batu di kiri dan penghapus di kanan; lengan neraca miring ke sisi batu.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-DIA-01",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "batu",
+          "berat_a": 8,
+          "benda_b": "penghapus",
+          "berat_b": 4,
+          "posisi_lengan": "miring ke sisi batu"
+        },
+        "deskripsi_gambar": "Neraca miring: batu di kiri dan penghapus di kanan; lengan neraca miring ke sisi batu.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1ce6e02f195a67707f4cc386b673fc7353da0dcabd60183bb5d0b912da7eff7e"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: batu di kiri dan penghapus di kanan; lengan neraca miring ke sisi batu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "batu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'batu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penghapus",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-DIA-02",
+      "jenis": "DIA",
+      "no": 2,
+      "benda_a": "kelereng",
+      "berat_a": 12,
+      "benda_b": "batu",
+      "berat_b": 12,
+      "benda_berat": null,
+      "benda_ringan": null,
+      "selisih": 0,
+      "posisi_lengan": "seimbang (lengan horizontal)",
+      "pertanyaan": "Mana yang lebih berat, kelereng atau batu?",
+      "pilihan": {
+        "a": "kelereng lebih berat",
+        "b": "Sama berat",
+        "c": "batu lebih berat"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan neraca seimbang (lengan horizontal): kelereng di kiri dan batu di kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: kelereng di kiri dan batu di kanan; lengan neraca miring ke sisi yang lebih berat.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-DIA-02",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "kelereng",
+          "berat_a": 12,
+          "benda_b": "batu",
+          "berat_b": 12,
+          "posisi_lengan": "seimbang (lengan horizontal)"
+        },
+        "deskripsi_gambar": "Neraca miring: kelereng di kiri dan batu di kanan; lengan neraca miring ke sisi yang lebih berat.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a71ef6d0a1ec3a252c18b2b91c81674a224b522c93e876ac8269d957e371405f"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: kelereng di kiri dan batu di kanan; lengan neraca miring ke sisi yang lebih berat. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "batu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'batu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-DIA-03",
+      "jenis": "DIA",
+      "no": 3,
+      "benda_a": "koin",
+      "berat_a": 10,
+      "benda_b": "buku",
+      "berat_b": 15,
+      "benda_berat": "buku",
+      "benda_ringan": "koin",
+      "selisih": 5,
+      "posisi_lengan": "miring ke sisi buku",
+      "pertanyaan": "Mana yang lebih berat, koin atau buku?",
+      "pilihan": {
+        "a": "buku lebih berat",
+        "b": "koin lebih berat",
+        "c": "Sama berat"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan neraca miring ke sisi buku: koin di kiri dan buku di kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: koin di kiri dan buku di kanan; lengan neraca miring ke sisi buku.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-DIA-03",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "koin",
+          "berat_a": 10,
+          "benda_b": "buku",
+          "berat_b": 15,
+          "posisi_lengan": "miring ke sisi buku"
+        },
+        "deskripsi_gambar": "Neraca miring: koin di kiri dan buku di kanan; lengan neraca miring ke sisi buku.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "41eddae0b178479ed3440ab81c4158098d9efafb1ba5fe180a4a145566d259db"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: koin di kiri dan buku di kanan; lengan neraca miring ke sisi buku. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "buku",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'buku': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "koin",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-DIA-04",
+      "jenis": "DIA",
+      "no": 4,
+      "benda_a": "penghapus",
+      "berat_a": 8,
+      "benda_b": "buku",
+      "berat_b": 2,
+      "benda_berat": "penghapus",
+      "benda_ringan": "buku",
+      "selisih": 6,
+      "posisi_lengan": "miring ke sisi penghapus",
+      "pertanyaan": "Mana yang lebih berat, penghapus atau buku? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "penghapus lebih berat",
+      "panduan": "Tampilkan neraca miring ke sisi penghapus: penghapus di kiri dan buku di kanan. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: penghapus di kiri dan buku di kanan; lengan neraca miring ke sisi penghapus.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: penghapus lebih berat.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-DIA-04",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "penghapus",
+          "berat_a": 8,
+          "benda_b": "buku",
+          "berat_b": 2,
+          "posisi_lengan": "miring ke sisi penghapus"
+        },
+        "deskripsi_gambar": "Neraca miring: penghapus di kiri dan buku di kanan; lengan neraca miring ke sisi penghapus.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c739985faead3d071dba38b6ad527c39663a17f2b80c028f75d9bcb8cc7a20c6"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: penghapus di kiri dan buku di kanan; lengan neraca miring ke sisi penghapus. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "buku",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'buku': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penghapus",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-DIA-05",
+      "jenis": "DIA",
+      "no": 5,
+      "benda_a": "buku",
+      "berat_a": 10,
+      "benda_b": "kelereng",
+      "berat_b": 15,
+      "benda_berat": "kelereng",
+      "benda_ringan": "buku",
+      "selisih": 5,
+      "posisi_lengan": "miring ke sisi kelereng",
+      "pertanyaan": "Mana yang lebih berat, buku atau kelereng?",
+      "pilihan": {
+        "a": "kelereng lebih berat",
+        "b": "buku lebih berat",
+        "c": "Sama berat"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan neraca miring ke sisi kelereng: buku di kiri dan kelereng di kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: buku di kiri dan kelereng di kanan; lengan neraca miring ke sisi kelereng.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-DIA-05",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "buku",
+          "berat_a": 10,
+          "benda_b": "kelereng",
+          "berat_b": 15,
+          "posisi_lengan": "miring ke sisi kelereng"
+        },
+        "deskripsi_gambar": "Neraca miring: buku di kiri dan kelereng di kanan; lengan neraca miring ke sisi kelereng.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ea06cdc2bc51e3e7dab265feda206e02924239303d454957fe902f114e144dc4"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: buku di kiri dan kelereng di kanan; lengan neraca miring ke sisi kelereng. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "buku",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'buku': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-DIA-06",
+      "jenis": "DIA",
+      "no": 6,
+      "benda_a": "buku",
+      "berat_a": 12,
+      "benda_b": "apel",
+      "berat_b": 16,
+      "benda_berat": "apel",
+      "benda_ringan": "buku",
+      "selisih": 4,
+      "posisi_lengan": "miring ke sisi apel",
+      "pertanyaan": "Mana yang lebih berat, buku atau apel?",
+      "pilihan": {
+        "a": "apel lebih berat",
+        "b": "Sama berat",
+        "c": "buku lebih berat"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan neraca miring ke sisi apel: buku di kiri dan apel di kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: buku di kiri dan apel di kanan; lengan neraca miring ke sisi apel.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-DIA-06",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "buku",
+          "berat_a": 12,
+          "benda_b": "apel",
+          "berat_b": 16,
+          "posisi_lengan": "miring ke sisi apel"
+        },
+        "deskripsi_gambar": "Neraca miring: buku di kiri dan apel di kanan; lengan neraca miring ke sisi apel.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "19585a5451a52346b58592b1aede8b25e63a1341883a1be0422b392e3365eb06"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: buku di kiri dan apel di kanan; lengan neraca miring ke sisi apel. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "apel",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "buku",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'buku': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-DIA-07",
+      "jenis": "DIA",
+      "no": 7,
+      "benda_a": "penghapus",
+      "berat_a": 10,
+      "benda_b": "kelereng",
+      "berat_b": 16,
+      "benda_berat": "kelereng",
+      "benda_ringan": "penghapus",
+      "selisih": 6,
+      "posisi_lengan": "miring ke sisi kelereng",
+      "pertanyaan": "Mana yang lebih berat, penghapus atau kelereng? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "kelereng lebih berat",
+      "panduan": "Tampilkan neraca miring ke sisi kelereng: penghapus di kiri dan kelereng di kanan. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: penghapus di kiri dan kelereng di kanan; lengan neraca miring ke sisi kelereng.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: kelereng lebih berat.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-DIA-07",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "penghapus",
+          "berat_a": 10,
+          "benda_b": "kelereng",
+          "berat_b": 16,
+          "posisi_lengan": "miring ke sisi kelereng"
+        },
+        "deskripsi_gambar": "Neraca miring: penghapus di kiri dan kelereng di kanan; lengan neraca miring ke sisi kelereng.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4cc7453fa1c46e5970ebc38c799662d3188811e1147117abbdda3e1bf9dbdd26"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: penghapus di kiri dan kelereng di kanan; lengan neraca miring ke sisi kelereng. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penghapus",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-DIA-08",
+      "jenis": "DIA",
+      "no": 8,
+      "benda_a": "batu",
+      "berat_a": 12,
+      "benda_b": "koin",
+      "berat_b": 17,
+      "benda_berat": "koin",
+      "benda_ringan": "batu",
+      "selisih": 5,
+      "posisi_lengan": "miring ke sisi koin",
+      "pertanyaan": "Mana yang lebih berat, batu atau koin?",
+      "pilihan": {
+        "a": "koin lebih berat",
+        "b": "Sama berat",
+        "c": "batu lebih berat"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan neraca miring ke sisi koin: batu di kiri dan koin di kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: batu di kiri dan koin di kanan; lengan neraca miring ke sisi koin.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-DIA-08",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "batu",
+          "berat_a": 12,
+          "benda_b": "koin",
+          "berat_b": 17,
+          "posisi_lengan": "miring ke sisi koin"
+        },
+        "deskripsi_gambar": "Neraca miring: batu di kiri dan koin di kanan; lengan neraca miring ke sisi koin.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "fe3ad089bbb49bee0a3c0901fddc0af57a659e6d71f287c421606fdb58c9667f"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: batu di kiri dan koin di kanan; lengan neraca miring ke sisi koin. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "batu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'batu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "koin",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-DIA-09",
+      "jenis": "DIA",
+      "no": 9,
+      "benda_a": "apel",
+      "berat_a": 12,
+      "benda_b": "kelereng",
+      "berat_b": 7,
+      "benda_berat": "apel",
+      "benda_ringan": "kelereng",
+      "selisih": 5,
+      "posisi_lengan": "miring ke sisi apel",
+      "pertanyaan": "Mana yang lebih berat, apel atau kelereng?",
+      "pilihan": {
+        "a": "apel lebih berat",
+        "b": "Sama berat",
+        "c": "kelereng lebih berat"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan neraca miring ke sisi apel: apel di kiri dan kelereng di kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: apel di kiri dan kelereng di kanan; lengan neraca miring ke sisi apel.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-DIA-09",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "apel",
+          "berat_a": 12,
+          "benda_b": "kelereng",
+          "berat_b": 7,
+          "posisi_lengan": "miring ke sisi apel"
+        },
+        "deskripsi_gambar": "Neraca miring: apel di kiri dan kelereng di kanan; lengan neraca miring ke sisi apel.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8bcd5245cb4622a34b85905f3f8b715ca766f295972ae94bffa9da46395bb335"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: apel di kiri dan kelereng di kanan; lengan neraca miring ke sisi apel. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "apel",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-DIA-10",
+      "jenis": "DIA",
+      "no": 10,
+      "benda_a": "apel",
+      "berat_a": 8,
+      "benda_b": "kelereng",
+      "berat_b": 14,
+      "benda_berat": "kelereng",
+      "benda_ringan": "apel",
+      "selisih": 6,
+      "posisi_lengan": "miring ke sisi kelereng",
+      "pertanyaan": "Mana yang lebih berat, apel atau kelereng? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "kelereng lebih berat",
+      "panduan": "Tampilkan neraca miring ke sisi kelereng: apel di kiri dan kelereng di kanan. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: apel di kiri dan kelereng di kanan; lengan neraca miring ke sisi kelereng.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: kelereng lebih berat.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-DIA-10",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "apel",
+          "berat_a": 8,
+          "benda_b": "kelereng",
+          "berat_b": 14,
+          "posisi_lengan": "miring ke sisi kelereng"
+        },
+        "deskripsi_gambar": "Neraca miring: apel di kiri dan kelereng di kanan; lengan neraca miring ke sisi kelereng.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b9ccde33c6b1d5611ce9ab1b3996e2c5e47529c22b07901e320c6e8b46947448"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: apel di kiri dan kelereng di kanan; lengan neraca miring ke sisi kelereng. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "apel",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-PGT-01",
+      "jenis": "PGT",
+      "no": 1,
+      "benda_a": "penghapus",
+      "berat_a": 8,
+      "benda_b": "batu",
+      "berat_b": 6,
+      "benda_berat": "penghapus",
+      "benda_ringan": "batu",
+      "selisih": 2,
+      "posisi_lengan": "miring ke sisi penghapus",
+      "pertanyaan": "Mana yang lebih berat, penghapus atau batu? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "penghapus lebih berat",
+      "panduan": "Tampilkan neraca miring ke sisi penghapus: penghapus di kiri dan batu di kanan. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Kita bisa membandingkan panjang atau berat benda: lebih panjang/berat, lebih pendek/ringan, atau sama. Untuk membandingkan panjang, sejajarkan ujung awalnya. Untuk berat, gunakan neraca atau rasakan beratnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: penghapus di kiri dan batu di kanan; lengan neraca miring ke sisi penghapus.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: penghapus lebih berat.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-PGT-01",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "penghapus",
+          "berat_a": 8,
+          "benda_b": "batu",
+          "berat_b": 6,
+          "posisi_lengan": "miring ke sisi penghapus"
+        },
+        "deskripsi_gambar": "Neraca miring: penghapus di kiri dan batu di kanan; lengan neraca miring ke sisi penghapus.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8cd8298ab63cc546b806eb8c83e6a2d93cfcb252be93e90d24555a26b46c41c1"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: penghapus di kiri dan batu di kanan; lengan neraca miring ke sisi penghapus. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "batu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'batu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penghapus",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-PGT-02",
+      "jenis": "PGT",
+      "no": 2,
+      "benda_a": "buku",
+      "berat_a": 8,
+      "benda_b": "apel",
+      "berat_b": 6,
+      "benda_berat": "buku",
+      "benda_ringan": "apel",
+      "selisih": 2,
+      "posisi_lengan": "miring ke sisi buku",
+      "pertanyaan": "Mana yang lebih berat, buku atau apel?",
+      "pilihan": {
+        "a": "buku lebih berat",
+        "b": "apel lebih berat",
+        "c": "Sama berat"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan neraca miring ke sisi buku: buku di kiri dan apel di kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Kita bisa membandingkan panjang atau berat benda: lebih panjang/berat, lebih pendek/ringan, atau sama. Untuk membandingkan panjang, sejajarkan ujung awalnya. Untuk berat, gunakan neraca atau rasakan beratnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: buku di kiri dan apel di kanan; lengan neraca miring ke sisi buku.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-PGT-02",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "buku",
+          "berat_a": 8,
+          "benda_b": "apel",
+          "berat_b": 6,
+          "posisi_lengan": "miring ke sisi buku"
+        },
+        "deskripsi_gambar": "Neraca miring: buku di kiri dan apel di kanan; lengan neraca miring ke sisi buku.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9a9c5c5570c9298ead6b4cf4b7f9fc1b01608148c73d3806cf2ffffc2582f48e"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: buku di kiri dan apel di kanan; lengan neraca miring ke sisi buku. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "apel",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "buku",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'buku': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-PGT-03",
+      "jenis": "PGT",
+      "no": 3,
+      "benda_a": "buku",
+      "berat_a": 12,
+      "benda_b": "koin",
+      "berat_b": 12,
+      "benda_berat": null,
+      "benda_ringan": null,
+      "selisih": 0,
+      "posisi_lengan": "seimbang (lengan horizontal)",
+      "pertanyaan": "Mana yang lebih berat, buku atau koin?",
+      "pilihan": {
+        "a": "Sama berat",
+        "b": "buku lebih berat",
+        "c": "koin lebih berat"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan neraca seimbang (lengan horizontal): buku di kiri dan koin di kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Kita bisa membandingkan panjang atau berat benda: lebih panjang/berat, lebih pendek/ringan, atau sama. Untuk membandingkan panjang, sejajarkan ujung awalnya. Untuk berat, gunakan neraca atau rasakan beratnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: buku di kiri dan koin di kanan; lengan neraca miring ke sisi yang lebih berat.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-PGT-03",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "buku",
+          "berat_a": 12,
+          "benda_b": "koin",
+          "berat_b": 12,
+          "posisi_lengan": "seimbang (lengan horizontal)"
+        },
+        "deskripsi_gambar": "Neraca miring: buku di kiri dan koin di kanan; lengan neraca miring ke sisi yang lebih berat.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9d593fd010d11631a8100273c5af1fa5f1be497c4c1f511b04d362bf96986b74"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: buku di kiri dan koin di kanan; lengan neraca miring ke sisi yang lebih berat. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "buku",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'buku': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "koin",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-PGT-04",
+      "jenis": "PGT",
+      "no": 4,
+      "benda_a": "batu",
+      "berat_a": 12,
+      "benda_b": "buku",
+      "berat_b": 14,
+      "benda_berat": "buku",
+      "benda_ringan": "batu",
+      "selisih": 2,
+      "posisi_lengan": "miring ke sisi buku",
+      "pertanyaan": "Mana yang lebih berat, batu atau buku?",
+      "pilihan": {
+        "a": "Sama berat",
+        "b": "batu lebih berat",
+        "c": "buku lebih berat"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan neraca miring ke sisi buku: batu di kiri dan buku di kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Kita bisa membandingkan panjang atau berat benda: lebih panjang/berat, lebih pendek/ringan, atau sama. Untuk membandingkan panjang, sejajarkan ujung awalnya. Untuk berat, gunakan neraca atau rasakan beratnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: batu di kiri dan buku di kanan; lengan neraca miring ke sisi buku.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-PGT-04",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "batu",
+          "berat_a": 12,
+          "benda_b": "buku",
+          "berat_b": 14,
+          "posisi_lengan": "miring ke sisi buku"
+        },
+        "deskripsi_gambar": "Neraca miring: batu di kiri dan buku di kanan; lengan neraca miring ke sisi buku.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "466e9e097727094527485d45d64f6623e4f85a1014ba2d196c22ce93920a9ab4"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: batu di kiri dan buku di kanan; lengan neraca miring ke sisi buku. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "batu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'batu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "buku",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'buku': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-PGT-05",
+      "jenis": "PGT",
+      "no": 5,
+      "benda_a": "kelereng",
+      "berat_a": 10,
+      "benda_b": "batu",
+      "berat_b": 7,
+      "benda_berat": "kelereng",
+      "benda_ringan": "batu",
+      "selisih": 3,
+      "posisi_lengan": "miring ke sisi kelereng",
+      "pertanyaan": "Mana yang lebih berat, kelereng atau batu?",
+      "pilihan": {
+        "a": "kelereng lebih berat",
+        "b": "Sama berat",
+        "c": "batu lebih berat"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan neraca miring ke sisi kelereng: kelereng di kiri dan batu di kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Kita bisa membandingkan panjang atau berat benda: lebih panjang/berat, lebih pendek/ringan, atau sama. Untuk membandingkan panjang, sejajarkan ujung awalnya. Untuk berat, gunakan neraca atau rasakan beratnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: kelereng di kiri dan batu di kanan; lengan neraca miring ke sisi kelereng.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-PGT-05",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "kelereng",
+          "berat_a": 10,
+          "benda_b": "batu",
+          "berat_b": 7,
+          "posisi_lengan": "miring ke sisi kelereng"
+        },
+        "deskripsi_gambar": "Neraca miring: kelereng di kiri dan batu di kanan; lengan neraca miring ke sisi kelereng.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5bb2a842d6c48d21dc85fbfe8539ae9aaf5b2acd61e1014fdd7777fe31d009a0"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: kelereng di kiri dan batu di kanan; lengan neraca miring ke sisi kelereng. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "batu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'batu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-PGT-06",
+      "jenis": "PGT",
+      "no": 6,
+      "benda_a": "kelereng",
+      "berat_a": 12,
+      "benda_b": "koin",
+      "berat_b": 10,
+      "benda_berat": "kelereng",
+      "benda_ringan": "koin",
+      "selisih": 2,
+      "posisi_lengan": "miring ke sisi kelereng",
+      "pertanyaan": "Mana yang lebih berat, kelereng atau koin?",
+      "pilihan": {
+        "a": "koin lebih berat",
+        "b": "kelereng lebih berat",
+        "c": "Sama berat"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan neraca miring ke sisi kelereng: kelereng di kiri dan koin di kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Kita bisa membandingkan panjang atau berat benda: lebih panjang/berat, lebih pendek/ringan, atau sama. Untuk membandingkan panjang, sejajarkan ujung awalnya. Untuk berat, gunakan neraca atau rasakan beratnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: kelereng di kiri dan koin di kanan; lengan neraca miring ke sisi kelereng.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-PGT-06",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "kelereng",
+          "berat_a": 12,
+          "benda_b": "koin",
+          "berat_b": 10,
+          "posisi_lengan": "miring ke sisi kelereng"
+        },
+        "deskripsi_gambar": "Neraca miring: kelereng di kiri dan koin di kanan; lengan neraca miring ke sisi kelereng.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "fb6c7ce1ec2f0ce560ae9a64358a3185e4cd40e0507a0995ffc966f56d7d53d2"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: kelereng di kiri dan koin di kanan; lengan neraca miring ke sisi kelereng. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "koin",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-PGT-07",
+      "jenis": "PGT",
+      "no": 7,
+      "benda_a": "batu",
+      "berat_a": 10,
+      "benda_b": "buku",
+      "berat_b": 8,
+      "benda_berat": "batu",
+      "benda_ringan": "buku",
+      "selisih": 2,
+      "posisi_lengan": "miring ke sisi batu",
+      "pertanyaan": "Mana yang lebih berat, batu atau buku?",
+      "pilihan": {
+        "a": "Sama berat",
+        "b": "batu lebih berat",
+        "c": "buku lebih berat"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan neraca miring ke sisi batu: batu di kiri dan buku di kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Kita bisa membandingkan panjang atau berat benda: lebih panjang/berat, lebih pendek/ringan, atau sama. Untuk membandingkan panjang, sejajarkan ujung awalnya. Untuk berat, gunakan neraca atau rasakan beratnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: batu di kiri dan buku di kanan; lengan neraca miring ke sisi batu.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-PGT-07",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "batu",
+          "berat_a": 10,
+          "benda_b": "buku",
+          "berat_b": 8,
+          "posisi_lengan": "miring ke sisi batu"
+        },
+        "deskripsi_gambar": "Neraca miring: batu di kiri dan buku di kanan; lengan neraca miring ke sisi batu.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7f41411adec673b412bb4bff20940205bd946eaf98c49e1f972a6af333addd76"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: batu di kiri dan buku di kanan; lengan neraca miring ke sisi batu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "batu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'batu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "buku",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'buku': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-PGT-08",
+      "jenis": "PGT",
+      "no": 8,
+      "benda_a": "apel",
+      "berat_a": 10,
+      "benda_b": "kelereng",
+      "berat_b": 12,
+      "benda_berat": "kelereng",
+      "benda_ringan": "apel",
+      "selisih": 2,
+      "posisi_lengan": "miring ke sisi kelereng",
+      "pertanyaan": "Mana yang lebih berat, apel atau kelereng?",
+      "pilihan": {
+        "a": "apel lebih berat",
+        "b": "kelereng lebih berat",
+        "c": "Sama berat"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan neraca miring ke sisi kelereng: apel di kiri dan kelereng di kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Kita bisa membandingkan panjang atau berat benda: lebih panjang/berat, lebih pendek/ringan, atau sama. Untuk membandingkan panjang, sejajarkan ujung awalnya. Untuk berat, gunakan neraca atau rasakan beratnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: apel di kiri dan kelereng di kanan; lengan neraca miring ke sisi kelereng.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-PGT-08",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "apel",
+          "berat_a": 10,
+          "benda_b": "kelereng",
+          "berat_b": 12,
+          "posisi_lengan": "miring ke sisi kelereng"
+        },
+        "deskripsi_gambar": "Neraca miring: apel di kiri dan kelereng di kanan; lengan neraca miring ke sisi kelereng.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a55a1dd2a9c6c3143cd2861fd188407a7da73e38f935889704e35fe6996cbb95"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: apel di kiri dan kelereng di kanan; lengan neraca miring ke sisi kelereng. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "apel",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-PGT-09",
+      "jenis": "PGT",
+      "no": 9,
+      "benda_a": "koin",
+      "berat_a": 10,
+      "benda_b": "penghapus",
+      "berat_b": 12,
+      "benda_berat": "penghapus",
+      "benda_ringan": "koin",
+      "selisih": 2,
+      "posisi_lengan": "miring ke sisi penghapus",
+      "pertanyaan": "Mana yang lebih berat, koin atau penghapus?",
+      "pilihan": {
+        "a": "koin lebih berat",
+        "b": "Sama berat",
+        "c": "penghapus lebih berat"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan neraca miring ke sisi penghapus: koin di kiri dan penghapus di kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Kita bisa membandingkan panjang atau berat benda: lebih panjang/berat, lebih pendek/ringan, atau sama. Untuk membandingkan panjang, sejajarkan ujung awalnya. Untuk berat, gunakan neraca atau rasakan beratnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: koin di kiri dan penghapus di kanan; lengan neraca miring ke sisi penghapus.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-PGT-09",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "koin",
+          "berat_a": 10,
+          "benda_b": "penghapus",
+          "berat_b": 12,
+          "posisi_lengan": "miring ke sisi penghapus"
+        },
+        "deskripsi_gambar": "Neraca miring: koin di kiri dan penghapus di kanan; lengan neraca miring ke sisi penghapus.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "cd9240bf3aa30d01b23223d9bf165016fbc2aae78e4c771bf5ca36ca19a76074"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: koin di kiri dan penghapus di kanan; lengan neraca miring ke sisi penghapus. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "koin",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penghapus",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-PGT-10",
+      "jenis": "PGT",
+      "no": 10,
+      "benda_a": "penghapus",
+      "berat_a": 10,
+      "benda_b": "koin",
+      "berat_b": 7,
+      "benda_berat": "penghapus",
+      "benda_ringan": "koin",
+      "selisih": 3,
+      "posisi_lengan": "miring ke sisi penghapus",
+      "pertanyaan": "Mana yang lebih berat, penghapus atau koin?",
+      "pilihan": {
+        "a": "Sama berat",
+        "b": "koin lebih berat",
+        "c": "penghapus lebih berat"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan neraca miring ke sisi penghapus: penghapus di kiri dan koin di kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Kita bisa membandingkan panjang atau berat benda: lebih panjang/berat, lebih pendek/ringan, atau sama. Untuk membandingkan panjang, sejajarkan ujung awalnya. Untuk berat, gunakan neraca atau rasakan beratnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: penghapus di kiri dan koin di kanan; lengan neraca miring ke sisi penghapus.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-PGT-10",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "penghapus",
+          "berat_a": 10,
+          "benda_b": "koin",
+          "berat_b": 7,
+          "posisi_lengan": "miring ke sisi penghapus"
+        },
+        "deskripsi_gambar": "Neraca miring: penghapus di kiri dan koin di kanan; lengan neraca miring ke sisi penghapus.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "468f63de90697dbed0f172a5fe26351085388a6aa83442197382af3bf9b872dd"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: penghapus di kiri dan koin di kanan; lengan neraca miring ke sisi penghapus. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "koin",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penghapus",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-PYN-01",
+      "jenis": "PYN",
+      "no": 1,
+      "benda_a": "kelereng",
+      "berat_a": 10,
+      "benda_b": "buku",
+      "berat_b": 9,
+      "benda_berat": "kelereng",
+      "benda_ringan": "buku",
+      "selisih": 1,
+      "posisi_lengan": "miring ke sisi kelereng",
+      "pertanyaan": "Mana yang lebih berat, kelereng atau buku? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "kelereng lebih berat",
+      "panduan": "Tampilkan neraca miring ke sisi kelereng: kelereng di kiri dan buku di kanan. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Membandingkan panjang dan berat adalah dasar pengukuran. Nanti kita akan pakai penggaris dan timbangan untuk mendapatkan angka pastinya. Ketika kita punya angka pastinya, kita bisa membandingkan benda yang tidak ada di depan kita!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: kelereng di kiri dan buku di kanan; lengan neraca miring ke sisi kelereng.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: kelereng lebih berat.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-PYN-01",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "kelereng",
+          "berat_a": 10,
+          "benda_b": "buku",
+          "berat_b": 9,
+          "posisi_lengan": "miring ke sisi kelereng"
+        },
+        "deskripsi_gambar": "Neraca miring: kelereng di kiri dan buku di kanan; lengan neraca miring ke sisi kelereng.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3c4b86ea61166647107f48290129aeecc52339e7d4430fe63674f2846a211340"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: kelereng di kiri dan buku di kanan; lengan neraca miring ke sisi kelereng. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "buku",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'buku': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-PYN-02",
+      "jenis": "PYN",
+      "no": 2,
+      "benda_a": "penghapus",
+      "berat_a": 8,
+      "benda_b": "batu",
+      "berat_b": 7,
+      "benda_berat": "penghapus",
+      "benda_ringan": "batu",
+      "selisih": 1,
+      "posisi_lengan": "miring ke sisi penghapus",
+      "pertanyaan": "Mana yang lebih berat, penghapus atau batu?",
+      "pilihan": {
+        "a": "Sama berat",
+        "b": "batu lebih berat",
+        "c": "penghapus lebih berat"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan neraca miring ke sisi penghapus: penghapus di kiri dan batu di kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Membandingkan panjang dan berat adalah dasar pengukuran. Nanti kita akan pakai penggaris dan timbangan untuk mendapatkan angka pastinya. Ketika kita punya angka pastinya, kita bisa membandingkan benda yang tidak ada di depan kita!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: penghapus di kiri dan batu di kanan; lengan neraca miring ke sisi penghapus.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-PYN-02",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "penghapus",
+          "berat_a": 8,
+          "benda_b": "batu",
+          "berat_b": 7,
+          "posisi_lengan": "miring ke sisi penghapus"
+        },
+        "deskripsi_gambar": "Neraca miring: penghapus di kiri dan batu di kanan; lengan neraca miring ke sisi penghapus.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "fc2db5aa3cb2338808b74724d78af4dddac782a984d5d210b42ff8dedde3dcfc"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: penghapus di kiri dan batu di kanan; lengan neraca miring ke sisi penghapus. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "batu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'batu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penghapus",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-PYN-03",
+      "jenis": "PYN",
+      "no": 3,
+      "benda_a": "penghapus",
+      "berat_a": 12,
+      "benda_b": "kelereng",
+      "berat_b": 13,
+      "benda_berat": "kelereng",
+      "benda_ringan": "penghapus",
+      "selisih": 1,
+      "posisi_lengan": "miring ke sisi kelereng",
+      "pertanyaan": "Mana yang lebih berat, penghapus atau kelereng?",
+      "pilihan": {
+        "a": "kelereng lebih berat",
+        "b": "Sama berat",
+        "c": "penghapus lebih berat"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan neraca miring ke sisi kelereng: penghapus di kiri dan kelereng di kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Membandingkan panjang dan berat adalah dasar pengukuran. Nanti kita akan pakai penggaris dan timbangan untuk mendapatkan angka pastinya. Ketika kita punya angka pastinya, kita bisa membandingkan benda yang tidak ada di depan kita!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: penghapus di kiri dan kelereng di kanan; lengan neraca miring ke sisi kelereng.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-PYN-03",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "penghapus",
+          "berat_a": 12,
+          "benda_b": "kelereng",
+          "berat_b": 13,
+          "posisi_lengan": "miring ke sisi kelereng"
+        },
+        "deskripsi_gambar": "Neraca miring: penghapus di kiri dan kelereng di kanan; lengan neraca miring ke sisi kelereng.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f82d7e9da4ada4e14fcf2de0e0b762dcad99e430a197b56944af7686d67b76ac"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: penghapus di kiri dan kelereng di kanan; lengan neraca miring ke sisi kelereng. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penghapus",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-PYN-04",
+      "jenis": "PYN",
+      "no": 4,
+      "benda_a": "penghapus",
+      "berat_a": 8,
+      "benda_b": "kelereng",
+      "berat_b": 8,
+      "benda_berat": null,
+      "benda_ringan": null,
+      "selisih": 0,
+      "posisi_lengan": "seimbang (lengan horizontal)",
+      "pertanyaan": "Mana yang lebih berat, penghapus atau kelereng?",
+      "pilihan": {
+        "a": "penghapus lebih berat",
+        "b": "kelereng lebih berat",
+        "c": "Sama berat"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan neraca seimbang (lengan horizontal): penghapus di kiri dan kelereng di kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Membandingkan panjang dan berat adalah dasar pengukuran. Nanti kita akan pakai penggaris dan timbangan untuk mendapatkan angka pastinya. Ketika kita punya angka pastinya, kita bisa membandingkan benda yang tidak ada di depan kita!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: penghapus di kiri dan kelereng di kanan; lengan neraca miring ke sisi yang lebih berat.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-PYN-04",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "penghapus",
+          "berat_a": 8,
+          "benda_b": "kelereng",
+          "berat_b": 8,
+          "posisi_lengan": "seimbang (lengan horizontal)"
+        },
+        "deskripsi_gambar": "Neraca miring: penghapus di kiri dan kelereng di kanan; lengan neraca miring ke sisi yang lebih berat.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "00b1f804a06c76deef84a0dda355e28b49303898d4e8faa3df9fe60d71f5a966"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: penghapus di kiri dan kelereng di kanan; lengan neraca miring ke sisi yang lebih berat. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penghapus",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-PYN-05",
+      "jenis": "PYN",
+      "no": 5,
+      "benda_a": "koin",
+      "berat_a": 10,
+      "benda_b": "buku",
+      "berat_b": 9,
+      "benda_berat": "koin",
+      "benda_ringan": "buku",
+      "selisih": 1,
+      "posisi_lengan": "miring ke sisi koin",
+      "pertanyaan": "Mana yang lebih berat, koin atau buku?",
+      "pilihan": {
+        "a": "koin lebih berat",
+        "b": "buku lebih berat",
+        "c": "Sama berat"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan neraca miring ke sisi koin: koin di kiri dan buku di kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Membandingkan panjang dan berat adalah dasar pengukuran. Nanti kita akan pakai penggaris dan timbangan untuk mendapatkan angka pastinya. Ketika kita punya angka pastinya, kita bisa membandingkan benda yang tidak ada di depan kita!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: koin di kiri dan buku di kanan; lengan neraca miring ke sisi koin.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-PYN-05",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "koin",
+          "berat_a": 10,
+          "benda_b": "buku",
+          "berat_b": 9,
+          "posisi_lengan": "miring ke sisi koin"
+        },
+        "deskripsi_gambar": "Neraca miring: koin di kiri dan buku di kanan; lengan neraca miring ke sisi koin.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5dfda81299045fd9ed6f8983b2cd8cf1713c7704ca04e7f4b98d8015360e4203"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: koin di kiri dan buku di kanan; lengan neraca miring ke sisi koin. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "buku",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'buku': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "koin",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-PYN-06",
+      "jenis": "PYN",
+      "no": 6,
+      "benda_a": "batu",
+      "berat_a": 12,
+      "benda_b": "kelereng",
+      "berat_b": 11,
+      "benda_berat": "batu",
+      "benda_ringan": "kelereng",
+      "selisih": 1,
+      "posisi_lengan": "miring ke sisi batu",
+      "pertanyaan": "Mana yang lebih berat, batu atau kelereng?",
+      "pilihan": {
+        "a": "Sama berat",
+        "b": "kelereng lebih berat",
+        "c": "batu lebih berat"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan neraca miring ke sisi batu: batu di kiri dan kelereng di kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Membandingkan panjang dan berat adalah dasar pengukuran. Nanti kita akan pakai penggaris dan timbangan untuk mendapatkan angka pastinya. Ketika kita punya angka pastinya, kita bisa membandingkan benda yang tidak ada di depan kita!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: batu di kiri dan kelereng di kanan; lengan neraca miring ke sisi batu.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-PYN-06",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "batu",
+          "berat_a": 12,
+          "benda_b": "kelereng",
+          "berat_b": 11,
+          "posisi_lengan": "miring ke sisi batu"
+        },
+        "deskripsi_gambar": "Neraca miring: batu di kiri dan kelereng di kanan; lengan neraca miring ke sisi batu.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "847d75fd31ae7ff50e2de71bec502b49751a8493c639b2fd7fc1e2c88d356301"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: batu di kiri dan kelereng di kanan; lengan neraca miring ke sisi batu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "batu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'batu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-PYN-07",
+      "jenis": "PYN",
+      "no": 7,
+      "benda_a": "buku",
+      "berat_a": 12,
+      "benda_b": "kelereng",
+      "berat_b": 13,
+      "benda_berat": "kelereng",
+      "benda_ringan": "buku",
+      "selisih": 1,
+      "posisi_lengan": "miring ke sisi kelereng",
+      "pertanyaan": "Mana yang lebih berat, buku atau kelereng?",
+      "pilihan": {
+        "a": "Sama berat",
+        "b": "buku lebih berat",
+        "c": "kelereng lebih berat"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan neraca miring ke sisi kelereng: buku di kiri dan kelereng di kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Membandingkan panjang dan berat adalah dasar pengukuran. Nanti kita akan pakai penggaris dan timbangan untuk mendapatkan angka pastinya. Ketika kita punya angka pastinya, kita bisa membandingkan benda yang tidak ada di depan kita!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: buku di kiri dan kelereng di kanan; lengan neraca miring ke sisi kelereng.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-PYN-07",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "buku",
+          "berat_a": 12,
+          "benda_b": "kelereng",
+          "berat_b": 13,
+          "posisi_lengan": "miring ke sisi kelereng"
+        },
+        "deskripsi_gambar": "Neraca miring: buku di kiri dan kelereng di kanan; lengan neraca miring ke sisi kelereng.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "36f2da0871491c1e68889394951969e1e19c120273d6dee9eb1d9c964a857fc9"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: buku di kiri dan kelereng di kanan; lengan neraca miring ke sisi kelereng. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "buku",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'buku': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-PYN-08",
+      "jenis": "PYN",
+      "no": 8,
+      "benda_a": "penghapus",
+      "berat_a": 8,
+      "benda_b": "kelereng",
+      "berat_b": 9,
+      "benda_berat": "kelereng",
+      "benda_ringan": "penghapus",
+      "selisih": 1,
+      "posisi_lengan": "miring ke sisi kelereng",
+      "pertanyaan": "Mana yang lebih berat, penghapus atau kelereng? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "kelereng lebih berat",
+      "panduan": "Tampilkan neraca miring ke sisi kelereng: penghapus di kiri dan kelereng di kanan. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Membandingkan panjang dan berat adalah dasar pengukuran. Nanti kita akan pakai penggaris dan timbangan untuk mendapatkan angka pastinya. Ketika kita punya angka pastinya, kita bisa membandingkan benda yang tidak ada di depan kita!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: penghapus di kiri dan kelereng di kanan; lengan neraca miring ke sisi kelereng.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: kelereng lebih berat.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-PYN-08",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "penghapus",
+          "berat_a": 8,
+          "benda_b": "kelereng",
+          "berat_b": 9,
+          "posisi_lengan": "miring ke sisi kelereng"
+        },
+        "deskripsi_gambar": "Neraca miring: penghapus di kiri dan kelereng di kanan; lengan neraca miring ke sisi kelereng.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "46b18a8c86ddb28d53a91bf70167b5cb1ed48cea5548294e76d6ef03554da7bd"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: penghapus di kiri dan kelereng di kanan; lengan neraca miring ke sisi kelereng. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penghapus",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-PYN-09",
+      "jenis": "PYN",
+      "no": 9,
+      "benda_a": "kelereng",
+      "berat_a": 8,
+      "benda_b": "koin",
+      "berat_b": 9,
+      "benda_berat": "koin",
+      "benda_ringan": "kelereng",
+      "selisih": 1,
+      "posisi_lengan": "miring ke sisi koin",
+      "pertanyaan": "Mana yang lebih berat, kelereng atau koin?",
+      "pilihan": {
+        "a": "Sama berat",
+        "b": "koin lebih berat",
+        "c": "kelereng lebih berat"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan neraca miring ke sisi koin: kelereng di kiri dan koin di kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Membandingkan panjang dan berat adalah dasar pengukuran. Nanti kita akan pakai penggaris dan timbangan untuk mendapatkan angka pastinya. Ketika kita punya angka pastinya, kita bisa membandingkan benda yang tidak ada di depan kita!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: kelereng di kiri dan koin di kanan; lengan neraca miring ke sisi koin.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-PYN-09",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "kelereng",
+          "berat_a": 8,
+          "benda_b": "koin",
+          "berat_b": 9,
+          "posisi_lengan": "miring ke sisi koin"
+        },
+        "deskripsi_gambar": "Neraca miring: kelereng di kiri dan koin di kanan; lengan neraca miring ke sisi koin.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "383fabd0c0bc6414b56ba454fe8288a77c627d01355dfcc09c47b7d0519fb0e5"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: kelereng di kiri dan koin di kanan; lengan neraca miring ke sisi koin. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "koin",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-PYN-10",
+      "jenis": "PYN",
+      "no": 10,
+      "benda_a": "kelereng",
+      "berat_a": 8,
+      "benda_b": "buku",
+      "berat_b": 7,
+      "benda_berat": "kelereng",
+      "benda_ringan": "buku",
+      "selisih": 1,
+      "posisi_lengan": "miring ke sisi kelereng",
+      "pertanyaan": "Mana yang lebih berat, kelereng atau buku?",
+      "pilihan": {
+        "a": "kelereng lebih berat",
+        "b": "Sama berat",
+        "c": "buku lebih berat"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan neraca miring ke sisi kelereng: kelereng di kiri dan buku di kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Membandingkan panjang dan berat adalah dasar pengukuran. Nanti kita akan pakai penggaris dan timbangan untuk mendapatkan angka pastinya. Ketika kita punya angka pastinya, kita bisa membandingkan benda yang tidak ada di depan kita!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: kelereng di kiri dan buku di kanan; lengan neraca miring ke sisi kelereng.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-PYN-10",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "kelereng",
+          "berat_a": 8,
+          "benda_b": "buku",
+          "berat_b": 7,
+          "posisi_lengan": "miring ke sisi kelereng"
+        },
+        "deskripsi_gambar": "Neraca miring: kelereng di kiri dan buku di kanan; lengan neraca miring ke sisi kelereng.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4566f7d73059a8e99b4ff47c98693747084dc9ccf378bd8f4659d10b8bc1531a"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: kelereng di kiri dan buku di kanan; lengan neraca miring ke sisi kelereng. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "buku",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'buku': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-CU-01",
+      "jenis": "CU",
+      "no": 1,
+      "benda_a": "koin",
+      "berat_a": 10,
+      "benda_b": "buku",
+      "berat_b": 12,
+      "benda_berat": "buku",
+      "benda_ringan": "koin",
+      "selisih": 2,
+      "posisi_lengan": "miring ke sisi buku",
+      "pertanyaan": "Mana yang lebih berat, koin atau buku? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "buku lebih berat",
+      "panduan": "Tampilkan neraca miring ke sisi buku: koin di kiri dan buku di kanan. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: koin di kiri dan buku di kanan; lengan neraca miring ke sisi buku.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: buku lebih berat.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-CU-01",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "koin",
+          "berat_a": 10,
+          "benda_b": "buku",
+          "berat_b": 12,
+          "posisi_lengan": "miring ke sisi buku"
+        },
+        "deskripsi_gambar": "Neraca miring: koin di kiri dan buku di kanan; lengan neraca miring ke sisi buku.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ca9fddc1980635fdb33efd8cc84b4c3cc277796415eea162453d25a90bd34016"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: koin di kiri dan buku di kanan; lengan neraca miring ke sisi buku. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "buku",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'buku': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "koin",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-CU-02",
+      "jenis": "CU",
+      "no": 2,
+      "benda_a": "penghapus",
+      "berat_a": 8,
+      "benda_b": "batu",
+      "berat_b": 10,
+      "benda_berat": "batu",
+      "benda_ringan": "penghapus",
+      "selisih": 2,
+      "posisi_lengan": "miring ke sisi batu",
+      "pertanyaan": "Mana yang lebih berat, penghapus atau batu?",
+      "pilihan": {
+        "a": "penghapus lebih berat",
+        "b": "batu lebih berat",
+        "c": "Sama berat"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan neraca miring ke sisi batu: penghapus di kiri dan batu di kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: penghapus di kiri dan batu di kanan; lengan neraca miring ke sisi batu.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-CU-02",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "penghapus",
+          "berat_a": 8,
+          "benda_b": "batu",
+          "berat_b": 10,
+          "posisi_lengan": "miring ke sisi batu"
+        },
+        "deskripsi_gambar": "Neraca miring: penghapus di kiri dan batu di kanan; lengan neraca miring ke sisi batu.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1b212fb10ced01303bf9f5223a91e5a3a1e26e6c0f42a6bfec6b6e07be202b42"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: penghapus di kiri dan batu di kanan; lengan neraca miring ke sisi batu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "batu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'batu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penghapus",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-CU-03",
+      "jenis": "CU",
+      "no": 3,
+      "benda_a": "kelereng",
+      "berat_a": 10,
+      "benda_b": "apel",
+      "berat_b": 9,
+      "benda_berat": "kelereng",
+      "benda_ringan": "apel",
+      "selisih": 1,
+      "posisi_lengan": "miring ke sisi kelereng",
+      "pertanyaan": "Mana yang lebih berat, kelereng atau apel?",
+      "pilihan": {
+        "a": "Sama berat",
+        "b": "apel lebih berat",
+        "c": "kelereng lebih berat"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan neraca miring ke sisi kelereng: kelereng di kiri dan apel di kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: kelereng di kiri dan apel di kanan; lengan neraca miring ke sisi kelereng.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-CU-03",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "kelereng",
+          "berat_a": 10,
+          "benda_b": "apel",
+          "berat_b": 9,
+          "posisi_lengan": "miring ke sisi kelereng"
+        },
+        "deskripsi_gambar": "Neraca miring: kelereng di kiri dan apel di kanan; lengan neraca miring ke sisi kelereng.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8b22b8a18da93b3a6538ae4771e8c9495f024bf61064cd032593b5f67dbdb028"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: kelereng di kiri dan apel di kanan; lengan neraca miring ke sisi kelereng. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "apel",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-CU-04",
+      "jenis": "CU",
+      "no": 4,
+      "benda_a": "koin",
+      "berat_a": 8,
+      "benda_b": "buku",
+      "berat_b": 7,
+      "benda_berat": "koin",
+      "benda_ringan": "buku",
+      "selisih": 1,
+      "posisi_lengan": "miring ke sisi koin",
+      "pertanyaan": "Mana yang lebih berat, koin atau buku?",
+      "pilihan": {
+        "a": "koin lebih berat",
+        "b": "Sama berat",
+        "c": "buku lebih berat"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan neraca miring ke sisi koin: koin di kiri dan buku di kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: koin di kiri dan buku di kanan; lengan neraca miring ke sisi koin.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-CU-04",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "koin",
+          "berat_a": 8,
+          "benda_b": "buku",
+          "berat_b": 7,
+          "posisi_lengan": "miring ke sisi koin"
+        },
+        "deskripsi_gambar": "Neraca miring: koin di kiri dan buku di kanan; lengan neraca miring ke sisi koin.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1c9814e56a2c67abfe7edd75d892a04c74721ef164a511d7f6fda2d7dddeb3b0"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: koin di kiri dan buku di kanan; lengan neraca miring ke sisi koin. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "buku",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'buku': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "koin",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-CU-05",
+      "jenis": "CU",
+      "no": 5,
+      "benda_a": "batu",
+      "berat_a": 12,
+      "benda_b": "kelereng",
+      "berat_b": 6,
+      "benda_berat": "batu",
+      "benda_ringan": "kelereng",
+      "selisih": 6,
+      "posisi_lengan": "miring ke sisi batu",
+      "pertanyaan": "Mana yang lebih berat, batu atau kelereng? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "batu lebih berat",
+      "panduan": "Tampilkan neraca miring ke sisi batu: batu di kiri dan kelereng di kanan. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: batu di kiri dan kelereng di kanan; lengan neraca miring ke sisi batu.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: batu lebih berat.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-CU-05",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "batu",
+          "berat_a": 12,
+          "benda_b": "kelereng",
+          "berat_b": 6,
+          "posisi_lengan": "miring ke sisi batu"
+        },
+        "deskripsi_gambar": "Neraca miring: batu di kiri dan kelereng di kanan; lengan neraca miring ke sisi batu.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "2ed2272221c9c73f6c91ae7044373355b1c8a53bf27e07a31474b68f33be8a5c"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: batu di kiri dan kelereng di kanan; lengan neraca miring ke sisi batu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "batu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'batu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-CU-06",
+      "jenis": "CU",
+      "no": 6,
+      "benda_a": "buku",
+      "berat_a": 10,
+      "benda_b": "penghapus",
+      "berat_b": 9,
+      "benda_berat": "buku",
+      "benda_ringan": "penghapus",
+      "selisih": 1,
+      "posisi_lengan": "miring ke sisi buku",
+      "pertanyaan": "Mana yang lebih berat, buku atau penghapus?",
+      "pilihan": {
+        "a": "Sama berat",
+        "b": "penghapus lebih berat",
+        "c": "buku lebih berat"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan neraca miring ke sisi buku: buku di kiri dan penghapus di kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: buku di kiri dan penghapus di kanan; lengan neraca miring ke sisi buku.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-CU-06",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "buku",
+          "berat_a": 10,
+          "benda_b": "penghapus",
+          "berat_b": 9,
+          "posisi_lengan": "miring ke sisi buku"
+        },
+        "deskripsi_gambar": "Neraca miring: buku di kiri dan penghapus di kanan; lengan neraca miring ke sisi buku.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e2b8aae3c2edb2f659b59b8c4c1e2339d59d4883636dbd4b2e4d4c0400ec258a"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: buku di kiri dan penghapus di kanan; lengan neraca miring ke sisi buku. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "buku",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'buku': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penghapus",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-CU-07",
+      "jenis": "CU",
+      "no": 7,
+      "benda_a": "kelereng",
+      "berat_a": 8,
+      "benda_b": "koin",
+      "berat_b": 7,
+      "benda_berat": "kelereng",
+      "benda_ringan": "koin",
+      "selisih": 1,
+      "posisi_lengan": "miring ke sisi kelereng",
+      "pertanyaan": "Mana yang lebih berat, kelereng atau koin?",
+      "pilihan": {
+        "a": "kelereng lebih berat",
+        "b": "koin lebih berat",
+        "c": "Sama berat"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan neraca miring ke sisi kelereng: kelereng di kiri dan koin di kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: kelereng di kiri dan koin di kanan; lengan neraca miring ke sisi kelereng.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-CU-07",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "kelereng",
+          "berat_a": 8,
+          "benda_b": "koin",
+          "berat_b": 7,
+          "posisi_lengan": "miring ke sisi kelereng"
+        },
+        "deskripsi_gambar": "Neraca miring: kelereng di kiri dan koin di kanan; lengan neraca miring ke sisi kelereng.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "919f923e816ca0001573402ff56401901d54ce7782a226cb67a43d3a29b8ddc8"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: kelereng di kiri dan koin di kanan; lengan neraca miring ke sisi kelereng. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "koin",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-CU-08",
+      "jenis": "CU",
+      "no": 8,
+      "benda_a": "batu",
+      "berat_a": 8,
+      "benda_b": "koin",
+      "berat_b": 10,
+      "benda_berat": "koin",
+      "benda_ringan": "batu",
+      "selisih": 2,
+      "posisi_lengan": "miring ke sisi koin",
+      "pertanyaan": "Mana yang lebih berat, batu atau koin? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "koin lebih berat",
+      "panduan": "Tampilkan neraca miring ke sisi koin: batu di kiri dan koin di kanan. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: batu di kiri dan koin di kanan; lengan neraca miring ke sisi koin.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: koin lebih berat.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-CU-08",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "batu",
+          "berat_a": 8,
+          "benda_b": "koin",
+          "berat_b": 10,
+          "posisi_lengan": "miring ke sisi koin"
+        },
+        "deskripsi_gambar": "Neraca miring: batu di kiri dan koin di kanan; lengan neraca miring ke sisi koin.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1bb097e8b1aa86962d30d5242187b29e9bb48d241c481704251073109d6d5062"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: batu di kiri dan koin di kanan; lengan neraca miring ke sisi koin. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "batu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'batu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "koin",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-CU-09",
+      "jenis": "CU",
+      "no": 9,
+      "benda_a": "penghapus",
+      "berat_a": 10,
+      "benda_b": "kelereng",
+      "berat_b": 15,
+      "benda_berat": "kelereng",
+      "benda_ringan": "penghapus",
+      "selisih": 5,
+      "posisi_lengan": "miring ke sisi kelereng",
+      "pertanyaan": "Mana yang lebih berat, penghapus atau kelereng?",
+      "pilihan": {
+        "a": "kelereng lebih berat",
+        "b": "penghapus lebih berat",
+        "c": "Sama berat"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan neraca miring ke sisi kelereng: penghapus di kiri dan kelereng di kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: penghapus di kiri dan kelereng di kanan; lengan neraca miring ke sisi kelereng.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-CU-09",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "penghapus",
+          "berat_a": 10,
+          "benda_b": "kelereng",
+          "berat_b": 15,
+          "posisi_lengan": "miring ke sisi kelereng"
+        },
+        "deskripsi_gambar": "Neraca miring: penghapus di kiri dan kelereng di kanan; lengan neraca miring ke sisi kelereng.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f242a54567076b075058976563cf3607d4dbea5d5c9bf0eec4aca2b1dc9ad490"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: penghapus di kiri dan kelereng di kanan; lengan neraca miring ke sisi kelereng. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penghapus",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM01-I01-CU-10",
+      "jenis": "CU",
+      "no": 10,
+      "benda_a": "batu",
+      "berat_a": 12,
+      "benda_b": "buku",
+      "berat_b": 11,
+      "benda_berat": "batu",
+      "benda_ringan": "buku",
+      "selisih": 1,
+      "posisi_lengan": "miring ke sisi batu",
+      "pertanyaan": "Mana yang lebih berat, batu atau buku?",
+      "pilihan": {
+        "a": "buku lebih berat",
+        "b": "batu lebih berat",
+        "c": "Sama berat"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan neraca miring ke sisi batu: batu di kiri dan buku di kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Neraca miring: batu di kiri dan buku di kanan; lengan neraca miring ke sisi batu.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM01-I01-CU-10",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM01-I01",
+        "template": "neraca_miring",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "batu",
+          "berat_a": 12,
+          "benda_b": "buku",
+          "berat_b": 11,
+          "posisi_lengan": "miring ke sisi batu"
+        },
+        "deskripsi_gambar": "Neraca miring: batu di kiri dan buku di kanan; lengan neraca miring ke sisi batu.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "635a61846e103e2812597b0b87ee62ce32576764caff8e5e190f58db60bd784a"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca miring: batu di kiri dan buku di kanan; lengan neraca miring ke sisi batu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "batu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'batu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "buku",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'buku': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    }
+  ]
+}

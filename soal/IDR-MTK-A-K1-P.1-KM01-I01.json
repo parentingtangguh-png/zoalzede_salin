@@ -1,0 +1,2227 @@
+{
+  "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+  "metode_penilaian": "Bervariasi",
+  "total_soal": 40,
+  "soal": [
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-DIA-01",
+      "jenis": "DIA",
+      "no": 1,
+      "benda_a": "tongkat",
+      "panjang_a": 10,
+      "benda_b": "pensil",
+      "panjang_b": 5,
+      "selisih": 5,
+      "pertanyaan": "Mana yang lebih panjang, tongkat atau pensil? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tongkat lebih panjang",
+      "panduan": "Tampilkan tongkat (panjang 10) berdampingan pensil (panjang 5) dengan ujung bawah sejajar. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: tongkat (panjang 10) dan pensil (panjang 5) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: tongkat lebih panjang.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-DIA-01",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "tongkat",
+          "panjang_a": 10,
+          "benda_b": "pensil",
+          "panjang_b": 5
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: tongkat (panjang 10) dan pensil (panjang 5) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3f570ebcb7c6498e7df363a1a90fcd247ca95143eaa5529c67b185aec918c7eb"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: tongkat (panjang 10) dan pensil (panjang 5) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pensil",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pensil': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "tongkat",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'tongkat': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-DIA-02",
+      "jenis": "DIA",
+      "no": 2,
+      "benda_a": "kapur",
+      "panjang_a": 8,
+      "benda_b": "penggaris",
+      "panjang_b": 12,
+      "selisih": 4,
+      "pertanyaan": "Mana yang lebih panjang, kapur atau penggaris?",
+      "pilihan": {
+        "a": "kapur lebih panjang",
+        "b": "Sama panjang",
+        "c": "penggaris lebih panjang"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan kapur (panjang 8) berdampingan penggaris (panjang 12) dengan ujung bawah sejajar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: kapur (panjang 8) dan penggaris (panjang 12) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-DIA-02",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "kapur",
+          "panjang_a": 8,
+          "benda_b": "penggaris",
+          "panjang_b": 12
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: kapur (panjang 8) dan penggaris (panjang 12) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1ee85fa54a4f800b8e47d051bd492ef2398b3fd0327cfeb860d47173513d8790"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: kapur (panjang 8) dan penggaris (panjang 12) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kapur",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kapur': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-DIA-03",
+      "jenis": "DIA",
+      "no": 3,
+      "benda_a": "sedotan",
+      "panjang_a": 12,
+      "benda_b": "tongkat",
+      "panjang_b": 8,
+      "selisih": 4,
+      "pertanyaan": "Mana yang lebih panjang, sedotan atau tongkat?",
+      "pilihan": {
+        "a": "sedotan lebih panjang",
+        "b": "tongkat lebih panjang",
+        "c": "Sama panjang"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan sedotan (panjang 12) berdampingan tongkat (panjang 8) dengan ujung bawah sejajar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: sedotan (panjang 12) dan tongkat (panjang 8) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-DIA-03",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "sedotan",
+          "panjang_a": 12,
+          "benda_b": "tongkat",
+          "panjang_b": 8
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: sedotan (panjang 12) dan tongkat (panjang 8) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e83ce1124c71a4ed772cc437673e30b8d1e74d90201ab893542421627d4e933d"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: sedotan (panjang 12) dan tongkat (panjang 8) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "sedotan",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'sedotan': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "tongkat",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'tongkat': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-DIA-04",
+      "jenis": "DIA",
+      "no": 4,
+      "benda_a": "tongkat",
+      "panjang_a": 12,
+      "benda_b": "crayon",
+      "panjang_b": 16,
+      "selisih": 4,
+      "pertanyaan": "Mana yang lebih panjang, tongkat atau crayon? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "crayon lebih panjang",
+      "panduan": "Tampilkan tongkat (panjang 12) berdampingan crayon (panjang 16) dengan ujung bawah sejajar. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: tongkat (panjang 12) dan crayon (panjang 16) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: crayon lebih panjang.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-DIA-04",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "tongkat",
+          "panjang_a": 12,
+          "benda_b": "crayon",
+          "panjang_b": 16
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: tongkat (panjang 12) dan crayon (panjang 16) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8ceb2e0201b9099c58426e685fd46f3d117fc6a6ced7b9bdc0f427410c7c5ff0"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: tongkat (panjang 12) dan crayon (panjang 16) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "crayon",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'crayon': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "tongkat",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'tongkat': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-DIA-05",
+      "jenis": "DIA",
+      "no": 5,
+      "benda_a": "kapur",
+      "panjang_a": 10,
+      "benda_b": "sedotan",
+      "panjang_b": 15,
+      "selisih": 5,
+      "pertanyaan": "Mana yang lebih panjang, kapur atau sedotan?",
+      "pilihan": {
+        "a": "sedotan lebih panjang",
+        "b": "kapur lebih panjang",
+        "c": "Sama panjang"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan kapur (panjang 10) berdampingan sedotan (panjang 15) dengan ujung bawah sejajar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: kapur (panjang 10) dan sedotan (panjang 15) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-DIA-05",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "kapur",
+          "panjang_a": 10,
+          "benda_b": "sedotan",
+          "panjang_b": 15
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: kapur (panjang 10) dan sedotan (panjang 15) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "33d6368200519fd4c510d653c13d0ce41c0c553b9d61943c777b02485f1eef05"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: kapur (panjang 10) dan sedotan (panjang 15) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kapur",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kapur': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "sedotan",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'sedotan': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-DIA-06",
+      "jenis": "DIA",
+      "no": 6,
+      "benda_a": "penggaris",
+      "panjang_a": 12,
+      "benda_b": "crayon",
+      "panjang_b": 6,
+      "selisih": 6,
+      "pertanyaan": "Mana yang lebih panjang, penggaris atau crayon?",
+      "pilihan": {
+        "a": "Sama panjang",
+        "b": "penggaris lebih panjang",
+        "c": "crayon lebih panjang"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan penggaris (panjang 12) berdampingan crayon (panjang 6) dengan ujung bawah sejajar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: penggaris (panjang 12) dan crayon (panjang 6) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-DIA-06",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "penggaris",
+          "panjang_a": 12,
+          "benda_b": "crayon",
+          "panjang_b": 6
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: penggaris (panjang 12) dan crayon (panjang 6) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7a2cc1b8577c8c9a3aabc2ea987520921d416672b66120b172182a71b790ab18"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: penggaris (panjang 12) dan crayon (panjang 6) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "crayon",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'crayon': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-DIA-07",
+      "jenis": "DIA",
+      "no": 7,
+      "benda_a": "sedotan",
+      "panjang_a": 12,
+      "benda_b": "kapur",
+      "panjang_b": 8,
+      "selisih": 4,
+      "pertanyaan": "Mana yang lebih panjang, sedotan atau kapur?",
+      "pilihan": {
+        "a": "Sama panjang",
+        "b": "sedotan lebih panjang",
+        "c": "kapur lebih panjang"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan sedotan (panjang 12) berdampingan kapur (panjang 8) dengan ujung bawah sejajar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: sedotan (panjang 12) dan kapur (panjang 8) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-DIA-07",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "sedotan",
+          "panjang_a": 12,
+          "benda_b": "kapur",
+          "panjang_b": 8
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: sedotan (panjang 12) dan kapur (panjang 8) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4a921545e0d45ef1619ea42eede86a54432fc378b21339cfd2cfad02e403edc0"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: sedotan (panjang 12) dan kapur (panjang 8) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kapur",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kapur': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "sedotan",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'sedotan': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-DIA-08",
+      "jenis": "DIA",
+      "no": 8,
+      "benda_a": "penggaris",
+      "panjang_a": 8,
+      "benda_b": "tongkat",
+      "panjang_b": 8,
+      "selisih": 0,
+      "pertanyaan": "Mana yang lebih panjang, penggaris atau tongkat? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Sama panjang",
+      "panduan": "Tampilkan penggaris (panjang 8) berdampingan tongkat (panjang 8) dengan ujung bawah sejajar. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: penggaris (panjang 8) dan tongkat (panjang 8) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Sama panjang.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-DIA-08",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "penggaris",
+          "panjang_a": 8,
+          "benda_b": "tongkat",
+          "panjang_b": 8
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: penggaris (panjang 8) dan tongkat (panjang 8) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "860854e54f028415f6a43fc4b95e8cdea42265b525782cf8bed80a7dd55a620d"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: penggaris (panjang 8) dan tongkat (panjang 8) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "tongkat",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'tongkat': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-DIA-09",
+      "jenis": "DIA",
+      "no": 9,
+      "benda_a": "crayon",
+      "panjang_a": 10,
+      "benda_b": "kapur",
+      "panjang_b": 5,
+      "selisih": 5,
+      "pertanyaan": "Mana yang lebih panjang, crayon atau kapur?",
+      "pilihan": {
+        "a": "Sama panjang",
+        "b": "crayon lebih panjang",
+        "c": "kapur lebih panjang"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan crayon (panjang 10) berdampingan kapur (panjang 5) dengan ujung bawah sejajar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: crayon (panjang 10) dan kapur (panjang 5) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-DIA-09",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "crayon",
+          "panjang_a": 10,
+          "benda_b": "kapur",
+          "panjang_b": 5
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: crayon (panjang 10) dan kapur (panjang 5) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5679a6b6ccfda43c65bb9c04654bf427741cce99cc84c3314476dd8a19e7b6f7"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: crayon (panjang 10) dan kapur (panjang 5) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "crayon",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'crayon': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "kapur",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kapur': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-DIA-10",
+      "jenis": "DIA",
+      "no": 10,
+      "benda_a": "tongkat",
+      "panjang_a": 12,
+      "benda_b": "penggaris",
+      "panjang_b": 18,
+      "selisih": 6,
+      "pertanyaan": "Mana yang lebih panjang, tongkat atau penggaris?",
+      "pilihan": {
+        "a": "tongkat lebih panjang",
+        "b": "penggaris lebih panjang",
+        "c": "Sama panjang"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan tongkat (panjang 12) berdampingan penggaris (panjang 18) dengan ujung bawah sejajar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: tongkat (panjang 12) dan penggaris (panjang 18) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-DIA-10",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "tongkat",
+          "panjang_a": 12,
+          "benda_b": "penggaris",
+          "panjang_b": 18
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: tongkat (panjang 12) dan penggaris (panjang 18) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a00d2ae682d36d2ebb32a9f05f3bcbc8760956855f2dc5f5ed90d8de64088129"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: tongkat (panjang 12) dan penggaris (panjang 18) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "tongkat",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'tongkat': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-PGT-01",
+      "jenis": "PGT",
+      "no": 1,
+      "benda_a": "penggaris",
+      "panjang_a": 10,
+      "benda_b": "kapur",
+      "panjang_b": 10,
+      "selisih": 0,
+      "pertanyaan": "Mana yang lebih panjang, penggaris atau kapur?",
+      "pilihan": {
+        "a": "kapur lebih panjang",
+        "b": "Sama panjang",
+        "c": "penggaris lebih panjang"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan penggaris (panjang 10) berdampingan kapur (panjang 10) dengan ujung bawah sejajar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Kita bisa membandingkan panjang atau berat benda: lebih panjang/berat, lebih pendek/ringan, atau sama. Untuk membandingkan panjang, sejajarkan ujung awalnya. Untuk berat, gunakan neraca atau rasakan beratnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: penggaris (panjang 10) dan kapur (panjang 10) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-PGT-01",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "penggaris",
+          "panjang_a": 10,
+          "benda_b": "kapur",
+          "panjang_b": 10
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: penggaris (panjang 10) dan kapur (panjang 10) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "926bf43da280cae6c3438b568f716a901d07c008bba0ad608624e75f63c6c8a5"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: penggaris (panjang 10) dan kapur (panjang 10) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kapur",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kapur': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-PGT-02",
+      "jenis": "PGT",
+      "no": 2,
+      "benda_a": "penggaris",
+      "panjang_a": 12,
+      "benda_b": "sedotan",
+      "panjang_b": 15,
+      "selisih": 3,
+      "pertanyaan": "Mana yang lebih panjang, penggaris atau sedotan?",
+      "pilihan": {
+        "a": "sedotan lebih panjang",
+        "b": "penggaris lebih panjang",
+        "c": "Sama panjang"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan penggaris (panjang 12) berdampingan sedotan (panjang 15) dengan ujung bawah sejajar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Kita bisa membandingkan panjang atau berat benda: lebih panjang/berat, lebih pendek/ringan, atau sama. Untuk membandingkan panjang, sejajarkan ujung awalnya. Untuk berat, gunakan neraca atau rasakan beratnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: penggaris (panjang 12) dan sedotan (panjang 15) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-PGT-02",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "penggaris",
+          "panjang_a": 12,
+          "benda_b": "sedotan",
+          "panjang_b": 15
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: penggaris (panjang 12) dan sedotan (panjang 15) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "39b926b3c1954b0a856fd0db4989e1e68280917357d8d642dd3f5efefadc66ea"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: penggaris (panjang 12) dan sedotan (panjang 15) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "sedotan",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'sedotan': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-PGT-03",
+      "jenis": "PGT",
+      "no": 3,
+      "benda_a": "penggaris",
+      "panjang_a": 10,
+      "benda_b": "pita",
+      "panjang_b": 10,
+      "selisih": 0,
+      "pertanyaan": "Mana yang lebih panjang, penggaris atau pita?",
+      "pilihan": {
+        "a": "penggaris lebih panjang",
+        "b": "Sama panjang",
+        "c": "pita lebih panjang"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan penggaris (panjang 10) berdampingan pita (panjang 10) dengan ujung bawah sejajar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Kita bisa membandingkan panjang atau berat benda: lebih panjang/berat, lebih pendek/ringan, atau sama. Untuk membandingkan panjang, sejajarkan ujung awalnya. Untuk berat, gunakan neraca atau rasakan beratnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: penggaris (panjang 10) dan pita (panjang 10) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-PGT-03",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "penggaris",
+          "panjang_a": 10,
+          "benda_b": "pita",
+          "panjang_b": 10
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: penggaris (panjang 10) dan pita (panjang 10) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "687933e19269516a571c41e0f6e9914751cf5cd4a914efc0179ab8278b6f2e2f"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: penggaris (panjang 10) dan pita (panjang 10) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "pita",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pita': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-PGT-04",
+      "jenis": "PGT",
+      "no": 4,
+      "benda_a": "sedotan",
+      "panjang_a": 8,
+      "benda_b": "pensil",
+      "panjang_b": 6,
+      "selisih": 2,
+      "pertanyaan": "Mana yang lebih panjang, sedotan atau pensil?",
+      "pilihan": {
+        "a": "pensil lebih panjang",
+        "b": "Sama panjang",
+        "c": "sedotan lebih panjang"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan sedotan (panjang 8) berdampingan pensil (panjang 6) dengan ujung bawah sejajar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Kita bisa membandingkan panjang atau berat benda: lebih panjang/berat, lebih pendek/ringan, atau sama. Untuk membandingkan panjang, sejajarkan ujung awalnya. Untuk berat, gunakan neraca atau rasakan beratnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: sedotan (panjang 8) dan pensil (panjang 6) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-PGT-04",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "sedotan",
+          "panjang_a": 8,
+          "benda_b": "pensil",
+          "panjang_b": 6
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: sedotan (panjang 8) dan pensil (panjang 6) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "912ca5a6381ecfff0720210c8a503018365d9d73a8d88900b019a1757db12f06"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: sedotan (panjang 8) dan pensil (panjang 6) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pensil",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pensil': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "sedotan",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'sedotan': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-PGT-05",
+      "jenis": "PGT",
+      "no": 5,
+      "benda_a": "sedotan",
+      "panjang_a": 10,
+      "benda_b": "pita",
+      "panjang_b": 12,
+      "selisih": 2,
+      "pertanyaan": "Mana yang lebih panjang, sedotan atau pita? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "pita lebih panjang",
+      "panduan": "Tampilkan sedotan (panjang 10) berdampingan pita (panjang 12) dengan ujung bawah sejajar. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Kita bisa membandingkan panjang atau berat benda: lebih panjang/berat, lebih pendek/ringan, atau sama. Untuk membandingkan panjang, sejajarkan ujung awalnya. Untuk berat, gunakan neraca atau rasakan beratnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: sedotan (panjang 10) dan pita (panjang 12) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: pita lebih panjang.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-PGT-05",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "sedotan",
+          "panjang_a": 10,
+          "benda_b": "pita",
+          "panjang_b": 12
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: sedotan (panjang 10) dan pita (panjang 12) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8b945058f6a1240c54f9a92eaab684837f4adeeafa7a4308a4a5e5b31e09aec6"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: sedotan (panjang 10) dan pita (panjang 12) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pita",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pita': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "sedotan",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'sedotan': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-PGT-06",
+      "jenis": "PGT",
+      "no": 6,
+      "benda_a": "pensil",
+      "panjang_a": 12,
+      "benda_b": "crayon",
+      "panjang_b": 9,
+      "selisih": 3,
+      "pertanyaan": "Mana yang lebih panjang, pensil atau crayon?",
+      "pilihan": {
+        "a": "crayon lebih panjang",
+        "b": "pensil lebih panjang",
+        "c": "Sama panjang"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan pensil (panjang 12) berdampingan crayon (panjang 9) dengan ujung bawah sejajar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Kita bisa membandingkan panjang atau berat benda: lebih panjang/berat, lebih pendek/ringan, atau sama. Untuk membandingkan panjang, sejajarkan ujung awalnya. Untuk berat, gunakan neraca atau rasakan beratnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: pensil (panjang 12) dan crayon (panjang 9) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-PGT-06",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "pensil",
+          "panjang_a": 12,
+          "benda_b": "crayon",
+          "panjang_b": 9
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: pensil (panjang 12) dan crayon (panjang 9) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "153fe5d5922bc07d6f74fcfb0d68671ddc13272933acd3630bb65ea7a4d91bb2"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: pensil (panjang 12) dan crayon (panjang 9) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "crayon",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'crayon': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "pensil",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pensil': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-PGT-07",
+      "jenis": "PGT",
+      "no": 7,
+      "benda_a": "tongkat",
+      "panjang_a": 10,
+      "benda_b": "pita",
+      "panjang_b": 7,
+      "selisih": 3,
+      "pertanyaan": "Mana yang lebih panjang, tongkat atau pita?",
+      "pilihan": {
+        "a": "tongkat lebih panjang",
+        "b": "pita lebih panjang",
+        "c": "Sama panjang"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan tongkat (panjang 10) berdampingan pita (panjang 7) dengan ujung bawah sejajar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Kita bisa membandingkan panjang atau berat benda: lebih panjang/berat, lebih pendek/ringan, atau sama. Untuk membandingkan panjang, sejajarkan ujung awalnya. Untuk berat, gunakan neraca atau rasakan beratnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: tongkat (panjang 10) dan pita (panjang 7) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-PGT-07",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "tongkat",
+          "panjang_a": 10,
+          "benda_b": "pita",
+          "panjang_b": 7
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: tongkat (panjang 10) dan pita (panjang 7) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "78bd2ccb29796f73fde5adf106f5dd118ac7479202b51a2ea7a92a03db973901"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: tongkat (panjang 10) dan pita (panjang 7) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pita",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pita': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "tongkat",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'tongkat': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-PGT-08",
+      "jenis": "PGT",
+      "no": 8,
+      "benda_a": "pensil",
+      "panjang_a": 12,
+      "benda_b": "pita",
+      "panjang_b": 9,
+      "selisih": 3,
+      "pertanyaan": "Mana yang lebih panjang, pensil atau pita?",
+      "pilihan": {
+        "a": "pita lebih panjang",
+        "b": "pensil lebih panjang",
+        "c": "Sama panjang"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan pensil (panjang 12) berdampingan pita (panjang 9) dengan ujung bawah sejajar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Kita bisa membandingkan panjang atau berat benda: lebih panjang/berat, lebih pendek/ringan, atau sama. Untuk membandingkan panjang, sejajarkan ujung awalnya. Untuk berat, gunakan neraca atau rasakan beratnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: pensil (panjang 12) dan pita (panjang 9) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-PGT-08",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "pensil",
+          "panjang_a": 12,
+          "benda_b": "pita",
+          "panjang_b": 9
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: pensil (panjang 12) dan pita (panjang 9) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "37d91a2a8bd9b1c34519c1df0d839f0aff13d187028fedde64842d1debc37d3f"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: pensil (panjang 12) dan pita (panjang 9) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pensil",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pensil': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "pita",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pita': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-PGT-09",
+      "jenis": "PGT",
+      "no": 9,
+      "benda_a": "sedotan",
+      "panjang_a": 12,
+      "benda_b": "kapur",
+      "panjang_b": 10,
+      "selisih": 2,
+      "pertanyaan": "Mana yang lebih panjang, sedotan atau kapur?",
+      "pilihan": {
+        "a": "kapur lebih panjang",
+        "b": "Sama panjang",
+        "c": "sedotan lebih panjang"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan sedotan (panjang 12) berdampingan kapur (panjang 10) dengan ujung bawah sejajar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Kita bisa membandingkan panjang atau berat benda: lebih panjang/berat, lebih pendek/ringan, atau sama. Untuk membandingkan panjang, sejajarkan ujung awalnya. Untuk berat, gunakan neraca atau rasakan beratnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: sedotan (panjang 12) dan kapur (panjang 10) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-PGT-09",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "sedotan",
+          "panjang_a": 12,
+          "benda_b": "kapur",
+          "panjang_b": 10
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: sedotan (panjang 12) dan kapur (panjang 10) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1e7b569a7f8eaa045c457eaef5618217ce371c3ca74166be05581114b026eb5d"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: sedotan (panjang 12) dan kapur (panjang 10) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kapur",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kapur': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "sedotan",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'sedotan': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-PGT-10",
+      "jenis": "PGT",
+      "no": 10,
+      "benda_a": "kapur",
+      "panjang_a": 10,
+      "benda_b": "sedotan",
+      "panjang_b": 13,
+      "selisih": 3,
+      "pertanyaan": "Mana yang lebih panjang, kapur atau sedotan?",
+      "pilihan": {
+        "a": "sedotan lebih panjang",
+        "b": "kapur lebih panjang",
+        "c": "Sama panjang"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan kapur (panjang 10) berdampingan sedotan (panjang 13) dengan ujung bawah sejajar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Kita bisa membandingkan panjang atau berat benda: lebih panjang/berat, lebih pendek/ringan, atau sama. Untuk membandingkan panjang, sejajarkan ujung awalnya. Untuk berat, gunakan neraca atau rasakan beratnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: kapur (panjang 10) dan sedotan (panjang 13) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-PGT-10",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "kapur",
+          "panjang_a": 10,
+          "benda_b": "sedotan",
+          "panjang_b": 13
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: kapur (panjang 10) dan sedotan (panjang 13) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4bcbfad07cbf7982677dfc4435d58b0e6c0f7eef2b7dad52285ab8bb76565b8e"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: kapur (panjang 10) dan sedotan (panjang 13) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kapur",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kapur': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "sedotan",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'sedotan': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-PYN-01",
+      "jenis": "PYN",
+      "no": 1,
+      "benda_a": "kapur",
+      "panjang_a": 8,
+      "benda_b": "penggaris",
+      "panjang_b": 9,
+      "selisih": 1,
+      "pertanyaan": "Mana yang lebih panjang, kapur atau penggaris?",
+      "pilihan": {
+        "a": "Sama panjang",
+        "b": "penggaris lebih panjang",
+        "c": "kapur lebih panjang"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan kapur (panjang 8) berdampingan penggaris (panjang 9) dengan ujung bawah sejajar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Membandingkan panjang dan berat adalah dasar pengukuran. Nanti kita akan pakai penggaris dan timbangan untuk mendapatkan angka pastinya. Ketika kita punya angka pastinya, kita bisa membandingkan benda yang tidak ada di depan kita!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: kapur (panjang 8) dan penggaris (panjang 9) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-PYN-01",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "kapur",
+          "panjang_a": 8,
+          "benda_b": "penggaris",
+          "panjang_b": 9
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: kapur (panjang 8) dan penggaris (panjang 9) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5cfc1f0555638a2fbd1c0ae1b38d752092e45f522264e116248a0eec30e4154e"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: kapur (panjang 8) dan penggaris (panjang 9) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kapur",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kapur': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-PYN-02",
+      "jenis": "PYN",
+      "no": 2,
+      "benda_a": "sedotan",
+      "panjang_a": 12,
+      "benda_b": "pita",
+      "panjang_b": 12,
+      "selisih": 0,
+      "pertanyaan": "Mana yang lebih panjang, sedotan atau pita? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Sama panjang",
+      "panduan": "Tampilkan sedotan (panjang 12) berdampingan pita (panjang 12) dengan ujung bawah sejajar. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Membandingkan panjang dan berat adalah dasar pengukuran. Nanti kita akan pakai penggaris dan timbangan untuk mendapatkan angka pastinya. Ketika kita punya angka pastinya, kita bisa membandingkan benda yang tidak ada di depan kita!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: sedotan (panjang 12) dan pita (panjang 12) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Sama panjang.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-PYN-02",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "sedotan",
+          "panjang_a": 12,
+          "benda_b": "pita",
+          "panjang_b": 12
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: sedotan (panjang 12) dan pita (panjang 12) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d89638ff9b94b0480dbaf348facbf19ee322568fd40fd22716f4aa4e3906aee2"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: sedotan (panjang 12) dan pita (panjang 12) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pita",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pita': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "sedotan",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'sedotan': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-PYN-03",
+      "jenis": "PYN",
+      "no": 3,
+      "benda_a": "pita",
+      "panjang_a": 12,
+      "benda_b": "kapur",
+      "panjang_b": 13,
+      "selisih": 1,
+      "pertanyaan": "Mana yang lebih panjang, pita atau kapur?",
+      "pilihan": {
+        "a": "Sama panjang",
+        "b": "pita lebih panjang",
+        "c": "kapur lebih panjang"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan pita (panjang 12) berdampingan kapur (panjang 13) dengan ujung bawah sejajar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Membandingkan panjang dan berat adalah dasar pengukuran. Nanti kita akan pakai penggaris dan timbangan untuk mendapatkan angka pastinya. Ketika kita punya angka pastinya, kita bisa membandingkan benda yang tidak ada di depan kita!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: pita (panjang 12) dan kapur (panjang 13) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-PYN-03",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "pita",
+          "panjang_a": 12,
+          "benda_b": "kapur",
+          "panjang_b": 13
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: pita (panjang 12) dan kapur (panjang 13) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7b056e091637c86a00fea9f86dd1520eb4655cf26f383e85703a9840f5a7e050"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: pita (panjang 12) dan kapur (panjang 13) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kapur",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kapur': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "pita",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pita': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-PYN-04",
+      "jenis": "PYN",
+      "no": 4,
+      "benda_a": "tongkat",
+      "panjang_a": 8,
+      "benda_b": "penggaris",
+      "panjang_b": 8,
+      "selisih": 0,
+      "pertanyaan": "Mana yang lebih panjang, tongkat atau penggaris?",
+      "pilihan": {
+        "a": "penggaris lebih panjang",
+        "b": "Sama panjang",
+        "c": "tongkat lebih panjang"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan tongkat (panjang 8) berdampingan penggaris (panjang 8) dengan ujung bawah sejajar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Membandingkan panjang dan berat adalah dasar pengukuran. Nanti kita akan pakai penggaris dan timbangan untuk mendapatkan angka pastinya. Ketika kita punya angka pastinya, kita bisa membandingkan benda yang tidak ada di depan kita!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: tongkat (panjang 8) dan penggaris (panjang 8) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-PYN-04",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "tongkat",
+          "panjang_a": 8,
+          "benda_b": "penggaris",
+          "panjang_b": 8
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: tongkat (panjang 8) dan penggaris (panjang 8) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e451ddb80f7b9e5a86f0824300323b25552fac456afbbbf9afea3b9c25143a35"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: tongkat (panjang 8) dan penggaris (panjang 8) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "tongkat",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'tongkat': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-PYN-05",
+      "jenis": "PYN",
+      "no": 5,
+      "benda_a": "sedotan",
+      "panjang_a": 8,
+      "benda_b": "kapur",
+      "panjang_b": 7,
+      "selisih": 1,
+      "pertanyaan": "Mana yang lebih panjang, sedotan atau kapur? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "sedotan lebih panjang",
+      "panduan": "Tampilkan sedotan (panjang 8) berdampingan kapur (panjang 7) dengan ujung bawah sejajar. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Membandingkan panjang dan berat adalah dasar pengukuran. Nanti kita akan pakai penggaris dan timbangan untuk mendapatkan angka pastinya. Ketika kita punya angka pastinya, kita bisa membandingkan benda yang tidak ada di depan kita!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: sedotan (panjang 8) dan kapur (panjang 7) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: sedotan lebih panjang.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-PYN-05",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "sedotan",
+          "panjang_a": 8,
+          "benda_b": "kapur",
+          "panjang_b": 7
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: sedotan (panjang 8) dan kapur (panjang 7) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "43fd2028b4d166d0e4d4b46cc2778b4f6c9c374a533e7f1eae0c5d058c17720a"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: sedotan (panjang 8) dan kapur (panjang 7) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kapur",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kapur': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "sedotan",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'sedotan': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-PYN-06",
+      "jenis": "PYN",
+      "no": 6,
+      "benda_a": "penggaris",
+      "panjang_a": 8,
+      "benda_b": "sedotan",
+      "panjang_b": 9,
+      "selisih": 1,
+      "pertanyaan": "Mana yang lebih panjang, penggaris atau sedotan?",
+      "pilihan": {
+        "a": "sedotan lebih panjang",
+        "b": "penggaris lebih panjang",
+        "c": "Sama panjang"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan penggaris (panjang 8) berdampingan sedotan (panjang 9) dengan ujung bawah sejajar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Membandingkan panjang dan berat adalah dasar pengukuran. Nanti kita akan pakai penggaris dan timbangan untuk mendapatkan angka pastinya. Ketika kita punya angka pastinya, kita bisa membandingkan benda yang tidak ada di depan kita!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: penggaris (panjang 8) dan sedotan (panjang 9) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-PYN-06",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "penggaris",
+          "panjang_a": 8,
+          "benda_b": "sedotan",
+          "panjang_b": 9
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: penggaris (panjang 8) dan sedotan (panjang 9) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "324be03461c91fbef80d934350eb6e793a85ffd54c3c4a1e417a1f837e107cb5"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: penggaris (panjang 8) dan sedotan (panjang 9) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "sedotan",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'sedotan': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-PYN-07",
+      "jenis": "PYN",
+      "no": 7,
+      "benda_a": "kapur",
+      "panjang_a": 10,
+      "benda_b": "penggaris",
+      "panjang_b": 9,
+      "selisih": 1,
+      "pertanyaan": "Mana yang lebih panjang, kapur atau penggaris?",
+      "pilihan": {
+        "a": "kapur lebih panjang",
+        "b": "penggaris lebih panjang",
+        "c": "Sama panjang"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan kapur (panjang 10) berdampingan penggaris (panjang 9) dengan ujung bawah sejajar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Membandingkan panjang dan berat adalah dasar pengukuran. Nanti kita akan pakai penggaris dan timbangan untuk mendapatkan angka pastinya. Ketika kita punya angka pastinya, kita bisa membandingkan benda yang tidak ada di depan kita!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: kapur (panjang 10) dan penggaris (panjang 9) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-PYN-07",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "kapur",
+          "panjang_a": 10,
+          "benda_b": "penggaris",
+          "panjang_b": 9
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: kapur (panjang 10) dan penggaris (panjang 9) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3dd0c9454374f8701c829559237389288ebd599e8be4a7b8aec7d086acc48880"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: kapur (panjang 10) dan penggaris (panjang 9) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kapur",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kapur': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-PYN-08",
+      "jenis": "PYN",
+      "no": 8,
+      "benda_a": "kapur",
+      "panjang_a": 12,
+      "benda_b": "pensil",
+      "panjang_b": 11,
+      "selisih": 1,
+      "pertanyaan": "Mana yang lebih panjang, kapur atau pensil?",
+      "pilihan": {
+        "a": "pensil lebih panjang",
+        "b": "kapur lebih panjang",
+        "c": "Sama panjang"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan kapur (panjang 12) berdampingan pensil (panjang 11) dengan ujung bawah sejajar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Membandingkan panjang dan berat adalah dasar pengukuran. Nanti kita akan pakai penggaris dan timbangan untuk mendapatkan angka pastinya. Ketika kita punya angka pastinya, kita bisa membandingkan benda yang tidak ada di depan kita!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: kapur (panjang 12) dan pensil (panjang 11) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-PYN-08",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "kapur",
+          "panjang_a": 12,
+          "benda_b": "pensil",
+          "panjang_b": 11
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: kapur (panjang 12) dan pensil (panjang 11) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a9f7a99526ce5c18d3f2563b518539ca3a7a3b5253614163396c76a59f2e9573"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: kapur (panjang 12) dan pensil (panjang 11) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kapur",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kapur': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "pensil",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pensil': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-PYN-09",
+      "jenis": "PYN",
+      "no": 9,
+      "benda_a": "penggaris",
+      "panjang_a": 12,
+      "benda_b": "pensil",
+      "panjang_b": 13,
+      "selisih": 1,
+      "pertanyaan": "Mana yang lebih panjang, penggaris atau pensil?",
+      "pilihan": {
+        "a": "Sama panjang",
+        "b": "pensil lebih panjang",
+        "c": "penggaris lebih panjang"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan penggaris (panjang 12) berdampingan pensil (panjang 13) dengan ujung bawah sejajar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Membandingkan panjang dan berat adalah dasar pengukuran. Nanti kita akan pakai penggaris dan timbangan untuk mendapatkan angka pastinya. Ketika kita punya angka pastinya, kita bisa membandingkan benda yang tidak ada di depan kita!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: penggaris (panjang 12) dan pensil (panjang 13) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-PYN-09",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "penggaris",
+          "panjang_a": 12,
+          "benda_b": "pensil",
+          "panjang_b": 13
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: penggaris (panjang 12) dan pensil (panjang 13) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b7e77a1383465b9e9937853e776bbffb53534d2079ff72b63129823052818e6d"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: penggaris (panjang 12) dan pensil (panjang 13) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "pensil",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pensil': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-PYN-10",
+      "jenis": "PYN",
+      "no": 10,
+      "benda_a": "penggaris",
+      "panjang_a": 8,
+      "benda_b": "pensil",
+      "panjang_b": 8,
+      "selisih": 0,
+      "pertanyaan": "Mana yang lebih panjang, penggaris atau pensil?",
+      "pilihan": {
+        "a": "pensil lebih panjang",
+        "b": "penggaris lebih panjang",
+        "c": "Sama panjang"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan penggaris (panjang 8) berdampingan pensil (panjang 8) dengan ujung bawah sejajar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Membandingkan panjang dan berat adalah dasar pengukuran. Nanti kita akan pakai penggaris dan timbangan untuk mendapatkan angka pastinya. Ketika kita punya angka pastinya, kita bisa membandingkan benda yang tidak ada di depan kita!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: penggaris (panjang 8) dan pensil (panjang 8) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-PYN-10",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "penggaris",
+          "panjang_a": 8,
+          "benda_b": "pensil",
+          "panjang_b": 8
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: penggaris (panjang 8) dan pensil (panjang 8) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "bfa240101cec8e17ece10660d3fec0612d6d8dbd42354c9c71d4bea14fc05c6d"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: penggaris (panjang 8) dan pensil (panjang 8) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "pensil",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pensil': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-CU-01",
+      "jenis": "CU",
+      "no": 1,
+      "benda_a": "pita",
+      "panjang_a": 10,
+      "benda_b": "crayon",
+      "panjang_b": 12,
+      "selisih": 2,
+      "pertanyaan": "Mana yang lebih panjang, pita atau crayon?",
+      "pilihan": {
+        "a": "Sama panjang",
+        "b": "pita lebih panjang",
+        "c": "crayon lebih panjang"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan pita (panjang 10) berdampingan crayon (panjang 12) dengan ujung bawah sejajar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: pita (panjang 10) dan crayon (panjang 12) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-CU-01",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "pita",
+          "panjang_a": 10,
+          "benda_b": "crayon",
+          "panjang_b": 12
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: pita (panjang 10) dan crayon (panjang 12) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ca446d419637f76a54cbf8de989caf4348eafb5c4cad999f460263ce7ad38fc4"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: pita (panjang 10) dan crayon (panjang 12) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "crayon",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'crayon': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "pita",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pita': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-CU-02",
+      "jenis": "CU",
+      "no": 2,
+      "benda_a": "crayon",
+      "panjang_a": 12,
+      "benda_b": "penggaris",
+      "panjang_b": 6,
+      "selisih": 6,
+      "pertanyaan": "Mana yang lebih panjang, crayon atau penggaris? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "crayon lebih panjang",
+      "panduan": "Tampilkan crayon (panjang 12) berdampingan penggaris (panjang 6) dengan ujung bawah sejajar. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: crayon (panjang 12) dan penggaris (panjang 6) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: crayon lebih panjang.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-CU-02",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "crayon",
+          "panjang_a": 12,
+          "benda_b": "penggaris",
+          "panjang_b": 6
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: crayon (panjang 12) dan penggaris (panjang 6) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3f30ebc07a2a79e2209f928860ad7c1baa6050e560e5e41bf97881842a32a831"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: crayon (panjang 12) dan penggaris (panjang 6) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "crayon",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'crayon': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-CU-03",
+      "jenis": "CU",
+      "no": 3,
+      "benda_a": "crayon",
+      "panjang_a": 8,
+      "benda_b": "penggaris",
+      "panjang_b": 9,
+      "selisih": 1,
+      "pertanyaan": "Mana yang lebih panjang, crayon atau penggaris?",
+      "pilihan": {
+        "a": "crayon lebih panjang",
+        "b": "Sama panjang",
+        "c": "penggaris lebih panjang"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan crayon (panjang 8) berdampingan penggaris (panjang 9) dengan ujung bawah sejajar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: crayon (panjang 8) dan penggaris (panjang 9) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-CU-03",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "crayon",
+          "panjang_a": 8,
+          "benda_b": "penggaris",
+          "panjang_b": 9
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: crayon (panjang 8) dan penggaris (panjang 9) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ef03e8a6ba33e5b0068dcb30d20266b04d6f4230685eab595abb95aa98c57edc"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: crayon (panjang 8) dan penggaris (panjang 9) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "crayon",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'crayon': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-CU-04",
+      "jenis": "CU",
+      "no": 4,
+      "benda_a": "pensil",
+      "panjang_a": 8,
+      "benda_b": "tongkat",
+      "panjang_b": 5,
+      "selisih": 3,
+      "pertanyaan": "Mana yang lebih panjang, pensil atau tongkat?",
+      "pilihan": {
+        "a": "Sama panjang",
+        "b": "tongkat lebih panjang",
+        "c": "pensil lebih panjang"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan pensil (panjang 8) berdampingan tongkat (panjang 5) dengan ujung bawah sejajar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: pensil (panjang 8) dan tongkat (panjang 5) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-CU-04",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "pensil",
+          "panjang_a": 8,
+          "benda_b": "tongkat",
+          "panjang_b": 5
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: pensil (panjang 8) dan tongkat (panjang 5) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "35d851c6b633bf1e2fea9c0267355a258751c580591a0621dcd42b3c3d476a56"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: pensil (panjang 8) dan tongkat (panjang 5) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pensil",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pensil': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "tongkat",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'tongkat': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-CU-05",
+      "jenis": "CU",
+      "no": 5,
+      "benda_a": "crayon",
+      "panjang_a": 8,
+      "benda_b": "kapur",
+      "panjang_b": 10,
+      "selisih": 2,
+      "pertanyaan": "Mana yang lebih panjang, crayon atau kapur? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "kapur lebih panjang",
+      "panduan": "Tampilkan crayon (panjang 8) berdampingan kapur (panjang 10) dengan ujung bawah sejajar. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: crayon (panjang 8) dan kapur (panjang 10) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: kapur lebih panjang.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-CU-05",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "crayon",
+          "panjang_a": 8,
+          "benda_b": "kapur",
+          "panjang_b": 10
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: crayon (panjang 8) dan kapur (panjang 10) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d16be4fbda8df78076794e95467f088172526424daa7dcdd0a28feba3e088010"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: crayon (panjang 8) dan kapur (panjang 10) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "crayon",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'crayon': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "kapur",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kapur': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-CU-06",
+      "jenis": "CU",
+      "no": 6,
+      "benda_a": "kapur",
+      "panjang_a": 12,
+      "benda_b": "pita",
+      "panjang_b": 17,
+      "selisih": 5,
+      "pertanyaan": "Mana yang lebih panjang, kapur atau pita?",
+      "pilihan": {
+        "a": "kapur lebih panjang",
+        "b": "pita lebih panjang",
+        "c": "Sama panjang"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan kapur (panjang 12) berdampingan pita (panjang 17) dengan ujung bawah sejajar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: kapur (panjang 12) dan pita (panjang 17) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-CU-06",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "kapur",
+          "panjang_a": 12,
+          "benda_b": "pita",
+          "panjang_b": 17
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: kapur (panjang 12) dan pita (panjang 17) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3794795df01fde6b35407ef7c04f820dceffed9744f0fe2d788fdc8ca486e616"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: kapur (panjang 12) dan pita (panjang 17) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kapur",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kapur': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "pita",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pita': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-CU-07",
+      "jenis": "CU",
+      "no": 7,
+      "benda_a": "pensil",
+      "panjang_a": 12,
+      "benda_b": "tongkat",
+      "panjang_b": 14,
+      "selisih": 2,
+      "pertanyaan": "Mana yang lebih panjang, pensil atau tongkat?",
+      "pilihan": {
+        "a": "pensil lebih panjang",
+        "b": "tongkat lebih panjang",
+        "c": "Sama panjang"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan pensil (panjang 12) berdampingan tongkat (panjang 14) dengan ujung bawah sejajar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: pensil (panjang 12) dan tongkat (panjang 14) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-CU-07",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "pensil",
+          "panjang_a": 12,
+          "benda_b": "tongkat",
+          "panjang_b": 14
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: pensil (panjang 12) dan tongkat (panjang 14) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3b77546e7191f1ac21c4933e82559e3b75e84d29f98e1b6184c711ce9a2000d3"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: pensil (panjang 12) dan tongkat (panjang 14) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pensil",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pensil': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "tongkat",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'tongkat': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-CU-08",
+      "jenis": "CU",
+      "no": 8,
+      "benda_a": "crayon",
+      "panjang_a": 8,
+      "benda_b": "penggaris",
+      "panjang_b": 6,
+      "selisih": 2,
+      "pertanyaan": "Mana yang lebih panjang, crayon atau penggaris?",
+      "pilihan": {
+        "a": "penggaris lebih panjang",
+        "b": "crayon lebih panjang",
+        "c": "Sama panjang"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan crayon (panjang 8) berdampingan penggaris (panjang 6) dengan ujung bawah sejajar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: crayon (panjang 8) dan penggaris (panjang 6) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-CU-08",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "crayon",
+          "panjang_a": 8,
+          "benda_b": "penggaris",
+          "panjang_b": 6
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: crayon (panjang 8) dan penggaris (panjang 6) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5d11b46ba4e5b7a26bf8fc0a8487804770662d5a34fec4bdfb68749f135b7c51"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: crayon (panjang 8) dan penggaris (panjang 6) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "crayon",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'crayon': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-CU-09",
+      "jenis": "CU",
+      "no": 9,
+      "benda_a": "tongkat",
+      "panjang_a": 12,
+      "benda_b": "penggaris",
+      "panjang_b": 6,
+      "selisih": 6,
+      "pertanyaan": "Mana yang lebih panjang, tongkat atau penggaris? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tongkat lebih panjang",
+      "panduan": "Tampilkan tongkat (panjang 12) berdampingan penggaris (panjang 6) dengan ujung bawah sejajar. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: tongkat (panjang 12) dan penggaris (panjang 6) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: tongkat lebih panjang.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-CU-09",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "tongkat",
+          "panjang_a": 12,
+          "benda_b": "penggaris",
+          "panjang_b": 6
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: tongkat (panjang 12) dan penggaris (panjang 6) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "580d6bbf90234442c7c58a758c41d41ea694cee24567885fd534b7a5a050b7cd"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: tongkat (panjang 12) dan penggaris (panjang 6) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "tongkat",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'tongkat': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.1-KM01-I01-CU-10",
+      "jenis": "CU",
+      "no": 10,
+      "benda_a": "kapur",
+      "panjang_a": 10,
+      "benda_b": "pita",
+      "panjang_b": 11,
+      "selisih": 1,
+      "pertanyaan": "Mana yang lebih panjang, kapur atau pita?",
+      "pilihan": {
+        "a": "Sama panjang",
+        "b": "kapur lebih panjang",
+        "c": "pita lebih panjang"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan kapur (panjang 10) berdampingan pita (panjang 11) dengan ujung bawah sejajar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua benda berdampingan langsung: kapur (panjang 10) dan pita (panjang 11) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.1-KM01-I01-CU-10",
+        "indikator_id": "IDR-MTK-A-K1-P.1-KM01-I01",
+        "template": "perbandingan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda_a": "kapur",
+          "panjang_a": 10,
+          "benda_b": "pita",
+          "panjang_b": 11
+        },
+        "deskripsi_gambar": "Dua benda berdampingan langsung: kapur (panjang 10) dan pita (panjang 11) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "653df1b669c1393bac8d86317264ceb290db49fc4889ba1fa6e1ba0f67a39e37"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua benda berdampingan langsung: kapur (panjang 10) dan pita (panjang 11) dengan ujung bawah sejajar; perbedaan panjang terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kapur",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kapur': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "pita",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pita': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    }
+  ]
+}

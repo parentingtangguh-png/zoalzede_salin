@@ -1,0 +1,2027 @@
+{
+  "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+  "metode_penilaian": "Bervariasi",
+  "total_soal": 40,
+  "soal": [
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-DIA-01",
+      "jenis": "DIA",
+      "no": 1,
+      "benda": "mangga",
+      "n": 3,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak mangga dalam gambar ini? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": 3,
+      "panduan": "Tampilkan gambar 3 mangga. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 3 mangga di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 3; b: 2; c: 1.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 3.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-DIA-01",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "mangga",
+          "n": 3
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 3 mangga di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 3; b: 2; c: 1.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4988ca58b2547a73673a6877f6c2ef58ed1c946f2b86ff0131bff825eee9f603"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 3 mangga di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 3; b: 2; c: 1. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "mangga",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'mangga': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-DIA-02",
+      "jenis": "DIA",
+      "no": 2,
+      "benda": "apel",
+      "n": 9,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak apel dalam gambar ini?",
+      "pilihan": {
+        "a": 6,
+        "b": 10,
+        "c": 9
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan gambar 9 apel. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 9 apel di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 6; b: 10; c: 9.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-DIA-02",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "apel",
+          "n": 9,
+          "pilihan": {
+            "a": 6,
+            "b": 10,
+            "c": 9
+          }
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 9 apel di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 6; b: 10; c: 9.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c6e63ee559fdd02b7bf6f9a75859911f92348d2a8473ecf2d5cf067bcbee9744"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 9 apel di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 6; b: 10; c: 9. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "apel",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-DIA-03",
+      "jenis": "DIA",
+      "no": 3,
+      "benda": "kelereng",
+      "n": 8,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak kelereng dalam gambar ini?",
+      "pilihan": {
+        "a": 8,
+        "b": 11,
+        "c": 5
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan gambar 8 kelereng. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 8 kelereng di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 8; b: 11; c: 5.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-DIA-03",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kelereng",
+          "n": 8,
+          "pilihan": {
+            "a": 8,
+            "b": 11,
+            "c": 5
+          }
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 8 kelereng di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 8; b: 11; c: 5.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "740803cc6567673618695281143ec313b0631f71b6ddf37ced7b85dcb3e87e94"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 8 kelereng di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 8; b: 11; c: 5. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-DIA-04",
+      "jenis": "DIA",
+      "no": 4,
+      "benda": "kupu-kupu",
+      "n": 4,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak kupu-kupu dalam gambar ini?",
+      "pilihan": {
+        "a": 4,
+        "b": 3,
+        "c": 6
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan gambar 4 kupu-kupu. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 4 kupu-kupu di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 4; b: 3; c: 6.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-DIA-04",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kupu-kupu",
+          "n": 4,
+          "pilihan": {
+            "a": 4,
+            "b": 3,
+            "c": 6
+          }
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 4 kupu-kupu di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 4; b: 3; c: 6.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c49d8b9dc96a7ddd2bd03aeb55254d51d2a5e797daa070ccbfe9b480ae844e7b"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 4 kupu-kupu di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 4; b: 3; c: 6. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kupu-kupu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kupu-kupu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-DIA-05",
+      "jenis": "DIA",
+      "no": 5,
+      "benda": "mangga",
+      "n": 1,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak mangga dalam gambar ini?",
+      "pilihan": {
+        "a": 2,
+        "b": 3,
+        "c": 1
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan gambar 1 mangga. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 1 mangga di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 2; b: 3; c: 1.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-DIA-05",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "mangga",
+          "n": 1,
+          "pilihan": {
+            "a": 2,
+            "b": 3,
+            "c": 1
+          }
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 1 mangga di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 2; b: 3; c: 1.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f34e3d84e012dbaa8d580bfb286a84d0f6649a8dd45cc4fecea5e88c645b5264"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 1 mangga di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 2; b: 3; c: 1. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "mangga",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'mangga': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-DIA-06",
+      "jenis": "DIA",
+      "no": 6,
+      "benda": "bebek",
+      "n": 8,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak bebek dalam gambar ini?",
+      "pilihan": {
+        "a": 5,
+        "b": 8,
+        "c": 10
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan gambar 8 bebek. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 8 bebek di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 5; b: 8; c: 10.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-DIA-06",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "bebek",
+          "n": 8,
+          "pilihan": {
+            "a": 5,
+            "b": 8,
+            "c": 10
+          }
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 8 bebek di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 5; b: 8; c: 10.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "33ee8e7aab1fdc0389914b84629731f56ee7ea13ef291ceb3de8f6ad41d9666a"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 8 bebek di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 5; b: 8; c: 10. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "bebek",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'bebek': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-DIA-07",
+      "jenis": "DIA",
+      "no": 7,
+      "benda": "jeruk",
+      "n": 6,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak jeruk dalam gambar ini?",
+      "pilihan": {
+        "a": 9,
+        "b": 3,
+        "c": 6
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan gambar 6 jeruk. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 6 jeruk di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 9; b: 3; c: 6.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-DIA-07",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "jeruk",
+          "n": 6,
+          "pilihan": {
+            "a": 9,
+            "b": 3,
+            "c": 6
+          }
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 6 jeruk di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 9; b: 3; c: 6.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c60a4eab0ae94536a66da28c64d21bd358594a33f971c701a9029082542ddcfe"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 6 jeruk di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 9; b: 3; c: 6. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "jeruk",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'jeruk': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-DIA-08",
+      "jenis": "DIA",
+      "no": 8,
+      "benda": "apel",
+      "n": 6,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak apel dalam gambar ini? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": 6,
+      "panduan": "Tampilkan gambar 6 apel. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 6 apel di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 9; b: 3; c: 6.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 6.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-DIA-08",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "apel",
+          "n": 6
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 6 apel di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 9; b: 3; c: 6.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d369afae46cfb82c997bba70b9b14ac1ab47cdea6b3ffe7fa00805844ae50a2a"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 6 apel di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 9; b: 3; c: 6. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "apel",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-DIA-09",
+      "jenis": "DIA",
+      "no": 9,
+      "benda": "kelereng",
+      "n": 6,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak kelereng dalam gambar ini?",
+      "pilihan": {
+        "a": 5,
+        "b": 6,
+        "c": 9
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan gambar 6 kelereng. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 6 kelereng di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 5; b: 6; c: 9.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-DIA-09",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kelereng",
+          "n": 6,
+          "pilihan": {
+            "a": 5,
+            "b": 6,
+            "c": 9
+          }
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 6 kelereng di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 5; b: 6; c: 9.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c73dfd65fbb6b96063bc5a609fa3b3a5956fde33cad522a09b50c1bcb76226ea"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 6 kelereng di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 5; b: 6; c: 9. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-DIA-10",
+      "jenis": "DIA",
+      "no": 10,
+      "benda": "mangga",
+      "n": 8,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak mangga dalam gambar ini?",
+      "pilihan": {
+        "a": 7,
+        "b": 5,
+        "c": 8
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan gambar 8 mangga. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 8 mangga di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 7; b: 5; c: 8.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-DIA-10",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "mangga",
+          "n": 8,
+          "pilihan": {
+            "a": 7,
+            "b": 5,
+            "c": 8
+          }
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 8 mangga di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 7; b: 5; c: 8.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d22719d41b1f420c5b0963c3f9f6851ab7b05eced3abef7ffa03c6108d81a9e3"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 8 mangga di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 7; b: 5; c: 8. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "mangga",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'mangga': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-PGT-01",
+      "jenis": "PGT",
+      "no": 1,
+      "benda": "pensil",
+      "n": 7,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak pensil dalam gambar ini? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": 7,
+      "panduan": "Tampilkan gambar 7 pensil. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Mencocokkan lambang bilangan dengan banyak benda disebut korespondensi satu-satu: setiap benda mendapat tepat satu angka, tidak lebih dan tidak kurang. Hitung pensil dalam gambar, lalu pilih lambang bilangan yang sesuai.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 7 pensil di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 8; b: 6; c: 7.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 7.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-PGT-01",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pensil",
+          "n": 7
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 7 pensil di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 8; b: 6; c: 7.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1ec2247b93871b151b74ee494109a3828438b3938315c336791f10b6a9183da2"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 7 pensil di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 8; b: 6; c: 7. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pensil",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pensil': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-PGT-02",
+      "jenis": "PGT",
+      "no": 2,
+      "benda": "kelereng",
+      "n": 2,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak kelereng dalam gambar ini?",
+      "pilihan": {
+        "a": 2,
+        "b": 5,
+        "c": 4
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan gambar 2 kelereng. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Mencocokkan lambang bilangan dengan banyak benda disebut korespondensi satu-satu: setiap benda mendapat tepat satu angka, tidak lebih dan tidak kurang. Hitung kelereng dalam gambar, lalu pilih lambang bilangan yang sesuai.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 2 kelereng di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 2; b: 5; c: 4.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-PGT-02",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kelereng",
+          "n": 2,
+          "pilihan": {
+            "a": 2,
+            "b": 5,
+            "c": 4
+          }
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 2 kelereng di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 2; b: 5; c: 4.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1a2adb064d5dc10283360afe8aa4972ae58f7770b2c29629d57a9b578f9c89c9"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 2 kelereng di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 2; b: 5; c: 4. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-PGT-03",
+      "jenis": "PGT",
+      "no": 3,
+      "benda": "kelereng",
+      "n": 4,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak kelereng dalam gambar ini?",
+      "pilihan": {
+        "a": 2,
+        "b": 3,
+        "c": 4
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan gambar 4 kelereng. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Mencocokkan lambang bilangan dengan banyak benda disebut korespondensi satu-satu: setiap benda mendapat tepat satu angka, tidak lebih dan tidak kurang. Hitung kelereng dalam gambar, lalu pilih lambang bilangan yang sesuai.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 4 kelereng di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 2; b: 3; c: 4.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-PGT-03",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kelereng",
+          "n": 4,
+          "pilihan": {
+            "a": 2,
+            "b": 3,
+            "c": 4
+          }
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 4 kelereng di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 2; b: 3; c: 4.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0179cb692a0658dcfca4851ca4b13ce4de73dfa25bd419f1011fc556bef6c4b6"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 4 kelereng di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 2; b: 3; c: 4. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-PGT-04",
+      "jenis": "PGT",
+      "no": 4,
+      "benda": "bebek",
+      "n": 2,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak bebek dalam gambar ini?",
+      "pilihan": {
+        "a": 2,
+        "b": 1,
+        "c": 3
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan gambar 2 bebek. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Mencocokkan lambang bilangan dengan banyak benda disebut korespondensi satu-satu: setiap benda mendapat tepat satu angka, tidak lebih dan tidak kurang. Hitung bebek dalam gambar, lalu pilih lambang bilangan yang sesuai.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 2 bebek di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 2; b: 1; c: 3.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-PGT-04",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "bebek",
+          "n": 2,
+          "pilihan": {
+            "a": 2,
+            "b": 1,
+            "c": 3
+          }
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 2 bebek di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 2; b: 1; c: 3.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8a879da141ea01ef1639781b18b511caebd1261aee287020eaeb004877fa909a"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 2 bebek di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 2; b: 1; c: 3. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "bebek",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'bebek': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-PGT-05",
+      "jenis": "PGT",
+      "no": 5,
+      "benda": "pensil",
+      "n": 6,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak pensil dalam gambar ini? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": 6,
+      "panduan": "Tampilkan gambar 6 pensil. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Mencocokkan lambang bilangan dengan banyak benda disebut korespondensi satu-satu: setiap benda mendapat tepat satu angka, tidak lebih dan tidak kurang. Hitung pensil dalam gambar, lalu pilih lambang bilangan yang sesuai.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 6 pensil di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 6; b: 8; c: 3.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 6.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-PGT-05",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pensil",
+          "n": 6
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 6 pensil di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 6; b: 8; c: 3.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d1b069664026b5391316bf034bb6ef7945a8b240c83d8606137d107e2ba5115e"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 6 pensil di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 6; b: 8; c: 3. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pensil",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pensil': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-PGT-06",
+      "jenis": "PGT",
+      "no": 6,
+      "benda": "apel",
+      "n": 8,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak apel dalam gambar ini?",
+      "pilihan": {
+        "a": 8,
+        "b": 6,
+        "c": 5
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan gambar 8 apel. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Mencocokkan lambang bilangan dengan banyak benda disebut korespondensi satu-satu: setiap benda mendapat tepat satu angka, tidak lebih dan tidak kurang. Hitung apel dalam gambar, lalu pilih lambang bilangan yang sesuai.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 8 apel di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 8; b: 6; c: 5.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-PGT-06",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "apel",
+          "n": 8,
+          "pilihan": {
+            "a": 8,
+            "b": 6,
+            "c": 5
+          }
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 8 apel di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 8; b: 6; c: 5.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0a7da7904e8a6d499070553547e5fa3bbb30aa4b116c539234d065dd76c43c9f"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 8 apel di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 8; b: 6; c: 5. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "apel",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-PGT-07",
+      "jenis": "PGT",
+      "no": 7,
+      "benda": "apel",
+      "n": 12,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak apel dalam gambar ini?",
+      "pilihan": {
+        "a": 15,
+        "b": 10,
+        "c": 12
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan gambar 12 apel. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Mencocokkan lambang bilangan dengan banyak benda disebut korespondensi satu-satu: setiap benda mendapat tepat satu angka, tidak lebih dan tidak kurang. Hitung apel dalam gambar, lalu pilih lambang bilangan yang sesuai.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 12 apel di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 15; b: 10; c: 12.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-PGT-07",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "apel",
+          "n": 12,
+          "pilihan": {
+            "a": 15,
+            "b": 10,
+            "c": 12
+          }
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 12 apel di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 15; b: 10; c: 12.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a73e0fee55cc2998695645a2fd8beb0b63a3144e25b7aa7641e56cfccee44917"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 12 apel di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 15; b: 10; c: 12. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "apel",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-PGT-08",
+      "jenis": "PGT",
+      "no": 8,
+      "benda": "kelereng",
+      "n": 11,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak kelereng dalam gambar ini? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": 11,
+      "panduan": "Tampilkan gambar 11 kelereng. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Mencocokkan lambang bilangan dengan banyak benda disebut korespondensi satu-satu: setiap benda mendapat tepat satu angka, tidak lebih dan tidak kurang. Hitung kelereng dalam gambar, lalu pilih lambang bilangan yang sesuai.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 11 kelereng di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 14; b: 8; c: 11.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 11.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-PGT-08",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kelereng",
+          "n": 11
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 11 kelereng di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 14; b: 8; c: 11.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "bfef8129ee7e4b17d97f65d7bc4def078375134acc02574c0fd5a1b2b5334ea4"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 11 kelereng di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 14; b: 8; c: 11. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-PGT-09",
+      "jenis": "PGT",
+      "no": 9,
+      "benda": "kelereng",
+      "n": 10,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak kelereng dalam gambar ini?",
+      "pilihan": {
+        "a": 11,
+        "b": 10,
+        "c": 13
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan gambar 10 kelereng. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Mencocokkan lambang bilangan dengan banyak benda disebut korespondensi satu-satu: setiap benda mendapat tepat satu angka, tidak lebih dan tidak kurang. Hitung kelereng dalam gambar, lalu pilih lambang bilangan yang sesuai.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 10 kelereng di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 11; b: 10; c: 13.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-PGT-09",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kelereng",
+          "n": 10,
+          "pilihan": {
+            "a": 11,
+            "b": 10,
+            "c": 13
+          }
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 10 kelereng di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 11; b: 10; c: 13.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "954844dee5686d6632a734342c41e33b561e5b25bfa8086730dad5e88d6d06cd"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 10 kelereng di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 11; b: 10; c: 13. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-PGT-10",
+      "jenis": "PGT",
+      "no": 10,
+      "benda": "kupu-kupu",
+      "n": 2,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak kupu-kupu dalam gambar ini?",
+      "pilihan": {
+        "a": 2,
+        "b": 1,
+        "c": 4
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan gambar 2 kupu-kupu. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Mencocokkan lambang bilangan dengan banyak benda disebut korespondensi satu-satu: setiap benda mendapat tepat satu angka, tidak lebih dan tidak kurang. Hitung kupu-kupu dalam gambar, lalu pilih lambang bilangan yang sesuai.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 2 kupu-kupu di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 2; b: 1; c: 4.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-PGT-10",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kupu-kupu",
+          "n": 2,
+          "pilihan": {
+            "a": 2,
+            "b": 1,
+            "c": 4
+          }
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 2 kupu-kupu di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 2; b: 1; c: 4.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4188d7e1368f1d2bdcd3d6042719aa7e474ad7684fef2f750e05169882d3a10d"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 2 kupu-kupu di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 2; b: 1; c: 4. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kupu-kupu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kupu-kupu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-PYN-01",
+      "jenis": "PYN",
+      "no": 1,
+      "benda": "jeruk",
+      "n": 15,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak jeruk dalam gambar ini?",
+      "pilihan": {
+        "a": 17,
+        "b": 15,
+        "c": 14
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan gambar 15 jeruk. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Korespondensi satu-satu ada di kehidupan sehari-hari: satu kursi untuk satu orang, satu nomor untuk satu rumah, satu nama untuk satu anak. Ini adalah dasar dari semua pengkodean dan sistem penomoran!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 15 jeruk di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 17; b: 15; c: 14.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-PYN-01",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "jeruk",
+          "n": 15,
+          "pilihan": {
+            "a": 17,
+            "b": 15,
+            "c": 14
+          }
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 15 jeruk di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 17; b: 15; c: 14.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0ddd622d8dae645a7209b50032a8c10bf24abc77ef802499afd370a967765c23"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 15 jeruk di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 17; b: 15; c: 14. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "jeruk",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'jeruk': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-PYN-02",
+      "jenis": "PYN",
+      "no": 2,
+      "benda": "pensil",
+      "n": 15,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak pensil dalam gambar ini? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": 15,
+      "panduan": "Tampilkan gambar 15 pensil. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Korespondensi satu-satu ada di kehidupan sehari-hari: satu kursi untuk satu orang, satu nomor untuk satu rumah, satu nama untuk satu anak. Ini adalah dasar dari semua pengkodean dan sistem penomoran!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 15 pensil di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 12; b: 17; c: 15.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 15.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-PYN-02",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pensil",
+          "n": 15
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 15 pensil di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 12; b: 17; c: 15.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ccd0ba4937e25489acf730e23b497cd59118fa8de7e3e84bd2e7e1a5a8dc6ab6"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 15 pensil di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 12; b: 17; c: 15. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pensil",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pensil': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-PYN-03",
+      "jenis": "PYN",
+      "no": 3,
+      "benda": "bebek",
+      "n": 18,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak bebek dalam gambar ini?",
+      "pilihan": {
+        "a": 18,
+        "b": 17,
+        "c": 21
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan gambar 18 bebek. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Korespondensi satu-satu ada di kehidupan sehari-hari: satu kursi untuk satu orang, satu nomor untuk satu rumah, satu nama untuk satu anak. Ini adalah dasar dari semua pengkodean dan sistem penomoran!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 18 bebek di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 18; b: 17; c: 21.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-PYN-03",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "bebek",
+          "n": 18,
+          "pilihan": {
+            "a": 18,
+            "b": 17,
+            "c": 21
+          }
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 18 bebek di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 18; b: 17; c: 21.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ba80497655fe3cdec148aaf4fa8b279dfe0140501b91c3e46946a4c677c4dc82"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 18 bebek di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 18; b: 17; c: 21. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "bebek",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'bebek': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-PYN-04",
+      "jenis": "PYN",
+      "no": 4,
+      "benda": "apel",
+      "n": 15,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak apel dalam gambar ini?",
+      "pilihan": {
+        "a": 13,
+        "b": 17,
+        "c": 15
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan gambar 15 apel. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Korespondensi satu-satu ada di kehidupan sehari-hari: satu kursi untuk satu orang, satu nomor untuk satu rumah, satu nama untuk satu anak. Ini adalah dasar dari semua pengkodean dan sistem penomoran!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 15 apel di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 13; b: 17; c: 15.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-PYN-04",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "apel",
+          "n": 15,
+          "pilihan": {
+            "a": 13,
+            "b": 17,
+            "c": 15
+          }
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 15 apel di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 13; b: 17; c: 15.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6c022d2717dbb2621f9536d198c65b1c4a07457d3e1ceb8877edc44a4652cc82"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 15 apel di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 13; b: 17; c: 15. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "apel",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-PYN-05",
+      "jenis": "PYN",
+      "no": 5,
+      "benda": "kupu-kupu",
+      "n": 16,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak kupu-kupu dalam gambar ini?",
+      "pilihan": {
+        "a": 16,
+        "b": 17,
+        "c": 13
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan gambar 16 kupu-kupu. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Korespondensi satu-satu ada di kehidupan sehari-hari: satu kursi untuk satu orang, satu nomor untuk satu rumah, satu nama untuk satu anak. Ini adalah dasar dari semua pengkodean dan sistem penomoran!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 16 kupu-kupu di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 16; b: 17; c: 13.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-PYN-05",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kupu-kupu",
+          "n": 16,
+          "pilihan": {
+            "a": 16,
+            "b": 17,
+            "c": 13
+          }
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 16 kupu-kupu di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 16; b: 17; c: 13.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "10786bdb5afed0974cb6a0d7c30d370ba41e2e7e250ec6d423f3012a60672bad"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 16 kupu-kupu di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 16; b: 17; c: 13. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kupu-kupu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kupu-kupu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-PYN-06",
+      "jenis": "PYN",
+      "no": 6,
+      "benda": "jeruk",
+      "n": 17,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak jeruk dalam gambar ini?",
+      "pilihan": {
+        "a": 20,
+        "b": 17,
+        "c": 15
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan gambar 17 jeruk. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Korespondensi satu-satu ada di kehidupan sehari-hari: satu kursi untuk satu orang, satu nomor untuk satu rumah, satu nama untuk satu anak. Ini adalah dasar dari semua pengkodean dan sistem penomoran!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 17 jeruk di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 20; b: 17; c: 15.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-PYN-06",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "jeruk",
+          "n": 17,
+          "pilihan": {
+            "a": 20,
+            "b": 17,
+            "c": 15
+          }
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 17 jeruk di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 20; b: 17; c: 15.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ee4ef25fdd4275ec5bddbd4d2fd9c0fe049d2d003c398a8c0a5047b32e620afe"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 17 jeruk di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 20; b: 17; c: 15. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "jeruk",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'jeruk': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-PYN-07",
+      "jenis": "PYN",
+      "no": 7,
+      "benda": "kupu-kupu",
+      "n": 14,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak kupu-kupu dalam gambar ini?",
+      "pilihan": {
+        "a": 16,
+        "b": 15,
+        "c": 14
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan gambar 14 kupu-kupu. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Korespondensi satu-satu ada di kehidupan sehari-hari: satu kursi untuk satu orang, satu nomor untuk satu rumah, satu nama untuk satu anak. Ini adalah dasar dari semua pengkodean dan sistem penomoran!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 14 kupu-kupu di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 16; b: 15; c: 14.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-PYN-07",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kupu-kupu",
+          "n": 14,
+          "pilihan": {
+            "a": 16,
+            "b": 15,
+            "c": 14
+          }
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 14 kupu-kupu di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 16; b: 15; c: 14.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d1cf52dc8467853aee69d83ef91b55953d3b08d322548f88b12bd57590bdcc18"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 14 kupu-kupu di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 16; b: 15; c: 14. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kupu-kupu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kupu-kupu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-PYN-08",
+      "jenis": "PYN",
+      "no": 8,
+      "benda": "kupu-kupu",
+      "n": 18,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak kupu-kupu dalam gambar ini?",
+      "pilihan": {
+        "a": 18,
+        "b": 21,
+        "c": 17
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan gambar 18 kupu-kupu. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Korespondensi satu-satu ada di kehidupan sehari-hari: satu kursi untuk satu orang, satu nomor untuk satu rumah, satu nama untuk satu anak. Ini adalah dasar dari semua pengkodean dan sistem penomoran!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 18 kupu-kupu di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 18; b: 21; c: 17.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-PYN-08",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kupu-kupu",
+          "n": 18,
+          "pilihan": {
+            "a": 18,
+            "b": 21,
+            "c": 17
+          }
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 18 kupu-kupu di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 18; b: 21; c: 17.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b8bacc607403b2fd5c03d132551679e78167c5d5d3030e61d90856cf9ce2abc9"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 18 kupu-kupu di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 18; b: 21; c: 17. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kupu-kupu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kupu-kupu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-PYN-09",
+      "jenis": "PYN",
+      "no": 9,
+      "benda": "kupu-kupu",
+      "n": 19,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak kupu-kupu dalam gambar ini?",
+      "pilihan": {
+        "a": 22,
+        "b": 19,
+        "c": 17
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan gambar 19 kupu-kupu. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Korespondensi satu-satu ada di kehidupan sehari-hari: satu kursi untuk satu orang, satu nomor untuk satu rumah, satu nama untuk satu anak. Ini adalah dasar dari semua pengkodean dan sistem penomoran!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 19 kupu-kupu di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 22; b: 19; c: 17.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-PYN-09",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kupu-kupu",
+          "n": 19,
+          "pilihan": {
+            "a": 22,
+            "b": 19,
+            "c": 17
+          }
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 19 kupu-kupu di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 22; b: 19; c: 17.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4e713df8551c87914a3576ffa7377e441e32371cfa2961384e106fee06da15c0"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 19 kupu-kupu di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 22; b: 19; c: 17. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kupu-kupu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kupu-kupu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-PYN-10",
+      "jenis": "PYN",
+      "no": 10,
+      "benda": "pensil",
+      "n": 20,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak pensil dalam gambar ini?",
+      "pilihan": {
+        "a": 21,
+        "b": 20,
+        "c": 17
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan gambar 20 pensil. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Korespondensi satu-satu ada di kehidupan sehari-hari: satu kursi untuk satu orang, satu nomor untuk satu rumah, satu nama untuk satu anak. Ini adalah dasar dari semua pengkodean dan sistem penomoran!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 20 pensil di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 21; b: 20; c: 17.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-PYN-10",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pensil",
+          "n": 20,
+          "pilihan": {
+            "a": 21,
+            "b": 20,
+            "c": 17
+          }
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 20 pensil di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 21; b: 20; c: 17.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f9304f1c1c5560401def360bf2121b71059b5f587e20eb93eb3ca765f28da918"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 20 pensil di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 21; b: 20; c: 17. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pensil",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pensil': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-CU-01",
+      "jenis": "CU",
+      "no": 1,
+      "benda": "bebek",
+      "n": 16,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak bebek dalam gambar ini?",
+      "pilihan": {
+        "a": 15,
+        "b": 16,
+        "c": 13
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan gambar 16 bebek. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 16 bebek di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 15; b: 16; c: 13.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-CU-01",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "bebek",
+          "n": 16,
+          "pilihan": {
+            "a": 15,
+            "b": 16,
+            "c": 13
+          }
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 16 bebek di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 15; b: 16; c: 13.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9f4d0db4393e2016157dc99ee03a3fcac6fbdf00b9e1ade09cf9b8ef4edc0873"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 16 bebek di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 15; b: 16; c: 13. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "bebek",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'bebek': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-CU-02",
+      "jenis": "CU",
+      "no": 2,
+      "benda": "mangga",
+      "n": 18,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak mangga dalam gambar ini? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": 18,
+      "panduan": "Tampilkan gambar 18 mangga. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 18 mangga di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 15; b: 20; c: 18.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 18.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-CU-02",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "mangga",
+          "n": 18
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 18 mangga di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 15; b: 20; c: 18.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1cc48491ecf1af8ad391073c58b71cf492bf18df9cc305bab88a54a270f79341"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 18 mangga di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 15; b: 20; c: 18. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "mangga",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'mangga': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-CU-03",
+      "jenis": "CU",
+      "no": 3,
+      "benda": "pensil",
+      "n": 3,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak pensil dalam gambar ini?",
+      "pilihan": {
+        "a": 6,
+        "b": 2,
+        "c": 3
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan gambar 3 pensil. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 3 pensil di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 6; b: 2; c: 3.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-CU-03",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pensil",
+          "n": 3,
+          "pilihan": {
+            "a": 6,
+            "b": 2,
+            "c": 3
+          }
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 3 pensil di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 6; b: 2; c: 3.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "cbfc11e0ffff859d85326616ae8d88e73860887d33afe5a4dcb1d9257be130d1"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 3 pensil di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 6; b: 2; c: 3. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pensil",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pensil': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-CU-04",
+      "jenis": "CU",
+      "no": 4,
+      "benda": "mangga",
+      "n": 17,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak mangga dalam gambar ini?",
+      "pilihan": {
+        "a": 14,
+        "b": 18,
+        "c": 17
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan gambar 17 mangga. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 17 mangga di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 14; b: 18; c: 17.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-CU-04",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "mangga",
+          "n": 17,
+          "pilihan": {
+            "a": 14,
+            "b": 18,
+            "c": 17
+          }
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 17 mangga di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 14; b: 18; c: 17.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0cc2a4c555194d55e8b6b61991b40615413c3022f3700d1461a57e175c4012b6"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 17 mangga di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 14; b: 18; c: 17. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "mangga",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'mangga': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-CU-05",
+      "jenis": "CU",
+      "no": 5,
+      "benda": "kupu-kupu",
+      "n": 12,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak kupu-kupu dalam gambar ini?",
+      "pilihan": {
+        "a": 14,
+        "b": 9,
+        "c": 12
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan gambar 12 kupu-kupu. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 12 kupu-kupu di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 14; b: 9; c: 12.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-CU-05",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kupu-kupu",
+          "n": 12,
+          "pilihan": {
+            "a": 14,
+            "b": 9,
+            "c": 12
+          }
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 12 kupu-kupu di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 14; b: 9; c: 12.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "40af5478cd8f055f05357b012051798bf439ebbe1ad9a1c54f58d421ec480612"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 12 kupu-kupu di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 14; b: 9; c: 12. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kupu-kupu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kupu-kupu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-CU-06",
+      "jenis": "CU",
+      "no": 6,
+      "benda": "apel",
+      "n": 4,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak apel dalam gambar ini?",
+      "pilihan": {
+        "a": 2,
+        "b": 4,
+        "c": 5
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan gambar 4 apel. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 4 apel di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 2; b: 4; c: 5.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-CU-06",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "apel",
+          "n": 4,
+          "pilihan": {
+            "a": 2,
+            "b": 4,
+            "c": 5
+          }
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 4 apel di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 2; b: 4; c: 5.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "04fe527246bbdaefd4be8748dcad87aae6f2e611109c45f21b24b9f29c413ccf"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 4 apel di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 2; b: 4; c: 5. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "apel",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-CU-07",
+      "jenis": "CU",
+      "no": 7,
+      "benda": "kelereng",
+      "n": 17,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak kelereng dalam gambar ini?",
+      "pilihan": {
+        "a": 16,
+        "b": 17,
+        "c": 19
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan gambar 17 kelereng. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 17 kelereng di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 16; b: 17; c: 19.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-CU-07",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kelereng",
+          "n": 17,
+          "pilihan": {
+            "a": 16,
+            "b": 17,
+            "c": 19
+          }
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 17 kelereng di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 16; b: 17; c: 19.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c67286a6d6b58c4a9f8bd59de5e493aad7e58821f9b11aaf03a5e2cb7f09e548"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 17 kelereng di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 16; b: 17; c: 19. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-CU-08",
+      "jenis": "CU",
+      "no": 8,
+      "benda": "bebek",
+      "n": 1,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak bebek dalam gambar ini?",
+      "pilihan": {
+        "a": 4,
+        "b": 1,
+        "c": 3
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan gambar 1 bebek. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 1 bebek di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 4; b: 1; c: 3.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-CU-08",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "bebek",
+          "n": 1,
+          "pilihan": {
+            "a": 4,
+            "b": 1,
+            "c": 3
+          }
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 1 bebek di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 4; b: 1; c: 3.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "fda7ef0cfa6e563b44427f7c0ec8b889509476ca93d1967b812d0c6345e8d23b"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 1 bebek di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 4; b: 1; c: 3. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "bebek",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'bebek': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-CU-09",
+      "jenis": "CU",
+      "no": 9,
+      "benda": "kupu-kupu",
+      "n": 17,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak kupu-kupu dalam gambar ini? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": 17,
+      "panduan": "Tampilkan gambar 17 kupu-kupu. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 17 kupu-kupu di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 17; b: 15; c: 20.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 17.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-CU-09",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kupu-kupu",
+          "n": 17
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 17 kupu-kupu di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 17; b: 15; c: 20.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "15fd949d6f49bf21b18a7eab0a76e7a099fdd0f8577943ddc05c208b9b7c5483"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 17 kupu-kupu di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 17; b: 15; c: 20. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kupu-kupu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kupu-kupu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-B.3-KM03-I01-CU-10",
+      "jenis": "CU",
+      "no": 10,
+      "benda": "mangga",
+      "n": 14,
+      "pertanyaan": "Lambang bilangan mana yang cocok dengan banyak mangga dalam gambar ini?",
+      "pilihan": {
+        "a": 11,
+        "b": 14,
+        "c": 16
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan gambar 14 mangga. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi kumpulan 14 mangga di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 11; b: 14; c: 16.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.3-KM03-I01-CU-10",
+        "indikator_id": "IDR-MTK-A-K1-B.3-KM03-I01",
+        "template": "kumpulan_kartu",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "mangga",
+          "n": 14,
+          "pilihan": {
+            "a": 11,
+            "b": 14,
+            "c": 16
+          }
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan 14 mangga di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 11; b: 14; c: 16.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f5d46cba7b2494d0af4a600a692b5c83981b89c65bfa94d57761ca5cd783a539"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi kumpulan 14 mangga di kiri. Di kanan, tampilkan tiga kartu angka berlabel a, b, dan c dengan isi: a: 11; b: 14; c: 16. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "mangga",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'mangga': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    }
+  ]
+}

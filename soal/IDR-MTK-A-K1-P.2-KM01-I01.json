@@ -1,0 +1,2542 @@
+{
+  "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+  "metode_penilaian": "Bervariasi",
+  "total_soal": 40,
+  "soal": [
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-DIA-01",
+      "jenis": "DIA",
+      "no": 1,
+      "benda": "penggaris",
+      "satuan": "klip kertas",
+      "n_satuan": 5,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun berjarak-jarak dengan celah di antaranya",
+        "disusun dengan satuan berukuran berbeda-beda"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang penggaris dengan klip kertas? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "disusun rapat dari ujung ke ujung tanpa celah",
+      "panduan": "Tampilkan penggaris dengan 5 klip kertas di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan penggaris dan 5 klip kertas sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun dengan satuan berukuran berbeda-beda'; b: 'disusun berjarak-jarak dengan celah di antaranya'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: disusun rapat dari ujung ke ujung tanpa celah.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-DIA-01",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "penggaris",
+          "satuan": "klip kertas",
+          "n_satuan": 5,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun berjarak-jarak dengan celah di antaranya",
+            "disusun dengan satuan berukuran berbeda-beda"
+          ]
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan penggaris dan 5 klip kertas sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun dengan satuan berukuran berbeda-beda'; b: 'disusun berjarak-jarak dengan celah di antaranya'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "00ac9776b59df35a371d49b6367649b8173ac872044d6a39e9fbd3aba1319787"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan penggaris dan 5 klip kertas sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun dengan satuan berukuran berbeda-beda'; b: 'disusun berjarak-jarak dengan celah di antaranya'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-DIA-02",
+      "jenis": "DIA",
+      "no": 2,
+      "benda": "crayon",
+      "satuan": "jari",
+      "n_satuan": 3,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun bertumpang tindih saling menimpa",
+        "disusun mulai dari tengah benda, bukan dari ujungnya"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang crayon dengan jari?",
+      "pilihan": {
+        "a": "disusun bertumpang tindih saling menimpa",
+        "b": "disusun mulai dari tengah benda, bukan dari ujungnya",
+        "c": "disusun rapat dari ujung ke ujung tanpa celah"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan crayon dengan 3 jari di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan crayon dan 3 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun bertumpang tindih saling menimpa'; b: 'disusun mulai dari tengah benda, bukan dari ujungnya'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-DIA-02",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "crayon",
+          "satuan": "jari",
+          "n_satuan": 3,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun bertumpang tindih saling menimpa",
+            "disusun mulai dari tengah benda, bukan dari ujungnya"
+          ],
+          "pilihan": {
+            "a": "disusun bertumpang tindih saling menimpa",
+            "b": "disusun mulai dari tengah benda, bukan dari ujungnya",
+            "c": "disusun rapat dari ujung ke ujung tanpa celah"
+          }
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan crayon dan 3 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun bertumpang tindih saling menimpa'; b: 'disusun mulai dari tengah benda, bukan dari ujungnya'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "be2600cb985c7bd094a8c5e35e91ce88f61113cbac604f23a956a7b95457bd6c"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan crayon dan 3 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun bertumpang tindih saling menimpa'; b: 'disusun mulai dari tengah benda, bukan dari ujungnya'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "crayon",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'crayon': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-DIA-03",
+      "jenis": "DIA",
+      "no": 3,
+      "benda": "pensil",
+      "satuan": "klip kertas",
+      "n_satuan": 4,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun bertumpang tindih saling menimpa",
+        "disusun dengan satuan berukuran berbeda-beda"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang pensil dengan klip kertas?",
+      "pilihan": {
+        "a": "disusun rapat dari ujung ke ujung tanpa celah",
+        "b": "disusun dengan satuan berukuran berbeda-beda",
+        "c": "disusun bertumpang tindih saling menimpa"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan pensil dengan 4 klip kertas di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan pensil dan 4 klip kertas sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun dengan satuan berukuran berbeda-beda'; c: 'disusun bertumpang tindih saling menimpa'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-DIA-03",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pensil",
+          "satuan": "klip kertas",
+          "n_satuan": 4,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun bertumpang tindih saling menimpa",
+            "disusun dengan satuan berukuran berbeda-beda"
+          ],
+          "pilihan": {
+            "a": "disusun rapat dari ujung ke ujung tanpa celah",
+            "b": "disusun dengan satuan berukuran berbeda-beda",
+            "c": "disusun bertumpang tindih saling menimpa"
+          }
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan pensil dan 4 klip kertas sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun dengan satuan berukuran berbeda-beda'; c: 'disusun bertumpang tindih saling menimpa'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "bbbdc0ec9221700abfa7732092c18a5f68a2fd21d871c0eb795870242f2d326e"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan pensil dan 4 klip kertas sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun dengan satuan berukuran berbeda-beda'; c: 'disusun bertumpang tindih saling menimpa'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pensil",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pensil': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-DIA-04",
+      "jenis": "DIA",
+      "no": 4,
+      "benda": "sedotan",
+      "satuan": "koin",
+      "n_satuan": 3,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun berjarak-jarak dengan celah di antaranya",
+        "disusun bertumpang tindih saling menimpa"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang sedotan dengan koin? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "disusun rapat dari ujung ke ujung tanpa celah",
+      "panduan": "Tampilkan sedotan dengan 3 koin di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan sedotan dan 3 koin sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun bertumpang tindih saling menimpa'; b: 'disusun berjarak-jarak dengan celah di antaranya'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: disusun rapat dari ujung ke ujung tanpa celah.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-DIA-04",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "sedotan",
+          "satuan": "koin",
+          "n_satuan": 3,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun berjarak-jarak dengan celah di antaranya",
+            "disusun bertumpang tindih saling menimpa"
+          ]
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan sedotan dan 3 koin sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun bertumpang tindih saling menimpa'; b: 'disusun berjarak-jarak dengan celah di antaranya'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "07ee3f9a5615a1d761b104769891f67f8e7198c898685fab8dc44ece936c886e"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan sedotan dan 3 koin sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun bertumpang tindih saling menimpa'; b: 'disusun berjarak-jarak dengan celah di antaranya'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "sedotan",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'sedotan': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-DIA-05",
+      "jenis": "DIA",
+      "no": 5,
+      "benda": "penggaris",
+      "satuan": "koin",
+      "n_satuan": 4,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun berjarak-jarak dengan celah di antaranya",
+        "disusun bertumpang tindih saling menimpa"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang penggaris dengan koin?",
+      "pilihan": {
+        "a": "disusun berjarak-jarak dengan celah di antaranya",
+        "b": "disusun bertumpang tindih saling menimpa",
+        "c": "disusun rapat dari ujung ke ujung tanpa celah"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan penggaris dengan 4 koin di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan penggaris dan 4 koin sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun bertumpang tindih saling menimpa'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-DIA-05",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "penggaris",
+          "satuan": "koin",
+          "n_satuan": 4,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun berjarak-jarak dengan celah di antaranya",
+            "disusun bertumpang tindih saling menimpa"
+          ],
+          "pilihan": {
+            "a": "disusun berjarak-jarak dengan celah di antaranya",
+            "b": "disusun bertumpang tindih saling menimpa",
+            "c": "disusun rapat dari ujung ke ujung tanpa celah"
+          }
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan penggaris dan 4 koin sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun bertumpang tindih saling menimpa'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6628737eb8376df54e7b7c6ea6a233450a7a90e18532c9c482faa0aa252c5331"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan penggaris dan 4 koin sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun bertumpang tindih saling menimpa'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-DIA-06",
+      "jenis": "DIA",
+      "no": 6,
+      "benda": "kapur",
+      "satuan": "klip kertas",
+      "n_satuan": 3,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun bertumpang tindih saling menimpa",
+        "disusun mulai dari tengah benda, bukan dari ujungnya"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang kapur dengan klip kertas?",
+      "pilihan": {
+        "a": "disusun mulai dari tengah benda, bukan dari ujungnya",
+        "b": "disusun bertumpang tindih saling menimpa",
+        "c": "disusun rapat dari ujung ke ujung tanpa celah"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan kapur dengan 3 klip kertas di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan kapur dan 3 klip kertas sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun mulai dari tengah benda, bukan dari ujungnya'; b: 'disusun bertumpang tindih saling menimpa'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-DIA-06",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kapur",
+          "satuan": "klip kertas",
+          "n_satuan": 3,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun bertumpang tindih saling menimpa",
+            "disusun mulai dari tengah benda, bukan dari ujungnya"
+          ],
+          "pilihan": {
+            "a": "disusun mulai dari tengah benda, bukan dari ujungnya",
+            "b": "disusun bertumpang tindih saling menimpa",
+            "c": "disusun rapat dari ujung ke ujung tanpa celah"
+          }
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan kapur dan 3 klip kertas sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun mulai dari tengah benda, bukan dari ujungnya'; b: 'disusun bertumpang tindih saling menimpa'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ad289770ac7b51cf839659b0ec1d6d40ab5586c8566618318a1f4b28790a8c02"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan kapur dan 3 klip kertas sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun mulai dari tengah benda, bukan dari ujungnya'; b: 'disusun bertumpang tindih saling menimpa'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kapur",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kapur': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-DIA-07",
+      "jenis": "DIA",
+      "no": 7,
+      "benda": "pensil",
+      "satuan": "kubus kecil",
+      "n_satuan": 5,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun berjarak-jarak dengan celah di antaranya",
+        "disusun dengan satuan berukuran berbeda-beda"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang pensil dengan kubus kecil? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "disusun rapat dari ujung ke ujung tanpa celah",
+      "panduan": "Tampilkan pensil dengan 5 kubus kecil di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan pensil dan 5 kubus kecil sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun berjarak-jarak dengan celah di antaranya'; c: 'disusun dengan satuan berukuran berbeda-beda'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: disusun rapat dari ujung ke ujung tanpa celah.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-DIA-07",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pensil",
+          "satuan": "kubus kecil",
+          "n_satuan": 5,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun berjarak-jarak dengan celah di antaranya",
+            "disusun dengan satuan berukuran berbeda-beda"
+          ]
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan pensil dan 5 kubus kecil sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun berjarak-jarak dengan celah di antaranya'; c: 'disusun dengan satuan berukuran berbeda-beda'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "fe3142701f9b010adda932434e942ea3a1a40a61e9cc93fffb59fcf5d76a8040"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan pensil dan 5 kubus kecil sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun berjarak-jarak dengan celah di antaranya'; c: 'disusun dengan satuan berukuran berbeda-beda'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pensil",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pensil': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-DIA-08",
+      "jenis": "DIA",
+      "no": 8,
+      "benda": "tongkat",
+      "satuan": "koin",
+      "n_satuan": 3,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun berjarak-jarak dengan celah di antaranya",
+        "disusun dengan satuan berukuran berbeda-beda"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang tongkat dengan koin?",
+      "pilihan": {
+        "a": "disusun berjarak-jarak dengan celah di antaranya",
+        "b": "disusun dengan satuan berukuran berbeda-beda",
+        "c": "disusun rapat dari ujung ke ujung tanpa celah"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan tongkat dengan 3 koin di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan tongkat dan 3 koin sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun dengan satuan berukuran berbeda-beda'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-DIA-08",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "tongkat",
+          "satuan": "koin",
+          "n_satuan": 3,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun berjarak-jarak dengan celah di antaranya",
+            "disusun dengan satuan berukuran berbeda-beda"
+          ],
+          "pilihan": {
+            "a": "disusun berjarak-jarak dengan celah di antaranya",
+            "b": "disusun dengan satuan berukuran berbeda-beda",
+            "c": "disusun rapat dari ujung ke ujung tanpa celah"
+          }
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan tongkat dan 3 koin sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun dengan satuan berukuran berbeda-beda'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "877f209841a83249909bd6ed177f7c2f3e78ec14cd333a76e8720df3d4f6fb19"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan tongkat dan 3 koin sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun dengan satuan berukuran berbeda-beda'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "tongkat",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'tongkat': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-DIA-09",
+      "jenis": "DIA",
+      "no": 9,
+      "benda": "pensil",
+      "satuan": "klip kertas",
+      "n_satuan": 3,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun berjarak-jarak dengan celah di antaranya",
+        "disusun mulai dari tengah benda, bukan dari ujungnya"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang pensil dengan klip kertas?",
+      "pilihan": {
+        "a": "disusun berjarak-jarak dengan celah di antaranya",
+        "b": "disusun rapat dari ujung ke ujung tanpa celah",
+        "c": "disusun mulai dari tengah benda, bukan dari ujungnya"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan pensil dengan 3 klip kertas di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan pensil dan 3 klip kertas sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun rapat dari ujung ke ujung tanpa celah'; c: 'disusun mulai dari tengah benda, bukan dari ujungnya'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-DIA-09",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pensil",
+          "satuan": "klip kertas",
+          "n_satuan": 3,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun berjarak-jarak dengan celah di antaranya",
+            "disusun mulai dari tengah benda, bukan dari ujungnya"
+          ],
+          "pilihan": {
+            "a": "disusun berjarak-jarak dengan celah di antaranya",
+            "b": "disusun rapat dari ujung ke ujung tanpa celah",
+            "c": "disusun mulai dari tengah benda, bukan dari ujungnya"
+          }
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan pensil dan 3 klip kertas sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun rapat dari ujung ke ujung tanpa celah'; c: 'disusun mulai dari tengah benda, bukan dari ujungnya'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c1963076c17795896b4f30676e98f3143db39a65efc8b00f1ad2191bcbccee0a"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan pensil dan 3 klip kertas sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun rapat dari ujung ke ujung tanpa celah'; c: 'disusun mulai dari tengah benda, bukan dari ujungnya'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pensil",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pensil': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-DIA-10",
+      "jenis": "DIA",
+      "no": 10,
+      "benda": "crayon",
+      "satuan": "klip kertas",
+      "n_satuan": 5,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun berjarak-jarak dengan celah di antaranya",
+        "disusun bertumpang tindih saling menimpa"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang crayon dengan klip kertas?",
+      "pilihan": {
+        "a": "disusun berjarak-jarak dengan celah di antaranya",
+        "b": "disusun bertumpang tindih saling menimpa",
+        "c": "disusun rapat dari ujung ke ujung tanpa celah"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan crayon dengan 5 klip kertas di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan crayon dan 5 klip kertas sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun bertumpang tindih saling menimpa'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-DIA-10",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "crayon",
+          "satuan": "klip kertas",
+          "n_satuan": 5,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun berjarak-jarak dengan celah di antaranya",
+            "disusun bertumpang tindih saling menimpa"
+          ],
+          "pilihan": {
+            "a": "disusun berjarak-jarak dengan celah di antaranya",
+            "b": "disusun bertumpang tindih saling menimpa",
+            "c": "disusun rapat dari ujung ke ujung tanpa celah"
+          }
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan crayon dan 5 klip kertas sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun bertumpang tindih saling menimpa'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9cb5cd96682254bb079c8917b7592466716ebabad4f6469af99faa69f4e54179"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan crayon dan 5 klip kertas sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun bertumpang tindih saling menimpa'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "crayon",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'crayon': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-PGT-01",
+      "jenis": "PGT",
+      "no": 1,
+      "benda": "crayon",
+      "satuan": "koin",
+      "n_satuan": 7,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun bertumpang tindih saling menimpa",
+        "disusun mulai dari tengah benda, bukan dari ujungnya"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang crayon dengan koin?",
+      "pilihan": {
+        "a": "disusun bertumpang tindih saling menimpa",
+        "b": "disusun mulai dari tengah benda, bukan dari ujungnya",
+        "c": "disusun rapat dari ujung ke ujung tanpa celah"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan crayon dengan 7 koin di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Hasil pengukuran hanya benar bila caranya benar. Semua koin harus berukuran sama, disusun mulai dari ujung benda, rapat tanpa celah, dan tidak saling menimpa. Kalau ada celah hasilnya terlalu sedikit, kalau menimpa hasilnya terlalu banyak.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan crayon dan 7 koin sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun bertumpang tindih saling menimpa'; b: 'disusun mulai dari tengah benda, bukan dari ujungnya'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-PGT-01",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "crayon",
+          "satuan": "koin",
+          "n_satuan": 7,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun bertumpang tindih saling menimpa",
+            "disusun mulai dari tengah benda, bukan dari ujungnya"
+          ],
+          "pilihan": {
+            "a": "disusun bertumpang tindih saling menimpa",
+            "b": "disusun mulai dari tengah benda, bukan dari ujungnya",
+            "c": "disusun rapat dari ujung ke ujung tanpa celah"
+          }
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan crayon dan 7 koin sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun bertumpang tindih saling menimpa'; b: 'disusun mulai dari tengah benda, bukan dari ujungnya'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "29e2db8b45c50dccddeef6a192c5a578ca6d9e077b7df6867d37ed3928714f7d"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan crayon dan 7 koin sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun bertumpang tindih saling menimpa'; b: 'disusun mulai dari tengah benda, bukan dari ujungnya'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "crayon",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'crayon': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-PGT-02",
+      "jenis": "PGT",
+      "no": 2,
+      "benda": "penggaris",
+      "satuan": "kubus kecil",
+      "n_satuan": 5,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun bertumpang tindih saling menimpa",
+        "disusun dengan satuan berukuran berbeda-beda"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang penggaris dengan kubus kecil?",
+      "pilihan": {
+        "a": "disusun rapat dari ujung ke ujung tanpa celah",
+        "b": "disusun bertumpang tindih saling menimpa",
+        "c": "disusun dengan satuan berukuran berbeda-beda"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan penggaris dengan 5 kubus kecil di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Hasil pengukuran hanya benar bila caranya benar. Semua kubus kecil harus berukuran sama, disusun mulai dari ujung benda, rapat tanpa celah, dan tidak saling menimpa. Kalau ada celah hasilnya terlalu sedikit, kalau menimpa hasilnya terlalu banyak.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan penggaris dan 5 kubus kecil sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun bertumpang tindih saling menimpa'; c: 'disusun dengan satuan berukuran berbeda-beda'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-PGT-02",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "penggaris",
+          "satuan": "kubus kecil",
+          "n_satuan": 5,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun bertumpang tindih saling menimpa",
+            "disusun dengan satuan berukuran berbeda-beda"
+          ],
+          "pilihan": {
+            "a": "disusun rapat dari ujung ke ujung tanpa celah",
+            "b": "disusun bertumpang tindih saling menimpa",
+            "c": "disusun dengan satuan berukuran berbeda-beda"
+          }
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan penggaris dan 5 kubus kecil sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun bertumpang tindih saling menimpa'; c: 'disusun dengan satuan berukuran berbeda-beda'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a337df332dce99c1a3bd86015948d8bd24786391f845b8eda149e741700eeb63"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan penggaris dan 5 kubus kecil sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun bertumpang tindih saling menimpa'; c: 'disusun dengan satuan berukuran berbeda-beda'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-PGT-03",
+      "jenis": "PGT",
+      "no": 3,
+      "benda": "kapur",
+      "satuan": "koin",
+      "n_satuan": 4,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun berjarak-jarak dengan celah di antaranya",
+        "disusun bertumpang tindih saling menimpa"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang kapur dengan koin?",
+      "pilihan": {
+        "a": "disusun berjarak-jarak dengan celah di antaranya",
+        "b": "disusun bertumpang tindih saling menimpa",
+        "c": "disusun rapat dari ujung ke ujung tanpa celah"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan kapur dengan 4 koin di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Hasil pengukuran hanya benar bila caranya benar. Semua koin harus berukuran sama, disusun mulai dari ujung benda, rapat tanpa celah, dan tidak saling menimpa. Kalau ada celah hasilnya terlalu sedikit, kalau menimpa hasilnya terlalu banyak.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan kapur dan 4 koin sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun bertumpang tindih saling menimpa'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-PGT-03",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kapur",
+          "satuan": "koin",
+          "n_satuan": 4,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun berjarak-jarak dengan celah di antaranya",
+            "disusun bertumpang tindih saling menimpa"
+          ],
+          "pilihan": {
+            "a": "disusun berjarak-jarak dengan celah di antaranya",
+            "b": "disusun bertumpang tindih saling menimpa",
+            "c": "disusun rapat dari ujung ke ujung tanpa celah"
+          }
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan kapur dan 4 koin sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun bertumpang tindih saling menimpa'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7bec3059d5bdcf16bc1a42b6b6ca5ce2e1abcade51cd54bc2036707639316e83"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan kapur dan 4 koin sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun bertumpang tindih saling menimpa'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kapur",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kapur': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-PGT-04",
+      "jenis": "PGT",
+      "no": 4,
+      "benda": "sedotan",
+      "satuan": "jari",
+      "n_satuan": 6,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun berjarak-jarak dengan celah di antaranya",
+        "disusun bertumpang tindih saling menimpa"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang sedotan dengan jari?",
+      "pilihan": {
+        "a": "disusun bertumpang tindih saling menimpa",
+        "b": "disusun berjarak-jarak dengan celah di antaranya",
+        "c": "disusun rapat dari ujung ke ujung tanpa celah"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan sedotan dengan 6 jari di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Hasil pengukuran hanya benar bila caranya benar. Semua jari harus berukuran sama, disusun mulai dari ujung benda, rapat tanpa celah, dan tidak saling menimpa. Kalau ada celah hasilnya terlalu sedikit, kalau menimpa hasilnya terlalu banyak.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan sedotan dan 6 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun bertumpang tindih saling menimpa'; b: 'disusun berjarak-jarak dengan celah di antaranya'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-PGT-04",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "sedotan",
+          "satuan": "jari",
+          "n_satuan": 6,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun berjarak-jarak dengan celah di antaranya",
+            "disusun bertumpang tindih saling menimpa"
+          ],
+          "pilihan": {
+            "a": "disusun bertumpang tindih saling menimpa",
+            "b": "disusun berjarak-jarak dengan celah di antaranya",
+            "c": "disusun rapat dari ujung ke ujung tanpa celah"
+          }
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan sedotan dan 6 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun bertumpang tindih saling menimpa'; b: 'disusun berjarak-jarak dengan celah di antaranya'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8f9cb528597121187249df411764542fbae3a60f942de6e92482fb9af1f4f882"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan sedotan dan 6 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun bertumpang tindih saling menimpa'; b: 'disusun berjarak-jarak dengan celah di antaranya'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "sedotan",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'sedotan': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-PGT-05",
+      "jenis": "PGT",
+      "no": 5,
+      "benda": "penggaris",
+      "satuan": "jari",
+      "n_satuan": 4,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun berjarak-jarak dengan celah di antaranya",
+        "disusun dengan satuan berukuran berbeda-beda"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang penggaris dengan jari?",
+      "pilihan": {
+        "a": "disusun berjarak-jarak dengan celah di antaranya",
+        "b": "disusun dengan satuan berukuran berbeda-beda",
+        "c": "disusun rapat dari ujung ke ujung tanpa celah"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan penggaris dengan 4 jari di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Hasil pengukuran hanya benar bila caranya benar. Semua jari harus berukuran sama, disusun mulai dari ujung benda, rapat tanpa celah, dan tidak saling menimpa. Kalau ada celah hasilnya terlalu sedikit, kalau menimpa hasilnya terlalu banyak.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan penggaris dan 4 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun dengan satuan berukuran berbeda-beda'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-PGT-05",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "penggaris",
+          "satuan": "jari",
+          "n_satuan": 4,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun berjarak-jarak dengan celah di antaranya",
+            "disusun dengan satuan berukuran berbeda-beda"
+          ],
+          "pilihan": {
+            "a": "disusun berjarak-jarak dengan celah di antaranya",
+            "b": "disusun dengan satuan berukuran berbeda-beda",
+            "c": "disusun rapat dari ujung ke ujung tanpa celah"
+          }
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan penggaris dan 4 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun dengan satuan berukuran berbeda-beda'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "27e9f4578fc04d55b7be4fb94c15d25596f20b9db341be5bdbd7793b4c84bad4"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan penggaris dan 4 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun dengan satuan berukuran berbeda-beda'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-PGT-06",
+      "jenis": "PGT",
+      "no": 6,
+      "benda": "crayon",
+      "satuan": "jari",
+      "n_satuan": 4,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun bertumpang tindih saling menimpa",
+        "disusun dengan satuan berukuran berbeda-beda"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang crayon dengan jari?",
+      "pilihan": {
+        "a": "disusun dengan satuan berukuran berbeda-beda",
+        "b": "disusun rapat dari ujung ke ujung tanpa celah",
+        "c": "disusun bertumpang tindih saling menimpa"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan crayon dengan 4 jari di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Hasil pengukuran hanya benar bila caranya benar. Semua jari harus berukuran sama, disusun mulai dari ujung benda, rapat tanpa celah, dan tidak saling menimpa. Kalau ada celah hasilnya terlalu sedikit, kalau menimpa hasilnya terlalu banyak.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan crayon dan 4 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun dengan satuan berukuran berbeda-beda'; b: 'disusun rapat dari ujung ke ujung tanpa celah'; c: 'disusun bertumpang tindih saling menimpa'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-PGT-06",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "crayon",
+          "satuan": "jari",
+          "n_satuan": 4,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun bertumpang tindih saling menimpa",
+            "disusun dengan satuan berukuran berbeda-beda"
+          ],
+          "pilihan": {
+            "a": "disusun dengan satuan berukuran berbeda-beda",
+            "b": "disusun rapat dari ujung ke ujung tanpa celah",
+            "c": "disusun bertumpang tindih saling menimpa"
+          }
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan crayon dan 4 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun dengan satuan berukuran berbeda-beda'; b: 'disusun rapat dari ujung ke ujung tanpa celah'; c: 'disusun bertumpang tindih saling menimpa'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "61222d9638fe9728e50a1c3f46012b5e2c3850eec6776842d5153f0facdba02f"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan crayon dan 4 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun dengan satuan berukuran berbeda-beda'; b: 'disusun rapat dari ujung ke ujung tanpa celah'; c: 'disusun bertumpang tindih saling menimpa'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "crayon",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'crayon': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-PGT-07",
+      "jenis": "PGT",
+      "no": 7,
+      "benda": "sedotan",
+      "satuan": "klip kertas",
+      "n_satuan": 6,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun berjarak-jarak dengan celah di antaranya",
+        "disusun mulai dari tengah benda, bukan dari ujungnya"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang sedotan dengan klip kertas?",
+      "pilihan": {
+        "a": "disusun berjarak-jarak dengan celah di antaranya",
+        "b": "disusun mulai dari tengah benda, bukan dari ujungnya",
+        "c": "disusun rapat dari ujung ke ujung tanpa celah"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan sedotan dengan 6 klip kertas di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Hasil pengukuran hanya benar bila caranya benar. Semua klip kertas harus berukuran sama, disusun mulai dari ujung benda, rapat tanpa celah, dan tidak saling menimpa. Kalau ada celah hasilnya terlalu sedikit, kalau menimpa hasilnya terlalu banyak.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan sedotan dan 6 klip kertas sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun mulai dari tengah benda, bukan dari ujungnya'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-PGT-07",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "sedotan",
+          "satuan": "klip kertas",
+          "n_satuan": 6,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun berjarak-jarak dengan celah di antaranya",
+            "disusun mulai dari tengah benda, bukan dari ujungnya"
+          ],
+          "pilihan": {
+            "a": "disusun berjarak-jarak dengan celah di antaranya",
+            "b": "disusun mulai dari tengah benda, bukan dari ujungnya",
+            "c": "disusun rapat dari ujung ke ujung tanpa celah"
+          }
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan sedotan dan 6 klip kertas sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun mulai dari tengah benda, bukan dari ujungnya'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "34eb7f0ca7505ab513ecdfeb3ee3cf3861b13b118643d4412d13f644ab2dc66f"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan sedotan dan 6 klip kertas sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun mulai dari tengah benda, bukan dari ujungnya'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "sedotan",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'sedotan': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-PGT-08",
+      "jenis": "PGT",
+      "no": 8,
+      "benda": "penggaris",
+      "satuan": "kubus kecil",
+      "n_satuan": 6,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun berjarak-jarak dengan celah di antaranya",
+        "disusun bertumpang tindih saling menimpa"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang penggaris dengan kubus kecil? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "disusun rapat dari ujung ke ujung tanpa celah",
+      "panduan": "Tampilkan penggaris dengan 6 kubus kecil di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Hasil pengukuran hanya benar bila caranya benar. Semua kubus kecil harus berukuran sama, disusun mulai dari ujung benda, rapat tanpa celah, dan tidak saling menimpa. Kalau ada celah hasilnya terlalu sedikit, kalau menimpa hasilnya terlalu banyak.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan penggaris dan 6 kubus kecil sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun rapat dari ujung ke ujung tanpa celah'; c: 'disusun bertumpang tindih saling menimpa'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: disusun rapat dari ujung ke ujung tanpa celah.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-PGT-08",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "penggaris",
+          "satuan": "kubus kecil",
+          "n_satuan": 6,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun berjarak-jarak dengan celah di antaranya",
+            "disusun bertumpang tindih saling menimpa"
+          ]
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan penggaris dan 6 kubus kecil sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun rapat dari ujung ke ujung tanpa celah'; c: 'disusun bertumpang tindih saling menimpa'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8a48eafbd582b4283518d2037fd008cd1e9cd6a8917e403cddf55ecc9128f6d9"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan penggaris dan 6 kubus kecil sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun rapat dari ujung ke ujung tanpa celah'; c: 'disusun bertumpang tindih saling menimpa'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-PGT-09",
+      "jenis": "PGT",
+      "no": 9,
+      "benda": "penggaris",
+      "satuan": "jari",
+      "n_satuan": 4,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun berjarak-jarak dengan celah di antaranya",
+        "disusun bertumpang tindih saling menimpa"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang penggaris dengan jari?",
+      "pilihan": {
+        "a": "disusun bertumpang tindih saling menimpa",
+        "b": "disusun rapat dari ujung ke ujung tanpa celah",
+        "c": "disusun berjarak-jarak dengan celah di antaranya"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan penggaris dengan 4 jari di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Hasil pengukuran hanya benar bila caranya benar. Semua jari harus berukuran sama, disusun mulai dari ujung benda, rapat tanpa celah, dan tidak saling menimpa. Kalau ada celah hasilnya terlalu sedikit, kalau menimpa hasilnya terlalu banyak.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan penggaris dan 4 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun bertumpang tindih saling menimpa'; b: 'disusun rapat dari ujung ke ujung tanpa celah'; c: 'disusun berjarak-jarak dengan celah di antaranya'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-PGT-09",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "penggaris",
+          "satuan": "jari",
+          "n_satuan": 4,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun berjarak-jarak dengan celah di antaranya",
+            "disusun bertumpang tindih saling menimpa"
+          ],
+          "pilihan": {
+            "a": "disusun bertumpang tindih saling menimpa",
+            "b": "disusun rapat dari ujung ke ujung tanpa celah",
+            "c": "disusun berjarak-jarak dengan celah di antaranya"
+          }
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan penggaris dan 4 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun bertumpang tindih saling menimpa'; b: 'disusun rapat dari ujung ke ujung tanpa celah'; c: 'disusun berjarak-jarak dengan celah di antaranya'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8801ea4127e43740692e0efd428f6328ce519b4576840bf284477e9733c5236c"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan penggaris dan 4 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun bertumpang tindih saling menimpa'; b: 'disusun rapat dari ujung ke ujung tanpa celah'; c: 'disusun berjarak-jarak dengan celah di antaranya'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-PGT-10",
+      "jenis": "PGT",
+      "no": 10,
+      "benda": "kapur",
+      "satuan": "klip kertas",
+      "n_satuan": 7,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun bertumpang tindih saling menimpa",
+        "disusun dengan satuan berukuran berbeda-beda"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang kapur dengan klip kertas?",
+      "pilihan": {
+        "a": "disusun bertumpang tindih saling menimpa",
+        "b": "disusun dengan satuan berukuran berbeda-beda",
+        "c": "disusun rapat dari ujung ke ujung tanpa celah"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan kapur dengan 7 klip kertas di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Hasil pengukuran hanya benar bila caranya benar. Semua klip kertas harus berukuran sama, disusun mulai dari ujung benda, rapat tanpa celah, dan tidak saling menimpa. Kalau ada celah hasilnya terlalu sedikit, kalau menimpa hasilnya terlalu banyak.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan kapur dan 7 klip kertas sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun bertumpang tindih saling menimpa'; b: 'disusun dengan satuan berukuran berbeda-beda'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-PGT-10",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kapur",
+          "satuan": "klip kertas",
+          "n_satuan": 7,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun bertumpang tindih saling menimpa",
+            "disusun dengan satuan berukuran berbeda-beda"
+          ],
+          "pilihan": {
+            "a": "disusun bertumpang tindih saling menimpa",
+            "b": "disusun dengan satuan berukuran berbeda-beda",
+            "c": "disusun rapat dari ujung ke ujung tanpa celah"
+          }
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan kapur dan 7 klip kertas sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun bertumpang tindih saling menimpa'; b: 'disusun dengan satuan berukuran berbeda-beda'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "59d6020e1e682deb0bf9513024f56beb2b0259ee94fe9a8823814c3c886a0214"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan kapur dan 7 klip kertas sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun bertumpang tindih saling menimpa'; b: 'disusun dengan satuan berukuran berbeda-beda'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kapur",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kapur': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-PYN-01",
+      "jenis": "PYN",
+      "no": 1,
+      "benda": "crayon",
+      "satuan": "koin",
+      "n_satuan": 8,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun dengan satuan berukuran berbeda-beda",
+        "disusun mulai dari tengah benda, bukan dari ujungnya"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang crayon dengan koin?",
+      "pilihan": {
+        "a": "disusun mulai dari tengah benda, bukan dari ujungnya",
+        "b": "disusun dengan satuan berukuran berbeda-beda",
+        "c": "disusun rapat dari ujung ke ujung tanpa celah"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan crayon dengan 8 koin di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Cara mengukur yang cermat menentukan segalanya. Tukang kayu yang menyisakan celah saat mengukur akan memotong papan terlalu pendek, dan penjahit yang menimpakan meteran akan membuat baju kekecilan. Ketelitian cara sama pentingnya dengan hitungannya!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan crayon dan 8 koin sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun mulai dari tengah benda, bukan dari ujungnya'; b: 'disusun dengan satuan berukuran berbeda-beda'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-PYN-01",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "crayon",
+          "satuan": "koin",
+          "n_satuan": 8,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun dengan satuan berukuran berbeda-beda",
+            "disusun mulai dari tengah benda, bukan dari ujungnya"
+          ],
+          "pilihan": {
+            "a": "disusun mulai dari tengah benda, bukan dari ujungnya",
+            "b": "disusun dengan satuan berukuran berbeda-beda",
+            "c": "disusun rapat dari ujung ke ujung tanpa celah"
+          }
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan crayon dan 8 koin sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun mulai dari tengah benda, bukan dari ujungnya'; b: 'disusun dengan satuan berukuran berbeda-beda'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a17d7a32f3d7b33d73d39057bfd53dc836adaff72829f45b838010f8c9fb842e"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan crayon dan 8 koin sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun mulai dari tengah benda, bukan dari ujungnya'; b: 'disusun dengan satuan berukuran berbeda-beda'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "crayon",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'crayon': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-PYN-02",
+      "jenis": "PYN",
+      "no": 2,
+      "benda": "sedotan",
+      "satuan": "koin",
+      "n_satuan": 9,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun bertumpang tindih saling menimpa",
+        "disusun dengan satuan berukuran berbeda-beda"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang sedotan dengan koin?",
+      "pilihan": {
+        "a": "disusun bertumpang tindih saling menimpa",
+        "b": "disusun rapat dari ujung ke ujung tanpa celah",
+        "c": "disusun dengan satuan berukuran berbeda-beda"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan sedotan dengan 9 koin di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Cara mengukur yang cermat menentukan segalanya. Tukang kayu yang menyisakan celah saat mengukur akan memotong papan terlalu pendek, dan penjahit yang menimpakan meteran akan membuat baju kekecilan. Ketelitian cara sama pentingnya dengan hitungannya!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan sedotan dan 9 koin sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun bertumpang tindih saling menimpa'; b: 'disusun rapat dari ujung ke ujung tanpa celah'; c: 'disusun dengan satuan berukuran berbeda-beda'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-PYN-02",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "sedotan",
+          "satuan": "koin",
+          "n_satuan": 9,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun bertumpang tindih saling menimpa",
+            "disusun dengan satuan berukuran berbeda-beda"
+          ],
+          "pilihan": {
+            "a": "disusun bertumpang tindih saling menimpa",
+            "b": "disusun rapat dari ujung ke ujung tanpa celah",
+            "c": "disusun dengan satuan berukuran berbeda-beda"
+          }
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan sedotan dan 9 koin sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun bertumpang tindih saling menimpa'; b: 'disusun rapat dari ujung ke ujung tanpa celah'; c: 'disusun dengan satuan berukuran berbeda-beda'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "57c7575c31c821464d9e02792c034258ebd95476d72f2e7aecdf3521a3c394cc"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan sedotan dan 9 koin sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun bertumpang tindih saling menimpa'; b: 'disusun rapat dari ujung ke ujung tanpa celah'; c: 'disusun dengan satuan berukuran berbeda-beda'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "sedotan",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'sedotan': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-PYN-03",
+      "jenis": "PYN",
+      "no": 3,
+      "benda": "sedotan",
+      "satuan": "jari",
+      "n_satuan": 8,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun dengan satuan berukuran berbeda-beda",
+        "disusun mulai dari tengah benda, bukan dari ujungnya"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang sedotan dengan jari?",
+      "pilihan": {
+        "a": "disusun rapat dari ujung ke ujung tanpa celah",
+        "b": "disusun dengan satuan berukuran berbeda-beda",
+        "c": "disusun mulai dari tengah benda, bukan dari ujungnya"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan sedotan dengan 8 jari di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Cara mengukur yang cermat menentukan segalanya. Tukang kayu yang menyisakan celah saat mengukur akan memotong papan terlalu pendek, dan penjahit yang menimpakan meteran akan membuat baju kekecilan. Ketelitian cara sama pentingnya dengan hitungannya!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan sedotan dan 8 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun dengan satuan berukuran berbeda-beda'; c: 'disusun mulai dari tengah benda, bukan dari ujungnya'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-PYN-03",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "sedotan",
+          "satuan": "jari",
+          "n_satuan": 8,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun dengan satuan berukuran berbeda-beda",
+            "disusun mulai dari tengah benda, bukan dari ujungnya"
+          ],
+          "pilihan": {
+            "a": "disusun rapat dari ujung ke ujung tanpa celah",
+            "b": "disusun dengan satuan berukuran berbeda-beda",
+            "c": "disusun mulai dari tengah benda, bukan dari ujungnya"
+          }
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan sedotan dan 8 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun dengan satuan berukuran berbeda-beda'; c: 'disusun mulai dari tengah benda, bukan dari ujungnya'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "45abeeddbbd227127c42700d1096332056aba353bc3f9830cadfacbd0515fee3"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan sedotan dan 8 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun dengan satuan berukuran berbeda-beda'; c: 'disusun mulai dari tengah benda, bukan dari ujungnya'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "sedotan",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'sedotan': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-PYN-04",
+      "jenis": "PYN",
+      "no": 4,
+      "benda": "pensil",
+      "satuan": "jari",
+      "n_satuan": 8,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun bertumpang tindih saling menimpa",
+        "disusun mulai dari tengah benda, bukan dari ujungnya"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang pensil dengan jari?",
+      "pilihan": {
+        "a": "disusun bertumpang tindih saling menimpa",
+        "b": "disusun rapat dari ujung ke ujung tanpa celah",
+        "c": "disusun mulai dari tengah benda, bukan dari ujungnya"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan pensil dengan 8 jari di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Cara mengukur yang cermat menentukan segalanya. Tukang kayu yang menyisakan celah saat mengukur akan memotong papan terlalu pendek, dan penjahit yang menimpakan meteran akan membuat baju kekecilan. Ketelitian cara sama pentingnya dengan hitungannya!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan pensil dan 8 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun bertumpang tindih saling menimpa'; b: 'disusun rapat dari ujung ke ujung tanpa celah'; c: 'disusun mulai dari tengah benda, bukan dari ujungnya'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-PYN-04",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pensil",
+          "satuan": "jari",
+          "n_satuan": 8,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun bertumpang tindih saling menimpa",
+            "disusun mulai dari tengah benda, bukan dari ujungnya"
+          ],
+          "pilihan": {
+            "a": "disusun bertumpang tindih saling menimpa",
+            "b": "disusun rapat dari ujung ke ujung tanpa celah",
+            "c": "disusun mulai dari tengah benda, bukan dari ujungnya"
+          }
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan pensil dan 8 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun bertumpang tindih saling menimpa'; b: 'disusun rapat dari ujung ke ujung tanpa celah'; c: 'disusun mulai dari tengah benda, bukan dari ujungnya'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f97832d3e0a8946c429ea9668926b77184daee828d04c05c302f507e0023d1bd"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan pensil dan 8 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun bertumpang tindih saling menimpa'; b: 'disusun rapat dari ujung ke ujung tanpa celah'; c: 'disusun mulai dari tengah benda, bukan dari ujungnya'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pensil",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pensil': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-PYN-05",
+      "jenis": "PYN",
+      "no": 5,
+      "benda": "pita",
+      "satuan": "jari",
+      "n_satuan": 7,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun berjarak-jarak dengan celah di antaranya",
+        "disusun mulai dari tengah benda, bukan dari ujungnya"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang pita dengan jari? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "disusun rapat dari ujung ke ujung tanpa celah",
+      "panduan": "Tampilkan pita dengan 7 jari di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Cara mengukur yang cermat menentukan segalanya. Tukang kayu yang menyisakan celah saat mengukur akan memotong papan terlalu pendek, dan penjahit yang menimpakan meteran akan membuat baju kekecilan. Ketelitian cara sama pentingnya dengan hitungannya!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan pita dan 7 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun mulai dari tengah benda, bukan dari ujungnya'; c: 'disusun berjarak-jarak dengan celah di antaranya'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: disusun rapat dari ujung ke ujung tanpa celah.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-PYN-05",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pita",
+          "satuan": "jari",
+          "n_satuan": 7,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun berjarak-jarak dengan celah di antaranya",
+            "disusun mulai dari tengah benda, bukan dari ujungnya"
+          ]
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan pita dan 7 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun mulai dari tengah benda, bukan dari ujungnya'; c: 'disusun berjarak-jarak dengan celah di antaranya'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "21a764f3dd295a05faac32c199ecf577ed60623ba4207e13a4820f1a1af93088"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan pita dan 7 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun mulai dari tengah benda, bukan dari ujungnya'; c: 'disusun berjarak-jarak dengan celah di antaranya'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pita",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pita': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-PYN-06",
+      "jenis": "PYN",
+      "no": 6,
+      "benda": "penggaris",
+      "satuan": "jari",
+      "n_satuan": 9,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun bertumpang tindih saling menimpa",
+        "disusun mulai dari tengah benda, bukan dari ujungnya"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang penggaris dengan jari?",
+      "pilihan": {
+        "a": "disusun bertumpang tindih saling menimpa",
+        "b": "disusun rapat dari ujung ke ujung tanpa celah",
+        "c": "disusun mulai dari tengah benda, bukan dari ujungnya"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan penggaris dengan 9 jari di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Cara mengukur yang cermat menentukan segalanya. Tukang kayu yang menyisakan celah saat mengukur akan memotong papan terlalu pendek, dan penjahit yang menimpakan meteran akan membuat baju kekecilan. Ketelitian cara sama pentingnya dengan hitungannya!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan penggaris dan 9 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun bertumpang tindih saling menimpa'; b: 'disusun rapat dari ujung ke ujung tanpa celah'; c: 'disusun mulai dari tengah benda, bukan dari ujungnya'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-PYN-06",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "penggaris",
+          "satuan": "jari",
+          "n_satuan": 9,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun bertumpang tindih saling menimpa",
+            "disusun mulai dari tengah benda, bukan dari ujungnya"
+          ],
+          "pilihan": {
+            "a": "disusun bertumpang tindih saling menimpa",
+            "b": "disusun rapat dari ujung ke ujung tanpa celah",
+            "c": "disusun mulai dari tengah benda, bukan dari ujungnya"
+          }
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan penggaris dan 9 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun bertumpang tindih saling menimpa'; b: 'disusun rapat dari ujung ke ujung tanpa celah'; c: 'disusun mulai dari tengah benda, bukan dari ujungnya'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5f701ac5b21ee24560fc3a97898d6651a2f79201768cea55163fcf4976726d9f"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan penggaris dan 9 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun bertumpang tindih saling menimpa'; b: 'disusun rapat dari ujung ke ujung tanpa celah'; c: 'disusun mulai dari tengah benda, bukan dari ujungnya'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-PYN-07",
+      "jenis": "PYN",
+      "no": 7,
+      "benda": "pita",
+      "satuan": "jari",
+      "n_satuan": 7,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun bertumpang tindih saling menimpa",
+        "disusun dengan satuan berukuran berbeda-beda"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang pita dengan jari?",
+      "pilihan": {
+        "a": "disusun rapat dari ujung ke ujung tanpa celah",
+        "b": "disusun bertumpang tindih saling menimpa",
+        "c": "disusun dengan satuan berukuran berbeda-beda"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan pita dengan 7 jari di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Cara mengukur yang cermat menentukan segalanya. Tukang kayu yang menyisakan celah saat mengukur akan memotong papan terlalu pendek, dan penjahit yang menimpakan meteran akan membuat baju kekecilan. Ketelitian cara sama pentingnya dengan hitungannya!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan pita dan 7 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun bertumpang tindih saling menimpa'; c: 'disusun dengan satuan berukuran berbeda-beda'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-PYN-07",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pita",
+          "satuan": "jari",
+          "n_satuan": 7,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun bertumpang tindih saling menimpa",
+            "disusun dengan satuan berukuran berbeda-beda"
+          ],
+          "pilihan": {
+            "a": "disusun rapat dari ujung ke ujung tanpa celah",
+            "b": "disusun bertumpang tindih saling menimpa",
+            "c": "disusun dengan satuan berukuran berbeda-beda"
+          }
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan pita dan 7 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun bertumpang tindih saling menimpa'; c: 'disusun dengan satuan berukuran berbeda-beda'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4962aaf49704fdd9fb0e6d1b04798b4f40c671346d6e7bd3b255643558e0e40c"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan pita dan 7 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun bertumpang tindih saling menimpa'; c: 'disusun dengan satuan berukuran berbeda-beda'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pita",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pita': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-PYN-08",
+      "jenis": "PYN",
+      "no": 8,
+      "benda": "kapur",
+      "satuan": "kubus kecil",
+      "n_satuan": 8,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun berjarak-jarak dengan celah di antaranya",
+        "disusun bertumpang tindih saling menimpa"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang kapur dengan kubus kecil? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "disusun rapat dari ujung ke ujung tanpa celah",
+      "panduan": "Tampilkan kapur dengan 8 kubus kecil di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Cara mengukur yang cermat menentukan segalanya. Tukang kayu yang menyisakan celah saat mengukur akan memotong papan terlalu pendek, dan penjahit yang menimpakan meteran akan membuat baju kekecilan. Ketelitian cara sama pentingnya dengan hitungannya!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan kapur dan 8 kubus kecil sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun bertumpang tindih saling menimpa'; c: 'disusun berjarak-jarak dengan celah di antaranya'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: disusun rapat dari ujung ke ujung tanpa celah.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-PYN-08",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kapur",
+          "satuan": "kubus kecil",
+          "n_satuan": 8,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun berjarak-jarak dengan celah di antaranya",
+            "disusun bertumpang tindih saling menimpa"
+          ]
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan kapur dan 8 kubus kecil sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun bertumpang tindih saling menimpa'; c: 'disusun berjarak-jarak dengan celah di antaranya'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "331e24cffb200257051cdd89cd80f4de95514fd434dc45eb434c9c5c133591bf"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan kapur dan 8 kubus kecil sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun bertumpang tindih saling menimpa'; c: 'disusun berjarak-jarak dengan celah di antaranya'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kapur",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kapur': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-PYN-09",
+      "jenis": "PYN",
+      "no": 9,
+      "benda": "sedotan",
+      "satuan": "jari",
+      "n_satuan": 6,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun bertumpang tindih saling menimpa",
+        "disusun dengan satuan berukuran berbeda-beda"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang sedotan dengan jari?",
+      "pilihan": {
+        "a": "disusun rapat dari ujung ke ujung tanpa celah",
+        "b": "disusun dengan satuan berukuran berbeda-beda",
+        "c": "disusun bertumpang tindih saling menimpa"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan sedotan dengan 6 jari di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Cara mengukur yang cermat menentukan segalanya. Tukang kayu yang menyisakan celah saat mengukur akan memotong papan terlalu pendek, dan penjahit yang menimpakan meteran akan membuat baju kekecilan. Ketelitian cara sama pentingnya dengan hitungannya!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan sedotan dan 6 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun dengan satuan berukuran berbeda-beda'; c: 'disusun bertumpang tindih saling menimpa'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-PYN-09",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "sedotan",
+          "satuan": "jari",
+          "n_satuan": 6,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun bertumpang tindih saling menimpa",
+            "disusun dengan satuan berukuran berbeda-beda"
+          ],
+          "pilihan": {
+            "a": "disusun rapat dari ujung ke ujung tanpa celah",
+            "b": "disusun dengan satuan berukuran berbeda-beda",
+            "c": "disusun bertumpang tindih saling menimpa"
+          }
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan sedotan dan 6 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun dengan satuan berukuran berbeda-beda'; c: 'disusun bertumpang tindih saling menimpa'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "bbeaa02d410c7eecf6849cc8ef9af40831af7ff0159544ee2ddb357bf4df490c"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan sedotan dan 6 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun dengan satuan berukuran berbeda-beda'; c: 'disusun bertumpang tindih saling menimpa'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "sedotan",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'sedotan': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-PYN-10",
+      "jenis": "PYN",
+      "no": 10,
+      "benda": "penggaris",
+      "satuan": "kubus kecil",
+      "n_satuan": 6,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun bertumpang tindih saling menimpa",
+        "disusun dengan satuan berukuran berbeda-beda"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang penggaris dengan kubus kecil?",
+      "pilihan": {
+        "a": "disusun rapat dari ujung ke ujung tanpa celah",
+        "b": "disusun bertumpang tindih saling menimpa",
+        "c": "disusun dengan satuan berukuran berbeda-beda"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan penggaris dengan 6 kubus kecil di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Cara mengukur yang cermat menentukan segalanya. Tukang kayu yang menyisakan celah saat mengukur akan memotong papan terlalu pendek, dan penjahit yang menimpakan meteran akan membuat baju kekecilan. Ketelitian cara sama pentingnya dengan hitungannya!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan penggaris dan 6 kubus kecil sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun bertumpang tindih saling menimpa'; c: 'disusun dengan satuan berukuran berbeda-beda'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-PYN-10",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "penggaris",
+          "satuan": "kubus kecil",
+          "n_satuan": 6,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun bertumpang tindih saling menimpa",
+            "disusun dengan satuan berukuran berbeda-beda"
+          ],
+          "pilihan": {
+            "a": "disusun rapat dari ujung ke ujung tanpa celah",
+            "b": "disusun bertumpang tindih saling menimpa",
+            "c": "disusun dengan satuan berukuran berbeda-beda"
+          }
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan penggaris dan 6 kubus kecil sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun bertumpang tindih saling menimpa'; c: 'disusun dengan satuan berukuran berbeda-beda'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "761c04ed7b7eebdffddc68d64ee1d62d8bb84278fb2bf0d70d2e95fe31989a24"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan penggaris dan 6 kubus kecil sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun bertumpang tindih saling menimpa'; c: 'disusun dengan satuan berukuran berbeda-beda'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-CU-01",
+      "jenis": "CU",
+      "no": 1,
+      "benda": "kapur",
+      "satuan": "koin",
+      "n_satuan": 7,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun berjarak-jarak dengan celah di antaranya",
+        "disusun dengan satuan berukuran berbeda-beda"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang kapur dengan koin?",
+      "pilihan": {
+        "a": "disusun berjarak-jarak dengan celah di antaranya",
+        "b": "disusun dengan satuan berukuran berbeda-beda",
+        "c": "disusun rapat dari ujung ke ujung tanpa celah"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan kapur dengan 7 koin di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan kapur dan 7 koin sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun dengan satuan berukuran berbeda-beda'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-CU-01",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kapur",
+          "satuan": "koin",
+          "n_satuan": 7,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun berjarak-jarak dengan celah di antaranya",
+            "disusun dengan satuan berukuran berbeda-beda"
+          ],
+          "pilihan": {
+            "a": "disusun berjarak-jarak dengan celah di antaranya",
+            "b": "disusun dengan satuan berukuran berbeda-beda",
+            "c": "disusun rapat dari ujung ke ujung tanpa celah"
+          }
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan kapur dan 7 koin sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun dengan satuan berukuran berbeda-beda'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a0834a90d3fa7ccd210bab50218fa865c9f27e2a1105c035d66c5ffb1be50e74"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan kapur dan 7 koin sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun dengan satuan berukuran berbeda-beda'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kapur",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kapur': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-CU-02",
+      "jenis": "CU",
+      "no": 2,
+      "benda": "tongkat",
+      "satuan": "koin",
+      "n_satuan": 8,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun berjarak-jarak dengan celah di antaranya",
+        "disusun dengan satuan berukuran berbeda-beda"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang tongkat dengan koin? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "disusun rapat dari ujung ke ujung tanpa celah",
+      "panduan": "Tampilkan tongkat dengan 8 koin di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan tongkat dan 8 koin sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun rapat dari ujung ke ujung tanpa celah'; c: 'disusun dengan satuan berukuran berbeda-beda'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: disusun rapat dari ujung ke ujung tanpa celah.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-CU-02",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "tongkat",
+          "satuan": "koin",
+          "n_satuan": 8,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun berjarak-jarak dengan celah di antaranya",
+            "disusun dengan satuan berukuran berbeda-beda"
+          ]
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan tongkat dan 8 koin sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun rapat dari ujung ke ujung tanpa celah'; c: 'disusun dengan satuan berukuran berbeda-beda'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "469647887553912a5e85d6855bd3309167e45b59bebfe90993ae8bd5dfdc787d"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan tongkat dan 8 koin sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun rapat dari ujung ke ujung tanpa celah'; c: 'disusun dengan satuan berukuran berbeda-beda'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "tongkat",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'tongkat': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-CU-03",
+      "jenis": "CU",
+      "no": 3,
+      "benda": "crayon",
+      "satuan": "kubus kecil",
+      "n_satuan": 5,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun bertumpang tindih saling menimpa",
+        "disusun mulai dari tengah benda, bukan dari ujungnya"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang crayon dengan kubus kecil?",
+      "pilihan": {
+        "a": "disusun rapat dari ujung ke ujung tanpa celah",
+        "b": "disusun mulai dari tengah benda, bukan dari ujungnya",
+        "c": "disusun bertumpang tindih saling menimpa"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan crayon dengan 5 kubus kecil di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan crayon dan 5 kubus kecil sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun mulai dari tengah benda, bukan dari ujungnya'; c: 'disusun bertumpang tindih saling menimpa'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-CU-03",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "crayon",
+          "satuan": "kubus kecil",
+          "n_satuan": 5,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun bertumpang tindih saling menimpa",
+            "disusun mulai dari tengah benda, bukan dari ujungnya"
+          ],
+          "pilihan": {
+            "a": "disusun rapat dari ujung ke ujung tanpa celah",
+            "b": "disusun mulai dari tengah benda, bukan dari ujungnya",
+            "c": "disusun bertumpang tindih saling menimpa"
+          }
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan crayon dan 5 kubus kecil sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun mulai dari tengah benda, bukan dari ujungnya'; c: 'disusun bertumpang tindih saling menimpa'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "daeaa4c66038f913a1e2ab8bdfb4bc2cec184898ac312d09e50fd5ef84ef3b93"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan crayon dan 5 kubus kecil sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun mulai dari tengah benda, bukan dari ujungnya'; c: 'disusun bertumpang tindih saling menimpa'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "crayon",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'crayon': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-CU-04",
+      "jenis": "CU",
+      "no": 4,
+      "benda": "penggaris",
+      "satuan": "kubus kecil",
+      "n_satuan": 5,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun berjarak-jarak dengan celah di antaranya",
+        "disusun mulai dari tengah benda, bukan dari ujungnya"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang penggaris dengan kubus kecil?",
+      "pilihan": {
+        "a": "disusun berjarak-jarak dengan celah di antaranya",
+        "b": "disusun mulai dari tengah benda, bukan dari ujungnya",
+        "c": "disusun rapat dari ujung ke ujung tanpa celah"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan penggaris dengan 5 kubus kecil di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan penggaris dan 5 kubus kecil sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun mulai dari tengah benda, bukan dari ujungnya'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-CU-04",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "penggaris",
+          "satuan": "kubus kecil",
+          "n_satuan": 5,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun berjarak-jarak dengan celah di antaranya",
+            "disusun mulai dari tengah benda, bukan dari ujungnya"
+          ],
+          "pilihan": {
+            "a": "disusun berjarak-jarak dengan celah di antaranya",
+            "b": "disusun mulai dari tengah benda, bukan dari ujungnya",
+            "c": "disusun rapat dari ujung ke ujung tanpa celah"
+          }
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan penggaris dan 5 kubus kecil sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun mulai dari tengah benda, bukan dari ujungnya'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "53dee9813340f123a6527b4067e9b1d024164f68231b728bd10f919d97a7a0b4"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan penggaris dan 5 kubus kecil sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun mulai dari tengah benda, bukan dari ujungnya'; c: 'disusun rapat dari ujung ke ujung tanpa celah'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-CU-05",
+      "jenis": "CU",
+      "no": 5,
+      "benda": "pita",
+      "satuan": "jari",
+      "n_satuan": 3,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun bertumpang tindih saling menimpa",
+        "disusun dengan satuan berukuran berbeda-beda"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang pita dengan jari? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "disusun rapat dari ujung ke ujung tanpa celah",
+      "panduan": "Tampilkan pita dengan 3 jari di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan pita dan 3 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun bertumpang tindih saling menimpa'; c: 'disusun dengan satuan berukuran berbeda-beda'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: disusun rapat dari ujung ke ujung tanpa celah.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-CU-05",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pita",
+          "satuan": "jari",
+          "n_satuan": 3,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun bertumpang tindih saling menimpa",
+            "disusun dengan satuan berukuran berbeda-beda"
+          ]
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan pita dan 3 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun bertumpang tindih saling menimpa'; c: 'disusun dengan satuan berukuran berbeda-beda'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4622331d0401e863c33a6fc8cc5f15f254a68b7b5cac74f9bb128ed84ca16ed3"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan pita dan 3 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun bertumpang tindih saling menimpa'; c: 'disusun dengan satuan berukuran berbeda-beda'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pita",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pita': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-CU-06",
+      "jenis": "CU",
+      "no": 6,
+      "benda": "tongkat",
+      "satuan": "koin",
+      "n_satuan": 8,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun berjarak-jarak dengan celah di antaranya",
+        "disusun mulai dari tengah benda, bukan dari ujungnya"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang tongkat dengan koin?",
+      "pilihan": {
+        "a": "disusun berjarak-jarak dengan celah di antaranya",
+        "b": "disusun rapat dari ujung ke ujung tanpa celah",
+        "c": "disusun mulai dari tengah benda, bukan dari ujungnya"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan tongkat dengan 8 koin di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan tongkat dan 8 koin sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun rapat dari ujung ke ujung tanpa celah'; c: 'disusun mulai dari tengah benda, bukan dari ujungnya'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-CU-06",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "tongkat",
+          "satuan": "koin",
+          "n_satuan": 8,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun berjarak-jarak dengan celah di antaranya",
+            "disusun mulai dari tengah benda, bukan dari ujungnya"
+          ],
+          "pilihan": {
+            "a": "disusun berjarak-jarak dengan celah di antaranya",
+            "b": "disusun rapat dari ujung ke ujung tanpa celah",
+            "c": "disusun mulai dari tengah benda, bukan dari ujungnya"
+          }
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan tongkat dan 8 koin sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun rapat dari ujung ke ujung tanpa celah'; c: 'disusun mulai dari tengah benda, bukan dari ujungnya'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a7b1047729f7a376544a6ba17d2e0782798eca520066c9e6d750368f95b8cdd2"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan tongkat dan 8 koin sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun rapat dari ujung ke ujung tanpa celah'; c: 'disusun mulai dari tengah benda, bukan dari ujungnya'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "tongkat",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'tongkat': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-CU-07",
+      "jenis": "CU",
+      "no": 7,
+      "benda": "kapur",
+      "satuan": "kubus kecil",
+      "n_satuan": 5,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun berjarak-jarak dengan celah di antaranya",
+        "disusun bertumpang tindih saling menimpa"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang kapur dengan kubus kecil?",
+      "pilihan": {
+        "a": "disusun berjarak-jarak dengan celah di antaranya",
+        "b": "disusun rapat dari ujung ke ujung tanpa celah",
+        "c": "disusun bertumpang tindih saling menimpa"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan kapur dengan 5 kubus kecil di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan kapur dan 5 kubus kecil sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun rapat dari ujung ke ujung tanpa celah'; c: 'disusun bertumpang tindih saling menimpa'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-CU-07",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kapur",
+          "satuan": "kubus kecil",
+          "n_satuan": 5,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun berjarak-jarak dengan celah di antaranya",
+            "disusun bertumpang tindih saling menimpa"
+          ],
+          "pilihan": {
+            "a": "disusun berjarak-jarak dengan celah di antaranya",
+            "b": "disusun rapat dari ujung ke ujung tanpa celah",
+            "c": "disusun bertumpang tindih saling menimpa"
+          }
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan kapur dan 5 kubus kecil sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun rapat dari ujung ke ujung tanpa celah'; c: 'disusun bertumpang tindih saling menimpa'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "11ccdaeb2019a802580e64f5a1d033b6adfb48a7d45cbdf2aff46488ba2d6058"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan kapur dan 5 kubus kecil sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun berjarak-jarak dengan celah di antaranya'; b: 'disusun rapat dari ujung ke ujung tanpa celah'; c: 'disusun bertumpang tindih saling menimpa'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kapur",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kapur': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-CU-08",
+      "jenis": "CU",
+      "no": 8,
+      "benda": "crayon",
+      "satuan": "koin",
+      "n_satuan": 7,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun berjarak-jarak dengan celah di antaranya",
+        "disusun bertumpang tindih saling menimpa"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang crayon dengan koin? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "disusun rapat dari ujung ke ujung tanpa celah",
+      "panduan": "Tampilkan crayon dengan 7 koin di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan crayon dan 7 koin sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun bertumpang tindih saling menimpa'; c: 'disusun berjarak-jarak dengan celah di antaranya'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: disusun rapat dari ujung ke ujung tanpa celah.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-CU-08",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "crayon",
+          "satuan": "koin",
+          "n_satuan": 7,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun berjarak-jarak dengan celah di antaranya",
+            "disusun bertumpang tindih saling menimpa"
+          ]
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan crayon dan 7 koin sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun bertumpang tindih saling menimpa'; c: 'disusun berjarak-jarak dengan celah di antaranya'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "14559ea19114f515c233d9b9ffeb354c52d26a69c88a98cf2a737a50ee84efcc"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan crayon dan 7 koin sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun bertumpang tindih saling menimpa'; c: 'disusun berjarak-jarak dengan celah di antaranya'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "crayon",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'crayon': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-CU-09",
+      "jenis": "CU",
+      "no": 9,
+      "benda": "kapur",
+      "satuan": "jari",
+      "n_satuan": 3,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun berjarak-jarak dengan celah di antaranya",
+        "disusun bertumpang tindih saling menimpa"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang kapur dengan jari?",
+      "pilihan": {
+        "a": "disusun rapat dari ujung ke ujung tanpa celah",
+        "b": "disusun berjarak-jarak dengan celah di antaranya",
+        "c": "disusun bertumpang tindih saling menimpa"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan kapur dengan 3 jari di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan kapur dan 3 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun berjarak-jarak dengan celah di antaranya'; c: 'disusun bertumpang tindih saling menimpa'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-CU-09",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kapur",
+          "satuan": "jari",
+          "n_satuan": 3,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun berjarak-jarak dengan celah di antaranya",
+            "disusun bertumpang tindih saling menimpa"
+          ],
+          "pilihan": {
+            "a": "disusun rapat dari ujung ke ujung tanpa celah",
+            "b": "disusun berjarak-jarak dengan celah di antaranya",
+            "c": "disusun bertumpang tindih saling menimpa"
+          }
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan kapur dan 3 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun berjarak-jarak dengan celah di antaranya'; c: 'disusun bertumpang tindih saling menimpa'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "2bef4a9770c52126f96d14441e15a0f6c98c6362b2aea75754874719d8b0fe66"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan kapur dan 3 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun berjarak-jarak dengan celah di antaranya'; c: 'disusun bertumpang tindih saling menimpa'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kapur",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kapur': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.2-KM01-I01-CU-10",
+      "jenis": "CU",
+      "no": 10,
+      "benda": "pensil",
+      "satuan": "jari",
+      "n_satuan": 3,
+      "dimensi": "panjang",
+      "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+      "cara_pembanding": [
+        "disusun berjarak-jarak dengan celah di antaranya",
+        "disusun bertumpang tindih saling menimpa"
+      ],
+      "pertanyaan": "Cara mana yang benar untuk mengukur panjang pensil dengan jari?",
+      "pilihan": {
+        "a": "disusun rapat dari ujung ke ujung tanpa celah",
+        "b": "disusun berjarak-jarak dengan celah di antaranya",
+        "c": "disusun bertumpang tindih saling menimpa"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan pensil dengan 3 jari di bawahnya, satu susunan benar dan dua susunan keliru sebagai pembanding. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan pensil dan 3 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun berjarak-jarak dengan celah di antaranya'; c: 'disusun bertumpang tindih saling menimpa'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.2-KM01-I01-CU-10",
+        "indikator_id": "IDR-MTK-A-K1-P.2-KM01-I01",
+        "template": "pengukuran_cara",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pensil",
+          "satuan": "jari",
+          "n_satuan": 3,
+          "cara_benar": "disusun rapat dari ujung ke ujung tanpa celah",
+          "cara_pembanding": [
+            "disusun berjarak-jarak dengan celah di antaranya",
+            "disusun bertumpang tindih saling menimpa"
+          ],
+          "pilihan": {
+            "a": "disusun rapat dari ujung ke ujung tanpa celah",
+            "b": "disusun berjarak-jarak dengan celah di antaranya",
+            "c": "disusun bertumpang tindih saling menimpa"
+          }
+        },
+        "deskripsi_gambar": "Tiga panel berlabel a, b, dan c. Setiap panel menampilkan pensil dan 3 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun berjarak-jarak dengan celah di antaranya'; c: 'disusun bertumpang tindih saling menimpa'. Jangan memberi tanda yang menunjukkan panel mana yang benar.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "84f65edd67b6afc0db1846d9a2d84e542dbf713827f35a31c5f64ca919be4260"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tiga panel berlabel a, b, dan c. Setiap panel menampilkan pensil dan 3 jari sebagai satuan ukur. Tampilkan susunan pada setiap panel sesuai labelnya: a: 'disusun rapat dari ujung ke ujung tanpa celah'; b: 'disusun berjarak-jarak dengan celah di antaranya'; c: 'disusun bertumpang tindih saling menimpa'. Jangan memberi tanda yang menunjukkan panel mana yang benar. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pensil",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pensil': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    }
+  ]
+}

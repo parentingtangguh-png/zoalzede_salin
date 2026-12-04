@@ -1,0 +1,2387 @@
+{
+  "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+  "metode_penilaian": "Bervariasi",
+  "total_soal": 40,
+  "soal": [
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-DIA-01",
+      "jenis": "DIA",
+      "no": 1,
+      "benda_a": "buku",
+      "benda_b": "koin",
+      "acuan": "penghapus",
+      "berat_a": 10,
+      "berat_b": 5,
+      "berat_acuan": 7,
+      "relasi_a": "lebih berat dari",
+      "relasi_b": "lebih ringan dari",
+      "pertanyaan": "Neraca 1 menunjukkan buku lebih berat dari penghapus. Neraca 2 menunjukkan koin lebih ringan dari penghapus. Mana yang lebih berat, buku atau koin?",
+      "pilihan": {
+        "a": "koin lebih berat",
+        "b": "buku lebih berat",
+        "c": "Sama berat"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan penghapus yang identik: neraca 1 memperlihatkan buku lebih berat dari penghapus, neraca 2 memperlihatkan koin lebih ringan dari penghapus. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (buku vs penghapus), neraca 2 (koin vs penghapus); acuan penghapus identik di kedua neraca.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-DIA-01",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "buku",
+          "benda_b": "koin",
+          "acuan": "penghapus",
+          "relasi_a": "lebih berat dari",
+          "relasi_b": "lebih ringan dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (buku vs penghapus), neraca 2 (koin vs penghapus); acuan penghapus identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "2f560904949269646ee9e376b519395c68d6f9911086ea26a8881665c321f1ce"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (buku vs penghapus), neraca 2 (koin vs penghapus); acuan penghapus identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "buku",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'buku': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "koin",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-DIA-02",
+      "jenis": "DIA",
+      "no": 2,
+      "benda_a": "apel",
+      "benda_b": "penghapus",
+      "acuan": "koin",
+      "berat_a": 10,
+      "berat_b": 6,
+      "berat_acuan": 7,
+      "relasi_a": "lebih berat dari",
+      "relasi_b": "lebih ringan dari",
+      "pertanyaan": "Neraca 1 menunjukkan apel lebih berat dari koin. Neraca 2 menunjukkan penghapus lebih ringan dari koin. Mana yang lebih berat, apel atau penghapus?",
+      "pilihan": {
+        "a": "apel lebih berat",
+        "b": "penghapus lebih berat",
+        "c": "Sama berat"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan koin yang identik: neraca 1 memperlihatkan apel lebih berat dari koin, neraca 2 memperlihatkan penghapus lebih ringan dari koin. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (apel vs koin), neraca 2 (penghapus vs koin); acuan koin identik di kedua neraca.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-DIA-02",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "apel",
+          "benda_b": "penghapus",
+          "acuan": "koin",
+          "relasi_a": "lebih berat dari",
+          "relasi_b": "lebih ringan dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (apel vs koin), neraca 2 (penghapus vs koin); acuan koin identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "913f67c13b36f7d179afe2ffb1aaad9c1fd2a2f9bffbc5932e69035e4f6e1bc0"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (apel vs koin), neraca 2 (penghapus vs koin); acuan koin identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "apel",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penghapus",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-DIA-03",
+      "jenis": "DIA",
+      "no": 3,
+      "benda_a": "koin",
+      "benda_b": "kelereng",
+      "acuan": "batu",
+      "berat_a": 6,
+      "berat_b": 3,
+      "berat_acuan": 5,
+      "relasi_a": "lebih berat dari",
+      "relasi_b": "lebih ringan dari",
+      "pertanyaan": "Neraca 1 menunjukkan koin lebih berat dari batu. Neraca 2 menunjukkan kelereng lebih ringan dari batu. Mana yang lebih berat, koin atau kelereng?",
+      "pilihan": {
+        "a": "koin lebih berat",
+        "b": "kelereng lebih berat",
+        "c": "Sama berat"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan batu yang identik: neraca 1 memperlihatkan koin lebih berat dari batu, neraca 2 memperlihatkan kelereng lebih ringan dari batu. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (koin vs batu), neraca 2 (kelereng vs batu); acuan batu identik di kedua neraca.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-DIA-03",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "koin",
+          "benda_b": "kelereng",
+          "acuan": "batu",
+          "relasi_a": "lebih berat dari",
+          "relasi_b": "lebih ringan dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (koin vs batu), neraca 2 (kelereng vs batu); acuan batu identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "fb71c886a48ad66492d0669bea415ab206df3d0a388c03f9ecb94f2a2a559ddb"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (koin vs batu), neraca 2 (kelereng vs batu); acuan batu identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "koin",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-DIA-04",
+      "jenis": "DIA",
+      "no": 4,
+      "benda_a": "buku",
+      "benda_b": "batu",
+      "acuan": "penghapus",
+      "berat_a": 6,
+      "berat_b": 2,
+      "berat_acuan": 5,
+      "relasi_a": "lebih berat dari",
+      "relasi_b": "lebih ringan dari",
+      "pertanyaan": "Neraca 1 menunjukkan buku lebih berat dari penghapus. Neraca 2 menunjukkan batu lebih ringan dari penghapus. Mana yang lebih berat, buku atau batu?",
+      "pilihan": {
+        "a": "buku lebih berat",
+        "b": "Sama berat",
+        "c": "batu lebih berat"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan penghapus yang identik: neraca 1 memperlihatkan buku lebih berat dari penghapus, neraca 2 memperlihatkan batu lebih ringan dari penghapus. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (buku vs penghapus), neraca 2 (batu vs penghapus); acuan penghapus identik di kedua neraca.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-DIA-04",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "buku",
+          "benda_b": "batu",
+          "acuan": "penghapus",
+          "relasi_a": "lebih berat dari",
+          "relasi_b": "lebih ringan dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (buku vs penghapus), neraca 2 (batu vs penghapus); acuan penghapus identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b786a0bbcda7f7c1bfe5888a1cd13b703d6e0465b623b0e5ec6947060e1d36b2"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (buku vs penghapus), neraca 2 (batu vs penghapus); acuan penghapus identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "batu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'batu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "buku",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'buku': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-DIA-05",
+      "jenis": "DIA",
+      "no": 5,
+      "benda_a": "penghapus",
+      "benda_b": "kelereng",
+      "acuan": "batu",
+      "berat_a": 4,
+      "berat_b": 2,
+      "berat_acuan": 5,
+      "relasi_a": "lebih ringan dari",
+      "relasi_b": "lebih ringan dari",
+      "pertanyaan": "Neraca 1 menunjukkan penghapus lebih ringan dari batu. Neraca 2 menunjukkan kelereng lebih ringan dari batu. Mana yang lebih berat, penghapus atau kelereng?",
+      "pilihan": {
+        "a": "kelereng lebih berat",
+        "b": "Sama berat",
+        "c": "penghapus lebih berat"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan batu yang identik: neraca 1 memperlihatkan penghapus lebih ringan dari batu, neraca 2 memperlihatkan kelereng lebih ringan dari batu. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (penghapus vs batu), neraca 2 (kelereng vs batu); acuan batu identik di kedua neraca.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-DIA-05",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "penghapus",
+          "benda_b": "kelereng",
+          "acuan": "batu",
+          "relasi_a": "lebih ringan dari",
+          "relasi_b": "lebih ringan dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (penghapus vs batu), neraca 2 (kelereng vs batu); acuan batu identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "af5b1ee1365b59c2efce1ef9f9ecd57f000abb0e9af66d22cd66e514aec3c5bb"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (penghapus vs batu), neraca 2 (kelereng vs batu); acuan batu identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penghapus",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-DIA-06",
+      "jenis": "DIA",
+      "no": 6,
+      "benda_a": "batu",
+      "benda_b": "penghapus",
+      "acuan": "apel",
+      "berat_a": 4,
+      "berat_b": 3,
+      "berat_acuan": 5,
+      "relasi_a": "lebih ringan dari",
+      "relasi_b": "lebih ringan dari",
+      "pertanyaan": "Neraca 1 menunjukkan batu lebih ringan dari apel. Neraca 2 menunjukkan penghapus lebih ringan dari apel. Mana yang lebih berat, batu atau penghapus? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "batu lebih berat",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan apel yang identik: neraca 1 memperlihatkan batu lebih ringan dari apel, neraca 2 memperlihatkan penghapus lebih ringan dari apel. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (batu vs apel), neraca 2 (penghapus vs apel); acuan apel identik di kedua neraca.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: batu lebih berat.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-DIA-06",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "batu",
+          "benda_b": "penghapus",
+          "acuan": "apel",
+          "relasi_a": "lebih ringan dari",
+          "relasi_b": "lebih ringan dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (batu vs apel), neraca 2 (penghapus vs apel); acuan apel identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "60313ba75ce4a113acd70de2a40ae6a1e9a48e1d245b77d62bdab023c1182fd2"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (batu vs apel), neraca 2 (penghapus vs apel); acuan apel identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "batu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'batu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penghapus",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-DIA-07",
+      "jenis": "DIA",
+      "no": 7,
+      "benda_a": "apel",
+      "benda_b": "koin",
+      "acuan": "buku",
+      "berat_a": 9,
+      "berat_b": 4,
+      "berat_acuan": 7,
+      "relasi_a": "lebih berat dari",
+      "relasi_b": "lebih ringan dari",
+      "pertanyaan": "Neraca 1 menunjukkan apel lebih berat dari buku. Neraca 2 menunjukkan koin lebih ringan dari buku. Mana yang lebih berat, apel atau koin?",
+      "pilihan": {
+        "a": "Sama berat",
+        "b": "koin lebih berat",
+        "c": "apel lebih berat"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan buku yang identik: neraca 1 memperlihatkan apel lebih berat dari buku, neraca 2 memperlihatkan koin lebih ringan dari buku. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (apel vs buku), neraca 2 (koin vs buku); acuan buku identik di kedua neraca.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-DIA-07",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "apel",
+          "benda_b": "koin",
+          "acuan": "buku",
+          "relasi_a": "lebih berat dari",
+          "relasi_b": "lebih ringan dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (apel vs buku), neraca 2 (koin vs buku); acuan buku identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "de2e8200a7b5056d5644675934b32eb828bc921ef75983901ba647ecdbd06cba"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (apel vs buku), neraca 2 (koin vs buku); acuan buku identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "apel",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "koin",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-DIA-08",
+      "jenis": "DIA",
+      "no": 8,
+      "benda_a": "kelereng",
+      "benda_b": "koin",
+      "acuan": "penghapus",
+      "berat_a": 8,
+      "berat_b": 4,
+      "berat_acuan": 7,
+      "relasi_a": "lebih berat dari",
+      "relasi_b": "lebih ringan dari",
+      "pertanyaan": "Neraca 1 menunjukkan kelereng lebih berat dari penghapus. Neraca 2 menunjukkan koin lebih ringan dari penghapus. Mana yang lebih berat, kelereng atau koin?",
+      "pilihan": {
+        "a": "koin lebih berat",
+        "b": "Sama berat",
+        "c": "kelereng lebih berat"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan penghapus yang identik: neraca 1 memperlihatkan kelereng lebih berat dari penghapus, neraca 2 memperlihatkan koin lebih ringan dari penghapus. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (kelereng vs penghapus), neraca 2 (koin vs penghapus); acuan penghapus identik di kedua neraca.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-DIA-08",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "kelereng",
+          "benda_b": "koin",
+          "acuan": "penghapus",
+          "relasi_a": "lebih berat dari",
+          "relasi_b": "lebih ringan dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (kelereng vs penghapus), neraca 2 (koin vs penghapus); acuan penghapus identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "36f03fad81ff3d96dec961c29b6ad6391fa6145fcd836747b7d717d3119beeac"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (kelereng vs penghapus), neraca 2 (koin vs penghapus); acuan penghapus identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "koin",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-DIA-09",
+      "jenis": "DIA",
+      "no": 9,
+      "benda_a": "buku",
+      "benda_b": "batu",
+      "acuan": "kelereng",
+      "berat_a": 3,
+      "berat_b": 2,
+      "berat_acuan": 5,
+      "relasi_a": "lebih ringan dari",
+      "relasi_b": "lebih ringan dari",
+      "pertanyaan": "Neraca 1 menunjukkan buku lebih ringan dari kelereng. Neraca 2 menunjukkan batu lebih ringan dari kelereng. Mana yang lebih berat, buku atau batu? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "buku lebih berat",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan kelereng yang identik: neraca 1 memperlihatkan buku lebih ringan dari kelereng, neraca 2 memperlihatkan batu lebih ringan dari kelereng. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (buku vs kelereng), neraca 2 (batu vs kelereng); acuan kelereng identik di kedua neraca.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: buku lebih berat.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-DIA-09",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "buku",
+          "benda_b": "batu",
+          "acuan": "kelereng",
+          "relasi_a": "lebih ringan dari",
+          "relasi_b": "lebih ringan dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (buku vs kelereng), neraca 2 (batu vs kelereng); acuan kelereng identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "80f345da65b919b54d761054db61068ec2ac4e7e5adbf3e9854ceff701483e15"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (buku vs kelereng), neraca 2 (batu vs kelereng); acuan kelereng identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "batu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'batu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "buku",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'buku': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-DIA-10",
+      "jenis": "DIA",
+      "no": 10,
+      "benda_a": "kelereng",
+      "benda_b": "penghapus",
+      "acuan": "koin",
+      "berat_a": 7,
+      "berat_b": 3,
+      "berat_acuan": 5,
+      "relasi_a": "lebih berat dari",
+      "relasi_b": "lebih ringan dari",
+      "pertanyaan": "Neraca 1 menunjukkan kelereng lebih berat dari koin. Neraca 2 menunjukkan penghapus lebih ringan dari koin. Mana yang lebih berat, kelereng atau penghapus?",
+      "pilihan": {
+        "a": "kelereng lebih berat",
+        "b": "Sama berat",
+        "c": "penghapus lebih berat"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan koin yang identik: neraca 1 memperlihatkan kelereng lebih berat dari koin, neraca 2 memperlihatkan penghapus lebih ringan dari koin. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (kelereng vs koin), neraca 2 (penghapus vs koin); acuan koin identik di kedua neraca.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-DIA-10",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "kelereng",
+          "benda_b": "penghapus",
+          "acuan": "koin",
+          "relasi_a": "lebih berat dari",
+          "relasi_b": "lebih ringan dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (kelereng vs koin), neraca 2 (penghapus vs koin); acuan koin identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9b6e49e8a13b5ed8b6cada678ebc8c8d6b4a8a85b1f8e94beed50e10ce838170"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (kelereng vs koin), neraca 2 (penghapus vs koin); acuan koin identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penghapus",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-PGT-01",
+      "jenis": "PGT",
+      "no": 1,
+      "benda_a": "penghapus",
+      "benda_b": "kelereng",
+      "acuan": "batu",
+      "berat_a": 5,
+      "berat_b": 6,
+      "berat_acuan": 7,
+      "relasi_a": "lebih ringan dari",
+      "relasi_b": "lebih ringan dari",
+      "pertanyaan": "Neraca 1 menunjukkan penghapus lebih ringan dari batu. Neraca 2 menunjukkan kelereng lebih ringan dari batu. Mana yang lebih berat, penghapus atau kelereng?",
+      "pilihan": {
+        "a": "Sama berat",
+        "b": "penghapus lebih berat",
+        "c": "kelereng lebih berat"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan batu yang identik: neraca 1 memperlihatkan penghapus lebih ringan dari batu, neraca 2 memperlihatkan kelereng lebih ringan dari batu. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Kita bisa membandingkan benda secara tidak langsung menggunakan acuan. Jika A lebih berat dari X, dan X lebih berat dari B, maka A pasti lebih berat dari B. Ini disebut sifat transitif.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (penghapus vs batu), neraca 2 (kelereng vs batu); acuan batu identik di kedua neraca.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-PGT-01",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "penghapus",
+          "benda_b": "kelereng",
+          "acuan": "batu",
+          "relasi_a": "lebih ringan dari",
+          "relasi_b": "lebih ringan dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (penghapus vs batu), neraca 2 (kelereng vs batu); acuan batu identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4c7584d9a7b899c337579246350d652209dd1920137bc968c558c5c64952a9cb"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (penghapus vs batu), neraca 2 (kelereng vs batu); acuan batu identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penghapus",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-PGT-02",
+      "jenis": "PGT",
+      "no": 2,
+      "benda_a": "buku",
+      "benda_b": "koin",
+      "acuan": "apel",
+      "berat_a": 4,
+      "berat_b": 9,
+      "berat_acuan": 7,
+      "relasi_a": "lebih ringan dari",
+      "relasi_b": "lebih berat dari",
+      "pertanyaan": "Neraca 1 menunjukkan buku lebih ringan dari apel. Neraca 2 menunjukkan koin lebih berat dari apel. Mana yang lebih berat, buku atau koin?",
+      "pilihan": {
+        "a": "buku lebih berat",
+        "b": "koin lebih berat",
+        "c": "Sama berat"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan apel yang identik: neraca 1 memperlihatkan buku lebih ringan dari apel, neraca 2 memperlihatkan koin lebih berat dari apel. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Kita bisa membandingkan benda secara tidak langsung menggunakan acuan. Jika A lebih berat dari X, dan X lebih berat dari B, maka A pasti lebih berat dari B. Ini disebut sifat transitif.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (buku vs apel), neraca 2 (koin vs apel); acuan apel identik di kedua neraca.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-PGT-02",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "buku",
+          "benda_b": "koin",
+          "acuan": "apel",
+          "relasi_a": "lebih ringan dari",
+          "relasi_b": "lebih berat dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (buku vs apel), neraca 2 (koin vs apel); acuan apel identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "160da9164830661f4f7f366a4db6c137c5acf79fa6088a6c153b4dfcfa33a29b"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (buku vs apel), neraca 2 (koin vs apel); acuan apel identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "buku",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'buku': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "koin",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-PGT-03",
+      "jenis": "PGT",
+      "no": 3,
+      "benda_a": "batu",
+      "benda_b": "buku",
+      "acuan": "apel",
+      "berat_a": 2,
+      "berat_b": 8,
+      "berat_acuan": 5,
+      "relasi_a": "lebih ringan dari",
+      "relasi_b": "lebih berat dari",
+      "pertanyaan": "Neraca 1 menunjukkan batu lebih ringan dari apel. Neraca 2 menunjukkan buku lebih berat dari apel. Mana yang lebih berat, batu atau buku? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "buku lebih berat",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan apel yang identik: neraca 1 memperlihatkan batu lebih ringan dari apel, neraca 2 memperlihatkan buku lebih berat dari apel. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Kita bisa membandingkan benda secara tidak langsung menggunakan acuan. Jika A lebih berat dari X, dan X lebih berat dari B, maka A pasti lebih berat dari B. Ini disebut sifat transitif.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (batu vs apel), neraca 2 (buku vs apel); acuan apel identik di kedua neraca.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: buku lebih berat.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-PGT-03",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "batu",
+          "benda_b": "buku",
+          "acuan": "apel",
+          "relasi_a": "lebih ringan dari",
+          "relasi_b": "lebih berat dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (batu vs apel), neraca 2 (buku vs apel); acuan apel identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1bdcb4b3cfd628cff9f44d5623c694998092c9106a7c610b516f10bb05576785"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (batu vs apel), neraca 2 (buku vs apel); acuan apel identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "batu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'batu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "buku",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'buku': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-PGT-04",
+      "jenis": "PGT",
+      "no": 4,
+      "benda_a": "kelereng",
+      "benda_b": "apel",
+      "acuan": "penghapus",
+      "berat_a": 5,
+      "berat_b": 9,
+      "berat_acuan": 7,
+      "relasi_a": "lebih ringan dari",
+      "relasi_b": "lebih berat dari",
+      "pertanyaan": "Neraca 1 menunjukkan kelereng lebih ringan dari penghapus. Neraca 2 menunjukkan apel lebih berat dari penghapus. Mana yang lebih berat, kelereng atau apel?",
+      "pilihan": {
+        "a": "Sama berat",
+        "b": "kelereng lebih berat",
+        "c": "apel lebih berat"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan penghapus yang identik: neraca 1 memperlihatkan kelereng lebih ringan dari penghapus, neraca 2 memperlihatkan apel lebih berat dari penghapus. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Kita bisa membandingkan benda secara tidak langsung menggunakan acuan. Jika A lebih berat dari X, dan X lebih berat dari B, maka A pasti lebih berat dari B. Ini disebut sifat transitif.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (kelereng vs penghapus), neraca 2 (apel vs penghapus); acuan penghapus identik di kedua neraca.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-PGT-04",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "kelereng",
+          "benda_b": "apel",
+          "acuan": "penghapus",
+          "relasi_a": "lebih ringan dari",
+          "relasi_b": "lebih berat dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (kelereng vs penghapus), neraca 2 (apel vs penghapus); acuan penghapus identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e417ef36857e1f2229d3f168ee471fa8a0eb49bbe1bbf5eeab927c6757738698"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (kelereng vs penghapus), neraca 2 (apel vs penghapus); acuan penghapus identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "apel",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-PGT-05",
+      "jenis": "PGT",
+      "no": 5,
+      "benda_a": "penghapus",
+      "benda_b": "batu",
+      "acuan": "koin",
+      "berat_a": 3,
+      "berat_b": 6,
+      "berat_acuan": 5,
+      "relasi_a": "lebih ringan dari",
+      "relasi_b": "lebih berat dari",
+      "pertanyaan": "Neraca 1 menunjukkan penghapus lebih ringan dari koin. Neraca 2 menunjukkan batu lebih berat dari koin. Mana yang lebih berat, penghapus atau batu?",
+      "pilihan": {
+        "a": "Sama berat",
+        "b": "penghapus lebih berat",
+        "c": "batu lebih berat"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan koin yang identik: neraca 1 memperlihatkan penghapus lebih ringan dari koin, neraca 2 memperlihatkan batu lebih berat dari koin. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Kita bisa membandingkan benda secara tidak langsung menggunakan acuan. Jika A lebih berat dari X, dan X lebih berat dari B, maka A pasti lebih berat dari B. Ini disebut sifat transitif.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (penghapus vs koin), neraca 2 (batu vs koin); acuan koin identik di kedua neraca.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-PGT-05",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "penghapus",
+          "benda_b": "batu",
+          "acuan": "koin",
+          "relasi_a": "lebih ringan dari",
+          "relasi_b": "lebih berat dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (penghapus vs koin), neraca 2 (batu vs koin); acuan koin identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f3b1739d6ece35ce8a0ca1952f5923051a63bd207fb3925ccb5c605277ad4098"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (penghapus vs koin), neraca 2 (batu vs koin); acuan koin identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "batu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'batu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penghapus",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-PGT-06",
+      "jenis": "PGT",
+      "no": 6,
+      "benda_a": "apel",
+      "benda_b": "batu",
+      "acuan": "koin",
+      "berat_a": 3,
+      "berat_b": 8,
+      "berat_acuan": 5,
+      "relasi_a": "lebih ringan dari",
+      "relasi_b": "lebih berat dari",
+      "pertanyaan": "Neraca 1 menunjukkan apel lebih ringan dari koin. Neraca 2 menunjukkan batu lebih berat dari koin. Mana yang lebih berat, apel atau batu? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "batu lebih berat",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan koin yang identik: neraca 1 memperlihatkan apel lebih ringan dari koin, neraca 2 memperlihatkan batu lebih berat dari koin. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Kita bisa membandingkan benda secara tidak langsung menggunakan acuan. Jika A lebih berat dari X, dan X lebih berat dari B, maka A pasti lebih berat dari B. Ini disebut sifat transitif.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (apel vs koin), neraca 2 (batu vs koin); acuan koin identik di kedua neraca.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: batu lebih berat.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-PGT-06",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "apel",
+          "benda_b": "batu",
+          "acuan": "koin",
+          "relasi_a": "lebih ringan dari",
+          "relasi_b": "lebih berat dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (apel vs koin), neraca 2 (batu vs koin); acuan koin identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "708b0d657495c4a4c7ca84aa285c7b2496261dee904addfaa2840380d83f24c1"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (apel vs koin), neraca 2 (batu vs koin); acuan koin identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "apel",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "batu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'batu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-PGT-07",
+      "jenis": "PGT",
+      "no": 7,
+      "benda_a": "koin",
+      "benda_b": "batu",
+      "acuan": "kelereng",
+      "berat_a": 5,
+      "berat_b": 6,
+      "berat_acuan": 7,
+      "relasi_a": "lebih ringan dari",
+      "relasi_b": "lebih ringan dari",
+      "pertanyaan": "Neraca 1 menunjukkan koin lebih ringan dari kelereng. Neraca 2 menunjukkan batu lebih ringan dari kelereng. Mana yang lebih berat, koin atau batu?",
+      "pilihan": {
+        "a": "koin lebih berat",
+        "b": "batu lebih berat",
+        "c": "Sama berat"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan kelereng yang identik: neraca 1 memperlihatkan koin lebih ringan dari kelereng, neraca 2 memperlihatkan batu lebih ringan dari kelereng. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Kita bisa membandingkan benda secara tidak langsung menggunakan acuan. Jika A lebih berat dari X, dan X lebih berat dari B, maka A pasti lebih berat dari B. Ini disebut sifat transitif.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (koin vs kelereng), neraca 2 (batu vs kelereng); acuan kelereng identik di kedua neraca.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-PGT-07",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "koin",
+          "benda_b": "batu",
+          "acuan": "kelereng",
+          "relasi_a": "lebih ringan dari",
+          "relasi_b": "lebih ringan dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (koin vs kelereng), neraca 2 (batu vs kelereng); acuan kelereng identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "416115677f891ab00cd5589063386184f32d25c95e31b9daaeb9fb60b9c0a6d3"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (koin vs kelereng), neraca 2 (batu vs kelereng); acuan kelereng identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "batu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'batu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "koin",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-PGT-08",
+      "jenis": "PGT",
+      "no": 8,
+      "benda_a": "apel",
+      "benda_b": "buku",
+      "acuan": "penghapus",
+      "berat_a": 9,
+      "berat_b": 10,
+      "berat_acuan": 7,
+      "relasi_a": "lebih berat dari",
+      "relasi_b": "lebih berat dari",
+      "pertanyaan": "Neraca 1 menunjukkan apel lebih berat dari penghapus. Neraca 2 menunjukkan buku lebih berat dari penghapus. Mana yang lebih berat, apel atau buku?",
+      "pilihan": {
+        "a": "Sama berat",
+        "b": "buku lebih berat",
+        "c": "apel lebih berat"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan penghapus yang identik: neraca 1 memperlihatkan apel lebih berat dari penghapus, neraca 2 memperlihatkan buku lebih berat dari penghapus. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Kita bisa membandingkan benda secara tidak langsung menggunakan acuan. Jika A lebih berat dari X, dan X lebih berat dari B, maka A pasti lebih berat dari B. Ini disebut sifat transitif.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (apel vs penghapus), neraca 2 (buku vs penghapus); acuan penghapus identik di kedua neraca.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-PGT-08",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "apel",
+          "benda_b": "buku",
+          "acuan": "penghapus",
+          "relasi_a": "lebih berat dari",
+          "relasi_b": "lebih berat dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (apel vs penghapus), neraca 2 (buku vs penghapus); acuan penghapus identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9771ee4b5b3051acd6acbc04f4e0c7a1a2167d2f465c8de0c52eee42b71df5e5"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (apel vs penghapus), neraca 2 (buku vs penghapus); acuan penghapus identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "apel",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "buku",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'buku': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-PGT-09",
+      "jenis": "PGT",
+      "no": 9,
+      "benda_a": "buku",
+      "benda_b": "kelereng",
+      "acuan": "apel",
+      "berat_a": 6,
+      "berat_b": 10,
+      "berat_acuan": 7,
+      "relasi_a": "lebih ringan dari",
+      "relasi_b": "lebih berat dari",
+      "pertanyaan": "Neraca 1 menunjukkan buku lebih ringan dari apel. Neraca 2 menunjukkan kelereng lebih berat dari apel. Mana yang lebih berat, buku atau kelereng? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "kelereng lebih berat",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan apel yang identik: neraca 1 memperlihatkan buku lebih ringan dari apel, neraca 2 memperlihatkan kelereng lebih berat dari apel. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Kita bisa membandingkan benda secara tidak langsung menggunakan acuan. Jika A lebih berat dari X, dan X lebih berat dari B, maka A pasti lebih berat dari B. Ini disebut sifat transitif.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (buku vs apel), neraca 2 (kelereng vs apel); acuan apel identik di kedua neraca.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: kelereng lebih berat.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-PGT-09",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "buku",
+          "benda_b": "kelereng",
+          "acuan": "apel",
+          "relasi_a": "lebih ringan dari",
+          "relasi_b": "lebih berat dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (buku vs apel), neraca 2 (kelereng vs apel); acuan apel identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f75bd2400fa4c4ca522e396cf02d8c0e86222c360bda29351f8f672cd603dfd6"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (buku vs apel), neraca 2 (kelereng vs apel); acuan apel identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "buku",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'buku': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-PGT-10",
+      "jenis": "PGT",
+      "no": 10,
+      "benda_a": "penghapus",
+      "benda_b": "batu",
+      "acuan": "kelereng",
+      "berat_a": 5,
+      "berat_b": 8,
+      "berat_acuan": 7,
+      "relasi_a": "lebih ringan dari",
+      "relasi_b": "lebih berat dari",
+      "pertanyaan": "Neraca 1 menunjukkan penghapus lebih ringan dari kelereng. Neraca 2 menunjukkan batu lebih berat dari kelereng. Mana yang lebih berat, penghapus atau batu?",
+      "pilihan": {
+        "a": "penghapus lebih berat",
+        "b": "batu lebih berat",
+        "c": "Sama berat"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan kelereng yang identik: neraca 1 memperlihatkan penghapus lebih ringan dari kelereng, neraca 2 memperlihatkan batu lebih berat dari kelereng. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Kita bisa membandingkan benda secara tidak langsung menggunakan acuan. Jika A lebih berat dari X, dan X lebih berat dari B, maka A pasti lebih berat dari B. Ini disebut sifat transitif.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (penghapus vs kelereng), neraca 2 (batu vs kelereng); acuan kelereng identik di kedua neraca.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-PGT-10",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "penghapus",
+          "benda_b": "batu",
+          "acuan": "kelereng",
+          "relasi_a": "lebih ringan dari",
+          "relasi_b": "lebih berat dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (penghapus vs kelereng), neraca 2 (batu vs kelereng); acuan kelereng identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1fd5e9489ed87c38877ed6fb6172325de30506d1475d4029a4fee71147808dd2"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (penghapus vs kelereng), neraca 2 (batu vs kelereng); acuan kelereng identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "batu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'batu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penghapus",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-PYN-01",
+      "jenis": "PYN",
+      "no": 1,
+      "benda_a": "apel",
+      "benda_b": "kelereng",
+      "acuan": "penghapus",
+      "berat_a": 8,
+      "berat_b": 6,
+      "berat_acuan": 5,
+      "relasi_a": "lebih berat dari",
+      "relasi_b": "lebih berat dari",
+      "pertanyaan": "Neraca 1 menunjukkan apel lebih berat dari penghapus. Neraca 2 menunjukkan kelereng lebih berat dari penghapus. Mana yang lebih berat, apel atau kelereng?",
+      "pilihan": {
+        "a": "Sama berat",
+        "b": "apel lebih berat",
+        "c": "kelereng lebih berat"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan penghapus yang identik: neraca 1 memperlihatkan apel lebih berat dari penghapus, neraca 2 memperlihatkan kelereng lebih berat dari penghapus. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Membandingkan secara tidak langsung menggunakan acuan disebut sifat transitif. 'Jika A > B dan B > C, maka A > C.' Prinsip ini dipakai dalam matematika, logika, dan bahkan dalam kehidupan sehari-hari!",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (apel vs penghapus), neraca 2 (kelereng vs penghapus); acuan penghapus identik di kedua neraca.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-PYN-01",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "apel",
+          "benda_b": "kelereng",
+          "acuan": "penghapus",
+          "relasi_a": "lebih berat dari",
+          "relasi_b": "lebih berat dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (apel vs penghapus), neraca 2 (kelereng vs penghapus); acuan penghapus identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1795a90067b4294a08d3bf4140a209e5b8aaa59bef88ea38af1e1f16eed46230"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (apel vs penghapus), neraca 2 (kelereng vs penghapus); acuan penghapus identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "apel",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-PYN-02",
+      "jenis": "PYN",
+      "no": 2,
+      "benda_a": "kelereng",
+      "benda_b": "koin",
+      "acuan": "batu",
+      "berat_a": 6,
+      "berat_b": 6,
+      "berat_acuan": 5,
+      "relasi_a": "lebih berat dari",
+      "relasi_b": "lebih berat dari",
+      "pertanyaan": "Neraca 1 menunjukkan kelereng lebih berat dari batu. Neraca 2 menunjukkan koin lebih berat dari batu. Mana yang lebih berat, kelereng atau koin?",
+      "pilihan": {
+        "a": "kelereng lebih berat",
+        "b": "koin lebih berat",
+        "c": "Sama berat"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan batu yang identik: neraca 1 memperlihatkan kelereng lebih berat dari batu, neraca 2 memperlihatkan koin lebih berat dari batu. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Membandingkan secara tidak langsung menggunakan acuan disebut sifat transitif. 'Jika A > B dan B > C, maka A > C.' Prinsip ini dipakai dalam matematika, logika, dan bahkan dalam kehidupan sehari-hari!",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (kelereng vs batu), neraca 2 (koin vs batu); acuan batu identik di kedua neraca.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-PYN-02",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "kelereng",
+          "benda_b": "koin",
+          "acuan": "batu",
+          "relasi_a": "lebih berat dari",
+          "relasi_b": "lebih berat dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (kelereng vs batu), neraca 2 (koin vs batu); acuan batu identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1e8a45a4dcd177bfe69d2c196f197410144013370c35bd91c700945fd8fd4fe9"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (kelereng vs batu), neraca 2 (koin vs batu); acuan batu identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "koin",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-PYN-03",
+      "jenis": "PYN",
+      "no": 3,
+      "benda_a": "koin",
+      "benda_b": "batu",
+      "acuan": "apel",
+      "berat_a": 6,
+      "berat_b": 6,
+      "berat_acuan": 7,
+      "relasi_a": "lebih ringan dari",
+      "relasi_b": "lebih ringan dari",
+      "pertanyaan": "Neraca 1 menunjukkan koin lebih ringan dari apel. Neraca 2 menunjukkan batu lebih ringan dari apel. Mana yang lebih berat, koin atau batu?",
+      "pilihan": {
+        "a": "Sama berat",
+        "b": "batu lebih berat",
+        "c": "koin lebih berat"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan apel yang identik: neraca 1 memperlihatkan koin lebih ringan dari apel, neraca 2 memperlihatkan batu lebih ringan dari apel. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Membandingkan secara tidak langsung menggunakan acuan disebut sifat transitif. 'Jika A > B dan B > C, maka A > C.' Prinsip ini dipakai dalam matematika, logika, dan bahkan dalam kehidupan sehari-hari!",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (koin vs apel), neraca 2 (batu vs apel); acuan apel identik di kedua neraca.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-PYN-03",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "koin",
+          "benda_b": "batu",
+          "acuan": "apel",
+          "relasi_a": "lebih ringan dari",
+          "relasi_b": "lebih ringan dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (koin vs apel), neraca 2 (batu vs apel); acuan apel identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "198431d7ce499b8bac22edcfd1807f93ca994db90c47ac1eecc7e8dde2386276"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (koin vs apel), neraca 2 (batu vs apel); acuan apel identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "batu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'batu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "koin",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-PYN-04",
+      "jenis": "PYN",
+      "no": 4,
+      "benda_a": "batu",
+      "benda_b": "penghapus",
+      "acuan": "kelereng",
+      "berat_a": 4,
+      "berat_b": 4,
+      "berat_acuan": 7,
+      "relasi_a": "lebih ringan dari",
+      "relasi_b": "lebih ringan dari",
+      "pertanyaan": "Neraca 1 menunjukkan batu lebih ringan dari kelereng. Neraca 2 menunjukkan penghapus lebih ringan dari kelereng. Mana yang lebih berat, batu atau penghapus?",
+      "pilihan": {
+        "a": "batu lebih berat",
+        "b": "penghapus lebih berat",
+        "c": "Sama berat"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan kelereng yang identik: neraca 1 memperlihatkan batu lebih ringan dari kelereng, neraca 2 memperlihatkan penghapus lebih ringan dari kelereng. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Membandingkan secara tidak langsung menggunakan acuan disebut sifat transitif. 'Jika A > B dan B > C, maka A > C.' Prinsip ini dipakai dalam matematika, logika, dan bahkan dalam kehidupan sehari-hari!",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (batu vs kelereng), neraca 2 (penghapus vs kelereng); acuan kelereng identik di kedua neraca.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-PYN-04",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "batu",
+          "benda_b": "penghapus",
+          "acuan": "kelereng",
+          "relasi_a": "lebih ringan dari",
+          "relasi_b": "lebih ringan dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (batu vs kelereng), neraca 2 (penghapus vs kelereng); acuan kelereng identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "48c4446d8ddbf889dcdd855ce4b17cbcc18764ca4038b4c967ec75c483cef2ef"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (batu vs kelereng), neraca 2 (penghapus vs kelereng); acuan kelereng identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "batu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'batu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penghapus",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-PYN-05",
+      "jenis": "PYN",
+      "no": 5,
+      "benda_a": "penghapus",
+      "benda_b": "buku",
+      "acuan": "koin",
+      "berat_a": 10,
+      "berat_b": 8,
+      "berat_acuan": 7,
+      "relasi_a": "lebih berat dari",
+      "relasi_b": "lebih berat dari",
+      "pertanyaan": "Neraca 1 menunjukkan penghapus lebih berat dari koin. Neraca 2 menunjukkan buku lebih berat dari koin. Mana yang lebih berat, penghapus atau buku?",
+      "pilihan": {
+        "a": "buku lebih berat",
+        "b": "Sama berat",
+        "c": "penghapus lebih berat"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan koin yang identik: neraca 1 memperlihatkan penghapus lebih berat dari koin, neraca 2 memperlihatkan buku lebih berat dari koin. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Membandingkan secara tidak langsung menggunakan acuan disebut sifat transitif. 'Jika A > B dan B > C, maka A > C.' Prinsip ini dipakai dalam matematika, logika, dan bahkan dalam kehidupan sehari-hari!",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (penghapus vs koin), neraca 2 (buku vs koin); acuan koin identik di kedua neraca.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-PYN-05",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "penghapus",
+          "benda_b": "buku",
+          "acuan": "koin",
+          "relasi_a": "lebih berat dari",
+          "relasi_b": "lebih berat dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (penghapus vs koin), neraca 2 (buku vs koin); acuan koin identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "2586ceb7130ed2e6f690d76a199cc1f9cb58c3508203c84d6864c4e1fe42e291"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (penghapus vs koin), neraca 2 (buku vs koin); acuan koin identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "buku",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'buku': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penghapus",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-PYN-06",
+      "jenis": "PYN",
+      "no": 6,
+      "benda_a": "buku",
+      "benda_b": "batu",
+      "acuan": "koin",
+      "berat_a": 10,
+      "berat_b": 8,
+      "berat_acuan": 7,
+      "relasi_a": "lebih berat dari",
+      "relasi_b": "lebih berat dari",
+      "pertanyaan": "Neraca 1 menunjukkan buku lebih berat dari koin. Neraca 2 menunjukkan batu lebih berat dari koin. Mana yang lebih berat, buku atau batu?",
+      "pilihan": {
+        "a": "buku lebih berat",
+        "b": "Sama berat",
+        "c": "batu lebih berat"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan koin yang identik: neraca 1 memperlihatkan buku lebih berat dari koin, neraca 2 memperlihatkan batu lebih berat dari koin. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Membandingkan secara tidak langsung menggunakan acuan disebut sifat transitif. 'Jika A > B dan B > C, maka A > C.' Prinsip ini dipakai dalam matematika, logika, dan bahkan dalam kehidupan sehari-hari!",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (buku vs koin), neraca 2 (batu vs koin); acuan koin identik di kedua neraca.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-PYN-06",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "buku",
+          "benda_b": "batu",
+          "acuan": "koin",
+          "relasi_a": "lebih berat dari",
+          "relasi_b": "lebih berat dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (buku vs koin), neraca 2 (batu vs koin); acuan koin identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4ad37b3e69d049b2807547e94ca36f4e4d4069f57247af98aac55f02755c4b20"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (buku vs koin), neraca 2 (batu vs koin); acuan koin identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "batu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'batu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "buku",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'buku': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-PYN-07",
+      "jenis": "PYN",
+      "no": 7,
+      "benda_a": "koin",
+      "benda_b": "kelereng",
+      "acuan": "penghapus",
+      "berat_a": 6,
+      "berat_b": 6,
+      "berat_acuan": 5,
+      "relasi_a": "lebih berat dari",
+      "relasi_b": "lebih berat dari",
+      "pertanyaan": "Neraca 1 menunjukkan koin lebih berat dari penghapus. Neraca 2 menunjukkan kelereng lebih berat dari penghapus. Mana yang lebih berat, koin atau kelereng?",
+      "pilihan": {
+        "a": "kelereng lebih berat",
+        "b": "Sama berat",
+        "c": "koin lebih berat"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan penghapus yang identik: neraca 1 memperlihatkan koin lebih berat dari penghapus, neraca 2 memperlihatkan kelereng lebih berat dari penghapus. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Membandingkan secara tidak langsung menggunakan acuan disebut sifat transitif. 'Jika A > B dan B > C, maka A > C.' Prinsip ini dipakai dalam matematika, logika, dan bahkan dalam kehidupan sehari-hari!",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (koin vs penghapus), neraca 2 (kelereng vs penghapus); acuan penghapus identik di kedua neraca.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-PYN-07",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "koin",
+          "benda_b": "kelereng",
+          "acuan": "penghapus",
+          "relasi_a": "lebih berat dari",
+          "relasi_b": "lebih berat dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (koin vs penghapus), neraca 2 (kelereng vs penghapus); acuan penghapus identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "fdf492797ac105fc1b5fd6360361caaffe1d8991e60eb1b1b9450d5782e32030"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (koin vs penghapus), neraca 2 (kelereng vs penghapus); acuan penghapus identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "koin",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-PYN-08",
+      "jenis": "PYN",
+      "no": 8,
+      "benda_a": "buku",
+      "benda_b": "batu",
+      "acuan": "kelereng",
+      "berat_a": 5,
+      "berat_b": 5,
+      "berat_acuan": 7,
+      "relasi_a": "lebih ringan dari",
+      "relasi_b": "lebih ringan dari",
+      "pertanyaan": "Neraca 1 menunjukkan buku lebih ringan dari kelereng. Neraca 2 menunjukkan batu lebih ringan dari kelereng. Mana yang lebih berat, buku atau batu?",
+      "pilihan": {
+        "a": "Sama berat",
+        "b": "buku lebih berat",
+        "c": "batu lebih berat"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan kelereng yang identik: neraca 1 memperlihatkan buku lebih ringan dari kelereng, neraca 2 memperlihatkan batu lebih ringan dari kelereng. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Membandingkan secara tidak langsung menggunakan acuan disebut sifat transitif. 'Jika A > B dan B > C, maka A > C.' Prinsip ini dipakai dalam matematika, logika, dan bahkan dalam kehidupan sehari-hari!",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (buku vs kelereng), neraca 2 (batu vs kelereng); acuan kelereng identik di kedua neraca.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-PYN-08",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "buku",
+          "benda_b": "batu",
+          "acuan": "kelereng",
+          "relasi_a": "lebih ringan dari",
+          "relasi_b": "lebih ringan dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (buku vs kelereng), neraca 2 (batu vs kelereng); acuan kelereng identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d6caffc353697e858c26807e309ea7bf7791033d24605f0283b205bb55b22c2f"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (buku vs kelereng), neraca 2 (batu vs kelereng); acuan kelereng identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "batu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'batu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "buku",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'buku': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-PYN-09",
+      "jenis": "PYN",
+      "no": 9,
+      "benda_a": "apel",
+      "benda_b": "batu",
+      "acuan": "kelereng",
+      "berat_a": 3,
+      "berat_b": 4,
+      "berat_acuan": 5,
+      "relasi_a": "lebih ringan dari",
+      "relasi_b": "lebih ringan dari",
+      "pertanyaan": "Neraca 1 menunjukkan apel lebih ringan dari kelereng. Neraca 2 menunjukkan batu lebih ringan dari kelereng. Mana yang lebih berat, apel atau batu?",
+      "pilihan": {
+        "a": "batu lebih berat",
+        "b": "apel lebih berat",
+        "c": "Sama berat"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan kelereng yang identik: neraca 1 memperlihatkan apel lebih ringan dari kelereng, neraca 2 memperlihatkan batu lebih ringan dari kelereng. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Membandingkan secara tidak langsung menggunakan acuan disebut sifat transitif. 'Jika A > B dan B > C, maka A > C.' Prinsip ini dipakai dalam matematika, logika, dan bahkan dalam kehidupan sehari-hari!",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (apel vs kelereng), neraca 2 (batu vs kelereng); acuan kelereng identik di kedua neraca.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-PYN-09",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "apel",
+          "benda_b": "batu",
+          "acuan": "kelereng",
+          "relasi_a": "lebih ringan dari",
+          "relasi_b": "lebih ringan dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (apel vs kelereng), neraca 2 (batu vs kelereng); acuan kelereng identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8212a672255237be5ba717c403ce9fd27ff45a747ed68f8addb6506fd7da9b97"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (apel vs kelereng), neraca 2 (batu vs kelereng); acuan kelereng identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "apel",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "batu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'batu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-PYN-10",
+      "jenis": "PYN",
+      "no": 10,
+      "benda_a": "apel",
+      "benda_b": "batu",
+      "acuan": "buku",
+      "berat_a": 8,
+      "berat_b": 8,
+      "berat_acuan": 7,
+      "relasi_a": "lebih berat dari",
+      "relasi_b": "lebih berat dari",
+      "pertanyaan": "Neraca 1 menunjukkan apel lebih berat dari buku. Neraca 2 menunjukkan batu lebih berat dari buku. Mana yang lebih berat, apel atau batu? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Sama berat",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan buku yang identik: neraca 1 memperlihatkan apel lebih berat dari buku, neraca 2 memperlihatkan batu lebih berat dari buku. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Membandingkan secara tidak langsung menggunakan acuan disebut sifat transitif. 'Jika A > B dan B > C, maka A > C.' Prinsip ini dipakai dalam matematika, logika, dan bahkan dalam kehidupan sehari-hari!",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (apel vs buku), neraca 2 (batu vs buku); acuan buku identik di kedua neraca.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Sama berat.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-PYN-10",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "apel",
+          "benda_b": "batu",
+          "acuan": "buku",
+          "relasi_a": "lebih berat dari",
+          "relasi_b": "lebih berat dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (apel vs buku), neraca 2 (batu vs buku); acuan buku identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4ec5ab16c3c716e2c7d558c7b1f1468c93eb5c5c1ce7809a7f0cfcc8bc26f98b"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (apel vs buku), neraca 2 (batu vs buku); acuan buku identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "apel",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "batu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'batu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-CU-01",
+      "jenis": "CU",
+      "no": 1,
+      "benda_a": "kelereng",
+      "benda_b": "koin",
+      "acuan": "buku",
+      "berat_a": 10,
+      "berat_b": 10,
+      "berat_acuan": 7,
+      "relasi_a": "lebih berat dari",
+      "relasi_b": "lebih berat dari",
+      "pertanyaan": "Neraca 1 menunjukkan kelereng lebih berat dari buku. Neraca 2 menunjukkan koin lebih berat dari buku. Mana yang lebih berat, kelereng atau koin?",
+      "pilihan": {
+        "a": "Sama berat",
+        "b": "koin lebih berat",
+        "c": "kelereng lebih berat"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan buku yang identik: neraca 1 memperlihatkan kelereng lebih berat dari buku, neraca 2 memperlihatkan koin lebih berat dari buku. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (kelereng vs buku), neraca 2 (koin vs buku); acuan buku identik di kedua neraca.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-CU-01",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "kelereng",
+          "benda_b": "koin",
+          "acuan": "buku",
+          "relasi_a": "lebih berat dari",
+          "relasi_b": "lebih berat dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (kelereng vs buku), neraca 2 (koin vs buku); acuan buku identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "94fe32f1ec273be1054014559cf541e5eb1d8a2b12da8ab77c11c64c5dce6859"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (kelereng vs buku), neraca 2 (koin vs buku); acuan buku identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "koin",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-CU-02",
+      "jenis": "CU",
+      "no": 2,
+      "benda_a": "penghapus",
+      "benda_b": "koin",
+      "acuan": "buku",
+      "berat_a": 10,
+      "berat_b": 5,
+      "berat_acuan": 7,
+      "relasi_a": "lebih berat dari",
+      "relasi_b": "lebih ringan dari",
+      "pertanyaan": "Neraca 1 menunjukkan penghapus lebih berat dari buku. Neraca 2 menunjukkan koin lebih ringan dari buku. Mana yang lebih berat, penghapus atau koin?",
+      "pilihan": {
+        "a": "penghapus lebih berat",
+        "b": "Sama berat",
+        "c": "koin lebih berat"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan buku yang identik: neraca 1 memperlihatkan penghapus lebih berat dari buku, neraca 2 memperlihatkan koin lebih ringan dari buku. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (penghapus vs buku), neraca 2 (koin vs buku); acuan buku identik di kedua neraca.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-CU-02",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "penghapus",
+          "benda_b": "koin",
+          "acuan": "buku",
+          "relasi_a": "lebih berat dari",
+          "relasi_b": "lebih ringan dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (penghapus vs buku), neraca 2 (koin vs buku); acuan buku identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "91aaa9a0e9cb3f2285332c7deb2be26df4f0f270f053d4b296c19863c5e0e8ee"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (penghapus vs buku), neraca 2 (koin vs buku); acuan buku identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "koin",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penghapus",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-CU-03",
+      "jenis": "CU",
+      "no": 3,
+      "benda_a": "apel",
+      "benda_b": "koin",
+      "acuan": "penghapus",
+      "berat_a": 4,
+      "berat_b": 6,
+      "berat_acuan": 7,
+      "relasi_a": "lebih ringan dari",
+      "relasi_b": "lebih ringan dari",
+      "pertanyaan": "Neraca 1 menunjukkan apel lebih ringan dari penghapus. Neraca 2 menunjukkan koin lebih ringan dari penghapus. Mana yang lebih berat, apel atau koin?",
+      "pilihan": {
+        "a": "koin lebih berat",
+        "b": "Sama berat",
+        "c": "apel lebih berat"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan penghapus yang identik: neraca 1 memperlihatkan apel lebih ringan dari penghapus, neraca 2 memperlihatkan koin lebih ringan dari penghapus. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (apel vs penghapus), neraca 2 (koin vs penghapus); acuan penghapus identik di kedua neraca.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-CU-03",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "apel",
+          "benda_b": "koin",
+          "acuan": "penghapus",
+          "relasi_a": "lebih ringan dari",
+          "relasi_b": "lebih ringan dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (apel vs penghapus), neraca 2 (koin vs penghapus); acuan penghapus identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "29331bfb114dff0846f346b47d861b7a6c2dcf3e3245f6f7e3bab9b6080cb9af"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (apel vs penghapus), neraca 2 (koin vs penghapus); acuan penghapus identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "apel",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "koin",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-CU-04",
+      "jenis": "CU",
+      "no": 4,
+      "benda_a": "penghapus",
+      "benda_b": "buku",
+      "acuan": "batu",
+      "berat_a": 6,
+      "berat_b": 7,
+      "berat_acuan": 5,
+      "relasi_a": "lebih berat dari",
+      "relasi_b": "lebih berat dari",
+      "pertanyaan": "Neraca 1 menunjukkan penghapus lebih berat dari batu. Neraca 2 menunjukkan buku lebih berat dari batu. Mana yang lebih berat, penghapus atau buku?",
+      "pilihan": {
+        "a": "buku lebih berat",
+        "b": "penghapus lebih berat",
+        "c": "Sama berat"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan batu yang identik: neraca 1 memperlihatkan penghapus lebih berat dari batu, neraca 2 memperlihatkan buku lebih berat dari batu. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (penghapus vs batu), neraca 2 (buku vs batu); acuan batu identik di kedua neraca.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-CU-04",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "penghapus",
+          "benda_b": "buku",
+          "acuan": "batu",
+          "relasi_a": "lebih berat dari",
+          "relasi_b": "lebih berat dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (penghapus vs batu), neraca 2 (buku vs batu); acuan batu identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "2498047857c556fdd978327739703102cf4ccb39e7ad25eddbbdef46dfa7989e"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (penghapus vs batu), neraca 2 (buku vs batu); acuan batu identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "buku",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'buku': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penghapus",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-CU-05",
+      "jenis": "CU",
+      "no": 5,
+      "benda_a": "batu",
+      "benda_b": "apel",
+      "acuan": "penghapus",
+      "berat_a": 6,
+      "berat_b": 10,
+      "berat_acuan": 7,
+      "relasi_a": "lebih ringan dari",
+      "relasi_b": "lebih berat dari",
+      "pertanyaan": "Neraca 1 menunjukkan batu lebih ringan dari penghapus. Neraca 2 menunjukkan apel lebih berat dari penghapus. Mana yang lebih berat, batu atau apel?",
+      "pilihan": {
+        "a": "Sama berat",
+        "b": "batu lebih berat",
+        "c": "apel lebih berat"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan penghapus yang identik: neraca 1 memperlihatkan batu lebih ringan dari penghapus, neraca 2 memperlihatkan apel lebih berat dari penghapus. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (batu vs penghapus), neraca 2 (apel vs penghapus); acuan penghapus identik di kedua neraca.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-CU-05",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "batu",
+          "benda_b": "apel",
+          "acuan": "penghapus",
+          "relasi_a": "lebih ringan dari",
+          "relasi_b": "lebih berat dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (batu vs penghapus), neraca 2 (apel vs penghapus); acuan penghapus identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9e890e6d7bb772b9c9a063ab05cccfea74bbecd091fa80a60b8eebc1ee69d8a5"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (batu vs penghapus), neraca 2 (apel vs penghapus); acuan penghapus identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "apel",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "batu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'batu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-CU-06",
+      "jenis": "CU",
+      "no": 6,
+      "benda_a": "koin",
+      "benda_b": "penghapus",
+      "acuan": "buku",
+      "berat_a": 4,
+      "berat_b": 4,
+      "berat_acuan": 7,
+      "relasi_a": "lebih ringan dari",
+      "relasi_b": "lebih ringan dari",
+      "pertanyaan": "Neraca 1 menunjukkan koin lebih ringan dari buku. Neraca 2 menunjukkan penghapus lebih ringan dari buku. Mana yang lebih berat, koin atau penghapus?",
+      "pilihan": {
+        "a": "koin lebih berat",
+        "b": "Sama berat",
+        "c": "penghapus lebih berat"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan buku yang identik: neraca 1 memperlihatkan koin lebih ringan dari buku, neraca 2 memperlihatkan penghapus lebih ringan dari buku. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (koin vs buku), neraca 2 (penghapus vs buku); acuan buku identik di kedua neraca.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-CU-06",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "koin",
+          "benda_b": "penghapus",
+          "acuan": "buku",
+          "relasi_a": "lebih ringan dari",
+          "relasi_b": "lebih ringan dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (koin vs buku), neraca 2 (penghapus vs buku); acuan buku identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3a985cbadc7006a5b54ca09fd665d1b5c2883e84d1d15a5811f374a696deaa3b"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (koin vs buku), neraca 2 (penghapus vs buku); acuan buku identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "koin",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penghapus",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-CU-07",
+      "jenis": "CU",
+      "no": 7,
+      "benda_a": "buku",
+      "benda_b": "kelereng",
+      "acuan": "koin",
+      "berat_a": 10,
+      "berat_b": 8,
+      "berat_acuan": 7,
+      "relasi_a": "lebih berat dari",
+      "relasi_b": "lebih berat dari",
+      "pertanyaan": "Neraca 1 menunjukkan buku lebih berat dari koin. Neraca 2 menunjukkan kelereng lebih berat dari koin. Mana yang lebih berat, buku atau kelereng? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "buku lebih berat",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan koin yang identik: neraca 1 memperlihatkan buku lebih berat dari koin, neraca 2 memperlihatkan kelereng lebih berat dari koin. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (buku vs koin), neraca 2 (kelereng vs koin); acuan koin identik di kedua neraca.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: buku lebih berat.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-CU-07",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "buku",
+          "benda_b": "kelereng",
+          "acuan": "koin",
+          "relasi_a": "lebih berat dari",
+          "relasi_b": "lebih berat dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (buku vs koin), neraca 2 (kelereng vs koin); acuan koin identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5eb309c15c337f6c909c914e1006fe17e8fa05576e0f08dcf8fc137dc318d721"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (buku vs koin), neraca 2 (kelereng vs koin); acuan koin identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "buku",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'buku': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-CU-08",
+      "jenis": "CU",
+      "no": 8,
+      "benda_a": "penghapus",
+      "benda_b": "apel",
+      "acuan": "koin",
+      "berat_a": 3,
+      "berat_b": 8,
+      "berat_acuan": 5,
+      "relasi_a": "lebih ringan dari",
+      "relasi_b": "lebih berat dari",
+      "pertanyaan": "Neraca 1 menunjukkan penghapus lebih ringan dari koin. Neraca 2 menunjukkan apel lebih berat dari koin. Mana yang lebih berat, penghapus atau apel?",
+      "pilihan": {
+        "a": "Sama berat",
+        "b": "apel lebih berat",
+        "c": "penghapus lebih berat"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan koin yang identik: neraca 1 memperlihatkan penghapus lebih ringan dari koin, neraca 2 memperlihatkan apel lebih berat dari koin. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (penghapus vs koin), neraca 2 (apel vs koin); acuan koin identik di kedua neraca.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-CU-08",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "penghapus",
+          "benda_b": "apel",
+          "acuan": "koin",
+          "relasi_a": "lebih ringan dari",
+          "relasi_b": "lebih berat dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (penghapus vs koin), neraca 2 (apel vs koin); acuan koin identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a22c6346d2d3e103a500e1b5fad8d48f445c700e407aabe368c427b68a8c4f41"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (penghapus vs koin), neraca 2 (apel vs koin); acuan koin identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "apel",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "penghapus",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-CU-09",
+      "jenis": "CU",
+      "no": 9,
+      "benda_a": "koin",
+      "benda_b": "batu",
+      "acuan": "buku",
+      "berat_a": 6,
+      "berat_b": 8,
+      "berat_acuan": 5,
+      "relasi_a": "lebih berat dari",
+      "relasi_b": "lebih berat dari",
+      "pertanyaan": "Neraca 1 menunjukkan koin lebih berat dari buku. Neraca 2 menunjukkan batu lebih berat dari buku. Mana yang lebih berat, koin atau batu?",
+      "pilihan": {
+        "a": "batu lebih berat",
+        "b": "Sama berat",
+        "c": "koin lebih berat"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan buku yang identik: neraca 1 memperlihatkan koin lebih berat dari buku, neraca 2 memperlihatkan batu lebih berat dari buku. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (koin vs buku), neraca 2 (batu vs buku); acuan buku identik di kedua neraca.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-CU-09",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "koin",
+          "benda_b": "batu",
+          "acuan": "buku",
+          "relasi_a": "lebih berat dari",
+          "relasi_b": "lebih berat dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (koin vs buku), neraca 2 (batu vs buku); acuan buku identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6223ff978c8eb3136fbe58cb8f7a1f8c997af5d6470d4b5c59b8aacae9192acf"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (koin vs buku), neraca 2 (batu vs buku); acuan buku identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "batu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'batu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "koin",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-P.3-KM02-I01-CU-10",
+      "jenis": "CU",
+      "no": 10,
+      "benda_a": "kelereng",
+      "benda_b": "koin",
+      "acuan": "penghapus",
+      "berat_a": 6,
+      "berat_b": 6,
+      "berat_acuan": 7,
+      "relasi_a": "lebih ringan dari",
+      "relasi_b": "lebih ringan dari",
+      "pertanyaan": "Neraca 1 menunjukkan kelereng lebih ringan dari penghapus. Neraca 2 menunjukkan koin lebih ringan dari penghapus. Mana yang lebih berat, kelereng atau koin? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Sama berat",
+      "panduan": "Tampilkan dua neraca bersebelahan dengan acuan penghapus yang identik: neraca 1 memperlihatkan kelereng lebih ringan dari penghapus, neraca 2 memperlihatkan koin lebih ringan dari penghapus. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (kelereng vs penghapus), neraca 2 (koin vs penghapus); acuan penghapus identik di kedua neraca.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Sama berat.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-P.3-KM02-I01-CU-10",
+        "indikator_id": "IDR-MTK-A-K1-P.3-KM02-I01",
+        "template": "dua_neraca",
+        "stimulus": "Kombinasi",
+        "data": {
+          "benda_a": "kelereng",
+          "benda_b": "koin",
+          "acuan": "penghapus",
+          "relasi_a": "lebih ringan dari",
+          "relasi_b": "lebih ringan dari"
+        },
+        "deskripsi_gambar": "Dua neraca terpisah berdampingan: neraca 1 (kelereng vs penghapus), neraca 2 (koin vs penghapus); acuan penghapus identik di kedua neraca.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "17ed95103843a4207d8b186335bba715fc5e8a9bd075d26aa4cddc118ad9f0c2"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua neraca terpisah berdampingan: neraca 1 (kelereng vs penghapus), neraca 2 (koin vs penghapus); acuan penghapus identik di kedua neraca. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kelereng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "koin",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    }
+  ]
+}

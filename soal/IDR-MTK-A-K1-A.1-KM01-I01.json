@@ -1,0 +1,1827 @@
+{
+  "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+  "metode_penilaian": "Orang tua",
+  "total_soal": 40,
+  "soal": [
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-01",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 10 di kiri dan 9 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 191 L88 264 V402 M180 191 L272 264 V402\" fill=\"none\"/><path d=\"M74 402 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"379\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">10</text><path d=\"M620 125 L528 198 V336 M620 125 L712 198 V336\" fill=\"none\"/><path d=\"M514 336 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"313\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">9</text><line x1=\"180\" y1=\"191\" x2=\"620\" y2=\"125\" stroke-width=\"28\"/><line x1=\"180\" y1=\"191\" x2=\"620\" y2=\"125\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "01ccd919797df9089ff17e20c1c56c6e43bbdff7a59f81c8682172089590d55b",
+      "ilustrasi_svg_source_hash": "01ccd919797df9089ff17e20c1c56c6e43bbdff7a59f81c8682172089590d55b",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "DIA",
+      "no": 1,
+      "nilai_kiri": 10,
+      "nilai_kanan": 9,
+      "seimbang": false,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 10 di kiri dan 9 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi TIDAK SAMA karena 10 ≠ 9",
+        "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 10 di kiri dan 9 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-01",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 10,
+          "nilai_kanan": 9,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 10 di kiri dan 9 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "598439c9c1ec93e1375aa224c5fb235444d27896422192c342fe8d5527806170"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca miring (tidak seimbang): nilai 10 di kiri dan 9 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-02",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 7 di kiri dan 7 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 158 L88 231 V369 M180 158 L272 231 V369\" fill=\"none\"/><path d=\"M74 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">7</text><path d=\"M620 158 L528 231 V369 M620 158 L712 231 V369\" fill=\"none\"/><path d=\"M514 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">7</text><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke-width=\"28\"/><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "5c5af9f6b9ffb9459097f13516f9e8a8a271d0e8e53f6c0483d2ed1c309dfd3a",
+      "ilustrasi_svg_source_hash": "5c5af9f6b9ffb9459097f13516f9e8a8a271d0e8e53f6c0483d2ed1c309dfd3a",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "DIA",
+      "no": 2,
+      "nilai_kiri": 7,
+      "nilai_kanan": 7,
+      "seimbang": true,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 7 di kiri dan 7 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi SAMA karena 7 = 7",
+        "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 7 di kiri dan 7 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-02",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 7,
+          "nilai_kanan": 7,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 7 di kiri dan 7 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "fdf23fe58a6e8c25270ba58a63d428ea9185ce3aeb96ab53f87963538614716d"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca seimbang (lengan horizontal): nilai 7 di kiri dan 7 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-03",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 9 di kiri dan 9 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 158 L88 231 V369 M180 158 L272 231 V369\" fill=\"none\"/><path d=\"M74 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">9</text><path d=\"M620 158 L528 231 V369 M620 158 L712 231 V369\" fill=\"none\"/><path d=\"M514 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">9</text><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke-width=\"28\"/><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "7087d5a2b1b99f58540b3a30319b6b692207dd7363172eff9fc062b45b82e99a",
+      "ilustrasi_svg_source_hash": "7087d5a2b1b99f58540b3a30319b6b692207dd7363172eff9fc062b45b82e99a",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "DIA",
+      "no": 3,
+      "nilai_kiri": 9,
+      "nilai_kanan": 9,
+      "seimbang": true,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 9 di kiri dan 9 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi SAMA karena 9 = 9",
+        "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 9 di kiri dan 9 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-03",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 9,
+          "nilai_kanan": 9,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 9 di kiri dan 9 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8aa241625488ad81068896b8654b0fab38685b92bb5fdf7de1df1a6501135df4"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca seimbang (lengan horizontal): nilai 9 di kiri dan 9 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-04",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 6 di kiri dan 7 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 125 L88 198 V336 M180 125 L272 198 V336\" fill=\"none\"/><path d=\"M74 336 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"313\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">6</text><path d=\"M620 191 L528 264 V402 M620 191 L712 264 V402\" fill=\"none\"/><path d=\"M514 402 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"379\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">7</text><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke-width=\"28\"/><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "ab1f51826239de80dab55f52563442342077f33085d9b317789a736373252a4f",
+      "ilustrasi_svg_source_hash": "ab1f51826239de80dab55f52563442342077f33085d9b317789a736373252a4f",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "DIA",
+      "no": 4,
+      "nilai_kiri": 6,
+      "nilai_kanan": 7,
+      "seimbang": false,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 6 di kiri dan 7 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi TIDAK SAMA karena 6 ≠ 7",
+        "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 6 di kiri dan 7 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-04",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 6,
+          "nilai_kanan": 7,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 6 di kiri dan 7 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9b097b8f98793dcf02c2ac84f787de11c167afb6af7821cd36c4dcfc42e8302c"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca miring (tidak seimbang): nilai 6 di kiri dan 7 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-05",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 6 di kiri dan 6 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 158 L88 231 V369 M180 158 L272 231 V369\" fill=\"none\"/><path d=\"M74 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">6</text><path d=\"M620 158 L528 231 V369 M620 158 L712 231 V369\" fill=\"none\"/><path d=\"M514 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">6</text><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke-width=\"28\"/><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "630c2b4330da718c060ab65f27a3911ca17ac1c669df1383800df9178081817d",
+      "ilustrasi_svg_source_hash": "630c2b4330da718c060ab65f27a3911ca17ac1c669df1383800df9178081817d",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "DIA",
+      "no": 5,
+      "nilai_kiri": 6,
+      "nilai_kanan": 6,
+      "seimbang": true,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 6 di kiri dan 6 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi SAMA karena 6 = 6",
+        "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 6 di kiri dan 6 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-05",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 6,
+          "nilai_kanan": 6,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 6 di kiri dan 6 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9f80fd034fea8b6c9ad95d2da901b11f36da84fd832f4fda18a40759a1bce85d"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca seimbang (lengan horizontal): nilai 6 di kiri dan 6 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-06",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 1 di kiri dan 2 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 125 L88 198 V336 M180 125 L272 198 V336\" fill=\"none\"/><path d=\"M74 336 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"313\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">1</text><path d=\"M620 191 L528 264 V402 M620 191 L712 264 V402\" fill=\"none\"/><path d=\"M514 402 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"379\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">2</text><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke-width=\"28\"/><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "eceb1c05f7ff5610d774a0dc15f44b6648991cac615db2bda8c84541b93fa3d0",
+      "ilustrasi_svg_source_hash": "eceb1c05f7ff5610d774a0dc15f44b6648991cac615db2bda8c84541b93fa3d0",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "DIA",
+      "no": 6,
+      "nilai_kiri": 1,
+      "nilai_kanan": 2,
+      "seimbang": false,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 1 di kiri dan 2 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi TIDAK SAMA karena 1 ≠ 2",
+        "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 1 di kiri dan 2 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-06",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 1,
+          "nilai_kanan": 2,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 1 di kiri dan 2 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "bb8fe2bc848d4196c9525d53f29bea5e86554dd6a21e0137afb89c37e8aecaee"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca miring (tidak seimbang): nilai 1 di kiri dan 2 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-07",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 8 di kiri dan 8 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 158 L88 231 V369 M180 158 L272 231 V369\" fill=\"none\"/><path d=\"M74 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">8</text><path d=\"M620 158 L528 231 V369 M620 158 L712 231 V369\" fill=\"none\"/><path d=\"M514 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">8</text><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke-width=\"28\"/><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "7a23446da36923c124373e7748ad0853de7455cde2e0ad9331ed5856c5dcda93",
+      "ilustrasi_svg_source_hash": "7a23446da36923c124373e7748ad0853de7455cde2e0ad9331ed5856c5dcda93",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "DIA",
+      "no": 7,
+      "nilai_kiri": 8,
+      "nilai_kanan": 8,
+      "seimbang": true,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 8 di kiri dan 8 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi SAMA karena 8 = 8",
+        "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 8 di kiri dan 8 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-07",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 8,
+          "nilai_kanan": 8,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 8 di kiri dan 8 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "869030d677a77883d46629a79c3e3fa9016e7e178c1ec998450035128fa88454"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca seimbang (lengan horizontal): nilai 8 di kiri dan 8 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-08",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 8 di kiri dan 9 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 125 L88 198 V336 M180 125 L272 198 V336\" fill=\"none\"/><path d=\"M74 336 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"313\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">8</text><path d=\"M620 191 L528 264 V402 M620 191 L712 264 V402\" fill=\"none\"/><path d=\"M514 402 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"379\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">9</text><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke-width=\"28\"/><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "c4f3df89dcadf8913d7a4368b13958710d026e26014156bcc69994a6fa2679f7",
+      "ilustrasi_svg_source_hash": "c4f3df89dcadf8913d7a4368b13958710d026e26014156bcc69994a6fa2679f7",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "DIA",
+      "no": 8,
+      "nilai_kiri": 8,
+      "nilai_kanan": 9,
+      "seimbang": false,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 8 di kiri dan 9 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi TIDAK SAMA karena 8 ≠ 9",
+        "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 8 di kiri dan 9 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-08",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 8,
+          "nilai_kanan": 9,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 8 di kiri dan 9 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "141c716102e325b57add13d5fcb94607451b069f9e4016fe485a161f9b5d776b"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca miring (tidak seimbang): nilai 8 di kiri dan 9 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-09",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 1 di kiri dan 1 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 158 L88 231 V369 M180 158 L272 231 V369\" fill=\"none\"/><path d=\"M74 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">1</text><path d=\"M620 158 L528 231 V369 M620 158 L712 231 V369\" fill=\"none\"/><path d=\"M514 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">1</text><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke-width=\"28\"/><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "8c663447f3f56bff4d2394b889f1f374a84f9d84558055918c19669b3fca22c6",
+      "ilustrasi_svg_source_hash": "8c663447f3f56bff4d2394b889f1f374a84f9d84558055918c19669b3fca22c6",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "DIA",
+      "no": 9,
+      "nilai_kiri": 1,
+      "nilai_kanan": 1,
+      "seimbang": true,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 1 di kiri dan 1 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi SAMA karena 1 = 1",
+        "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 1 di kiri dan 1 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-09",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 1,
+          "nilai_kanan": 1,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 1 di kiri dan 1 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "56d772ed79eb841fdfe283da529733107807a088ee8414273ba437bcda4c8347"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca seimbang (lengan horizontal): nilai 1 di kiri dan 1 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-10",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 7 di kiri dan 8 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 125 L88 198 V336 M180 125 L272 198 V336\" fill=\"none\"/><path d=\"M74 336 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"313\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">7</text><path d=\"M620 191 L528 264 V402 M620 191 L712 264 V402\" fill=\"none\"/><path d=\"M514 402 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"379\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">8</text><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke-width=\"28\"/><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "b7fb2fe4f05164b22fe9fa0a4dc1a8b41bb9a6252fc73fd8518fb5c623060eb9",
+      "ilustrasi_svg_source_hash": "b7fb2fe4f05164b22fe9fa0a4dc1a8b41bb9a6252fc73fd8518fb5c623060eb9",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "DIA",
+      "no": 10,
+      "nilai_kiri": 7,
+      "nilai_kanan": 8,
+      "seimbang": false,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 7 di kiri dan 8 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi TIDAK SAMA karena 7 ≠ 8",
+        "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 7 di kiri dan 8 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-10",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 7,
+          "nilai_kanan": 8,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 7 di kiri dan 8 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c91f936e2e4c51b21a61566bf3549d85cbce7166eac645706e30293990cead20"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca miring (tidak seimbang): nilai 7 di kiri dan 8 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-01",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 12 di kiri dan 12 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 158 L88 231 V369 M180 158 L272 231 V369\" fill=\"none\"/><path d=\"M74 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">12</text><path d=\"M620 158 L528 231 V369 M620 158 L712 231 V369\" fill=\"none\"/><path d=\"M514 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">12</text><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke-width=\"28\"/><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "5c0fff9cef4215a4ae2ecf687b540b843d7ecb12cab78def5a333b6f8ca577f0",
+      "ilustrasi_svg_source_hash": "5c0fff9cef4215a4ae2ecf687b540b843d7ecb12cab78def5a333b6f8ca577f0",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "PGT",
+      "no": 1,
+      "nilai_kiri": 12,
+      "nilai_kanan": 12,
+      "seimbang": true,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 12 di kiri dan 12 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi SAMA karena 12 = 12",
+        "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
+      ],
+      "penjelasan_konsep": "Tanda '=' dalam matematika artinya SAMA NILAINYA. Neraca seimbang ketika kedua sisinya bernilai sama—tidak ada yang lebih berat. Lihat neraca ini: apakah kedua sisinya sama?",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 12 di kiri dan 12 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-01",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 12,
+          "nilai_kanan": 12,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 12 di kiri dan 12 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6a21d51cb74053b87e711b3aec5f3bca5cc5a865e03599d1b723eddfbfcd0181"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca seimbang (lengan horizontal): nilai 12 di kiri dan 12 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-02",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 15 di kiri dan 14 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 191 L88 264 V402 M180 191 L272 264 V402\" fill=\"none\"/><path d=\"M74 402 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"379\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">15</text><path d=\"M620 125 L528 198 V336 M620 125 L712 198 V336\" fill=\"none\"/><path d=\"M514 336 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"313\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">14</text><line x1=\"180\" y1=\"191\" x2=\"620\" y2=\"125\" stroke-width=\"28\"/><line x1=\"180\" y1=\"191\" x2=\"620\" y2=\"125\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "83b7df10bf40d1bfaeb16d014a614bb95840e4a6d1a22553be0339f06ff5da19",
+      "ilustrasi_svg_source_hash": "83b7df10bf40d1bfaeb16d014a614bb95840e4a6d1a22553be0339f06ff5da19",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "PGT",
+      "no": 2,
+      "nilai_kiri": 15,
+      "nilai_kanan": 14,
+      "seimbang": false,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 15 di kiri dan 14 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi TIDAK SAMA karena 15 ≠ 14",
+        "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
+      ],
+      "penjelasan_konsep": "Tanda '=' dalam matematika artinya SAMA NILAINYA. Neraca seimbang ketika kedua sisinya bernilai sama—tidak ada yang lebih berat. Lihat neraca ini: apakah kedua sisinya sama?",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 15 di kiri dan 14 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-02",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 15,
+          "nilai_kanan": 14,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 15 di kiri dan 14 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "24fb996e0b5fa068c574ced58155b64df3ef30bbb4054d1a24aa4c2fac8dde25"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca miring (tidak seimbang): nilai 15 di kiri dan 14 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-03",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 15 di kiri dan 15 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 158 L88 231 V369 M180 158 L272 231 V369\" fill=\"none\"/><path d=\"M74 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">15</text><path d=\"M620 158 L528 231 V369 M620 158 L712 231 V369\" fill=\"none\"/><path d=\"M514 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">15</text><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke-width=\"28\"/><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "0ba74b5f160bd26d53f78e333ec9b328dfa073cb80a532472ccfb5e0402f29b0",
+      "ilustrasi_svg_source_hash": "0ba74b5f160bd26d53f78e333ec9b328dfa073cb80a532472ccfb5e0402f29b0",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "PGT",
+      "no": 3,
+      "nilai_kiri": 15,
+      "nilai_kanan": 15,
+      "seimbang": true,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 15 di kiri dan 15 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi SAMA karena 15 = 15",
+        "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
+      ],
+      "penjelasan_konsep": "Tanda '=' dalam matematika artinya SAMA NILAINYA. Neraca seimbang ketika kedua sisinya bernilai sama—tidak ada yang lebih berat. Lihat neraca ini: apakah kedua sisinya sama?",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 15 di kiri dan 15 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-03",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 15,
+          "nilai_kanan": 15,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 15 di kiri dan 15 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "95d67afa4a7b21f8a696e259028a144b9990ba21e7c06e76f0e3ef19a5003d4b"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca seimbang (lengan horizontal): nilai 15 di kiri dan 15 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-04",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 2 di kiri dan 2 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 158 L88 231 V369 M180 158 L272 231 V369\" fill=\"none\"/><path d=\"M74 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">2</text><path d=\"M620 158 L528 231 V369 M620 158 L712 231 V369\" fill=\"none\"/><path d=\"M514 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">2</text><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke-width=\"28\"/><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "0e8d621d50fa9ae04dd577f73d3843478ab4203fe3c53575c9b77537843f8e29",
+      "ilustrasi_svg_source_hash": "0e8d621d50fa9ae04dd577f73d3843478ab4203fe3c53575c9b77537843f8e29",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "PGT",
+      "no": 4,
+      "nilai_kiri": 2,
+      "nilai_kanan": 2,
+      "seimbang": true,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 2 di kiri dan 2 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi SAMA karena 2 = 2",
+        "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
+      ],
+      "penjelasan_konsep": "Tanda '=' dalam matematika artinya SAMA NILAINYA. Neraca seimbang ketika kedua sisinya bernilai sama—tidak ada yang lebih berat. Lihat neraca ini: apakah kedua sisinya sama?",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 2 di kiri dan 2 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-04",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 2,
+          "nilai_kanan": 2,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 2 di kiri dan 2 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "47acfb2a3866e9ce50420e2913495c071f75f9699affc8c8d26acf7f2a39df1a"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca seimbang (lengan horizontal): nilai 2 di kiri dan 2 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-05",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 3 di kiri dan 4 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 125 L88 198 V336 M180 125 L272 198 V336\" fill=\"none\"/><path d=\"M74 336 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"313\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">3</text><path d=\"M620 191 L528 264 V402 M620 191 L712 264 V402\" fill=\"none\"/><path d=\"M514 402 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"379\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">4</text><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke-width=\"28\"/><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "bdab1617eb9b92407f8c80686fe48f868fbe6bb2e8676a4f96305bb20bc95451",
+      "ilustrasi_svg_source_hash": "bdab1617eb9b92407f8c80686fe48f868fbe6bb2e8676a4f96305bb20bc95451",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "PGT",
+      "no": 5,
+      "nilai_kiri": 3,
+      "nilai_kanan": 4,
+      "seimbang": false,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 3 di kiri dan 4 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi TIDAK SAMA karena 3 ≠ 4",
+        "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
+      ],
+      "penjelasan_konsep": "Tanda '=' dalam matematika artinya SAMA NILAINYA. Neraca seimbang ketika kedua sisinya bernilai sama—tidak ada yang lebih berat. Lihat neraca ini: apakah kedua sisinya sama?",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 3 di kiri dan 4 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-05",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 3,
+          "nilai_kanan": 4,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 3 di kiri dan 4 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b676d5da5ab21c9fa1e48e33a7901be5720dc6a1b0f05cf5ceb139b2b374acb1"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca miring (tidak seimbang): nilai 3 di kiri dan 4 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-06",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 4 di kiri dan 4 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 158 L88 231 V369 M180 158 L272 231 V369\" fill=\"none\"/><path d=\"M74 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">4</text><path d=\"M620 158 L528 231 V369 M620 158 L712 231 V369\" fill=\"none\"/><path d=\"M514 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">4</text><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke-width=\"28\"/><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "07d2507b97b618ff4c0520501b6f99e04140ee84bc170400a0748f9ace69112a",
+      "ilustrasi_svg_source_hash": "07d2507b97b618ff4c0520501b6f99e04140ee84bc170400a0748f9ace69112a",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "PGT",
+      "no": 6,
+      "nilai_kiri": 4,
+      "nilai_kanan": 4,
+      "seimbang": true,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 4 di kiri dan 4 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi SAMA karena 4 = 4",
+        "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
+      ],
+      "penjelasan_konsep": "Tanda '=' dalam matematika artinya SAMA NILAINYA. Neraca seimbang ketika kedua sisinya bernilai sama—tidak ada yang lebih berat. Lihat neraca ini: apakah kedua sisinya sama?",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 4 di kiri dan 4 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-06",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 4,
+          "nilai_kanan": 4,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 4 di kiri dan 4 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c8da30e87cb2477e7ce087e067fb061aa42e481c9e84fe9aa21b7c3b75113a7d"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca seimbang (lengan horizontal): nilai 4 di kiri dan 4 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-07",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 2 di kiri dan 3 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 125 L88 198 V336 M180 125 L272 198 V336\" fill=\"none\"/><path d=\"M74 336 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"313\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">2</text><path d=\"M620 191 L528 264 V402 M620 191 L712 264 V402\" fill=\"none\"/><path d=\"M514 402 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"379\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">3</text><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke-width=\"28\"/><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "546ccc28fdbf6a9a752d86ac1bfe2a8de8cd0625dca415a7f7a27b488a374590",
+      "ilustrasi_svg_source_hash": "546ccc28fdbf6a9a752d86ac1bfe2a8de8cd0625dca415a7f7a27b488a374590",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "PGT",
+      "no": 7,
+      "nilai_kiri": 2,
+      "nilai_kanan": 3,
+      "seimbang": false,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 2 di kiri dan 3 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi TIDAK SAMA karena 2 ≠ 3",
+        "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
+      ],
+      "penjelasan_konsep": "Tanda '=' dalam matematika artinya SAMA NILAINYA. Neraca seimbang ketika kedua sisinya bernilai sama—tidak ada yang lebih berat. Lihat neraca ini: apakah kedua sisinya sama?",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 2 di kiri dan 3 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-07",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 2,
+          "nilai_kanan": 3,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 2 di kiri dan 3 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "609cb5549400d1b0447244ab50a3762f75dec3fabfbe3825aec10374f8374120"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca miring (tidak seimbang): nilai 2 di kiri dan 3 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-08",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 11 di kiri dan 11 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 158 L88 231 V369 M180 158 L272 231 V369\" fill=\"none\"/><path d=\"M74 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">11</text><path d=\"M620 158 L528 231 V369 M620 158 L712 231 V369\" fill=\"none\"/><path d=\"M514 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">11</text><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke-width=\"28\"/><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "c833446ae680d759c640905285c4d54b589b41e76218223ee8271206ebd68d52",
+      "ilustrasi_svg_source_hash": "c833446ae680d759c640905285c4d54b589b41e76218223ee8271206ebd68d52",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "PGT",
+      "no": 8,
+      "nilai_kiri": 11,
+      "nilai_kanan": 11,
+      "seimbang": true,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 11 di kiri dan 11 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi SAMA karena 11 = 11",
+        "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
+      ],
+      "penjelasan_konsep": "Tanda '=' dalam matematika artinya SAMA NILAINYA. Neraca seimbang ketika kedua sisinya bernilai sama—tidak ada yang lebih berat. Lihat neraca ini: apakah kedua sisinya sama?",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 11 di kiri dan 11 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-08",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 11,
+          "nilai_kanan": 11,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 11 di kiri dan 11 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "548220a8b99fc1d8bfdc28ed69ed5a77fe7816259cd347bb7f623ee8e6b2640b"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca seimbang (lengan horizontal): nilai 11 di kiri dan 11 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-09",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 5 di kiri dan 5 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 158 L88 231 V369 M180 158 L272 231 V369\" fill=\"none\"/><path d=\"M74 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">5</text><path d=\"M620 158 L528 231 V369 M620 158 L712 231 V369\" fill=\"none\"/><path d=\"M514 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">5</text><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke-width=\"28\"/><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "c5e2497b9b93eca95421b282eb89422e350880213a5a442566e74339b97fb69a",
+      "ilustrasi_svg_source_hash": "c5e2497b9b93eca95421b282eb89422e350880213a5a442566e74339b97fb69a",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "PGT",
+      "no": 9,
+      "nilai_kiri": 5,
+      "nilai_kanan": 5,
+      "seimbang": true,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 5 di kiri dan 5 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi SAMA karena 5 = 5",
+        "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
+      ],
+      "penjelasan_konsep": "Tanda '=' dalam matematika artinya SAMA NILAINYA. Neraca seimbang ketika kedua sisinya bernilai sama—tidak ada yang lebih berat. Lihat neraca ini: apakah kedua sisinya sama?",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 5 di kiri dan 5 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-09",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 5,
+          "nilai_kanan": 5,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 5 di kiri dan 5 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6692e550e66e4230d87ea6f36d43b586dbcc98c2491d62d37ae13f92b91b62e0"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca seimbang (lengan horizontal): nilai 5 di kiri dan 5 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-10",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 14 di kiri dan 15 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 125 L88 198 V336 M180 125 L272 198 V336\" fill=\"none\"/><path d=\"M74 336 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"313\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">14</text><path d=\"M620 191 L528 264 V402 M620 191 L712 264 V402\" fill=\"none\"/><path d=\"M514 402 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"379\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">15</text><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke-width=\"28\"/><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "9a3cd7b201f4f9214d25d34f7c327c5fc593131ea8473029b7c5de6e8289ceae",
+      "ilustrasi_svg_source_hash": "9a3cd7b201f4f9214d25d34f7c327c5fc593131ea8473029b7c5de6e8289ceae",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "PGT",
+      "no": 10,
+      "nilai_kiri": 14,
+      "nilai_kanan": 15,
+      "seimbang": false,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 14 di kiri dan 15 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi TIDAK SAMA karena 14 ≠ 15",
+        "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
+      ],
+      "penjelasan_konsep": "Tanda '=' dalam matematika artinya SAMA NILAINYA. Neraca seimbang ketika kedua sisinya bernilai sama—tidak ada yang lebih berat. Lihat neraca ini: apakah kedua sisinya sama?",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 14 di kiri dan 15 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-10",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 14,
+          "nilai_kanan": 15,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 14 di kiri dan 15 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7b3fac4141e08cffb283f3912ac4c6dcba27e5bfa5fa4ebb304283ed42c10864"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca miring (tidak seimbang): nilai 14 di kiri dan 15 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-01",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 20 di kiri dan 20 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 158 L88 231 V369 M180 158 L272 231 V369\" fill=\"none\"/><path d=\"M74 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">20</text><path d=\"M620 158 L528 231 V369 M620 158 L712 231 V369\" fill=\"none\"/><path d=\"M514 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">20</text><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke-width=\"28\"/><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "44cc70fbc96fb429b9be4cf19fa766bd5a2a8e9c65017d74ca71c7be85d1b67f",
+      "ilustrasi_svg_source_hash": "44cc70fbc96fb429b9be4cf19fa766bd5a2a8e9c65017d74ca71c7be85d1b67f",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "PYN",
+      "no": 1,
+      "nilai_kiri": 20,
+      "nilai_kanan": 20,
+      "seimbang": true,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 20 di kiri dan 20 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi SAMA karena 20 = 20",
+        "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
+      ],
+      "penerapan_nyata": "Tanda '=' disebut tanda kesamaan dan berarti 'sama nilainya'. Kita pakai konsep kesamaan saat membagi sesuatu secara adil atau menukar barang dengan nilai yang setara. Kesamaan adalah dasar dari keadilan!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 20 di kiri dan 20 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-01",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 20,
+          "nilai_kanan": 20,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 20 di kiri dan 20 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a8f0454383b1cdf5900c994fbc81fd23cc1e3d3c8ef285b521506e07cdc5df67"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca seimbang (lengan horizontal): nilai 20 di kiri dan 20 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-02",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 13 di kiri dan 13 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 158 L88 231 V369 M180 158 L272 231 V369\" fill=\"none\"/><path d=\"M74 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">13</text><path d=\"M620 158 L528 231 V369 M620 158 L712 231 V369\" fill=\"none\"/><path d=\"M514 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">13</text><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke-width=\"28\"/><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "398d2edf97ae1b4a98e956d0dbc4ed2f0686cbe9e294eee670c135b3e7ffe3c4",
+      "ilustrasi_svg_source_hash": "398d2edf97ae1b4a98e956d0dbc4ed2f0686cbe9e294eee670c135b3e7ffe3c4",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "PYN",
+      "no": 2,
+      "nilai_kiri": 13,
+      "nilai_kanan": 13,
+      "seimbang": true,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 13 di kiri dan 13 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi SAMA karena 13 = 13",
+        "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
+      ],
+      "penerapan_nyata": "Tanda '=' disebut tanda kesamaan dan berarti 'sama nilainya'. Kita pakai konsep kesamaan saat membagi sesuatu secara adil atau menukar barang dengan nilai yang setara. Kesamaan adalah dasar dari keadilan!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 13 di kiri dan 13 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-02",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 13,
+          "nilai_kanan": 13,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 13 di kiri dan 13 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b20f53257ab128019caf7be12460bf67f9ec16373397c81538f6c21a917a7e9e"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca seimbang (lengan horizontal): nilai 13 di kiri dan 13 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-03",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 12 di kiri dan 13 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 125 L88 198 V336 M180 125 L272 198 V336\" fill=\"none\"/><path d=\"M74 336 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"313\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">12</text><path d=\"M620 191 L528 264 V402 M620 191 L712 264 V402\" fill=\"none\"/><path d=\"M514 402 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"379\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">13</text><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke-width=\"28\"/><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "c323b2f2bf5c6fde1713af2174bf1d8eef949dc91264fec587e35e53af62527c",
+      "ilustrasi_svg_source_hash": "c323b2f2bf5c6fde1713af2174bf1d8eef949dc91264fec587e35e53af62527c",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "PYN",
+      "no": 3,
+      "nilai_kiri": 12,
+      "nilai_kanan": 13,
+      "seimbang": false,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 12 di kiri dan 13 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi TIDAK SAMA karena 12 ≠ 13",
+        "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
+      ],
+      "penerapan_nyata": "Tanda '=' disebut tanda kesamaan dan berarti 'sama nilainya'. Kita pakai konsep kesamaan saat membagi sesuatu secara adil atau menukar barang dengan nilai yang setara. Kesamaan adalah dasar dari keadilan!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 12 di kiri dan 13 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-03",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 12,
+          "nilai_kanan": 13,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 12 di kiri dan 13 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9749ce6b07351b95cde9f69cfa8608fb60f685ab05cdb6ab354bcdf0d71a1cdd"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca miring (tidak seimbang): nilai 12 di kiri dan 13 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-04",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 10 di kiri dan 11 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 125 L88 198 V336 M180 125 L272 198 V336\" fill=\"none\"/><path d=\"M74 336 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"313\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">10</text><path d=\"M620 191 L528 264 V402 M620 191 L712 264 V402\" fill=\"none\"/><path d=\"M514 402 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"379\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">11</text><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke-width=\"28\"/><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "8b0f3fd599b8389c4c0b8e16103008c6d657ad7a7e2920a1c4a44db91d7168e6",
+      "ilustrasi_svg_source_hash": "8b0f3fd599b8389c4c0b8e16103008c6d657ad7a7e2920a1c4a44db91d7168e6",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "PYN",
+      "no": 4,
+      "nilai_kiri": 10,
+      "nilai_kanan": 11,
+      "seimbang": false,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 10 di kiri dan 11 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi TIDAK SAMA karena 10 ≠ 11",
+        "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
+      ],
+      "penerapan_nyata": "Tanda '=' disebut tanda kesamaan dan berarti 'sama nilainya'. Kita pakai konsep kesamaan saat membagi sesuatu secara adil atau menukar barang dengan nilai yang setara. Kesamaan adalah dasar dari keadilan!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 10 di kiri dan 11 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-04",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 10,
+          "nilai_kanan": 11,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 10 di kiri dan 11 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b8c2ac9d34db5ac98720ad03045a78cafa3e74fe7e3b3db922d94227fa2f3f08"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca miring (tidak seimbang): nilai 10 di kiri dan 11 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-05",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 18 di kiri dan 18 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 158 L88 231 V369 M180 158 L272 231 V369\" fill=\"none\"/><path d=\"M74 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">18</text><path d=\"M620 158 L528 231 V369 M620 158 L712 231 V369\" fill=\"none\"/><path d=\"M514 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">18</text><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke-width=\"28\"/><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "d7195fad4daab50d81493b9eb1684f5d987700735eefbd978945911070b24d46",
+      "ilustrasi_svg_source_hash": "d7195fad4daab50d81493b9eb1684f5d987700735eefbd978945911070b24d46",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "PYN",
+      "no": 5,
+      "nilai_kiri": 18,
+      "nilai_kanan": 18,
+      "seimbang": true,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 18 di kiri dan 18 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi SAMA karena 18 = 18",
+        "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
+      ],
+      "penerapan_nyata": "Tanda '=' disebut tanda kesamaan dan berarti 'sama nilainya'. Kita pakai konsep kesamaan saat membagi sesuatu secara adil atau menukar barang dengan nilai yang setara. Kesamaan adalah dasar dari keadilan!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 18 di kiri dan 18 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-05",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 18,
+          "nilai_kanan": 18,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 18 di kiri dan 18 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9f8d812605065bd58d5b42432ceb9a414127c30de8e33eb862a379009206dd84"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca seimbang (lengan horizontal): nilai 18 di kiri dan 18 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-06",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 17 di kiri dan 18 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 125 L88 198 V336 M180 125 L272 198 V336\" fill=\"none\"/><path d=\"M74 336 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"313\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">17</text><path d=\"M620 191 L528 264 V402 M620 191 L712 264 V402\" fill=\"none\"/><path d=\"M514 402 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"379\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">18</text><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke-width=\"28\"/><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "bc3434014b31c53a019be68568cf9ca41068ff4cca3bed9206e2ab905271a18d",
+      "ilustrasi_svg_source_hash": "bc3434014b31c53a019be68568cf9ca41068ff4cca3bed9206e2ab905271a18d",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "PYN",
+      "no": 6,
+      "nilai_kiri": 17,
+      "nilai_kanan": 18,
+      "seimbang": false,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 17 di kiri dan 18 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi TIDAK SAMA karena 17 ≠ 18",
+        "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
+      ],
+      "penerapan_nyata": "Tanda '=' disebut tanda kesamaan dan berarti 'sama nilainya'. Kita pakai konsep kesamaan saat membagi sesuatu secara adil atau menukar barang dengan nilai yang setara. Kesamaan adalah dasar dari keadilan!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 17 di kiri dan 18 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-06",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 17,
+          "nilai_kanan": 18,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 17 di kiri dan 18 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6d274e6c1fe2fd6133c4a4d2f1e5093deea4f6f5cc9264f882cb41b81dc21654"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca miring (tidak seimbang): nilai 17 di kiri dan 18 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-07",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 14 di kiri dan 14 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 158 L88 231 V369 M180 158 L272 231 V369\" fill=\"none\"/><path d=\"M74 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">14</text><path d=\"M620 158 L528 231 V369 M620 158 L712 231 V369\" fill=\"none\"/><path d=\"M514 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">14</text><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke-width=\"28\"/><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "866b8ea4841d32431185f3424637c259aeb9c5e796dc2de6f85cf155d4af2dc3",
+      "ilustrasi_svg_source_hash": "866b8ea4841d32431185f3424637c259aeb9c5e796dc2de6f85cf155d4af2dc3",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "PYN",
+      "no": 7,
+      "nilai_kiri": 14,
+      "nilai_kanan": 14,
+      "seimbang": true,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 14 di kiri dan 14 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi SAMA karena 14 = 14",
+        "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
+      ],
+      "penerapan_nyata": "Tanda '=' disebut tanda kesamaan dan berarti 'sama nilainya'. Kita pakai konsep kesamaan saat membagi sesuatu secara adil atau menukar barang dengan nilai yang setara. Kesamaan adalah dasar dari keadilan!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 14 di kiri dan 14 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-07",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 14,
+          "nilai_kanan": 14,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 14 di kiri dan 14 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "67a4b48a00bbe27ee777ff498635729d57dcf249e2ce11926e83ede028154cf4"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca seimbang (lengan horizontal): nilai 14 di kiri dan 14 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-08",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 17 di kiri dan 17 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 158 L88 231 V369 M180 158 L272 231 V369\" fill=\"none\"/><path d=\"M74 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">17</text><path d=\"M620 158 L528 231 V369 M620 158 L712 231 V369\" fill=\"none\"/><path d=\"M514 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">17</text><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke-width=\"28\"/><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "0851fa102e706057166d4a9cf7aebde79740e71b69feec7d7c172d40da262948",
+      "ilustrasi_svg_source_hash": "0851fa102e706057166d4a9cf7aebde79740e71b69feec7d7c172d40da262948",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "PYN",
+      "no": 8,
+      "nilai_kiri": 17,
+      "nilai_kanan": 17,
+      "seimbang": true,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 17 di kiri dan 17 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi SAMA karena 17 = 17",
+        "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
+      ],
+      "penerapan_nyata": "Tanda '=' disebut tanda kesamaan dan berarti 'sama nilainya'. Kita pakai konsep kesamaan saat membagi sesuatu secara adil atau menukar barang dengan nilai yang setara. Kesamaan adalah dasar dari keadilan!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 17 di kiri dan 17 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-08",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 17,
+          "nilai_kanan": 17,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 17 di kiri dan 17 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d9e06cce965b284651aa1b7ca795ce8831f5d2db7b76284be7c05009f526b8cc"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca seimbang (lengan horizontal): nilai 17 di kiri dan 17 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-09",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 11 di kiri dan 12 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 125 L88 198 V336 M180 125 L272 198 V336\" fill=\"none\"/><path d=\"M74 336 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"313\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">11</text><path d=\"M620 191 L528 264 V402 M620 191 L712 264 V402\" fill=\"none\"/><path d=\"M514 402 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"379\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">12</text><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke-width=\"28\"/><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "2f6c549abd264c16d216ea4d477ded6a758c5b7d14e93f7e4e24fc299e727757",
+      "ilustrasi_svg_source_hash": "2f6c549abd264c16d216ea4d477ded6a758c5b7d14e93f7e4e24fc299e727757",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "PYN",
+      "no": 9,
+      "nilai_kiri": 11,
+      "nilai_kanan": 12,
+      "seimbang": false,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 11 di kiri dan 12 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi TIDAK SAMA karena 11 ≠ 12",
+        "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
+      ],
+      "penerapan_nyata": "Tanda '=' disebut tanda kesamaan dan berarti 'sama nilainya'. Kita pakai konsep kesamaan saat membagi sesuatu secara adil atau menukar barang dengan nilai yang setara. Kesamaan adalah dasar dari keadilan!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 11 di kiri dan 12 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-09",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 11,
+          "nilai_kanan": 12,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 11 di kiri dan 12 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "2dd3ff1685ae8aad81abca99b357b1ffc24f89ec593f167d452b960a5446dd6d"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca miring (tidak seimbang): nilai 11 di kiri dan 12 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-10",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 19 di kiri dan 20 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 125 L88 198 V336 M180 125 L272 198 V336\" fill=\"none\"/><path d=\"M74 336 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"313\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">19</text><path d=\"M620 191 L528 264 V402 M620 191 L712 264 V402\" fill=\"none\"/><path d=\"M514 402 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"379\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">20</text><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke-width=\"28\"/><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "1d9b75af125ca05ba7c4f247d7e63669938d621f9511920f17c127c3ebdb71d7",
+      "ilustrasi_svg_source_hash": "1d9b75af125ca05ba7c4f247d7e63669938d621f9511920f17c127c3ebdb71d7",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "PYN",
+      "no": 10,
+      "nilai_kiri": 19,
+      "nilai_kanan": 20,
+      "seimbang": false,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 19 di kiri dan 20 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi TIDAK SAMA karena 19 ≠ 20",
+        "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
+      ],
+      "penerapan_nyata": "Tanda '=' disebut tanda kesamaan dan berarti 'sama nilainya'. Kita pakai konsep kesamaan saat membagi sesuatu secara adil atau menukar barang dengan nilai yang setara. Kesamaan adalah dasar dari keadilan!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 19 di kiri dan 20 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-10",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 19,
+          "nilai_kanan": 20,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 19 di kiri dan 20 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "660564d934fa9c77e8b6080fbf76e082ab0a459ed24747f5e6cf3e8bebb7b3af"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca miring (tidak seimbang): nilai 19 di kiri dan 20 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-01",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 18 di kiri dan 19 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 125 L88 198 V336 M180 125 L272 198 V336\" fill=\"none\"/><path d=\"M74 336 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"313\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">18</text><path d=\"M620 191 L528 264 V402 M620 191 L712 264 V402\" fill=\"none\"/><path d=\"M514 402 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"379\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">19</text><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke-width=\"28\"/><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "dec8c69943b51665be31a2842178f2fd4ad3e8ea18a8be2233163a1c87153b4b",
+      "ilustrasi_svg_source_hash": "dec8c69943b51665be31a2842178f2fd4ad3e8ea18a8be2233163a1c87153b4b",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "CU",
+      "no": 1,
+      "nilai_kiri": 18,
+      "nilai_kanan": 19,
+      "seimbang": false,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 18 di kiri dan 19 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi TIDAK SAMA karena 18 ≠ 19",
+        "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 18 di kiri dan 19 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-01",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 18,
+          "nilai_kanan": 19,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 18 di kiri dan 19 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1c29b4650ab7b17c19805b42f87f072400a1ab320d22cbb6538d6e8a3c4cba69"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca miring (tidak seimbang): nilai 18 di kiri dan 19 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-02",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 9 di kiri dan 10 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 125 L88 198 V336 M180 125 L272 198 V336\" fill=\"none\"/><path d=\"M74 336 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"313\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">9</text><path d=\"M620 191 L528 264 V402 M620 191 L712 264 V402\" fill=\"none\"/><path d=\"M514 402 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"379\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">10</text><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke-width=\"28\"/><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "4e703ca2a317b77ea33d845a7aa2c66c0e099ed03b3d77b77b4442d6ce803320",
+      "ilustrasi_svg_source_hash": "4e703ca2a317b77ea33d845a7aa2c66c0e099ed03b3d77b77b4442d6ce803320",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "CU",
+      "no": 2,
+      "nilai_kiri": 9,
+      "nilai_kanan": 10,
+      "seimbang": false,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 9 di kiri dan 10 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi TIDAK SAMA karena 9 ≠ 10",
+        "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 9 di kiri dan 10 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-02",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 9,
+          "nilai_kanan": 10,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 9 di kiri dan 10 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "fef1203b0e86d74dd3415d236a994d56ef67deed931fd6dd19a14ff71fef417b"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca miring (tidak seimbang): nilai 9 di kiri dan 10 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-03",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 5 di kiri dan 6 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 125 L88 198 V336 M180 125 L272 198 V336\" fill=\"none\"/><path d=\"M74 336 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"313\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">5</text><path d=\"M620 191 L528 264 V402 M620 191 L712 264 V402\" fill=\"none\"/><path d=\"M514 402 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"379\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">6</text><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke-width=\"28\"/><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "b3f71901e0a748df530337c326cd00e14a98a25bd149c9522671117a6b61808d",
+      "ilustrasi_svg_source_hash": "b3f71901e0a748df530337c326cd00e14a98a25bd149c9522671117a6b61808d",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "CU",
+      "no": 3,
+      "nilai_kiri": 5,
+      "nilai_kanan": 6,
+      "seimbang": false,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 5 di kiri dan 6 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi TIDAK SAMA karena 5 ≠ 6",
+        "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 5 di kiri dan 6 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-03",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 5,
+          "nilai_kanan": 6,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 5 di kiri dan 6 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "cb51208fa97e60509b6de31635476fd00c0b9a0da0c3fbffb2e35c33f3a2411b"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca miring (tidak seimbang): nilai 5 di kiri dan 6 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-04",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 10 di kiri dan 10 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 158 L88 231 V369 M180 158 L272 231 V369\" fill=\"none\"/><path d=\"M74 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">10</text><path d=\"M620 158 L528 231 V369 M620 158 L712 231 V369\" fill=\"none\"/><path d=\"M514 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">10</text><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke-width=\"28\"/><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "b30212fb79c277486bb32a1a0c23f1f3dc0ca23e35d69d68943e695cdb8f0104",
+      "ilustrasi_svg_source_hash": "b30212fb79c277486bb32a1a0c23f1f3dc0ca23e35d69d68943e695cdb8f0104",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "CU",
+      "no": 4,
+      "nilai_kiri": 10,
+      "nilai_kanan": 10,
+      "seimbang": true,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 10 di kiri dan 10 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi SAMA karena 10 = 10",
+        "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 10 di kiri dan 10 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-04",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 10,
+          "nilai_kanan": 10,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 10 di kiri dan 10 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ae73a0a67ac4c3cc083a6d315bd48fa7412c316c6c5b58586d44882c5d6725f3"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca seimbang (lengan horizontal): nilai 10 di kiri dan 10 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-05",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 16 di kiri dan 17 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 125 L88 198 V336 M180 125 L272 198 V336\" fill=\"none\"/><path d=\"M74 336 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"313\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">16</text><path d=\"M620 191 L528 264 V402 M620 191 L712 264 V402\" fill=\"none\"/><path d=\"M514 402 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"379\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">17</text><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke-width=\"28\"/><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "6144eaa6b016a02fce89a112e5d0b03cb934892313282787bf75854363f572e5",
+      "ilustrasi_svg_source_hash": "6144eaa6b016a02fce89a112e5d0b03cb934892313282787bf75854363f572e5",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "CU",
+      "no": 5,
+      "nilai_kiri": 16,
+      "nilai_kanan": 17,
+      "seimbang": false,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 16 di kiri dan 17 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi TIDAK SAMA karena 16 ≠ 17",
+        "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 16 di kiri dan 17 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-05",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 16,
+          "nilai_kanan": 17,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 16 di kiri dan 17 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8663a999949977c816baa26c4717b86b3817b51873cbb82e360db4c8b491510f"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca miring (tidak seimbang): nilai 16 di kiri dan 17 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-06",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 20 di kiri dan 19 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 191 L88 264 V402 M180 191 L272 264 V402\" fill=\"none\"/><path d=\"M74 402 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"379\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">20</text><path d=\"M620 125 L528 198 V336 M620 125 L712 198 V336\" fill=\"none\"/><path d=\"M514 336 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"313\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">19</text><line x1=\"180\" y1=\"191\" x2=\"620\" y2=\"125\" stroke-width=\"28\"/><line x1=\"180\" y1=\"191\" x2=\"620\" y2=\"125\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "f0b7d188433a01561bec7c22df163cbd6694d679bf438cdf14ada4638885d033",
+      "ilustrasi_svg_source_hash": "f0b7d188433a01561bec7c22df163cbd6694d679bf438cdf14ada4638885d033",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "CU",
+      "no": 6,
+      "nilai_kiri": 20,
+      "nilai_kanan": 19,
+      "seimbang": false,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 20 di kiri dan 19 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi TIDAK SAMA karena 20 ≠ 19",
+        "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 20 di kiri dan 19 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-06",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 20,
+          "nilai_kanan": 19,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 20 di kiri dan 19 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "440eb87920524f1be469c0cd4660aabb233994e290af5575f9304ef704e014e4"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca miring (tidak seimbang): nilai 20 di kiri dan 19 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-07",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 13 di kiri dan 14 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 125 L88 198 V336 M180 125 L272 198 V336\" fill=\"none\"/><path d=\"M74 336 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"313\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">13</text><path d=\"M620 191 L528 264 V402 M620 191 L712 264 V402\" fill=\"none\"/><path d=\"M514 402 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"379\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">14</text><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke-width=\"28\"/><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "f44e87aee9adb868a28daf39b9376a760d010048db8dd4f471113780368c32ac",
+      "ilustrasi_svg_source_hash": "f44e87aee9adb868a28daf39b9376a760d010048db8dd4f471113780368c32ac",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "CU",
+      "no": 7,
+      "nilai_kiri": 13,
+      "nilai_kanan": 14,
+      "seimbang": false,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 13 di kiri dan 14 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi TIDAK SAMA karena 13 ≠ 14",
+        "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 13 di kiri dan 14 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-07",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 13,
+          "nilai_kanan": 14,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 13 di kiri dan 14 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a55b7fb4339c6b2bf50f6201d2fe7986ce416255056d6adc7cb6edd16390e7f4"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca miring (tidak seimbang): nilai 13 di kiri dan 14 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-08",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 15 di kiri dan 16 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 125 L88 198 V336 M180 125 L272 198 V336\" fill=\"none\"/><path d=\"M74 336 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"313\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">15</text><path d=\"M620 191 L528 264 V402 M620 191 L712 264 V402\" fill=\"none\"/><path d=\"M514 402 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"379\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">16</text><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke-width=\"28\"/><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "0b7442d3a2ce9f44b89506c010fad3660fe7f21710c1ceeb56e93b116b9353bf",
+      "ilustrasi_svg_source_hash": "0b7442d3a2ce9f44b89506c010fad3660fe7f21710c1ceeb56e93b116b9353bf",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "CU",
+      "no": 8,
+      "nilai_kiri": 15,
+      "nilai_kanan": 16,
+      "seimbang": false,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 15 di kiri dan 16 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi TIDAK SAMA karena 15 ≠ 16",
+        "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 15 di kiri dan 16 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-08",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 15,
+          "nilai_kanan": 16,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 15 di kiri dan 16 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "43c63c9c938987778b615cc6fd94255a63b6d713ffbd030189bc69e6d90033f9"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca miring (tidak seimbang): nilai 15 di kiri dan 16 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-09",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 4 di kiri dan 5 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 125 L88 198 V336 M180 125 L272 198 V336\" fill=\"none\"/><path d=\"M74 336 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"313\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">4</text><path d=\"M620 191 L528 264 V402 M620 191 L712 264 V402\" fill=\"none\"/><path d=\"M514 402 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"379\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">5</text><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke-width=\"28\"/><line x1=\"180\" y1=\"125\" x2=\"620\" y2=\"191\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "589f9eef121ac65beca8cc9261868901d56d1041ac85af4cdb789ba2870b4335",
+      "ilustrasi_svg_source_hash": "589f9eef121ac65beca8cc9261868901d56d1041ac85af4cdb789ba2870b4335",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "CU",
+      "no": 9,
+      "nilai_kiri": 4,
+      "nilai_kanan": 5,
+      "seimbang": false,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 4 di kiri dan 5 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi TIDAK SAMA karena 4 ≠ 5",
+        "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 4 di kiri dan 5 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-09",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 4,
+          "nilai_kanan": 5,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 4 di kiri dan 5 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "cf731e2ef90cd00819beba0c8bd0b4683197e58db7714ad0d5c47fc6e7d0bc1d"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca miring (tidak seimbang): nilai 4 di kiri dan 5 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    },
+    {
+      "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-10",
+      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\" role=\"img\" aria-label=\"Neraca dengan 3 di kiri dan 3 di kanan.\"><rect width=\"800\" height=\"600\" fill=\"#f5fbff\"/><g stroke=\"#18374b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M377 500 L386 177 Q400 156 414 177 L423 500Z\" fill=\"#68d5c0\"/><rect x=\"300\" y=\"499\" width=\"200\" height=\"40\" rx=\"18\" fill=\"#30ac99\"/><path d=\"M180 158 L88 231 V369 M180 158 L272 231 V369\" fill=\"none\"/><path d=\"M74 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"180\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">3</text><path d=\"M620 158 L528 231 V369 M620 158 L712 231 V369\" fill=\"none\"/><path d=\"M514 369 h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z\" fill=\"#ffd16a\"/><text x=\"620\" y=\"346\" stroke=\"none\" fill=\"#18374b\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"70\" font-weight=\"750\">3</text><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke-width=\"28\"/><line x1=\"180\" y1=\"158\" x2=\"620\" y2=\"158\" stroke=\"#65c5f5\" stroke-width=\"15\"/><circle cx=\"400\" cy=\"158\" r=\"18\" fill=\"#ffd16a\"/></g></svg>",
+      "prompt_gambar_hash": "e7541a72bed61f7107a73a176193008d9c39a42a5eb30647b26e9cd57632c88f",
+      "ilustrasi_svg_source_hash": "e7541a72bed61f7107a73a176193008d9c39a42a5eb30647b26e9cd57632c88f",
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "jenis": "CU",
+      "no": 10,
+      "nilai_kiri": 3,
+      "nilai_kanan": 3,
+      "seimbang": true,
+      "pertanyaan": "Apakah tanda \"=\" (sama dengan) sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 3 di kiri dan 3 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak menyatakan kedua sisi SAMA karena 3 = 3",
+        "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 3 di kiri dan 3 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-10",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 3,
+          "nilai_kanan": 3,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 3 di kiri dan 3 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9665cdd9e4a2b1837ed8c16be1eff7792c979e232ecec18a6e8cd0e44b16d842"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram neraca seimbang (lengan horizontal): nilai 3 di kiri dan 3 di kanan; label nilai terlihat jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": []
+    }
+  ]
+}

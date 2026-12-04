@@ -1,0 +1,2027 @@
+{
+  "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+  "metode_penilaian": "Bervariasi",
+  "total_soal": 40,
+  "soal": [
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-DIA-01",
+      "jenis": "DIA",
+      "no": 1,
+      "benda": "sedotan",
+      "satuan": "klip kertas",
+      "n_satuan": 2,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa klip kertas panjang sedotan?",
+      "pilihan": {
+        "a": 1,
+        "b": 2,
+        "c": 3
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan sedotan dan satu klip kertas sebagai acuan, tanpa satuan lain yang tersusun lengkap. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: sedotan di satu sisi dan satu klip kertas sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-DIA-01",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "sedotan",
+          "satuan": "klip kertas",
+          "n_satuan": 2,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: sedotan di satu sisi dan satu klip kertas sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0c41a3a29ac649d9040faf1e5aa9cc3cf64687edbbdcca67789bae1b62dcc7c9"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: sedotan di satu sisi dan satu klip kertas sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "sedotan",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'sedotan': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-DIA-02",
+      "jenis": "DIA",
+      "no": 2,
+      "benda": "pensil",
+      "satuan": "klip kertas",
+      "n_satuan": 2,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa klip kertas panjang pensil? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": 2,
+      "panduan": "Tampilkan pensil dan satu klip kertas sebagai acuan, tanpa satuan lain yang tersusun lengkap. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: pensil di satu sisi dan satu klip kertas sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 2.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-DIA-02",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pensil",
+          "satuan": "klip kertas",
+          "n_satuan": 2,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: pensil di satu sisi dan satu klip kertas sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "161ea9ce9aa700d3f77a5840eef566e3a12f44828d6e65f16478a7caf26ebd91"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: pensil di satu sisi dan satu klip kertas sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pensil",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pensil': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-DIA-03",
+      "jenis": "DIA",
+      "no": 3,
+      "benda": "kapur",
+      "satuan": "koin",
+      "n_satuan": 5,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa koin panjang kapur?",
+      "pilihan": {
+        "a": 3,
+        "b": 5,
+        "c": 7
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan kapur dan satu koin sebagai acuan, tanpa satuan lain yang tersusun lengkap. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: kapur di satu sisi dan satu koin sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-DIA-03",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kapur",
+          "satuan": "koin",
+          "n_satuan": 5,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: kapur di satu sisi dan satu koin sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "31cba46f735c1db2e077540a6f72793c5bc8833d4442ede1c52b5ec263f91499"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: kapur di satu sisi dan satu koin sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kapur",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kapur': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-DIA-04",
+      "jenis": "DIA",
+      "no": 4,
+      "benda": "kapur",
+      "satuan": "kubus kecil",
+      "n_satuan": 4,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa kubus kecil panjang kapur?",
+      "pilihan": {
+        "a": 4,
+        "b": 6,
+        "c": 1
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan kapur dan satu kubus kecil sebagai acuan, tanpa satuan lain yang tersusun lengkap. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: kapur di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-DIA-04",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kapur",
+          "satuan": "kubus kecil",
+          "n_satuan": 4,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: kapur di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "cc33fd9412254063b792859eb52b8ee1f9965e8ef928cbad520a931d0e88cf7f"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: kapur di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kapur",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kapur': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-DIA-05",
+      "jenis": "DIA",
+      "no": 5,
+      "benda": "kapur",
+      "satuan": "klip kertas",
+      "n_satuan": 3,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa klip kertas panjang kapur? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": 3,
+      "panduan": "Tampilkan kapur dan satu klip kertas sebagai acuan, tanpa satuan lain yang tersusun lengkap. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: kapur di satu sisi dan satu klip kertas sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 3.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-DIA-05",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kapur",
+          "satuan": "klip kertas",
+          "n_satuan": 3,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: kapur di satu sisi dan satu klip kertas sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "19d5674822b0e7a2a372fc94b38ae35dadd0eda382f22dca1c9e0113a2e6b2f6"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: kapur di satu sisi dan satu klip kertas sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kapur",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kapur': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-DIA-06",
+      "jenis": "DIA",
+      "no": 6,
+      "benda": "tongkat",
+      "satuan": "jari",
+      "n_satuan": 5,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa jari panjang tongkat?",
+      "pilihan": {
+        "a": 7,
+        "b": 2,
+        "c": 5
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan tongkat dan satu jari sebagai acuan, tanpa satuan lain yang tersusun lengkap. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: tongkat di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-DIA-06",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "tongkat",
+          "satuan": "jari",
+          "n_satuan": 5,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: tongkat di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0eae7183a1789703cbc3d3b39e188aac9665454f2f3906570a06c98188599e1e"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: tongkat di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "tongkat",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'tongkat': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-DIA-07",
+      "jenis": "DIA",
+      "no": 7,
+      "benda": "pensil",
+      "satuan": "kubus kecil",
+      "n_satuan": 5,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa kubus kecil panjang pensil?",
+      "pilihan": {
+        "a": 5,
+        "b": 8,
+        "c": 7
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan pensil dan satu kubus kecil sebagai acuan, tanpa satuan lain yang tersusun lengkap. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: pensil di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-DIA-07",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pensil",
+          "satuan": "kubus kecil",
+          "n_satuan": 5,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: pensil di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a3b512aa2bbeedcac00f7e156148dfc7f9642698e54f6a9de71a56d1e81269d3"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: pensil di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pensil",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pensil': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-DIA-08",
+      "jenis": "DIA",
+      "no": 8,
+      "benda": "crayon",
+      "satuan": "klip kertas",
+      "n_satuan": 2,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa klip kertas panjang crayon?",
+      "pilihan": {
+        "a": 2,
+        "b": 3,
+        "c": 5
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan crayon dan satu klip kertas sebagai acuan, tanpa satuan lain yang tersusun lengkap. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: crayon di satu sisi dan satu klip kertas sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-DIA-08",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "crayon",
+          "satuan": "klip kertas",
+          "n_satuan": 2,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: crayon di satu sisi dan satu klip kertas sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8139a6e2624408854720c7f07b03265c32096f7e567bd0193fe3e5a3f287a044"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: crayon di satu sisi dan satu klip kertas sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "crayon",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'crayon': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-DIA-09",
+      "jenis": "DIA",
+      "no": 9,
+      "benda": "pita",
+      "satuan": "koin",
+      "n_satuan": 4,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa koin panjang pita? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": 4,
+      "panduan": "Tampilkan pita dan satu koin sebagai acuan, tanpa satuan lain yang tersusun lengkap. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: pita di satu sisi dan satu koin sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 4.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-DIA-09",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pita",
+          "satuan": "koin",
+          "n_satuan": 4,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: pita di satu sisi dan satu koin sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b1c748d7a1a6481c6bafb2b5cfc957dd1c1c27589ba5c37c2362335f27345cb3"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: pita di satu sisi dan satu koin sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pita",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pita': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-DIA-10",
+      "jenis": "DIA",
+      "no": 10,
+      "benda": "crayon",
+      "satuan": "kubus kecil",
+      "n_satuan": 2,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa kubus kecil panjang crayon?",
+      "pilihan": {
+        "a": 3,
+        "b": 2,
+        "c": 5
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan crayon dan satu kubus kecil sebagai acuan, tanpa satuan lain yang tersusun lengkap. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: crayon di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-DIA-10",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "crayon",
+          "satuan": "kubus kecil",
+          "n_satuan": 2,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: crayon di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0951c6daabb054ab2681a1dde017f81d78713589e50af8f5c4c85e8a85207e74"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: crayon di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "crayon",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'crayon': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-PGT-01",
+      "jenis": "PGT",
+      "no": 1,
+      "benda": "crayon",
+      "satuan": "koin",
+      "n_satuan": 3,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa koin panjang crayon?",
+      "pilihan": {
+        "a": 5,
+        "b": 2,
+        "c": 3
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan crayon dan satu koin sebagai acuan, tanpa satuan lain yang tersusun lengkap. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Mengestimasi berarti menduga dengan beralasan, bukan menebak sembarangan. Lihat satu koin sebagai acuan, lalu bayangkan berapa kali koin itu memenuhi panjang bendanya. Perkiraan yang dekat sudah sangat baik.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: crayon di satu sisi dan satu koin sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-PGT-01",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "crayon",
+          "satuan": "koin",
+          "n_satuan": 3,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: crayon di satu sisi dan satu koin sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b7aae907ac657af88ce204101df55ddc7a0644b15d48d8a1760cf85bb9471b87"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: crayon di satu sisi dan satu koin sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "crayon",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'crayon': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-PGT-02",
+      "jenis": "PGT",
+      "no": 2,
+      "benda": "kapur",
+      "satuan": "jari",
+      "n_satuan": 4,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa jari panjang kapur?",
+      "pilihan": {
+        "a": 5,
+        "b": 3,
+        "c": 4
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan kapur dan satu jari sebagai acuan, tanpa satuan lain yang tersusun lengkap. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Mengestimasi berarti menduga dengan beralasan, bukan menebak sembarangan. Lihat satu jari sebagai acuan, lalu bayangkan berapa kali jari itu memenuhi panjang bendanya. Perkiraan yang dekat sudah sangat baik.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: kapur di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-PGT-02",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kapur",
+          "satuan": "jari",
+          "n_satuan": 4,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: kapur di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0715f60733479788a74ac6deac28740406c18755c802e853aa4975903091a291"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: kapur di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kapur",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kapur': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-PGT-03",
+      "jenis": "PGT",
+      "no": 3,
+      "benda": "penggaris",
+      "satuan": "klip kertas",
+      "n_satuan": 3,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa klip kertas panjang penggaris?",
+      "pilihan": {
+        "a": 3,
+        "b": 5,
+        "c": 1
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan penggaris dan satu klip kertas sebagai acuan, tanpa satuan lain yang tersusun lengkap. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Mengestimasi berarti menduga dengan beralasan, bukan menebak sembarangan. Lihat satu klip kertas sebagai acuan, lalu bayangkan berapa kali klip kertas itu memenuhi panjang bendanya. Perkiraan yang dekat sudah sangat baik.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: penggaris di satu sisi dan satu klip kertas sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-PGT-03",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "penggaris",
+          "satuan": "klip kertas",
+          "n_satuan": 3,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: penggaris di satu sisi dan satu klip kertas sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "89a6025192a4023373e443bad21353fa8c3db32ed4b56bc6dd1a30a858cf47ba"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: penggaris di satu sisi dan satu klip kertas sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-PGT-04",
+      "jenis": "PGT",
+      "no": 4,
+      "benda": "tongkat",
+      "satuan": "kubus kecil",
+      "n_satuan": 6,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa kubus kecil panjang tongkat?",
+      "pilihan": {
+        "a": 9,
+        "b": 5,
+        "c": 6
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan tongkat dan satu kubus kecil sebagai acuan, tanpa satuan lain yang tersusun lengkap. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Mengestimasi berarti menduga dengan beralasan, bukan menebak sembarangan. Lihat satu kubus kecil sebagai acuan, lalu bayangkan berapa kali kubus kecil itu memenuhi panjang bendanya. Perkiraan yang dekat sudah sangat baik.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: tongkat di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-PGT-04",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "tongkat",
+          "satuan": "kubus kecil",
+          "n_satuan": 6,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: tongkat di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7c910cde6034e1e8752b7af1252c99cf60c638efddb2cd3a2e86ae6d4e73f5b0"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: tongkat di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "tongkat",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'tongkat': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-PGT-05",
+      "jenis": "PGT",
+      "no": 5,
+      "benda": "pensil",
+      "satuan": "klip kertas",
+      "n_satuan": 3,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa klip kertas panjang pensil?",
+      "pilihan": {
+        "a": 2,
+        "b": 1,
+        "c": 3
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan pensil dan satu klip kertas sebagai acuan, tanpa satuan lain yang tersusun lengkap. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Mengestimasi berarti menduga dengan beralasan, bukan menebak sembarangan. Lihat satu klip kertas sebagai acuan, lalu bayangkan berapa kali klip kertas itu memenuhi panjang bendanya. Perkiraan yang dekat sudah sangat baik.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: pensil di satu sisi dan satu klip kertas sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-PGT-05",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pensil",
+          "satuan": "klip kertas",
+          "n_satuan": 3,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: pensil di satu sisi dan satu klip kertas sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "962f044e5da85981b3054034fc1803bcc9af25d042dd0ce33c386a258fee0650"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: pensil di satu sisi dan satu klip kertas sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pensil",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pensil': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-PGT-06",
+      "jenis": "PGT",
+      "no": 6,
+      "benda": "pensil",
+      "satuan": "klip kertas",
+      "n_satuan": 5,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa klip kertas panjang pensil? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": 5,
+      "panduan": "Tampilkan pensil dan satu klip kertas sebagai acuan, tanpa satuan lain yang tersusun lengkap. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Mengestimasi berarti menduga dengan beralasan, bukan menebak sembarangan. Lihat satu klip kertas sebagai acuan, lalu bayangkan berapa kali klip kertas itu memenuhi panjang bendanya. Perkiraan yang dekat sudah sangat baik.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: pensil di satu sisi dan satu klip kertas sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 5.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-PGT-06",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pensil",
+          "satuan": "klip kertas",
+          "n_satuan": 5,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: pensil di satu sisi dan satu klip kertas sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "53036e59d23dfcc23d9d3e19ce2a4f8a4916eea32146861c71d98b2eca6112ac"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: pensil di satu sisi dan satu klip kertas sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pensil",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pensil': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-PGT-07",
+      "jenis": "PGT",
+      "no": 7,
+      "benda": "penggaris",
+      "satuan": "jari",
+      "n_satuan": 3,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa jari panjang penggaris?",
+      "pilihan": {
+        "a": 3,
+        "b": 1,
+        "c": 2
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan penggaris dan satu jari sebagai acuan, tanpa satuan lain yang tersusun lengkap. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Mengestimasi berarti menduga dengan beralasan, bukan menebak sembarangan. Lihat satu jari sebagai acuan, lalu bayangkan berapa kali jari itu memenuhi panjang bendanya. Perkiraan yang dekat sudah sangat baik.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: penggaris di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-PGT-07",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "penggaris",
+          "satuan": "jari",
+          "n_satuan": 3,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: penggaris di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9129cc27add9cdd9573ea7fcdcb57af5c0a0244cadecb411e3b84e1e19489822"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: penggaris di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-PGT-08",
+      "jenis": "PGT",
+      "no": 8,
+      "benda": "pensil",
+      "satuan": "kubus kecil",
+      "n_satuan": 7,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa kubus kecil panjang pensil?",
+      "pilihan": {
+        "a": 10,
+        "b": 7,
+        "c": 5
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan pensil dan satu kubus kecil sebagai acuan, tanpa satuan lain yang tersusun lengkap. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Mengestimasi berarti menduga dengan beralasan, bukan menebak sembarangan. Lihat satu kubus kecil sebagai acuan, lalu bayangkan berapa kali kubus kecil itu memenuhi panjang bendanya. Perkiraan yang dekat sudah sangat baik.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: pensil di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-PGT-08",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pensil",
+          "satuan": "kubus kecil",
+          "n_satuan": 7,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: pensil di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b01b0d2be12fabd9a92a8138352a78c4850996a5ceeb50ed4018ce225cfd3034"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: pensil di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pensil",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pensil': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-PGT-09",
+      "jenis": "PGT",
+      "no": 9,
+      "benda": "penggaris",
+      "satuan": "kubus kecil",
+      "n_satuan": 4,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa kubus kecil panjang penggaris?",
+      "pilihan": {
+        "a": 2,
+        "b": 5,
+        "c": 4
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan penggaris dan satu kubus kecil sebagai acuan, tanpa satuan lain yang tersusun lengkap. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Mengestimasi berarti menduga dengan beralasan, bukan menebak sembarangan. Lihat satu kubus kecil sebagai acuan, lalu bayangkan berapa kali kubus kecil itu memenuhi panjang bendanya. Perkiraan yang dekat sudah sangat baik.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: penggaris di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-PGT-09",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "penggaris",
+          "satuan": "kubus kecil",
+          "n_satuan": 4,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: penggaris di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "44f21b305a7a20502a40188cbea4797de923fef13da498dd5e2898604225c792"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: penggaris di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-PGT-10",
+      "jenis": "PGT",
+      "no": 10,
+      "benda": "penggaris",
+      "satuan": "jari",
+      "n_satuan": 4,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa jari panjang penggaris?",
+      "pilihan": {
+        "a": 2,
+        "b": 6,
+        "c": 4
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan penggaris dan satu jari sebagai acuan, tanpa satuan lain yang tersusun lengkap. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Mengestimasi berarti menduga dengan beralasan, bukan menebak sembarangan. Lihat satu jari sebagai acuan, lalu bayangkan berapa kali jari itu memenuhi panjang bendanya. Perkiraan yang dekat sudah sangat baik.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: penggaris di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-PGT-10",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "penggaris",
+          "satuan": "jari",
+          "n_satuan": 4,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: penggaris di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b4485d32c410e83285cae1b3639028546fac8a20c3f2bfaaed7acbf8096215d2"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: penggaris di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-PYN-01",
+      "jenis": "PYN",
+      "no": 1,
+      "benda": "crayon",
+      "satuan": "jari",
+      "n_satuan": 5,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa jari panjang crayon?",
+      "pilihan": {
+        "a": 3,
+        "b": 7,
+        "c": 5
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan crayon dan satu jari sebagai acuan, tanpa satuan lain yang tersusun lengkap. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Mengestimasi adalah keterampilan yang dipakai setiap hari: menakar apakah lemari muat di sudut ruangan, atau apakah tas masih sanggup dibawa. Insinyur pun memulai setiap rancangan dengan perkiraan sebelum menghitung tepat!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: crayon di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-PYN-01",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "crayon",
+          "satuan": "jari",
+          "n_satuan": 5,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: crayon di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9cf21297d715cc6780c669a66083aa66c9297fb1b4a402f34035d95b72adeb3f"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: crayon di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "crayon",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'crayon': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-PYN-02",
+      "jenis": "PYN",
+      "no": 2,
+      "benda": "tongkat",
+      "satuan": "klip kertas",
+      "n_satuan": 10,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa klip kertas panjang tongkat?",
+      "pilihan": {
+        "a": 10,
+        "b": 7,
+        "c": 11
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan tongkat dan satu klip kertas sebagai acuan, tanpa satuan lain yang tersusun lengkap. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Mengestimasi adalah keterampilan yang dipakai setiap hari: menakar apakah lemari muat di sudut ruangan, atau apakah tas masih sanggup dibawa. Insinyur pun memulai setiap rancangan dengan perkiraan sebelum menghitung tepat!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: tongkat di satu sisi dan satu klip kertas sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-PYN-02",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "tongkat",
+          "satuan": "klip kertas",
+          "n_satuan": 10,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: tongkat di satu sisi dan satu klip kertas sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4b5110d885ff33c852b9f7e04719368686d9b381fbfc284144b91692e969a0d0"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: tongkat di satu sisi dan satu klip kertas sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "tongkat",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'tongkat': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-PYN-03",
+      "jenis": "PYN",
+      "no": 3,
+      "benda": "crayon",
+      "satuan": "kubus kecil",
+      "n_satuan": 9,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa kubus kecil panjang crayon? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": 9,
+      "panduan": "Tampilkan crayon dan satu kubus kecil sebagai acuan, tanpa satuan lain yang tersusun lengkap. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Mengestimasi adalah keterampilan yang dipakai setiap hari: menakar apakah lemari muat di sudut ruangan, atau apakah tas masih sanggup dibawa. Insinyur pun memulai setiap rancangan dengan perkiraan sebelum menghitung tepat!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: crayon di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 9.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-PYN-03",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "crayon",
+          "satuan": "kubus kecil",
+          "n_satuan": 9,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: crayon di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6bd70f66edebdbefbeca2450c1e3c48a31987a8d8b2cbbb6c1b391b753aeb31a"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: crayon di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "crayon",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'crayon': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-PYN-04",
+      "jenis": "PYN",
+      "no": 4,
+      "benda": "crayon",
+      "satuan": "kubus kecil",
+      "n_satuan": 5,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa kubus kecil panjang crayon?",
+      "pilihan": {
+        "a": 6,
+        "b": 2,
+        "c": 5
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan crayon dan satu kubus kecil sebagai acuan, tanpa satuan lain yang tersusun lengkap. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Mengestimasi adalah keterampilan yang dipakai setiap hari: menakar apakah lemari muat di sudut ruangan, atau apakah tas masih sanggup dibawa. Insinyur pun memulai setiap rancangan dengan perkiraan sebelum menghitung tepat!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: crayon di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-PYN-04",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "crayon",
+          "satuan": "kubus kecil",
+          "n_satuan": 5,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: crayon di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "230bf3c07f628daf23289f4ed80ca67686ad31db8d371c233e8ed1f13441988f"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: crayon di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "crayon",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'crayon': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-PYN-05",
+      "jenis": "PYN",
+      "no": 5,
+      "benda": "tongkat",
+      "satuan": "jari",
+      "n_satuan": 9,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa jari panjang tongkat?",
+      "pilihan": {
+        "a": 7,
+        "b": 12,
+        "c": 9
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan tongkat dan satu jari sebagai acuan, tanpa satuan lain yang tersusun lengkap. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Mengestimasi adalah keterampilan yang dipakai setiap hari: menakar apakah lemari muat di sudut ruangan, atau apakah tas masih sanggup dibawa. Insinyur pun memulai setiap rancangan dengan perkiraan sebelum menghitung tepat!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: tongkat di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-PYN-05",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "tongkat",
+          "satuan": "jari",
+          "n_satuan": 9,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: tongkat di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "2c19384203452c21f63373746daa71a03452079a21991934d0aecd43e4e8b54b"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: tongkat di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "tongkat",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'tongkat': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-PYN-06",
+      "jenis": "PYN",
+      "no": 6,
+      "benda": "crayon",
+      "satuan": "jari",
+      "n_satuan": 8,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa jari panjang crayon? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": 8,
+      "panduan": "Tampilkan crayon dan satu jari sebagai acuan, tanpa satuan lain yang tersusun lengkap. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Mengestimasi adalah keterampilan yang dipakai setiap hari: menakar apakah lemari muat di sudut ruangan, atau apakah tas masih sanggup dibawa. Insinyur pun memulai setiap rancangan dengan perkiraan sebelum menghitung tepat!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: crayon di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 8.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-PYN-06",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "crayon",
+          "satuan": "jari",
+          "n_satuan": 8,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: crayon di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "67727e111b6364fd81dbbb204e9f3b2e522694ffd489b00be2c2805e4ce04166"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: crayon di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "crayon",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'crayon': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-PYN-07",
+      "jenis": "PYN",
+      "no": 7,
+      "benda": "tongkat",
+      "satuan": "jari",
+      "n_satuan": 6,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa jari panjang tongkat?",
+      "pilihan": {
+        "a": 6,
+        "b": 8,
+        "c": 9
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan tongkat dan satu jari sebagai acuan, tanpa satuan lain yang tersusun lengkap. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Mengestimasi adalah keterampilan yang dipakai setiap hari: menakar apakah lemari muat di sudut ruangan, atau apakah tas masih sanggup dibawa. Insinyur pun memulai setiap rancangan dengan perkiraan sebelum menghitung tepat!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: tongkat di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-PYN-07",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "tongkat",
+          "satuan": "jari",
+          "n_satuan": 6,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: tongkat di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d68d116c8d6c2dffe810aacc48292dd2e346029a6d81548d028230b0155ba467"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: tongkat di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "tongkat",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'tongkat': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-PYN-08",
+      "jenis": "PYN",
+      "no": 8,
+      "benda": "crayon",
+      "satuan": "jari",
+      "n_satuan": 6,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa jari panjang crayon?",
+      "pilihan": {
+        "a": 5,
+        "b": 6,
+        "c": 9
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan crayon dan satu jari sebagai acuan, tanpa satuan lain yang tersusun lengkap. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Mengestimasi adalah keterampilan yang dipakai setiap hari: menakar apakah lemari muat di sudut ruangan, atau apakah tas masih sanggup dibawa. Insinyur pun memulai setiap rancangan dengan perkiraan sebelum menghitung tepat!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: crayon di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-PYN-08",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "crayon",
+          "satuan": "jari",
+          "n_satuan": 6,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: crayon di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8e946076be6fcaa345f5196dc551d55d6a31339710a7ccfb2616fb30a627217b"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: crayon di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "crayon",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'crayon': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-PYN-09",
+      "jenis": "PYN",
+      "no": 9,
+      "benda": "penggaris",
+      "satuan": "koin",
+      "n_satuan": 5,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa koin panjang penggaris?",
+      "pilihan": {
+        "a": 5,
+        "b": 6,
+        "c": 2
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan penggaris dan satu koin sebagai acuan, tanpa satuan lain yang tersusun lengkap. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Mengestimasi adalah keterampilan yang dipakai setiap hari: menakar apakah lemari muat di sudut ruangan, atau apakah tas masih sanggup dibawa. Insinyur pun memulai setiap rancangan dengan perkiraan sebelum menghitung tepat!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: penggaris di satu sisi dan satu koin sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-PYN-09",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "penggaris",
+          "satuan": "koin",
+          "n_satuan": 5,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: penggaris di satu sisi dan satu koin sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "43849cf65b1dba3f5b1df8b3f65cbb32331aa926bb82493ce2e73d8ca4c5655a"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: penggaris di satu sisi dan satu koin sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-PYN-10",
+      "jenis": "PYN",
+      "no": 10,
+      "benda": "kapur",
+      "satuan": "kubus kecil",
+      "n_satuan": 9,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa kubus kecil panjang kapur?",
+      "pilihan": {
+        "a": 12,
+        "b": 9,
+        "c": 8
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan kapur dan satu kubus kecil sebagai acuan, tanpa satuan lain yang tersusun lengkap. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Mengestimasi adalah keterampilan yang dipakai setiap hari: menakar apakah lemari muat di sudut ruangan, atau apakah tas masih sanggup dibawa. Insinyur pun memulai setiap rancangan dengan perkiraan sebelum menghitung tepat!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: kapur di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-PYN-10",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kapur",
+          "satuan": "kubus kecil",
+          "n_satuan": 9,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: kapur di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "205fd150da3edbaa5fddd0ab6c2378111d3e000d467710cfd4a9ee01adcb62b9"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: kapur di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kapur",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kapur': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-CU-01",
+      "jenis": "CU",
+      "no": 1,
+      "benda": "pensil",
+      "satuan": "kubus kecil",
+      "n_satuan": 3,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa kubus kecil panjang pensil?",
+      "pilihan": {
+        "a": 3,
+        "b": 4,
+        "c": 2
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan pensil dan satu kubus kecil sebagai acuan, tanpa satuan lain yang tersusun lengkap. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: pensil di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-CU-01",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pensil",
+          "satuan": "kubus kecil",
+          "n_satuan": 3,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: pensil di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6dfefa31e7203b3e0d5a20f8258b1518163cf3ee7930935f33610ed9a2c2dde3"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: pensil di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pensil",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pensil': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-CU-02",
+      "jenis": "CU",
+      "no": 2,
+      "benda": "pita",
+      "satuan": "koin",
+      "n_satuan": 8,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa koin panjang pita?",
+      "pilihan": {
+        "a": 10,
+        "b": 6,
+        "c": 8
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan pita dan satu koin sebagai acuan, tanpa satuan lain yang tersusun lengkap. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: pita di satu sisi dan satu koin sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-CU-02",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pita",
+          "satuan": "koin",
+          "n_satuan": 8,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: pita di satu sisi dan satu koin sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b165598ac9edd9fd0806497f92192794002c0a5c42d98176cccc03434851056a"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: pita di satu sisi dan satu koin sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pita",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pita': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-CU-03",
+      "jenis": "CU",
+      "no": 3,
+      "benda": "sedotan",
+      "satuan": "jari",
+      "n_satuan": 2,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa jari panjang sedotan? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": 2,
+      "panduan": "Tampilkan sedotan dan satu jari sebagai acuan, tanpa satuan lain yang tersusun lengkap. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: sedotan di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 2.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-CU-03",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "sedotan",
+          "satuan": "jari",
+          "n_satuan": 2,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: sedotan di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "02ea2bea63046718fb1be540a9dbee26dbb8f31c734e357a98d1355f1e8aa3e3"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: sedotan di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "sedotan",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'sedotan': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-CU-04",
+      "jenis": "CU",
+      "no": 4,
+      "benda": "pensil",
+      "satuan": "koin",
+      "n_satuan": 5,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa koin panjang pensil?",
+      "pilihan": {
+        "a": 3,
+        "b": 5,
+        "c": 6
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan pensil dan satu koin sebagai acuan, tanpa satuan lain yang tersusun lengkap. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: pensil di satu sisi dan satu koin sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-CU-04",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pensil",
+          "satuan": "koin",
+          "n_satuan": 5,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: pensil di satu sisi dan satu koin sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c241999d2564bc4ad04d837748bf70c64eb485893e709cd060009d745ff007ff"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: pensil di satu sisi dan satu koin sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pensil",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pensil': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-CU-05",
+      "jenis": "CU",
+      "no": 5,
+      "benda": "penggaris",
+      "satuan": "kubus kecil",
+      "n_satuan": 7,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa kubus kecil panjang penggaris?",
+      "pilihan": {
+        "a": 6,
+        "b": 7,
+        "c": 4
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan penggaris dan satu kubus kecil sebagai acuan, tanpa satuan lain yang tersusun lengkap. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: penggaris di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-CU-05",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "penggaris",
+          "satuan": "kubus kecil",
+          "n_satuan": 7,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: penggaris di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "781e2187afa2756b686553bffb1ef173c30669e88dc77cb2691a940314d6c5dd"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: penggaris di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-CU-06",
+      "jenis": "CU",
+      "no": 6,
+      "benda": "tongkat",
+      "satuan": "klip kertas",
+      "n_satuan": 7,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa klip kertas panjang tongkat? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": 7,
+      "panduan": "Tampilkan tongkat dan satu klip kertas sebagai acuan, tanpa satuan lain yang tersusun lengkap. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: tongkat di satu sisi dan satu klip kertas sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 7.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-CU-06",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "tongkat",
+          "satuan": "klip kertas",
+          "n_satuan": 7,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: tongkat di satu sisi dan satu klip kertas sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "61e0cf30dd49405f9f551de259769cda778c2603fc3767408da6cb9fa39a4ffc"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: tongkat di satu sisi dan satu klip kertas sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "tongkat",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'tongkat': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-CU-07",
+      "jenis": "CU",
+      "no": 7,
+      "benda": "penggaris",
+      "satuan": "jari",
+      "n_satuan": 5,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa jari panjang penggaris?",
+      "pilihan": {
+        "a": 4,
+        "b": 5,
+        "c": 3
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan penggaris dan satu jari sebagai acuan, tanpa satuan lain yang tersusun lengkap. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: penggaris di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-CU-07",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "penggaris",
+          "satuan": "jari",
+          "n_satuan": 5,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: penggaris di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f762ad0d8bb23441c95213bffe0fca7a48cb11ca56161cedf068f4a2be5e2aac"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: penggaris di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-CU-08",
+      "jenis": "CU",
+      "no": 8,
+      "benda": "penggaris",
+      "satuan": "kubus kecil",
+      "n_satuan": 6,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa kubus kecil panjang penggaris?",
+      "pilihan": {
+        "a": 3,
+        "b": 6,
+        "c": 5
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan penggaris dan satu kubus kecil sebagai acuan, tanpa satuan lain yang tersusun lengkap. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: penggaris di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-CU-08",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "penggaris",
+          "satuan": "kubus kecil",
+          "n_satuan": 6,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: penggaris di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "fe8726c50f9bb7c9550d9a7b9995a38aecbaac8084739251a1fc32689098f46b"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: penggaris di satu sisi dan satu kubus kecil sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-CU-09",
+      "jenis": "CU",
+      "no": 9,
+      "benda": "pensil",
+      "satuan": "koin",
+      "n_satuan": 3,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa koin panjang pensil?",
+      "pilihan": {
+        "a": 5,
+        "b": 1,
+        "c": 3
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan pensil dan satu koin sebagai acuan, tanpa satuan lain yang tersusun lengkap. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: pensil di satu sisi dan satu koin sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-CU-09",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pensil",
+          "satuan": "koin",
+          "n_satuan": 3,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: pensil di satu sisi dan satu koin sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "53193680d0be58b716749986f62e413880b097fc6c5bfa4e1ebd7a6e39b7ad9a"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: pensil di satu sisi dan satu koin sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pensil",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pensil': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K2-P.5-KM02-I01-CU-10",
+      "jenis": "CU",
+      "no": 10,
+      "benda": "penggaris",
+      "satuan": "jari",
+      "n_satuan": 7,
+      "dimensi": "panjang",
+      "pertanyaan": "Kira-kira berapa jari panjang penggaris? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": 7,
+      "panduan": "Tampilkan penggaris dan satu jari sebagai acuan, tanpa satuan lain yang tersusun lengkap. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua gambar berdampingan: penggaris di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 7.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.5-KM02-I01-CU-10",
+        "indikator_id": "IDR-MTK-A-K2-P.5-KM02-I01",
+        "template": "perkiraan_panjang",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "penggaris",
+          "satuan": "jari",
+          "n_satuan": 7,
+          "dimensi": "panjang"
+        },
+        "deskripsi_gambar": "Dua gambar berdampingan: penggaris di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "aa28936aa2a2ceb2fd54e6ef44666be011a3c6529e09079ab908dfe3c5d8d991"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua gambar berdampingan: penggaris di satu sisi dan satu jari sebagai acuan di sisi lain; satuan acuan hanya satu buah yang tampak; tidak ada deretan satuan pengukur lengkap. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    }
+  ]
+}

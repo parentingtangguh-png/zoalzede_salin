@@ -1,0 +1,2027 @@
+{
+  "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+  "metode_penilaian": "Bervariasi",
+  "total_soal": 40,
+  "soal": [
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-DIA-01",
+      "jenis": "DIA",
+      "no": 1,
+      "benda": "lantai",
+      "bangun": "persegi",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "persegi",
+      "panduan": "Tampilkan gambar lantai. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: lantai yang berbentuk persegi; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: persegi.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-DIA-01",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "lantai",
+          "bangun": "persegi"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: lantai yang berbentuk persegi; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8aee6f3c1f015ea6aae98dedf1b10452f4f3eaab87019cb710d874f3fe6a3ffb"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: lantai yang berbentuk persegi; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "lantai",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'lantai': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "persegi",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-DIA-02",
+      "jenis": "DIA",
+      "no": 2,
+      "benda": "stempel",
+      "bangun": "persegi",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa?",
+      "pilihan": {
+        "a": "persegi",
+        "b": "persegi panjang",
+        "c": "segitiga"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan gambar stempel. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: stempel yang berbentuk persegi; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-DIA-02",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "stempel",
+          "bangun": "persegi"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: stempel yang berbentuk persegi; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "be05b94f7d86a1ef788b276f5ef83bbff8b773ae0f8b751561be10c4346237c9"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: stempel yang berbentuk persegi; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "persegi",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "stempel",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'stempel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-DIA-03",
+      "jenis": "DIA",
+      "no": 3,
+      "benda": "kotak tisu",
+      "bangun": "persegi",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa?",
+      "pilihan": {
+        "a": "persegi",
+        "b": "segitiga",
+        "c": "persegi panjang"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan gambar kotak tisu. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: kotak tisu yang berbentuk persegi; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-DIA-03",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kotak tisu",
+          "bangun": "persegi"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: kotak tisu yang berbentuk persegi; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ee061bdc5c191137632998fd58af1c557fc645d8a5af0941526d75beb0b5508e"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: kotak tisu yang berbentuk persegi; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kotak tisu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kotak tisu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "persegi",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-DIA-04",
+      "jenis": "DIA",
+      "no": 4,
+      "benda": "papan catur",
+      "bangun": "persegi",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa?",
+      "pilihan": {
+        "a": "segitiga",
+        "b": "persegi panjang",
+        "c": "persegi"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan gambar papan catur. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: papan catur yang berbentuk persegi; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-DIA-04",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "papan catur",
+          "bangun": "persegi"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: papan catur yang berbentuk persegi; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "597e7b8b133ff5c2c0f050a76b215bf3239ae93a0bf010ed8ed68cd895816b02"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: papan catur yang berbentuk persegi; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "papan catur",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'papan catur': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "persegi",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-DIA-05",
+      "jenis": "DIA",
+      "no": 5,
+      "benda": "cermin",
+      "bangun": "persegi",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa?",
+      "pilihan": {
+        "a": "persegi panjang",
+        "b": "segitiga",
+        "c": "persegi"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan gambar cermin. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: cermin yang berbentuk persegi; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-DIA-05",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "cermin",
+          "bangun": "persegi"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: cermin yang berbentuk persegi; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8d2db61f8a87f15d6e7ea9f96bb54e2ed11415c59a9e5fdc122eadbe6ba84cce"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: cermin yang berbentuk persegi; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "cermin",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'cermin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "persegi",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-DIA-06",
+      "jenis": "DIA",
+      "no": 6,
+      "benda": "roti tawar",
+      "bangun": "persegi",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa?",
+      "pilihan": {
+        "a": "persegi panjang",
+        "b": "segitiga",
+        "c": "persegi"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan gambar roti tawar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: roti tawar yang berbentuk persegi; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-DIA-06",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "roti tawar",
+          "bangun": "persegi"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: roti tawar yang berbentuk persegi; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9e8a7572fb1cd0029a5d9664ba6b1d95ca6228dad5458814355dd433ec212f2d"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: roti tawar yang berbentuk persegi; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "persegi",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "roti tawar",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'roti tawar': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-DIA-07",
+      "jenis": "DIA",
+      "no": 7,
+      "benda": "bantal",
+      "bangun": "persegi",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa?",
+      "pilihan": {
+        "a": "persegi",
+        "b": "segitiga",
+        "c": "persegi panjang"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan gambar bantal. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: bantal yang berbentuk persegi; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-DIA-07",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "bantal",
+          "bangun": "persegi"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: bantal yang berbentuk persegi; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a485144b8eeb2895dfc15e43771fa6a9b427c9cddc54de7c86be5f061faae38e"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: bantal yang berbentuk persegi; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "bantal",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'bantal': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "persegi",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-DIA-08",
+      "jenis": "DIA",
+      "no": 8,
+      "benda": "ubin",
+      "bangun": "persegi",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "persegi",
+      "panduan": "Tampilkan gambar ubin. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: ubin yang berbentuk persegi; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: persegi.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-DIA-08",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "ubin",
+          "bangun": "persegi"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: ubin yang berbentuk persegi; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "003c76271802201ff5c6f5605badd1a9af6b08fedd287c19416d28b56691a324"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: ubin yang berbentuk persegi; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "persegi",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "ubin",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'ubin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-DIA-09",
+      "jenis": "DIA",
+      "no": 9,
+      "benda": "kertas origami",
+      "bangun": "persegi",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa?",
+      "pilihan": {
+        "a": "persegi",
+        "b": "segitiga",
+        "c": "persegi panjang"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan gambar kertas origami. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: kertas origami yang berbentuk persegi; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-DIA-09",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kertas origami",
+          "bangun": "persegi"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: kertas origami yang berbentuk persegi; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "869e126adcba1e3b78e6083fcd8543e10561a9267732b49ab2c5b85fe03884c0"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: kertas origami yang berbentuk persegi; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kertas origami",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kertas origami': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "persegi",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-DIA-10",
+      "jenis": "DIA",
+      "no": 10,
+      "benda": "kue kotak",
+      "bangun": "persegi",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa?",
+      "pilihan": {
+        "a": "persegi panjang",
+        "b": "persegi",
+        "c": "segitiga"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan gambar kue kotak. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: kue kotak yang berbentuk persegi; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-DIA-10",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kue kotak",
+          "bangun": "persegi"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: kue kotak yang berbentuk persegi; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6aa5b88b6ca84d55e0f881b89afec7adf1fa9effc778ae4b22e2d246ab256476"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: kue kotak yang berbentuk persegi; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kue kotak",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kue kotak': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "persegi",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-PGT-01",
+      "jenis": "PGT",
+      "no": 1,
+      "benda": "layar TV",
+      "bangun": "persegi panjang",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "persegi panjang",
+      "panduan": "Tampilkan gambar layar TV. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Bangun datar adalah bentuk yang punya panjang dan lebar. Segitiga punya 3 sisi, persegi punya 4 sisi sama panjang, persegi panjang punya 4 sisi, dan lingkaran tidak punya sisi lurus. Coba kenali bangun datar dalam gambar ini.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: layar TV yang berbentuk persegi panjang; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: persegi panjang.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-PGT-01",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "layar TV",
+          "bangun": "persegi panjang"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: layar TV yang berbentuk persegi panjang; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e1f0b089272411a31d132725110427b8e883bf983faa3e0c53bdb0bfa4750782"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: layar TV yang berbentuk persegi panjang; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "layar TV",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'layar TV': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "persegi panjang",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi panjang': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-PGT-02",
+      "jenis": "PGT",
+      "no": 2,
+      "benda": "penggaris",
+      "bangun": "persegi panjang",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa?",
+      "pilihan": {
+        "a": "segitiga",
+        "b": "persegi panjang",
+        "c": "persegi"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan gambar penggaris. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Bangun datar adalah bentuk yang punya panjang dan lebar. Segitiga punya 3 sisi, persegi punya 4 sisi sama panjang, persegi panjang punya 4 sisi, dan lingkaran tidak punya sisi lurus. Coba kenali bangun datar dalam gambar ini.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: penggaris yang berbentuk persegi panjang; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-PGT-02",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "penggaris",
+          "bangun": "persegi panjang"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: penggaris yang berbentuk persegi panjang; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d6d59b44f2fb3e2bc932b4501782a5a5f2bc8305ac9cb4b88f6a6addacfe789f"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: penggaris yang berbentuk persegi panjang; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "penggaris",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penggaris': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "persegi panjang",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi panjang': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-PGT-03",
+      "jenis": "PGT",
+      "no": 3,
+      "benda": "buku",
+      "bangun": "persegi panjang",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa?",
+      "pilihan": {
+        "a": "persegi panjang",
+        "b": "persegi",
+        "c": "segitiga"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan gambar buku. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Bangun datar adalah bentuk yang punya panjang dan lebar. Segitiga punya 3 sisi, persegi punya 4 sisi sama panjang, persegi panjang punya 4 sisi, dan lingkaran tidak punya sisi lurus. Coba kenali bangun datar dalam gambar ini.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: buku yang berbentuk persegi panjang; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-PGT-03",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "buku",
+          "bangun": "persegi panjang"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: buku yang berbentuk persegi panjang; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "2b1abe2de30ce311c37af9c205d9e96da8feecabdbb64ec5e92a283307f45551"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: buku yang berbentuk persegi panjang; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "buku",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'buku': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "persegi panjang",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi panjang': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-PGT-04",
+      "jenis": "PGT",
+      "no": 4,
+      "benda": "bantal sofa",
+      "bangun": "persegi panjang",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa?",
+      "pilihan": {
+        "a": "segitiga",
+        "b": "persegi panjang",
+        "c": "persegi"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan gambar bantal sofa. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Bangun datar adalah bentuk yang punya panjang dan lebar. Segitiga punya 3 sisi, persegi punya 4 sisi sama panjang, persegi panjang punya 4 sisi, dan lingkaran tidak punya sisi lurus. Coba kenali bangun datar dalam gambar ini.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: bantal sofa yang berbentuk persegi panjang; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-PGT-04",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "bantal sofa",
+          "bangun": "persegi panjang"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: bantal sofa yang berbentuk persegi panjang; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "06d0bd4a00b19737b36fd3474c2c04d224d66cfa7edd8787ea62880f705de777"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: bantal sofa yang berbentuk persegi panjang; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "bantal sofa",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'bantal sofa': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "persegi panjang",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi panjang': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-PGT-05",
+      "jenis": "PGT",
+      "no": 5,
+      "benda": "kartu nama",
+      "bangun": "persegi panjang",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "persegi panjang",
+      "panduan": "Tampilkan gambar kartu nama. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Bangun datar adalah bentuk yang punya panjang dan lebar. Segitiga punya 3 sisi, persegi punya 4 sisi sama panjang, persegi panjang punya 4 sisi, dan lingkaran tidak punya sisi lurus. Coba kenali bangun datar dalam gambar ini.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: kartu nama yang berbentuk persegi panjang; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: persegi panjang.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-PGT-05",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kartu nama",
+          "bangun": "persegi panjang"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: kartu nama yang berbentuk persegi panjang; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "66bdf2f4143507f169db7c52afe63247adde497e8bbd4cad1a771ae7614f3c69"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: kartu nama yang berbentuk persegi panjang; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kartu nama",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kartu nama': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "persegi panjang",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi panjang': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-PGT-06",
+      "jenis": "PGT",
+      "no": 6,
+      "benda": "papan tulis",
+      "bangun": "persegi panjang",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa?",
+      "pilihan": {
+        "a": "persegi panjang",
+        "b": "segitiga",
+        "c": "persegi"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan gambar papan tulis. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Bangun datar adalah bentuk yang punya panjang dan lebar. Segitiga punya 3 sisi, persegi punya 4 sisi sama panjang, persegi panjang punya 4 sisi, dan lingkaran tidak punya sisi lurus. Coba kenali bangun datar dalam gambar ini.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: papan tulis yang berbentuk persegi panjang; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-PGT-06",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "papan tulis",
+          "bangun": "persegi panjang"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: papan tulis yang berbentuk persegi panjang; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7bca7ef76e6fa24cb008b029acc542579d6c503450e405b29c26d7e2ff5d19a3"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: papan tulis yang berbentuk persegi panjang; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "papan tulis",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'papan tulis': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "persegi panjang",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi panjang': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-PGT-07",
+      "jenis": "PGT",
+      "no": 7,
+      "benda": "amplop",
+      "bangun": "persegi panjang",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa?",
+      "pilihan": {
+        "a": "persegi panjang",
+        "b": "segitiga",
+        "c": "persegi"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan gambar amplop. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Bangun datar adalah bentuk yang punya panjang dan lebar. Segitiga punya 3 sisi, persegi punya 4 sisi sama panjang, persegi panjang punya 4 sisi, dan lingkaran tidak punya sisi lurus. Coba kenali bangun datar dalam gambar ini.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: amplop yang berbentuk persegi panjang; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-PGT-07",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "amplop",
+          "bangun": "persegi panjang"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: amplop yang berbentuk persegi panjang; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d0830494a64c54e6bfc3aaf7fba51fe3231737b14935b1db9f28035d9b6ab25b"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: amplop yang berbentuk persegi panjang; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "amplop",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'amplop': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "persegi panjang",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi panjang': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-PGT-08",
+      "jenis": "PGT",
+      "no": 8,
+      "benda": "bendera",
+      "bangun": "persegi panjang",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "persegi panjang",
+      "panduan": "Tampilkan gambar bendera. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Bangun datar adalah bentuk yang punya panjang dan lebar. Segitiga punya 3 sisi, persegi punya 4 sisi sama panjang, persegi panjang punya 4 sisi, dan lingkaran tidak punya sisi lurus. Coba kenali bangun datar dalam gambar ini.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: bendera yang berbentuk persegi panjang; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: persegi panjang.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-PGT-08",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "bendera",
+          "bangun": "persegi panjang"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: bendera yang berbentuk persegi panjang; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "bc997f948670b01e6bc74f1bc7931772ff3d273329cd9aa97460d51af2019a2a"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: bendera yang berbentuk persegi panjang; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "bendera",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'bendera': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "persegi panjang",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi panjang': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-PGT-09",
+      "jenis": "PGT",
+      "no": 9,
+      "benda": "pintu",
+      "bangun": "persegi panjang",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa?",
+      "pilihan": {
+        "a": "segitiga",
+        "b": "persegi panjang",
+        "c": "persegi"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan gambar pintu. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Bangun datar adalah bentuk yang punya panjang dan lebar. Segitiga punya 3 sisi, persegi punya 4 sisi sama panjang, persegi panjang punya 4 sisi, dan lingkaran tidak punya sisi lurus. Coba kenali bangun datar dalam gambar ini.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: pintu yang berbentuk persegi panjang; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-PGT-09",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pintu",
+          "bangun": "persegi panjang"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: pintu yang berbentuk persegi panjang; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4c6ab6aa1b7d492bfa965c640253333d344e52fe60f72133a2f21cd5e091d49a"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: pintu yang berbentuk persegi panjang; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "persegi panjang",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi panjang': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "pintu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pintu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-PGT-10",
+      "jenis": "PGT",
+      "no": 10,
+      "benda": "kertas HVS",
+      "bangun": "persegi panjang",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa?",
+      "pilihan": {
+        "a": "segitiga",
+        "b": "persegi panjang",
+        "c": "persegi"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan gambar kertas HVS. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Bangun datar adalah bentuk yang punya panjang dan lebar. Segitiga punya 3 sisi, persegi punya 4 sisi sama panjang, persegi panjang punya 4 sisi, dan lingkaran tidak punya sisi lurus. Coba kenali bangun datar dalam gambar ini.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: kertas HVS yang berbentuk persegi panjang; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-PGT-10",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kertas HVS",
+          "bangun": "persegi panjang"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: kertas HVS yang berbentuk persegi panjang; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "74b126498c4b1f476a25252049b9ca957a21acd1d6200470bab841f86c158519"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: kertas HVS yang berbentuk persegi panjang; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "kertas HVS",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kertas HVS': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "persegi panjang",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi panjang': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-PYN-01",
+      "jenis": "PYN",
+      "no": 1,
+      "benda": "roda",
+      "bangun": "lingkaran",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa?",
+      "pilihan": {
+        "a": "lingkaran",
+        "b": "persegi",
+        "c": "segitiga"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan gambar roda. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Bangun datar ada di sekitar kita! Roda = lingkaran, pintu = persegi panjang, atap rumah = segitiga, ubin lantai = persegi. Dapatkah kamu menemukan bangun datar lain di sekitarmu?",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: roda yang berbentuk lingkaran; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-PYN-01",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "roda",
+          "bangun": "lingkaran"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: roda yang berbentuk lingkaran; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "28dd19bdfebc6dec1565e2afac5b10e798e8a683e01091f89cebe05401cf8bf0"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: roda yang berbentuk lingkaran; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "lingkaran",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'lingkaran': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "roda",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'roda': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-PYN-02",
+      "jenis": "PYN",
+      "no": 2,
+      "benda": "gelang",
+      "bangun": "lingkaran",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lingkaran",
+      "panduan": "Tampilkan gambar gelang. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Bangun datar ada di sekitar kita! Roda = lingkaran, pintu = persegi panjang, atap rumah = segitiga, ubin lantai = persegi. Dapatkah kamu menemukan bangun datar lain di sekitarmu?",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: gelang yang berbentuk lingkaran; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lingkaran.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-PYN-02",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "gelang",
+          "bangun": "lingkaran"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: gelang yang berbentuk lingkaran; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "272ba6bce702d9d9702944df3d9c4b2f019dcb9718508a58cdef6e2cbdcb457d"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: gelang yang berbentuk lingkaran; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "gelang",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'gelang': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "lingkaran",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'lingkaran': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-PYN-03",
+      "jenis": "PYN",
+      "no": 3,
+      "benda": "balon",
+      "bangun": "lingkaran",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa?",
+      "pilihan": {
+        "a": "segitiga",
+        "b": "persegi",
+        "c": "lingkaran"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan gambar balon. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Bangun datar ada di sekitar kita! Roda = lingkaran, pintu = persegi panjang, atap rumah = segitiga, ubin lantai = persegi. Dapatkah kamu menemukan bangun datar lain di sekitarmu?",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: balon yang berbentuk lingkaran; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-PYN-03",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "balon",
+          "bangun": "lingkaran"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: balon yang berbentuk lingkaran; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3f97ea4990bdbba5da0678201a700d2495855ac25a10b4770cffb23cb73fa364"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: balon yang berbentuk lingkaran; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "balon",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'balon': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "lingkaran",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'lingkaran': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-PYN-04",
+      "jenis": "PYN",
+      "no": 4,
+      "benda": "jam dinding",
+      "bangun": "lingkaran",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa?",
+      "pilihan": {
+        "a": "segitiga",
+        "b": "persegi",
+        "c": "lingkaran"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan gambar jam dinding. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Bangun datar ada di sekitar kita! Roda = lingkaran, pintu = persegi panjang, atap rumah = segitiga, ubin lantai = persegi. Dapatkah kamu menemukan bangun datar lain di sekitarmu?",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: jam dinding yang berbentuk lingkaran; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-PYN-04",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "jam dinding",
+          "bangun": "lingkaran"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: jam dinding yang berbentuk lingkaran; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "188761e5e8eec887cac44dec97a8c0d0ef8cc1d3098ab61c6df79f03ffdcffee"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: jam dinding yang berbentuk lingkaran; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "jam dinding",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'jam dinding': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "lingkaran",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'lingkaran': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-PYN-05",
+      "jenis": "PYN",
+      "no": 5,
+      "benda": "cermin bundar",
+      "bangun": "lingkaran",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa?",
+      "pilihan": {
+        "a": "segitiga",
+        "b": "lingkaran",
+        "c": "persegi"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan gambar cermin bundar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Bangun datar ada di sekitar kita! Roda = lingkaran, pintu = persegi panjang, atap rumah = segitiga, ubin lantai = persegi. Dapatkah kamu menemukan bangun datar lain di sekitarmu?",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: cermin bundar yang berbentuk lingkaran; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-PYN-05",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "cermin bundar",
+          "bangun": "lingkaran"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: cermin bundar yang berbentuk lingkaran; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4ba3cbdb324ac9ec77b21e86c2acc6c269edec97b552ef1b68c335d27333c8b9"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: cermin bundar yang berbentuk lingkaran; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "cermin bundar",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'cermin bundar': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "lingkaran",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'lingkaran': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-PYN-06",
+      "jenis": "PYN",
+      "no": 6,
+      "benda": "pizza",
+      "bangun": "lingkaran",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa?",
+      "pilihan": {
+        "a": "lingkaran",
+        "b": "segitiga",
+        "c": "persegi"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan gambar pizza. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Bangun datar ada di sekitar kita! Roda = lingkaran, pintu = persegi panjang, atap rumah = segitiga, ubin lantai = persegi. Dapatkah kamu menemukan bangun datar lain di sekitarmu?",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: pizza yang berbentuk lingkaran; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-PYN-06",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pizza",
+          "bangun": "lingkaran"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: pizza yang berbentuk lingkaran; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d384e752e8afdedb437395fa1bf14218087421964354ea9c3611fc19bf054977"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: pizza yang berbentuk lingkaran; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "lingkaran",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'lingkaran': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "pizza",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pizza': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-PYN-07",
+      "jenis": "PYN",
+      "no": 7,
+      "benda": "tutup botol",
+      "bangun": "lingkaran",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa?",
+      "pilihan": {
+        "a": "lingkaran",
+        "b": "segitiga",
+        "c": "persegi"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan gambar tutup botol. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Bangun datar ada di sekitar kita! Roda = lingkaran, pintu = persegi panjang, atap rumah = segitiga, ubin lantai = persegi. Dapatkah kamu menemukan bangun datar lain di sekitarmu?",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: tutup botol yang berbentuk lingkaran; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-PYN-07",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "tutup botol",
+          "bangun": "lingkaran"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: tutup botol yang berbentuk lingkaran; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "347e6e6c43f06e4164186d99d51fa196f26bfac97b0cc92e512dd0b970a5272c"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: tutup botol yang berbentuk lingkaran; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "lingkaran",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'lingkaran': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "tutup botol",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'tutup botol': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-PYN-08",
+      "jenis": "PYN",
+      "no": 8,
+      "benda": "piring",
+      "bangun": "lingkaran",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa?",
+      "pilihan": {
+        "a": "persegi",
+        "b": "segitiga",
+        "c": "lingkaran"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan gambar piring. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Bangun datar ada di sekitar kita! Roda = lingkaran, pintu = persegi panjang, atap rumah = segitiga, ubin lantai = persegi. Dapatkah kamu menemukan bangun datar lain di sekitarmu?",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: piring yang berbentuk lingkaran; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-PYN-08",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "piring",
+          "bangun": "lingkaran"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: piring yang berbentuk lingkaran; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "266d8991e4d2b02a15dbbe5a83f8f686277ba5309f62f6be35f49c6043451751"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: piring yang berbentuk lingkaran; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "lingkaran",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'lingkaran': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "piring",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'piring': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-PYN-09",
+      "jenis": "PYN",
+      "no": 9,
+      "benda": "koin",
+      "bangun": "lingkaran",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa?",
+      "pilihan": {
+        "a": "persegi",
+        "b": "lingkaran",
+        "c": "segitiga"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan gambar koin. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Bangun datar ada di sekitar kita! Roda = lingkaran, pintu = persegi panjang, atap rumah = segitiga, ubin lantai = persegi. Dapatkah kamu menemukan bangun datar lain di sekitarmu?",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: koin yang berbentuk lingkaran; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-PYN-09",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "koin",
+          "bangun": "lingkaran"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: koin yang berbentuk lingkaran; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "cdd163f2fe9994cbaa8b0a88dc24d4bb4f7070bf402a756f02e9ea8f4bef79de"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: koin yang berbentuk lingkaran; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "koin",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "lingkaran",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'lingkaran': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-PYN-10",
+      "jenis": "PYN",
+      "no": 10,
+      "benda": "stiker bundar",
+      "bangun": "lingkaran",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa?",
+      "pilihan": {
+        "a": "lingkaran",
+        "b": "segitiga",
+        "c": "persegi"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan gambar stiker bundar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Bangun datar ada di sekitar kita! Roda = lingkaran, pintu = persegi panjang, atap rumah = segitiga, ubin lantai = persegi. Dapatkah kamu menemukan bangun datar lain di sekitarmu?",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: stiker bundar yang berbentuk lingkaran; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-PYN-10",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "stiker bundar",
+          "bangun": "lingkaran"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: stiker bundar yang berbentuk lingkaran; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "eed9b0a7e7c0181a18f04f081cc74ab7ee6c40a2e4d101ce482f15e269d930d5"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: stiker bundar yang berbentuk lingkaran; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "lingkaran",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'lingkaran': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "stiker bundar",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'stiker bundar': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-CU-01",
+      "jenis": "CU",
+      "no": 1,
+      "benda": "potongan semangka",
+      "bangun": "segitiga",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa?",
+      "pilihan": {
+        "a": "persegi panjang",
+        "b": "persegi",
+        "c": "segitiga"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan gambar potongan semangka. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: potongan semangka yang berbentuk segitiga; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-CU-01",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "potongan semangka",
+          "bangun": "segitiga"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: potongan semangka yang berbentuk segitiga; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5ecba28ecad426769e33ea4d2eed1a835b75bfa22ef13f7b619097cf302e1729"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: potongan semangka yang berbentuk segitiga; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "potongan semangka",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'potongan semangka': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "segitiga",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'segitiga': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-CU-02",
+      "jenis": "CU",
+      "no": 2,
+      "benda": "layar perahu",
+      "bangun": "segitiga",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "segitiga",
+      "panduan": "Tampilkan gambar layar perahu. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: layar perahu yang berbentuk segitiga; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: segitiga.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-CU-02",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "layar perahu",
+          "bangun": "segitiga"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: layar perahu yang berbentuk segitiga; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "59216f980697f1681345910ec59c9756450908f505757b07b6a28b056f29fec3"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: layar perahu yang berbentuk segitiga; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "layar perahu",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'layar perahu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "segitiga",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'segitiga': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-CU-03",
+      "jenis": "CU",
+      "no": 3,
+      "benda": "pizza sepotong",
+      "bangun": "segitiga",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa?",
+      "pilihan": {
+        "a": "segitiga",
+        "b": "persegi panjang",
+        "c": "persegi"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan gambar pizza sepotong. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: pizza sepotong yang berbentuk segitiga; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-CU-03",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pizza sepotong",
+          "bangun": "segitiga"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: pizza sepotong yang berbentuk segitiga; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "193c76175943480d6e121d69cfb62add55ec59300cc2f0304c0180ec1556812c"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: pizza sepotong yang berbentuk segitiga; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "pizza sepotong",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'pizza sepotong': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "segitiga",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'segitiga': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-CU-04",
+      "jenis": "CU",
+      "no": 4,
+      "benda": "tanda peringatan",
+      "bangun": "segitiga",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa?",
+      "pilihan": {
+        "a": "persegi",
+        "b": "persegi panjang",
+        "c": "segitiga"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan gambar tanda peringatan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: tanda peringatan yang berbentuk segitiga; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-CU-04",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "tanda peringatan",
+          "bangun": "segitiga"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: tanda peringatan yang berbentuk segitiga; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ce28bf27681bb293598a9a012e310fde2dfb75c9efbcefd6098cf5d619055f53"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: tanda peringatan yang berbentuk segitiga; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "segitiga",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'segitiga': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "tanda peringatan",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'tanda peringatan': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-CU-05",
+      "jenis": "CU",
+      "no": 5,
+      "benda": "nasi tumpeng",
+      "bangun": "segitiga",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa?",
+      "pilihan": {
+        "a": "persegi panjang",
+        "b": "persegi",
+        "c": "segitiga"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan gambar nasi tumpeng. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: nasi tumpeng yang berbentuk segitiga; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-CU-05",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "nasi tumpeng",
+          "bangun": "segitiga"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: nasi tumpeng yang berbentuk segitiga; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "bfd78c41fcefb1d86a0ada055aa7c5875527a3cef5291490bbaef08ee3fc4174"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: nasi tumpeng yang berbentuk segitiga; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "nasi tumpeng",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'nasi tumpeng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "segitiga",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'segitiga': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-CU-06",
+      "jenis": "CU",
+      "no": 6,
+      "benda": "bendera segitiga",
+      "bangun": "segitiga",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa?",
+      "pilihan": {
+        "a": "segitiga",
+        "b": "persegi",
+        "c": "persegi panjang"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan gambar bendera segitiga. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: bendera segitiga yang berbentuk segitiga; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-CU-06",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "bendera segitiga",
+          "bangun": "segitiga"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: bendera segitiga yang berbentuk segitiga; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d47280790d8ea824b95c9bcfa43bc788cb96fbcd43b5c8f17cafdd9c1faf6cd5"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: bendera segitiga yang berbentuk segitiga; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "bendera segitiga",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'bendera segitiga': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "segitiga",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'segitiga': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-CU-07",
+      "jenis": "CU",
+      "no": 7,
+      "benda": "hiasan pohon natal",
+      "bangun": "segitiga",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa?",
+      "pilihan": {
+        "a": "persegi panjang",
+        "b": "persegi",
+        "c": "segitiga"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan gambar hiasan pohon natal. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: hiasan pohon natal yang berbentuk segitiga; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-CU-07",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "hiasan pohon natal",
+          "bangun": "segitiga"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: hiasan pohon natal yang berbentuk segitiga; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "84f46faf48357e69b4d75ce209addec92f8d1c4259830da4aff6f6017481a9ce"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: hiasan pohon natal yang berbentuk segitiga; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "hiasan pohon natal",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'hiasan pohon natal': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "segitiga",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'segitiga': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-CU-08",
+      "jenis": "CU",
+      "no": 8,
+      "benda": "atap rumah",
+      "bangun": "segitiga",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa?",
+      "pilihan": {
+        "a": "persegi panjang",
+        "b": "segitiga",
+        "c": "persegi"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan gambar atap rumah. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: atap rumah yang berbentuk segitiga; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-CU-08",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "atap rumah",
+          "bangun": "segitiga"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: atap rumah yang berbentuk segitiga; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9b1a8b5934507871de3b156fb5f7c0d1f01c0a32d0c945bb95d41a9d25120d60"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: atap rumah yang berbentuk segitiga; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "atap rumah",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'atap rumah': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "segitiga",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'segitiga': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-CU-09",
+      "jenis": "CU",
+      "no": 9,
+      "benda": "topi ulang tahun",
+      "bangun": "segitiga",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "segitiga",
+      "panduan": "Tampilkan gambar topi ulang tahun. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: topi ulang tahun yang berbentuk segitiga; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: segitiga.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-CU-09",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "topi ulang tahun",
+          "bangun": "segitiga"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: topi ulang tahun yang berbentuk segitiga; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9fe7a32f99ba4e96a1f6b79cb2732c6a209dcfc4e3d1ac1bf041bbda17a5044b"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: topi ulang tahun yang berbentuk segitiga; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "segitiga",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'segitiga': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "topi ulang tahun",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'topi ulang tahun': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    },
+    {
+      "id": "SOA-MTK-A-K1-G.1-KM02-I01-CU-10",
+      "jenis": "CU",
+      "no": 10,
+      "benda": "tanda jalan",
+      "bangun": "segitiga",
+      "pertanyaan": "Benda ini berbentuk bangun datar apa?",
+      "pilihan": {
+        "a": "persegi",
+        "b": "persegi panjang",
+        "c": "segitiga"
+      },
+      "jawaban": "c",
+      "panduan": "Tampilkan gambar tanda jalan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Ilustrasi benda sehari-hari: tanda jalan yang berbentuk segitiga; bentuk geometris dominan dan jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM02-I01-CU-10",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM02-I01",
+        "template": "benda_bangun_datar",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "tanda jalan",
+          "bangun": "segitiga"
+        },
+        "deskripsi_gambar": "Ilustrasi benda sehari-hari: tanda jalan yang berbentuk segitiga; bentuk geometris dominan dan jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f13caed4784a12d6728d66009bf692d80b0003b60c48657258e4e9761499ccaa"
+      },
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Ilustrasi benda sehari-hari: tanda jalan yang berbentuk segitiga; bentuk geometris dominan dan jelas. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_aset": [
+        {
+          "aset": "segitiga",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'segitiga': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        },
+        {
+          "aset": "tanda jalan",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'tanda jalan': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+        }
+      ]
+    }
+  ]
+}
