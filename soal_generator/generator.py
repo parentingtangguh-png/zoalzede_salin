@@ -4956,6 +4956,10 @@ def _deskripsi_gambar(soal, st):
         if 'Segiempat dengan tiga sudut:' in teks:
             return (f"Gambar segiempat dengan tiga sudut yang diketahui sesuai stimulus: {teks}. "
                     "Beri busur pada ketiga sudut diketahui dan sisakan satu penanda sudut kosong; jangan hitung nilainya.")
+        if 'Segi lima dengan empat sudut diketahui:' in teks:
+            return (f"Gambar segi lima cembung dengan empat sudut yang diketahui sesuai stimulus: {teks}. "
+                    "Beri busur dan label pada keempat sudut tersebut; sisakan satu penanda sudut tanpa label "
+                    "untuk sudut kelima. Jangan menghitung atau menuliskan nilainya.")
         if 'Dua sudut berpelurus.' in teks:
             return (f"Gambar dua sudut berpelurus pada satu garis lurus sesuai stimulus: {teks}. "
                     "Tampilkan satu sudut kosong dan jangan menghitung nilainya.")
@@ -9230,9 +9234,30 @@ _KONVERSI_WAKTU = {
     "bulan_ke_hari": (30, "bulan", "hari"),
 }
 
+# Konversi waktu tahunan yang memakai nilai baku kanonis. Untuk konversi
+# menuju satuan lebih besar, ruang hanya memuat nilai yang habis dibagi agar
+# hasil soal tetap bilangan bulat.
+_KONVERSI_WAKTU_TAHUNAN = {
+    "bulan_ke_tahun": (12, "bulan", "tahun", "bagi"),
+    "tahun_ke_bulan": (12, "tahun", "bulan", "kali"),
+    "tahun_ke_windu": (8, "tahun", "windu", "bagi"),
+    "windu_ke_tahun": (8, "windu", "tahun", "kali"),
+}
+
 
 def space_c_time_conversion(ind_id, ind_cfg, jp):
     sub = jp.get("subtype", "menit_ke_jam")
+    if sub in _KONVERSI_WAKTU_TAHUNAN:
+        faktor, satuan_asal, satuan_target, operasi = _KONVERSI_WAKTU_TAHUNAN[sub]
+        nilai_pool = jp.get("nilai_pool", list(range(1, 13)))
+        combos = []
+        for n in nilai_pool:
+            if operasi == "bagi":
+                if n % faktor == 0:
+                    combos.append((sub, n, satuan_asal, n // faktor, satuan_target))
+            else:
+                combos.append((sub, n, satuan_asal, n * faktor, satuan_target))
+        return combos[:200]
     info = _KONVERSI_WAKTU.get(sub, (60, "menit", "jam"))
     factor, satuan_asal, satuan_target = info
     nilai_pool = jp.get("nilai_pool", list(range(1, 13)))
@@ -9693,6 +9718,18 @@ def space_c_unknown_angles(ind_id, ind_cfg, jp):
                     a4 = 360 - a1 - a2 - a3
                     if 30 <= a4 <= 170:
                         combos.append(("segiempat", a1, a2, a3, a4))
+    elif sub == "segi_lima":
+        # Jumlah sudut dalam segi lima adalah (5 - 2) × 180° = 540°.
+        # Setiap sudut diketahui dan sudut yang dicari dibatasi agar membentuk
+        # segi banyak cembung yang layak ditampilkan sebagai stimulus.
+        nilai = (60, 75, 90, 105, 120, 135, 150)
+        for a1 in nilai:
+            for a2 in nilai:
+                for a3 in nilai:
+                    for a4 in nilai:
+                        a5 = 540 - a1 - a2 - a3 - a4
+                        if 30 <= a5 < 180:
+                            combos.append(("segi_lima", a1, a2, a3, a4, a5))
     elif sub == "sudut_berpelurus":
         # range(3,180,3) = 59 combos
         for a1 in range(3, 180, 3):
@@ -9722,6 +9759,18 @@ def build_c_unknown_angles(ind_id, jenis, no, combo):
         return {"id": sid, "jenis": jenis, "no": no,
                 "teks": f"Segiempat dengan tiga sudut: {a1}°, {a2}°, {a3}°.",
                 "pertanyaan": "Berapa besar sudut keempat?",
+                "pilihan": pil, "jawaban": jaw, "panduan": panduan}
+    elif sub == "segi_lima":
+        _, a1, a2, a3, a4, a5 = combo
+        pil, jaw = make_pilihan_angka(a5, seed, n_max=a5 + 40, n_min=max(5, a5 - 40))
+        panduan = (f"Tampilkan segi lima dengan sudut {a1}°, {a2}°, {a3}°, dan {a4}°. "
+                   f"Jumlah sudut dalam segi lima = (5 - 2) × 180° = 540°. "
+                   f"Sudut kelima = 540 - {a1} - {a2} - {a3} - {a4} = {a5}°. "
+                   f"Jawaban: {a5}°.")
+        return {"id": sid, "jenis": jenis, "no": no,
+                "teks": (f"Segi lima dengan empat sudut diketahui: "
+                         f"{a1}°, {a2}°, {a3}°, dan {a4}°."),
+                "pertanyaan": "Berapa besar sudut kelima?",
                 "pilihan": pil, "jawaban": jaw, "panduan": panduan}
     else:  # sudut_berpelurus
         _, a1, a2, *_ = combo
