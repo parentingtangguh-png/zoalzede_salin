@@ -5192,9 +5192,12 @@ def space_b_decimal_sense(ind_id, ind_cfg, jp):
     if sub in ("pe", "pp"):
         result = []
         for (a, b) in pairs:
-            # acuan: a,00 dan a+1,00 (atau a,b0 dan a,b0+0.10 for pp)
-            ac1 = (a, 0)
-            ac2 = (a + 1 if b > 50 else a, 100 if b > 50 else 0)
+            # Rentang 0,10 dengan 10 interval 0,01 agar target jatuh tepat pada tik.
+            # ac1 = a,floor(b/10)*10 ; ac2 = ac1 + 0,10
+            b10 = (b // 10) * 10
+            b10_next = b10 + 10
+            ac1 = (a, b10)
+            ac2 = (a + 1, 0) if b10_next >= 100 else (a, b10_next)
             result.append((sub, a, b, ac1, ac2))
         return result
 
