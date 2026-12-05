@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python soal_generator/periksa.py *)",
+      "Bash(python soal_generator/ukur_ceklis.py *)",
+      "Bash(python soal_generator/build_pages.py *)"
+    ],
+    "ask": [
+      "Bash(python soal_generator/generate_all.py *)",
+      "Bash(python soal_generator/patch_teks_soal.py *)",
+      "Bash(python soal_generator/pulihkan_kunci.py *)"
+    ]
+  }
+}
