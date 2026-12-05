@@ -495,9 +495,9 @@ function renderQuestion() {
   const conceptBefore = hasConcept && question.jenis === "PGT";
   els.concept.hidden = !conceptBefore;
   els.conceptText.textContent = conceptBefore ? question.penjelasan_konsep : "";
-  const conceptAfter = hasConcept && !conceptBefore;
-  els.conceptAfter.hidden = !conceptAfter;
-  els.conceptAfterText.textContent = conceptAfter ? question.penjelasan_konsep : "";
+  const hasAfter = Boolean(question.penerapan_nyata);
+  els.conceptAfter.hidden = !hasAfter;
+  els.conceptAfterText.textContent = hasAfter ? question.penerapan_nyata : "";
 
   els.parent.hidden = false;
   els.guide.textContent = question.panduan || "Panduan orang tua belum tersedia.";

@@ -1835,6 +1835,37 @@ def build_teks_cerita_nonrutin(ind_id, jenis, no, combo, kategori):
     }
 
 
+def _tambahkan_jawaban_ke_panduan(soal, kategori):
+    """Sisipkan kalimat Jawaban yang diharapkan ke panduan orang tua.
+
+    Kategori II (Otomatis): ambil teks pilihan jawaban benar.
+    Kategori III (Orang tua): ambil nilai kunci dari baris rubrik pertama.
+    Kalimat tidak ditambahkan jika sudah ada atau jawaban tidak tersedia.
+    """
+    panduan = soal.get('panduan', '') or ''
+    if 'Jawaban yang diharapkan:' in panduan:
+        return
+    jawaban_teks = None
+    if kategori == 'II':
+        pilihan = soal.get('pilihan')
+        kunci = soal.get('jawaban')
+        if isinstance(pilihan, dict) and kunci in pilihan:
+            jawaban_teks = str(pilihan[kunci])
+        elif not isinstance(pilihan, dict) and kunci:
+            jawaban_teks = str(kunci)
+    elif kategori == 'III':
+        import re as _re
+        rubrik = soal.get('rubrik') or []
+        if rubrik:
+            m = _re.search(r'kunci[:\s]+(.+?)[.]?\s*$', str(rubrik[0]), _re.IGNORECASE)
+            if m:
+                jawaban_teks = m.group(1).strip()
+            else:
+                jawaban_teks = str(soal.get('jawaban', '')) or None
+    if jawaban_teks:
+        soal['panduan'] = (panduan.rstrip() + f' Jawaban yang diharapkan: {jawaban_teks}.').strip()
+
+
 def terapkan_kategori_dan_penilaian(soal, kategori, metode_dasar, soal_type=None):
     """Pastikan tuntutan Kategori III berupa respons terbuka dan dinilai rubrik.
 
@@ -1922,6 +1953,7 @@ def terapkan_kategori_dan_penilaian(soal, kategori, metode_dasar, soal_type=None
     # Orang tua soal tidak boleh memiliki pilihan ganda
     if soal.get('metode_penilaian') == 'Orang tua':
         soal.pop('pilihan', None)
+    _tambahkan_jawaban_ke_panduan(soal, kategori)
     return soal
 
 
@@ -3528,7 +3560,242 @@ def _penjelasan_pgt(soal, st, operasi):
         return (f"Data dalam tabel bisa diubah menjadi turus atau piktogram tanpa mengubah jumlahnya. "
                 f"Banyaknya tanda yang kamu gambar harus sama dengan angka pada tabel, "
                 f"dan setiap baris harus diberi label kategorinya.")
-    return (f"Perhatikan gambar dan petunjuk dengan seksama. "
+    # ── Fase B/C ────────────────────────────────────────────────────────────
+    if st == 'b_unknown_add_sub_100':
+        return ("Kalimat matematika dengan kotak kosong berarti ada satu bilangan yang "
+                "belum diketahui. Gunakan hubungan penjumlahan atau pengurangan: "
+                "jika a + ___ = b, maka ___ = b - a.")
+    if st == 'b_place_value':
+        return ("Setiap angka dalam bilangan punya nilai tergantung posisinya. "
+                "Ratusan bernilai paling besar, lalu puluhan, lalu satuan. "
+                "Contoh: 357 = 3 ratusan + 5 puluhan + 7 satuan.")
+    if st == 'b_decimal_sense':
+        return ("Bilangan desimal ditulis dengan koma. Angka di kanan koma menyatakan "
+                "bagian dari satu: tempat pertama adalah persepuluhan (0,1), "
+                "tempat kedua adalah perseratusan (0,01).")
+    if st == 'c_place_value_1000000':
+        return ("Bilangan besar dibaca dan ditulis dengan nilai tempat: jutaan, ratusan ribu, "
+                "puluhan ribu, ribuan, ratusan, puluhan, satuan. "
+                "Setiap posisi bernilai sepuluh kali posisi di sebelah kanannya.")
+    if st == 'b_patterns_add_sub_100':
+        return ("Pola bilangan mengikuti aturan yang sama terus-menerus. "
+                "Temukan selisih antara dua bilangan berurutan - itu adalah aturan polanya. "
+                "Terapkan aturan itu untuk melanjutkan atau melengkapi pola.")
+    if st == 'b_multiples_factors':
+        return ("Kelipatan suatu bilangan didapat dengan mengalikannya: kelipatan 4 adalah "
+                "4, 8, 12, 16, ... Faktor adalah bilangan yang membagi habis: "
+                "faktor 12 adalah 1, 2, 3, 4, 6, 12.")
+    if st == 'c_operation_properties':
+        return ("Sifat operasi membantu berhitung lebih cepat. Komutatif: urutan tidak "
+                "mengubah hasil (a + b = b + a). Asosiatif: pengelompokan tidak mengubah "
+                "hasil. Distributif: a x (b + c) = a*b + a*c.")
+    if st == 'b_add_sub_1000':
+        return ("Penjumlahan dan pengurangan bilangan tiga digit dikerjakan kolom per kolom: "
+                "satuan dulu, lalu puluhan, lalu ratusan. "
+                "Jika satuan lebih dari 9, simpan 1 ke puluhan; jika tidak cukup, pinjam dari puluhan.")
+    if st == 'b_number_sense':
+        return ("Membandingkan bilangan dimulai dari nilai tempat tertinggi. "
+                "Jika ratusan sama, bandingkan puluhan; jika puluhan sama, bandingkan satuan. "
+                "Gunakan simbol > (lebih besar), < (lebih kecil), atau = (sama).")
+    if st == 'b_mult_div_100':
+        return ("Perkalian adalah penjumlahan berulang: 4 x 3 = 4 + 4 + 4 = 12. "
+                "Pembagian adalah kebalikannya: 12 / 4 = 3 karena 4 x 3 = 12. "
+                "Hafal fakta dasar perkalian untuk mempercepat perhitungan.")
+    if st == 'b_fraction_compare':
+        return ("Membandingkan pecahan: jika penyebut sama, bandingkan pembilangnya. "
+                "Jika pembilang sama, penyebut lebih kecil berarti pecahan lebih besar. "
+                "Gunakan garis bilangan atau model luas area untuk membantu.")
+    if st == 'b_data_analyze':
+        return ("Membaca data berarti menemukan informasi dari tabel, diagram batang, "
+                "atau piktogram. Perhatikan judul, label, dan skala. "
+                "Bandingkan antar kategori untuk menjawab pertanyaan.")
+    if st == 'b_shape_properties':
+        return ("Bangun datar dikenali dari sisi dan sudutnya. "
+                "Persegi: 4 sisi sama panjang, 4 sudut siku-siku. "
+                "Segitiga: 3 sisi, 3 sudut. Lingkaran: tidak bersisi, tidak bersudut.")
+    if st == 'b_compose_decompose_shapes':
+        return ("Bangun datar bisa digabung menjadi bangun baru atau diurai menjadi bagian-bagian. "
+                "Dua segitiga siku-siku yang sama bisa membentuk persegi panjang. "
+                "Bayangkan potongan-potongannya digeser dan dirapatkan.")
+    if st == 'b_measure_standard':
+        return ("Panjang diukur dengan cm atau m; berat dengan gram atau kg; "
+                "waktu dengan detik, menit, atau jam. "
+                "Pilih satuan yang sesuai: gunakan cm untuk buku, m untuk ruangan.")
+    if st == 'b_area_volume':
+        return ("Luas adalah banyak petak satuan yang menutupi suatu bidang. "
+                "Volume adalah banyak kubus satuan yang mengisi suatu ruang. "
+                "Hitung dengan menjumlahkan atau mengalikan baris dan kolom.")
+    if st == 'b_tenths_hundredths_percent':
+        return ("Persepuluhan, perseratusan, dan persen adalah cara menyatakan bagian dari satu. "
+                "0,1 = 1/10 = 10%; 0,01 = 1/100 = 1%. "
+                "Persen artinya per seratus - 25% berarti 25 dari 100 bagian.")
+    if st == 'b_equivalent_fractions':
+        return ("Pecahan senilai menunjukkan bagian yang sama besar dengan lambang berbeda. "
+                "1/2 = 2/4 = 3/6 = 4/8. "
+                "Kalikan atau bagi pembilang dan penyebut dengan bilangan yang sama.")
+    if st == 'b_money_thousands':
+        return ("Uang digunakan untuk membeli dan menjual. Hitung total belanja dengan "
+                "menjumlahkan harga semua barang. Uang kembalian = uang yang dibayarkan - total belanja.")
+    if st == 'b_data_construct':
+        return ("Membuat diagram berarti menggambar data dengan skala yang benar. "
+                "Tentukan skala terlebih dahulu, lalu gambar batang atau simbol setinggi/sebanyak nilainya. "
+                "Setiap kategori harus diberi label.")
+    if st == 'b_unit_conversion':
+        return ("Konversi satuan berarti mengubah dari satu satuan ke satuan lain dalam kelompok yang sama. "
+                "1 m = 100 cm; 1 kg = 1.000 g; 1 jam = 60 menit. "
+                "Kalikan saat turun satuan, bagi saat naik satuan.")
+    if st == 'c_read_write_1000000':
+        return ("Bilangan sampai satu juta ditulis dan dibaca berdasarkan nilai tempat. "
+                "1.000.000 dibaca satu juta. Perhatikan titik pemisah ribuan. "
+                "Nol penyisip tetap ditulis meski tidak ada nilainya di posisi tersebut.")
+    if st == 'c_four_operations_100000':
+        return ("Penjumlahan dan pengurangan bilangan besar dikerjakan kolom per kolom dari kanan. "
+                "Perkalian dan pembagian dapat menggunakan cara bersusun. "
+                "Periksa kembali dengan operasi kebalikannya.")
+    if st == 'c_unknown_operations':
+        return ("Mencari bilangan yang tidak diketahui menggunakan hubungan kebalikan operasi. "
+                "Jika n + 45 = 120, maka n = 120 - 45. "
+                "Jika n x 6 = 48, maka n = 48 / 6.")
+    if st == 'c_multiples_factors':
+        return ("Kelipatan persekutuan terkecil (KPK) adalah kelipatan terkecil yang sama untuk dua bilangan. "
+                "Faktor persekutuan terbesar (FPB) adalah faktor terbesar yang sama. "
+                "Gunakan pohon faktor atau daftar kelipatan/faktor untuk menemukannya.")
+    if st == 'c_lcm_gcf':
+        return ("KPK dan FPB ditemukan dengan cara faktorisasi prima. "
+                "KPK: ambil semua faktor prima dengan pangkat tertinggi lalu kalikan. "
+                "FPB: ambil faktor prima yang sama dengan pangkat terendah lalu kalikan.")
+    if st == 'c_lcm_gcf_problems':
+        return ("Soal cerita KPK: kapan dua kejadian bertemu lagi? Gunakan KPK. "
+                "Soal cerita FPB: membagi menjadi kelompok sama besar? Gunakan FPB. "
+                "Kenali kata kunci untuk memilih KPK atau FPB.")
+    if st == 'c_fraction_compare':
+        return ("Membandingkan pecahan paling mudah jika penyebutnya disamakan. "
+                "Gunakan KPK penyebut sebagai penyebut bersama, lalu samakan penyebut. "
+                "Setelah penyebut sama, bandingkan pembilangnya.")
+    if st == 'c_fraction_add_sub':
+        return ("Menjumlahkan dan mengurangkan pecahan: samakan penyebut terlebih dahulu. "
+                "Jika penyebut sudah sama, jumlahkan atau kurangkan pembilangnya saja. "
+                "Sederhanakan hasilnya jika bisa.")
+    if st == 'c_fraction_mult_div':
+        return ("Mengalikan pecahan: kalikan pembilang dengan pembilang, penyebut dengan penyebut. "
+                "Membagi pecahan: kalikan dengan kebalikan pembagi (flip and multiply). "
+                "Sederhanakan hasilnya.")
+    if st == 'c_fraction_conversion':
+        return ("Pecahan campuran diubah ke pecahan biasa: (penyebut x bagian bulat + pembilang) / penyebut. "
+                "Desimal diubah ke pecahan: 0,25 = 25/100 = 1/4. "
+                "Persen diubah ke desimal: 75% = 0,75.")
+    if st == 'c_decimal_compare':
+        return ("Membandingkan desimal: samakan jumlah angka di belakang koma dengan menambahkan nol. "
+                "0,3 = 0,30; bandingkan 0,30 dengan 0,25 maka 30 > 25 maka 0,30 > 0,25. "
+                "Angka di belakang koma tidak berarti lebih besar hanya karena lebih banyak digit.")
+    if st == 'c_money':
+        return ("Hitung total belanja dengan menjumlahkan semua harga. "
+                "Diskon dikurangi dari harga asli. Kembalian = uang dibayar - total belanja. "
+                "Periksa apakah uang yang dibayarkan cukup sebelum menghitung kembalian.")
+    if st == 'c_multiplicative_patterns':
+        return ("Pola perkalian bertumbuh dengan cara mengalikan. Cari rasio antara dua suku berurutan. "
+                "Jika 2, 6, 18, 54 maka setiap suku dikali 3. "
+                "Terapkan rasio yang sama untuk melanjutkan pola.")
+    if st == 'c_pattern_neighbors':
+        return ("Dalam barisan bilangan, setiap suku berhubungan dengan suku sebelum dan sesudahnya. "
+                "Temukan aturan: selisih tetap (aritmetika) atau rasio tetap (geometri). "
+                "Gunakan aturan itu untuk menemukan suku yang hilang.")
+    if st == 'c_perimeter_area':
+        return ("Keliling adalah jumlah panjang semua sisi bangun. "
+                "Luas persegi panjang = panjang x lebar. Luas segitiga = 1/2 x alas x tinggi. "
+                "Keliling dalam satuan panjang, luas dalam satuan kuadrat.")
+    if st == 'c_time_conversion':
+        return ("Konversi waktu: 1 jam = 60 menit; 1 menit = 60 detik; 1 hari = 24 jam. "
+                "1 minggu = 7 hari; 1 bulan kira-kira 30 hari; 1 tahun = 12 bulan = 365 hari. "
+                "Kalikan saat turun satuan, bagi saat naik satuan.")
+    if st == 'c_clock_reading':
+        return ("Jarum pendek menunjukkan jam, jarum panjang menunjukkan menit. "
+                "Satu putaran penuh jarum panjang = 60 menit = 1 jam. "
+                "Setiap angka pada jam mewakili 5 menit untuk jarum panjang.")
+    if st == 'c_duration_concept':
+        return ("Durasi adalah selang waktu antara waktu mulai dan waktu selesai. "
+                "Durasi = waktu selesai - waktu mulai. "
+                "Jika melewati tengah malam, tambahkan 24 jam pada waktu selesai.")
+    if st == 'c_duration_problems':
+        return ("Soal durasi: temukan waktu mulai, waktu selesai, atau lama kegiatan. "
+                "Gunakan garis waktu untuk membantu. "
+                "Waktu selesai = waktu mulai + durasi; waktu mulai = waktu selesai - durasi.")
+    if st == 'c_angle_concept':
+        return ("Sudut adalah bukaan antara dua garis yang bertemu di satu titik. "
+                "Semakin besar bukaannya, semakin besar sudutnya. "
+                "Sudut diukur dalam derajat; satu putaran penuh = 360 derajat.")
+    if st == 'c_angle_types':
+        return ("Sudut lancip kurang dari 90 derajat. Sudut siku-siku = 90 derajat. "
+                "Sudut tumpul antara 90 dan 180 derajat. Sudut lurus = 180 derajat. "
+                "Kenali jenis sudut dari besar bukaannya.")
+    if st == 'c_measure_angles':
+        return ("Busur derajat digunakan untuk mengukur sudut. "
+                "Letakkan titik pusat busur di titik sudut, arahkan garis dasar ke satu kaki sudut. "
+                "Baca derajat di mana kaki sudut yang lain memotong busur.")
+    if st == 'c_unknown_angles':
+        return ("Jumlah sudut dalam segitiga = 180 derajat. Jumlah sudut dalam segiempat = 360 derajat. "
+                "Sudut yang saling berpelurus berjumlah 180 derajat. "
+                "Gunakan hubungan ini untuk mencari sudut yang belum diketahui.")
+    if st == 'c_angle_draw':
+        return ("Menggambar sudut: buat satu garis sebagai kaki pertama, letakkan busur, "
+                "tandai titik sesuai besar sudut yang diminta, lalu tarik garis ke titik tersebut. "
+                "Beri label besar sudutnya.")
+    if st == 'c_compose_decompose_3d':
+        return ("Bangun ruang terdiri dari permukaan datar (sisi), rusuk, dan titik sudut. "
+                "Kubus: 6 sisi, 12 rusuk, 8 titik sudut. Balok: serupa kubus tapi sisinya persegi panjang. "
+                "Bangun ruang bisa diurai menjadi jaring-jaring.")
+    if st == 'c_shape_characteristics':
+        return ("Bangun datar dikelompokkan berdasarkan sisi sejajar, panjang sisi, dan jenis sudut. "
+                "Jajar genjang: 2 pasang sisi sejajar. Trapesium: tepat 1 pasang sisi sejajar. "
+                "Belah ketupat: 4 sisi sama panjang tapi sudut tidak harus siku-siku.")
+    if st == 'c_spatial_views':
+        return ("Bangun yang sama dapat terlihat berbeda dari arah pandang yang berbeda. "
+                "Pandang dari depan, samping, dan atas memberikan tiga tampak yang berbeda. "
+                "Bayangkan dirimu berada di posisi pengamat untuk menentukan tampak yang benar.")
+    if st == 'c_grid_map':
+        return ("Koordinat pada peta grid menunjukkan posisi: kolom (kanan-kiri) dulu, "
+                "lalu baris (atas-bawah). Titik (3,2) berarti kolom 3, baris 2. "
+                "Perpindahan ke kanan menambah kolom; ke atas menambah baris.")
+    if st == 'c_data_analysis':
+        return ("Analisis data berarti membaca, membandingkan, dan menafsirkan informasi dari grafik atau tabel. "
+                "Perhatikan skala, judul, dan label. Mean (rata-rata) = jumlah semua data dibagi banyak data. "
+                "Modus = nilai yang paling sering muncul.")
+    if st == 'c_data_construct':
+        return ("Membuat grafik: tentukan skala yang sesuai dengan rentang data, "
+                "gambar batang atau titik sesuai nilai tiap kategori, beri judul dan label sumbu. "
+                "Skala harus konsisten dan mulai dari nol.")
+    if st == 'c_probability_scale':
+        return ("Peluang menyatakan seberapa mungkin suatu kejadian terjadi. "
+                "Skala peluang: mustahil (0) - mungkin (1/2) - pasti (1). "
+                "Semakin dekat ke 1, semakin besar kemungkinannya.")
+    if st == 'c_probability_compare':
+        return ("Membandingkan peluang: hitung banyak cara kejadian bisa terjadi dibagi total kemungkinan. "
+                "Jika ada 3 bola merah dari 10 bola, peluang merah = 3/10. "
+                "Peluang lebih besar berarti kejadian lebih mungkin terjadi.")
+    if st == 'c_ratio_language':
+        return ("Rasio menyatakan perbandingan dua besaran. "
+                "Rasio 3:5 dibaca tiga berbanding lima. "
+                "Rasio bisa ditulis sebagai pecahan: 3/5.")
+    if st == 'c_equivalent_ratio_table':
+        return ("Rasio senilai seperti pecahan senilai: kalikan atau bagi kedua suku dengan bilangan yang sama. "
+                "3:5 = 6:10 = 9:15. Tabel rasio membantu melihat pola perbandingan yang tetap.")
+    if st == 'c_part_part_whole_ratio':
+        return ("Rasio bagian-bagian-keseluruhan: jika bagian A : bagian B = 2:3, "
+                "maka dari 5 bagian keseluruhan, A mendapat 2 dan B mendapat 3. "
+                "Total bagian = jumlah suku rasio.")
+    if st == 'c_ratio_word_problems':
+        return ("Soal cerita rasio: temukan nilai satu bagian dulu. "
+                "Total dibagi jumlah suku = nilai satu bagian. "
+                "Kalikan nilai satu bagian dengan suku masing-masing untuk mendapat jawaban.")
+    if st == 'c_proportion':
+        return ("Proporsi adalah dua rasio yang senilai: a/b = c/d. "
+                "Jika tiga nilai diketahui, cari yang keempat dengan perkalian silang: a x d = b x c. "
+                "Periksa hasilnya dengan memastikan kedua rasio senilai.")
+    if st == 'c_unit_rate':
+        return ("Laju satuan menyatakan nilai per satu unit. "
+                "Jika 5 buku seharga Rp25.000, harga per buku = Rp25.000 / 5 = Rp5.000. "
+                "Gunakan laju satuan untuk membandingkan harga atau kecepatan.")
+        return (f"Perhatikan gambar dan petunjuk dengan seksama. "
             f"Pikirkan langkah-langkahnya sebelum menjawab.")
 
 
@@ -3730,7 +3997,242 @@ def _penerapan_nyata_pyn(soal, st, operasi):
         return (f"Menyajikan data adalah inti pekerjaan peneliti dan jurnalis. "
                 f"Angka yang berbaris panjang sulit dipahami, tetapi begitu digambar, "
                 f"polanya langsung terlihat. Itulah kekuatan menyajikan data dengan baik!")
-    return (f"Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. "
+    # ── Fase B/C ────────────────────────────────────────────────────────────
+    if st == 'b_unknown_add_sub_100':
+        return ("Mencari bilangan yang tidak diketahui adalah dasar aljabar. "
+                "Di toko, kita sering berpikir: uang saya Rp50.000, harganya Rp29.000, "
+                "kembalian saya berapa? - itu persis cara kerja kalimat ___ + 29 = 50!")
+    if st == 'b_place_value':
+        return ("Nilai tempat dipakai setiap hari: nomor rumah, nomor halaman, harga barang. "
+                "Angka 3 di harga Rp300 dan Rp30 punya arti yang sangat berbeda karena posisinya!")
+    if st == 'b_decimal_sense':
+        return ("Desimal ada di mana-mana: harga Rp12.500 berarti 12 ribu lebih setengah ribu. "
+                "Suhu 36,5 derajat, berat 2,3 kg, tinggi 1,25 m - semuanya memakai desimal. "
+                "Kamu sudah bisa membaca angka-angka penting dalam kehidupan nyata!")
+    if st == 'c_place_value_1000000':
+        return ("Bilangan besar dipakai untuk menyebut jarak (km), penduduk kota, atau harga rumah. "
+                "Jakarta berpenduduk sekitar 10 juta jiwa - kamu sudah bisa membaca angka itu! "
+                "Nilai tempat adalah kunci membaca semua bilangan, sebesar apapun.")
+    if st == 'b_patterns_add_sub_100':
+        return ("Pola bilangan ada di tabel perkalian, jadwal bus, atau tagihan listrik bulanan. "
+                "Kalender juga adalah pola: tanggal bertambah 7 setiap minggu. "
+                "Otak yang terlatih mengenali pola bisa memperkirakan hal-hal dengan lebih cepat!")
+    if st == 'b_multiples_factors':
+        return ("Kelipatan dan faktor berguna dalam kehidupan nyata: "
+                "membagi kue sama rata, mengatur jadwal yang bertemu, mengemas barang dalam kotak. "
+                "FPB dan KPK adalah alat untuk menyelesaikan masalah pembagian adil dan penjadwalan!")
+    if st == 'c_operation_properties':
+        return ("Sifat operasi membuat perhitungan lebih cepat. "
+                "Di kepala: 25 x 4 = 100 karena 4 x 25 = 100. "
+                "Kasir, akuntan, dan programmer semuanya memanfaatkan sifat-sifat ini setiap hari!")
+    if st == 'b_add_sub_1000':
+        return ("Penjumlahan dan pengurangan ratusan dipakai saat berbelanja, menabung, atau menghitung skor. "
+                "Jika kamu punya Rp800 dan membeli sesuatu seharga Rp350, kamu bisa hitung sendiri kembaliannya!")
+    if st == 'b_number_sense':
+        return ("Memperkirakan dan membandingkan bilangan sangat berguna: "
+                "apakah uangku cukup? Mana yang lebih jauh? Produk mana yang lebih berat? "
+                "Kepekaan bilangan membuatmu lebih cepat mengambil keputusan sehari-hari.")
+    if st == 'b_mult_div_100':
+        return ("Perkalian dan pembagian ada di mana-mana: membagi pizza sama rata, "
+                "menghitung total jika membeli beberapa buah dengan harga satuan yang sama. "
+                "Hafalan fakta perkalian adalah investasi otak yang sangat berguna seumur hidup!")
+    if st == 'b_fraction_compare':
+        return ("Pecahan ada dalam resep masak, ukuran kain, dan diskon toko. "
+                "Diskon setengah lebih besar dari diskon seperempat - kamu sudah bisa membuktikannya! "
+                "Memahami pecahan membuatmu lebih pintar berbelanja dan memasak.")
+    if st == 'b_data_analyze':
+        return ("Membaca data adalah keterampilan abad 21 yang sangat penting. "
+                "Grafik cuaca, hasil pemilu, perkembangan ekonomi - semua disajikan dalam grafik. "
+                "Orang yang bisa membaca data dengan benar tidak mudah ditipu oleh angka yang menyesatkan!")
+    if st == 'b_shape_properties':
+        return ("Bangun datar ada di sekitar kita: ubin lantai persegi, atap segitiga, roda lingkaran. "
+                "Arsitek dan desainer mempelajari sifat bangun untuk membuat bangunan yang kuat dan indah. "
+                "Kamu sudah mulai berpikir seperti seorang arsitek!")
+    if st == 'b_compose_decompose_shapes':
+        return ("Menggabung dan mengurai bangun adalah dasar dari origami, puzzle, dan desain grafis. "
+                "Seniman dan insinyur menguraikan bentuk kompleks menjadi bangun-bangun sederhana. "
+                "Tangram, permainan susun bentuk kuno dari China, sepenuhnya tentang konsep ini!")
+    if st == 'b_measure_standard':
+        return ("Satuan baku memastikan semua orang berbicara dalam bahasa yang sama. "
+                "Tanpa satuan baku, resep masak, peta, dan obat tidak bisa dipercaya. "
+                "Ilmuwan di seluruh dunia memakai sistem metrik yang sama persis untuk ini!")
+    if st == 'b_area_volume':
+        return ("Luas dipakai untuk menghitung cat tembok, ubin lantai, atau lahan pertanian. "
+                "Volume dipakai untuk menghitung isi aquarium, kotak kemasan, atau tangki air. "
+                "Tukang dan arsitek menghitung luas dan volume sebelum mulai bekerja!")
+    if st == 'b_tenths_hundredths_percent':
+        return ("Persen dipakai hampir di semua bidang: diskon belanja, kadar gizi, bunga tabungan. "
+                "50% lebih hemat di papan toko artinya harganya tinggal setengah. "
+                "Memahami persen adalah kunci agar tidak tertipu promosi yang menyesatkan!")
+    if st == 'b_equivalent_fractions':
+        return ("Pecahan senilai dipakai saat menyederhanakan atau menyamakan satuan. "
+                "Setengah jam = 30 menit; tiga perempat kg = 750 gram - itu semua pecahan senilai dalam kehidupan nyata. "
+                "Resep masak sering mengubah takaran dengan menggunakan prinsip pecahan senilai!")
+    if st == 'b_money_thousands':
+        return ("Menghitung uang adalah salah satu keterampilan matematika paling praktis. "
+                "Setiap kali belanja, kamu menggunakan penjumlahan, pengurangan, dan pembandingan harga. "
+                "Anak yang pandai menghitung uang tidak mudah mendapat kembalian yang salah!")
+    if st == 'b_data_construct':
+        return ("Membuat grafik adalah cara menyampaikan data agar mudah dipahami. "
+                "Jurnalis, ilmuwan, dan pengusaha membuat grafik untuk presentasi mereka. "
+                "Grafik yang baik bisa mengubah angka membosankan menjadi cerita yang menarik!")
+    if st == 'b_unit_conversion':
+        return ("Konversi satuan dipakai setiap hari: mengubah resep dari gram ke kg, "
+                "jarak dari km ke m, atau waktu dari jam ke menit. "
+                "Pilot, koki, dan dokter semuanya sangat teliti dengan konversi satuan!")
+    if st == 'c_read_write_1000000':
+        return ("Bilangan jutaan ada di berita ekonomi, sensus penduduk, dan anggaran sekolah. "
+                "Indonesia berpenduduk sekitar 270 juta jiwa - sekarang kamu bisa membaca angka itu! "
+                "Memahami bilangan besar adalah kunci membaca berita dengan lebih cerdas.")
+    if st == 'c_four_operations_100000':
+        return ("Empat operasi adalah fondasi semua matematika. Komputer pun pada dasarnya "
+                "hanya melakukan penjumlahan, pengurangan, perkalian, dan pembagian miliaran kali per detik. "
+                "Kamu sedang melatih kemampuan yang sama dengan yang dilakukan mesin terpintar di dunia!")
+    if st == 'c_unknown_operations':
+        return ("Mencari bilangan yang tidak diketahui adalah inti aljabar - matematika SMP dan SMA. "
+                "Di kehidupan nyata: Berapa lama perjalanan jika jarak 240 km dengan kecepatan 60 km/jam? "
+                "Kamu sudah berpikir aljabar tanpa sadar!")
+    if st == 'c_multiples_factors':
+        return ("KPK dan FPB dipakai untuk mengatur jadwal, membagi barang secara adil, dan musik. "
+                "Dua lampu lalu lintas yang bergantian setiap 30 dan 45 detik - kapan keduanya hijau serentak? "
+                "Jawabannya adalah KPK(30,45)!")
+    if st == 'c_lcm_gcf':
+        return ("Faktorisasi prima adalah cara memandang bilangan dari bahan pembentuknya. "
+                "Seperti resep masak, setiap bilangan punya bahan-bahan prima tersendiri. "
+                "Ahli kriptografi (pembuat sandi) memanfaatkan faktorisasi prima untuk mengamankan data internet!")
+    if st == 'c_lcm_gcf_problems':
+        return ("KPK dan FPB muncul di banyak masalah nyata: "
+                "kapan dua peristiwa bertemu lagi, bagaimana membagi barang sama rata, "
+                "atau bagaimana mengatur ubin berbeda ukuran agar menutupi lantai tanpa sisa.")
+    if st == 'c_fraction_compare':
+        return ("Membandingkan pecahan berguna saat memilih penawaran terbaik: "
+                "mana lebih banyak, 2/3 pizza atau 3/4 pizza? "
+                "Dokter, apoteker, dan koki sangat teliti dalam membandingkan pecahan untuk dosis dan resep.")
+    if st == 'c_fraction_add_sub':
+        return ("Menjumlahkan dan mengurangkan pecahan ada dalam kehidupan nyata: "
+                "tiga perempat jam ditambah setengah jam berapa menit? "
+                "Kamu sudah bisa menjawab soal yang dihadapi koki dan insinyur setiap hari!")
+    if st == 'c_fraction_mult_div':
+        return ("Mengalikan dan membagi pecahan ada dalam skala resep masak: "
+                "jika resep untuk 4 orang butuh tiga perempat kg gula, untuk 2 orang butuh setengahnya. "
+                "Koki profesional melakukan ini setiap hari!")
+    if st == 'c_fraction_conversion':
+        return ("Konversi antara pecahan, desimal, dan persen memudahkan perbandingan. "
+                "Diskon 25% = 0,25 = 1/4; artinya harga turun seperempatnya. "
+                "Memahami ketiganya sekaligus membuatmu jauh lebih cepat menghitung di kepala.")
+    if st == 'c_decimal_compare':
+        return ("Membandingkan desimal penting dalam pengukuran presisi: kecepatan 9,8 m/s vs 10,2 m/s, "
+                "atau nilai 8,75 vs 8,5. "
+                "Atlet, ilmuwan, dan insinyur membandingkan desimal untuk menentukan rekor dan standar kualitas.")
+    if st == 'c_money':
+        return ("Mengelola uang adalah keterampilan hidup yang nyata. "
+                "Diskon, pajak, dan harga satuan semuanya membutuhkan operasi yang sudah kamu kuasai. "
+                "Anak yang pandai matematika uang tidak mudah tertipu harga yang tampak murah tapi sebenarnya mahal!")
+    if st == 'c_multiplicative_patterns':
+        return ("Pola perkalian ada dalam bunga majemuk, pertumbuhan bakteri, dan piramida populasi. "
+                "Jika uang kamu digandakan setiap tahun, dalam 10 tahun menjadi lebih dari seribu kali lipat! "
+                "Ini disebut pertumbuhan eksponensial - salah satu konsep terpenting dalam sains dan ekonomi.")
+    if st == 'c_pattern_neighbors':
+        return ("Barisan bilangan ada dalam musik (ketukan), arsitektur (pola bata), "
+                "dan pemrograman (loop). "
+                "Ilmuwan komputer menulis barisan bilangan untuk membuat animasi dan efek visual di film!")
+    if st == 'c_perimeter_area':
+        return ("Keliling dan luas dipakai saat memagar kebun, menghitung cat tembok, atau membeli karpet. "
+                "Arsitek menghitung luas setiap ruangan untuk menentukan bahan yang dibutuhkan. "
+                "Sekarang kamu sudah bisa membantu menghitung kebutuhan material rumah!")
+    if st == 'c_time_conversion':
+        return ("Konversi waktu dipakai dalam jadwal penerbangan, resep masak, dan rekaman musik. "
+                "Lagu berdurasi 3 menit 45 detik = 225 detik - kamu sudah bisa menghitungnya! "
+                "Sutradara film menghitung setiap detik untuk menyesuaikan durasi iklan.")
+    if st == 'c_clock_reading':
+        return ("Membaca jam adalah keterampilan dasar hidup mandiri. "
+                "Semua jadwal - kereta, sekolah, pertandingan - menggunakan waktu. "
+                "Di era digital, memahami jam analog tetap penting karena banyak negara masih menggunakannya.")
+    if st == 'c_duration_concept':
+        return ("Menghitung durasi berguna untuk merencanakan perjalanan, memasak, dan berolahraga. "
+                "Jika berangkat pukul 07.15 dan perjalanan 45 menit, sampai pukul berapa? "
+                "Pilot dan masinis menghitung durasi dengan sangat teliti untuk keselamatan penumpang.")
+    if st == 'c_duration_problems':
+        return ("Masalah durasi ada di setiap jadwal dan rencana. "
+                "Event organizer menghitung durasi setiap acara agar tidak mundur. "
+                "Dokter menghitung interval obat berdasarkan durasi kerja obat - akurasi waktu bisa menyelamatkan nyawa!")
+    if st == 'c_angle_concept':
+        return ("Sudut ada di mana-mana: sudut jalan, sudut atap rumah, sudut pandang kamera. "
+                "Tukang kayu mengukur sudut untuk memastikan sambungan pas. "
+                "Pilot dan navigator menggunakan sudut untuk menentukan arah penerbangan!")
+    if st == 'c_angle_types':
+        return ("Jenis sudut dipakai dalam desain: sudut lancip untuk atap yang runcing agar hujan mengalir, "
+                "sudut siku-siku untuk dinding yang tegak lurus lantai. "
+                "Tanpa memahami sudut, bangunan tidak akan berdiri kokoh!")
+    if st == 'c_measure_angles':
+        return ("Mengukur sudut dengan busur adalah keterampilan teknik yang nyata. "
+                "Insinyur, surveyor tanah, dan arsitek mengukur sudut untuk memastikan konstruksi presisi. "
+                "Busur derajat adalah alat yang sama yang dipakai arsitek ribuan tahun lalu!")
+    if st == 'c_unknown_angles':
+        return ("Mencari sudut yang tidak diketahui dipakai dalam desain mekanik dan robotik. "
+                "Lengan robot diprogram dengan sudut-sudut yang tepat agar bisa mengambil dan meletakkan benda. "
+                "Kamu sedang mempelajari matematika yang sama yang ada di pabrik otomatis!")
+    if st == 'c_angle_draw':
+        return ("Menggambar sudut adalah keterampilan teknis gambar (drafting). "
+                "Sebelum komputer, semua bangunan dan mesin dirancang dengan busur dan penggaris. "
+                "Desainer game dan animator masih menggunakan konsep sudut untuk gerakan karakter!")
+    if st == 'c_compose_decompose_3d':
+        return ("Jaring-jaring bangun ruang adalah dasar desain kemasan produk. "
+                "Kotak susu, bungkus coklat, dan dus sepatu semuanya dimulai dari jaring-jaring. "
+                "Desainer kemasan menggambar jaring-jaring dulu sebelum mencetak kotak yang kamu pegang!")
+    if st == 'c_shape_characteristics':
+        return ("Sifat bangun datar dipakai dalam arsitektur dan seni. "
+                "Jajar genjang dipakai di atap dan jembatan karena kekuatannya. "
+                "Seni Islam (arabesk) dan seni Jawa (batik) penuh dengan bangun-bangun bersifat simetris!")
+    if st == 'c_spatial_views':
+        return ("Memvisualisasikan dari berbagai sudut pandang adalah keterampilan spasial yang langka. "
+                "Arsitek, sculptor, dan perancang 3D sangat mengandalkan kemampuan ini. "
+                "Game 3D dan film animasi dibuat oleh orang yang sangat terlatih melihat benda dari berbagai arah!")
+    if st == 'c_grid_map':
+        return ("Koordinat peta dipakai dalam GPS, game, dan fotografi udara (drone). "
+                "Google Maps mengandalkan sistem koordinat untuk menunjukkan lokasi tepat. "
+                "Kapten kapal dan pilot navigasi menggunakan koordinat untuk tidak tersesat di lautan!")
+    if st == 'c_data_analysis':
+        return ("Analisis data adalah keterampilan abad 21 paling dicari. "
+                "Data scientist, ekonom, dan dokter membaca data setiap hari untuk mengambil keputusan. "
+                "Vaksin disetujui berdasarkan analisis data ribuan pasien - matematika bisa menyelamatkan jutaan nyawa!")
+    if st == 'c_data_construct':
+        return ("Membuat grafik yang baik adalah cara berbicara dengan data. "
+                "Jurnalis data, ilmuwan, dan manajer bisnis membuat grafik untuk meyakinkan orang lain. "
+                "Grafik yang menyesatkan bisa memanipulasi - kamu yang bisa membuat grafik benar adalah penjaga kebenaran!")
+    if st == 'c_probability_scale':
+        return ("Peluang dipakai di cuaca (kemungkinan hujan 70%), asuransi, dan permainan. "
+                "Ahli cuaca tidak memprediksi dengan pasti - mereka menghitung peluang berdasarkan data. "
+                "Memahami peluang membuatmu tidak mudah percaya jaminan 100% yang tidak mungkin ada!")
+    if st == 'c_probability_compare':
+        return ("Membandingkan peluang adalah dasar pengambilan keputusan cerdas. "
+                "Perusahaan asuransi menghitung peluang kecelakaan untuk menetapkan premi. "
+                "Pemain catur dan poker terbaik selalu menghitung peluang sebelum melangkah!")
+    if st == 'c_ratio_language':
+        return ("Rasio ada dalam resep masak (3 bagian tepung : 1 bagian gula), "
+                "campuran beton (semen : pasir : kerikil = 1:2:3), dan peta (skala 1:50.000). "
+                "Kamu sudah memahami bahasa yang dipakai arsitek, koki, dan insinyur!")
+    if st == 'c_equivalent_ratio_table':
+        return ("Tabel rasio dipakai untuk menskala resep, membuat campuran, dan menghitung harga massal. "
+                "Jika 2 kg buah seharga Rp10.000, berapa 7 kg? Tabel rasio menjawabnya seketika. "
+                "Pemilik toko dan pengusaha katering menggunakan tabel ini setiap hari!")
+    if st == 'c_part_part_whole_ratio':
+        return ("Rasio bagian-keseluruhan dipakai untuk menghitung porsi, bagi hasil, dan campuran. "
+                "Jika keuntungan dibagi dengan rasio 2:3, kamu dapat menghitung bagian masing-masing. "
+                "Hukum waris, bagi hasil usaha, dan resep campuran semuanya menggunakan konsep ini!")
+    if st == 'c_ratio_word_problems':
+        return ("Soal rasio muncul dalam kehidupan nyata: "
+                "mencampur cat, membagi warisan, atau menghitung bahan untuk jumlah porsi berbeda. "
+                "Ahli gizi menghitung rasio karbohidrat, protein, dan lemak dalam setiap menu makanan!")
+    if st == 'c_proportion':
+        return ("Proporsi adalah dasar dari penskalaan: membuat miniatur, "
+                "memperbesar foto, atau menghitung resep untuk lebih banyak orang. "
+                "Peta, maket bangunan, dan model mainan semuanya dibuat dengan proporsi yang tepat!")
+    if st == 'c_unit_rate':
+        return ("Laju satuan memudahkan perbandingan: mana lebih hemat, beli 3 pcs seharga Rp9.000 "
+                "atau 5 pcs seharga Rp14.000? Hitung harga per pcs untuk menjawabnya. "
+                "Konsumen cerdas selalu menghitung harga per unit sebelum membeli!")
+        return (f"Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. "
             f"Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!")
 
 
