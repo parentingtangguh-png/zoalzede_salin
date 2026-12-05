@@ -4935,6 +4935,9 @@ def _deskripsi_gambar(soal, st):
         hasil = _deskripsi_nilai_tempat(soal)
         if hasil:
             return hasil
+    hasil = _deskripsi_fase_bc(soal, st)
+    if hasil:
+        return hasil
     return f"Gambar stimulus untuk soal {st}; lihat dokumen hierarki, Lampiran B, untuk detail."
 
 
@@ -4948,6 +4951,120 @@ _SALAH_TIMBANGAN = {
     'tidak_nol': 'jarum belum dikembalikan ke nol sebelum benda diletakkan',
     'melebihi': 'benda melampaui kapasitas timbangan sehingga jarum mentok',
 }
+
+
+_LARANG_HASIL = "Jangan menuliskan hasil, jawaban, atau penanda benar-salah."
+
+
+def _deskripsi_fase_bc(soal, st):
+    """Isi visual konkret untuk soal_type Fase B/C; None bila belum ditangani.
+
+    Dipisahkan dari rantai Fase A agar penambahan soal_type baru tidak lagi
+    jatuh diam-diam ke cadangan generik. Setiap deskripsi menyebut objek,
+    jumlah, susunan, serta apa yang justru TIDAK boleh tampak - sebab yang
+    membocorkan jawaban lewat gambar paling sering adalah hal yang terlanjur
+    ikut digambar.
+    """
+    teks = str(soal.get('teks') or '').strip()
+
+    if st == 'b_patterns_add_sub_100':
+        if teks.startswith('Barisan bilangan:'):
+            deret = teks.split(':', 1)[1].strip()
+            return (f"Kartu-kartu angka berjajar mendatar dengan jarak sama, "
+                    f"berisi berurutan: {deret}. {_LARANG_HASIL}")
+        if teks.startswith('Barisan:'):
+            deret = teks.split(':', 1)[1].strip().rstrip('. ').replace('...', '')
+            return (f"Kartu-kartu angka berjajar mendatar berisi berurutan: "
+                    f"{deret.strip().rstrip(',')}, diikuti satu kartu kosong "
+                    f"bergaris putus-putus sebagai tempat suku berikutnya. "
+                    f"{_LARANG_HASIL}")
+        if teks.startswith('Contoh pola:'):
+            objek = soal.get('objek', 'objek')
+            unit = soal.get('unit', 1)
+            return (f"Satu baris contoh pola: {unit} {objek} identik per kelompok, "
+                    f"empat kelompok berjajar dengan jarak antarkelompok yang "
+                    f"jelas. {_LARANG_HASIL}")
+        if teks.startswith('Contoh:'):
+            return (f"Kartu keterangan yang memuat persis tulisan: {teks}. "
+                    f"{_LARANG_HASIL}")
+        if teks.startswith('Susunan pola ') and 'per kelompok' in teks:
+            pola = soal.get('pola') or {}
+            objek = pola.get('objek', soal.get('objek', 'objek'))
+            unit = pola.get('unit', soal.get('unit', 1))
+            grup = pola.get('n_grup', 4)
+            kosong = ', '.join(f'ke-{x}' for x in pola.get('posisi_kosong', []))
+            return (f"{grup} kelompok {objek} identik berjajar mendatar, setiap "
+                    f"kelompok berisi {unit} posisi, sehingga seluruhnya "
+                    f"{grup * unit} posisi bernomor urut dari kiri. Posisi "
+                    f"{kosong} digambar kosong sebagai bingkai putus-putus, "
+                    f"posisi lain terisi {objek}. {_LARANG_HASIL}")
+        if teks.startswith('Susunan pola:'):
+            objek = soal.get('objek', 'objek')
+            unit = soal.get('unit', 1)
+            return (f"Empat kelompok {objek} identik berjajar mendatar, setiap "
+                    f"kelompok berisi tepat {unit} {objek}, dengan jarak "
+                    f"antarkelompok lebih lebar daripada jarak antarobjek. "
+                    f"{_LARANG_HASIL}")
+        return None
+
+    if st == 'c_operation_properties':
+        return (f"Satu kartu persamaan besar yang memuat persis tulisan: {teks}. "
+                f"Tampilkan persamaan apa adanya, tanpa menghitung ruas mana pun. "
+                f"{_LARANG_HASIL}")
+
+    if st in ('c_perimeter_area', 'b_area_volume'):
+        if teks.startswith('Bidang tidak teratur'):
+            total = soal.get('total_grid')
+            return (f"Satu bidang tidak teratur bergaris tepi tegas digambar di "
+                    f"atas grid persegi berukuran seragam sebanyak {total} petak. "
+                    f"Petak terlihat jelas sampai ke bagian yang tertutup bidang. "
+                    f"Jangan mengarsir, menomori, atau menghitung petaknya.")
+        if teks.startswith('Susunan kubus satuan'):
+            p, l, t = soal.get('panjang'), soal.get('lebar'), soal.get('tinggi')
+            return (f"Susunan kubus satuan identik berbentuk balok, {p} kubus ke "
+                    f"samping, {l} kubus ke belakang, dan {t} kubus ke atas, "
+                    f"digambar miring agar ketiga arah terlihat. "
+                    f"Jangan menuliskan jumlah kubus.")
+        if teks.startswith('Benda bervolume'):
+            return (f"Sebuah benda berongga di samping tumpukan kubus satuan "
+                    f"identik sebagai pembanding ukuran. Keduanya digambar pada "
+                    f"skala yang sama. {_LARANG_HASIL}")
+        if teks.startswith('Bangun gabungan'):
+            return (f"Satu bangun gabungan berbentuk huruf L dengan garis tepi "
+                    f"tegas; setiap sisi luar diberi label panjangnya sesuai "
+                    f"keterangan: {teks}. {_LARANG_HASIL}")
+        bentuk = teks.split(':', 1)[0].strip().lower()
+        ukuran = teks.split(':', 1)[1].strip().rstrip('.') if ':' in teks else ''
+        return (f"Gambar sebuah {bentuk} dengan garis tepi tegas, setiap ukuran "
+                f"yang disebutkan diberi label pada sisinya: {ukuran}. "
+                f"{_LARANG_HASIL}")
+
+    if st == 'c_time_conversion':
+        isi = teks.replace('Konversi:', '').strip()
+        return (f"Satu kartu konversi mendatar yang memuat persis tulisan: "
+                f"{isi}. Setiap garis bawah digambar sebagai kotak kosong "
+                f"bergaris putus-putus. {_LARANG_HASIL}")
+
+    if st == 'b_shape_properties':
+        bangun = soal.get('jenis_bangun') or teks.replace('Gambar:', '').split('(')[0].strip()
+        rinci = teks.split('(', 1)[1].rstrip(') ') if '(' in teks else ''
+        return (f"Gambar sebuah {bangun} dengan garis tepi tegas pada latar "
+                f"polos, sesuai keterangan: {rinci}. Tampilkan bangunnya saja, "
+                f"tanpa menuliskan jumlah sisi, besar sudut, atau namanya.")
+
+    if st == 'c_unknown_operations':
+        return (f"Satu kalimat matematika besar yang memuat persis tulisan: "
+                f"{teks}, dengan garis bawah digambar sebagai kotak kosong "
+                f"bergaris putus-putus. {_LARANG_HASIL}")
+
+    if st == 'c_fraction_conversion':
+        isi = teks.split(':', 1)[1].strip() if ':' in teks else teks
+        label = teks.split(':', 1)[0].strip() if ':' in teks else 'Bilangan'
+        return (f"Satu kartu bilangan yang memuat persis {label.lower()} {isi}, "
+                f"ditulis besar dan jelas. Tampilkan satu bentuk itu saja, tanpa "
+                f"bentuk setaranya. {_LARANG_HASIL}")
+
+    return None
 
 
 def _deskripsi_nilai_tempat(soal):
