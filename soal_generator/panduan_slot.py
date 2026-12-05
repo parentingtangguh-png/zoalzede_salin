@@ -989,7 +989,196 @@ def _slot_pecahan_ke_persen(soal):
     }
 
 
+def _slot_urut_desimal(soal):
+    isi = str(soal.get('teks') or '').split(':', 1)[-1].strip()
+    return {
+        'ditanyakan': f'mengurutkan {isi} dari yang terkecil',
+        'memastikan': 'samakan banyak angka di belakang koma dengan menambah '
+                      'nol, lalu bandingkan seperti bilangan biasa',
+        'menuntun': 'minta anak menyebut angka persepuluhan tiap bilangan '
+                    'dahulu, baru melihat angka berikutnya bila sama',
+        'miskonsepsi': 'Angka di belakang koma yang lebih banyak tidak berarti '
+                       'lebih besar: 0,5 lebih besar daripada 0,30.',
+    }
+
+
+def _slot_tambah_besar(soal):
+    a, b = soal.get('a'), soal.get('b')
+    return {
+        'ditanyakan': f'hasil {_angka(a)} ditambah {_angka(b)}',
+        'memastikan': 'jumlahkan kolom per kolom mulai dari satuan; bila satu '
+                      'kolom lebih dari 9, simpan 1 ke kolom di kirinya',
+        'menuntun': 'minta anak menulis kedua bilangan bertingkat lurus menurut '
+                    'nilai tempat, lalu mengerjakan dari kanan',
+        'miskonsepsi': 'Pada bilangan besar, kolom yang terlewat atau simpanan '
+                       'yang lupa ditambahkan adalah kekeliruan paling sering.',
+    }
+
+
+def _slot_kurang_besar(soal):
+    a, b = soal.get('a'), soal.get('b')
+    return {
+        'ditanyakan': f'hasil {_angka(a)} dikurangi {_angka(b)}',
+        'memastikan': 'kurangi kolom per kolom mulai dari satuan; bila tidak '
+                      'cukup, pinjam satu dari kolom di kirinya',
+        'menuntun': 'minta anak menulis kedua bilangan bertingkat lurus menurut '
+                    'nilai tempat, lalu mengerjakan dari kanan',
+        'miskonsepsi': 'Sesudah meminjam, angka kolom kiri harus berkurang satu; '
+                       'nol yang dilewati ikut berubah menjadi sembilan.',
+    }
+
+
+def _slot_kpk(soal):
+    bil = soal.get('bilangan') or []
+    daftar = ' dan '.join(str(x) for x in bil)
+    return {
+        'ditanyakan': f'KPK dari {daftar}, yaitu kelipatan bersama terkecil',
+        'memastikan': f'tulis kelipatan {daftar} berdampingan, lalu ambil '
+                      f'bilangan terkecil yang muncul di semua daftar',
+        'menuntun': 'minta anak menulis dua baris kelipatan sejajar, lalu '
+                    'menunjuk angka pertama yang sama',
+        'miskonsepsi': 'Mengalikan semua bilangannya belum tentu yang terkecil; '
+                       'yang dicari pertemuan paling awal.',
+    }
+
+
+def _slot_fpb(soal):
+    bil = soal.get('bilangan') or []
+    daftar = ' dan '.join(str(x) for x in bil)
+    return {
+        'ditanyakan': f'FPB dari {daftar}, yaitu pembagi bersama terbesar',
+        'memastikan': f'tulis faktor {daftar}, lalu ambil bilangan terbesar yang '
+                      f'muncul di semua daftar',
+        'menuntun': 'minta anak mencari pembagi bersama mulai dari yang kecil, '
+                    'lalu memilih yang paling besar',
+        'miskonsepsi': 'Bila tidak ada pembagi bersama selain 1, maka FPB-nya '
+                       'memang 1 - bukan berarti tidak ada.',
+    }
+
+
+def _slot_tabel_rasio(soal):
+    return {
+        'ditanyakan': 'nilai yang hilang pada tabel rasio',
+        'memastikan': 'periksa hubungan tetap antara kedua kolom pada baris yang '
+                      'sudah lengkap, lalu terapkan hubungan itu pada baris kosong',
+        'menuntun': 'minta anak membandingkan satu baris utuh lebih dahulu: '
+                    '"kolom kiri berapa kali kolom kanan?"',
+        'miskonsepsi': 'Menambah selisih yang sama keliru di sini - yang tetap '
+                       'adalah perbandingannya, bukan selisihnya.',
+    }
+
+
+def _slot_rasio_nilai_pertama(soal):
+    return {
+        'ditanyakan': 'nilai pertama yang sesuai dengan rasio dasar',
+        'memastikan': 'cari berapa kali nilai kedua dibanding angka kedua pada '
+                      'rasio dasar, lalu kalikan angka pertamanya sebanyak itu',
+        'menuntun': 'minta anak menyebut rasio dasarnya nyaring, lalu bertanya '
+                    '"dikali berapa supaya menjadi nilai yang diketahui?"',
+        'miskonsepsi': 'Kedua angka rasio harus dikali bilangan yang sama; '
+                       'mengubah salah satu saja merusak perbandingannya.',
+    }
+
+
+def _slot_rasio_bagian(soal):
+    return {
+        'ditanyakan': 'banyaknya satu jenis benda dari keseluruhan, memakai rasio',
+        'memastikan': 'jumlahkan kedua angka rasio menjadi banyak bagian, bagi '
+                      'total dengan itu untuk mendapat nilai satu bagian, lalu '
+                      'kalikan dengan angka rasio yang ditanyakan',
+        'menuntun': 'minta anak menggambar kotak sebanyak jumlah bagian, lalu '
+                    'membagi total secara merata ke dalamnya',
+        'miskonsepsi': 'Total dibagi menurut jumlah seluruh bagian, bukan dibagi '
+                       'dua begitu saja.',
+    }
+
+
+def _slot_data_urut(soal):
+    return {
+        'ditanyakan': 'mengurutkan kategori menurut nilainya, dari terkecil',
+        'memastikan': 'baca nilai tiap kategori pada data, lalu susun namanya '
+                      'mengikuti urutan nilai itu',
+        'menuntun': 'minta anak menunjuk nilai terkecil dan terbesar lebih '
+                    'dahulu, baru mengisi yang di antaranya',
+        'miskonsepsi': 'Yang diurutkan nama kategorinya mengikuti nilai, bukan '
+                       'angkanya saja.',
+    }
+
+
+def _slot_data_terbesar(soal):
+    return {
+        'ditanyakan': 'kategori dengan nilai terbesar, bukan nilainya',
+        'memastikan': 'bandingkan seluruh nilai pada data, lalu sebut nama '
+                      'kategori yang memuat nilai tertinggi',
+        'menuntun': 'minta anak menunjuk batang tertinggi, lalu membaca label di '
+                    'bawahnya',
+        'miskonsepsi': 'Jawabannya nama kategori; menyebut angkanya saja belum '
+                       'menjawab yang ditanyakan.',
+    }
+
+
+def _slot_data_rerata(soal):
+    return {
+        'ditanyakan': 'rata-rata seluruh nilai pada data',
+        'memastikan': 'jumlahkan semua nilai, lalu bagi dengan banyaknya kategori',
+        'menuntun': 'minta anak menjumlahkan dahulu dan menyebut hasilnya, baru '
+                    'bertanya "ada berapa data yang dijumlahkan?"',
+        'miskonsepsi': 'Pembaginya banyaknya data, bukan nilai terbesar atau '
+                       'jumlah kategori yang kebetulan terlihat.',
+    }
+
+
+def _slot_data_temuan(soal):
+    return {
+        'ditanyakan': 'satu informasi penting dari data, disertai angkanya',
+        'memastikan': 'bandingkan nilai antarkategori: mana tertinggi, mana '
+                      'terendah, dan adakah yang sama',
+        'menuntun': 'minta anak menyebut satu hal yang menonjol, lalu bertanya '
+                    '"angka berapa yang menunjukkan itu?"',
+        'miskonsepsi': 'Temuan tanpa angka pendukung belum lengkap; angkanya '
+                       'harus benar-benar ada pada data.',
+    }
+
+
+def _slot_kemungkinan_pilih(soal):
+    return {
+        'ditanyakan': 'tingkat kemungkinan situasi itu, bukan jumlah bendanya',
+        'memastikan': 'bandingkan banyaknya benda yang diminta dengan seluruh '
+                      'isi: makin besar bagiannya, makin besar kemungkinannya',
+        'menuntun': 'minta anak menyebut berapa banyak yang diminta dan berapa '
+                    'seluruhnya, baru memilih labelnya',
+        'miskonsepsi': 'Kemungkinan dinilai dari perbandingan, bukan dari jumlah '
+                       'yang kelihatan banyak.',
+    }
+
+
+def _slot_kemungkinan_urut(soal):
+    return {
+        'ditanyakan': 'mengurutkan kelima label dari yang paling tidak mungkin',
+        'memastikan': 'urutannya tetap: tidak mungkin, kecil kemungkinannya, '
+                      'mungkin, besar kemungkinannya, pasti',
+        'menuntun': 'minta anak menaruh "tidak mungkin" dan "pasti" di kedua '
+                    'ujung dahulu, baru mengisi tiga label di antaranya',
+        'miskonsepsi': '"Mungkin" berada di tengah, bukan di ujung - ia berarti '
+                       'bisa terjadi dan bisa tidak.',
+    }
+
+
 _SLOT = {
+    'Urutkan bilangan-bilangan desimal tersebut dari yang terkecil.': _slot_urut_desimal,
+    'Tentukan hasil penjumlahan tersebut.': _slot_tambah_besar,
+    'Tentukan hasil pengurangan tersebut.': _slot_kurang_besar,
+    'Tentukan KPK dari bilangan-bilangan tersebut.': _slot_kpk,
+    'Tentukan FPB dari bilangan-bilangan tersebut.': _slot_fpb,
+    'Tentukan nilai yang hilang pada baris ___:N.': _slot_tabel_rasio,
+    'Tentukan nilai pertama yang sesuai.': _slot_rasio_nilai_pertama,
+    'Berapa banyak apel?': _slot_rasio_bagian,
+    'Urutkan kategori dari data terkecil ke terbesar.': _slot_data_urut,
+    'Kategori mana yang memiliki nilai terbesar?': _slot_data_terbesar,
+    'Berapa rata-rata nilai data tersebut?': _slot_data_rerata,
+    'Analisis data tersebut dan tuliskan satu informasi penting yang kamu temukan.': _slot_data_temuan,
+    'Pilih tingkat kemungkinan yang tepat untuk situasi tersebut.': _slot_kemungkinan_pilih,
+    'Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi.': _slot_kemungkinan_urut,
     'Perkirakan volume benda tersebut dalam satuan yang diberikan.': _slot_perkiraan_volume,
     'Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar?': _slot_komutatif_uji,
     'Apakah persamaan di atas merupakan penerapan sifat asosiatif yang benar?': _slot_asosiatif_uji,
