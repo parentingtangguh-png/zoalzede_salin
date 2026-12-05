@@ -9169,14 +9169,31 @@ _KONVERSI_WAKTU = {
 }
 
 
+# Besar tiap satuan dalam detik. Dipakai menentukan arah konversi: dari satuan
+# besar ke satuan kecil dikalikan, sebaliknya dibagi.
+_BESAR_SATUAN = {
+    "detik": 1, "menit": 60, "jam": 3600, "hari": 86400,
+    "minggu": 604800, "bulan": 2592000,
+}
+
+
 def space_c_time_conversion(ind_id, ind_cfg, jp):
     sub = jp.get("subtype", "menit_ke_jam")
     info = _KONVERSI_WAKTU.get(sub, (60, "menit", "jam"))
     factor, satuan_asal, satuan_target = info
     nilai_pool = jp.get("nilai_pool", list(range(1, 13)))
     combos = []
+    # Arah konversi dulu ditentukan dari NAMA satuan asal - satuan_asal yang
+    # termasuk ("jam","hari","minggu","bulan") selalu dikalikan. Itu keliru
+    # karena satu satuan dapat menjadi asal ke dua arah: pada hari_ke_minggu
+    # satuan asalnya "hari" sehingga ikut dikalikan, padahal hari ke minggu
+    # harus dibagi. Akibatnya 120 soal "N hari = ___ minggu" dijawab N x 7.
+    # Dua subtype lain cacat dengan sebab sama tetapi belum dipakai config:
+    # menit_ke_detik (seharusnya dikali) dan jam_ke_hari (seharusnya dibagi).
+    ke_satuan_lebih_kecil = (_BESAR_SATUAN.get(satuan_asal, 0)
+                             > _BESAR_SATUAN.get(satuan_target, 0))
     for n in nilai_pool:
-        if satuan_asal in ("jam", "hari", "minggu", "bulan"):
+        if ke_satuan_lebih_kecil:
             hasil = n * factor
             combos.append((sub, n, satuan_asal, hasil, satuan_target))
         else:

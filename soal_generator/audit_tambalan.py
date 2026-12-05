@@ -12,9 +12,15 @@ perintah agar hasilnya seragam dan dapat diverifikasi ulang oleh siapa pun:
 
 Exit code 1 bila ada pelanggaran, 0 bila bersih.
 
+Pembentukan ulang yang disengaja mengubah stimulus, dan itu memang terlarang
+bagi tambalan. Indikator yang sengaja dibentuk ulang harus disebutkan satu per
+satu lewat `--bentuk-ulang`, sehingga pengecualiannya tercatat pada perintahnya
+dan audit tetap menolak perubahan stimulus di indikator lain.
+
 Usage:
   python soal_generator/audit_tambalan.py           -- bandingkan dengan HEAD
   python soal_generator/audit_tambalan.py <ref>     -- bandingkan dengan ref lain
+  python soal_generator/audit_tambalan.py --bentuk-ulang IDR-...,IDR-...
 """
 import hashlib
 import json
@@ -43,12 +49,20 @@ def _git(*args):
 
 
 def main():
-    ref = sys.argv[1] if len(sys.argv) > 1 else 'HEAD'
+    arg = sys.argv[1:]
+    dibentuk_ulang = set()
+    if '--bentuk-ulang' in arg:
+        i = arg.index('--bentuk-ulang')
+        dibentuk_ulang = {x.strip() for x in arg[i + 1].split(',') if x.strip()}
+        arg = arg[:i] + arg[i + 2:]
+    ref = arg[0] if arg else 'HEAD'
     berkas = [f for f in _git('diff', '--name-only', ref, '--', 'soal/').split() if f]
 
     tersentuh = set()
     spec_sub = set()
     for f in berkas:
+        if pathlib.PurePosixPath(f).stem in dibentuk_ulang:
+            continue
         lama = {s['id']: s for s in json.loads(_git('show', f'{ref}:{f}'))['soal']}
         baru = {s['id']: s for s in json.loads(
             (ROOT / f).read_text(encoding='utf-8'))['soal']}
@@ -74,6 +88,8 @@ def main():
 
     print(f'Audit terhadap {ref}')
     print(f'  berkas soal berubah   : {len(berkas)}')
+    if dibentuk_ulang:
+        print(f'  dikecualikan (bentuk ulang): {sorted(dibentuk_ulang)}')
     print(f'  field berubah         : {sorted(tersentuh) or "tidak ada"}')
     print(f'  sub-kunci spec berubah: {sorted(spec_sub) or "tidak ada"}')
     print(f'  field terlarang       : {melanggar or "TIDAK ADA"}')
