@@ -20,14 +20,14 @@
       "jawaban": "a",
       "panduan": "Yang diminta: nilai angka di tempat puluh ribuan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan. Di tempat puluh ribuan berdiri angka 8. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 8, itu angkanya, bukan nilainya di tempat puluh ribuan. Jawaban yang diharapkan: 80000.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 89.993 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "I",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_I",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 89.993 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "900b4d14a86f93ffca9f70d4b91e8ba7ed41fc2c691ade332c29fa72201eba7a",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -43,7 +43,7 @@
         "data": {
           "teks": "Bilangan: 89.993 — posisi: puluh ribuan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 89.993 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -51,10 +51,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "e8c89ae84d2fc7219430f56cbf6c85eaef325eaf512d976c72c575af43b4ad3a"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-d603f6b4e761940b\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#C08327\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#4B3511\">89.993</text><ellipse cx=\"335\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#C08327\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "f60300497197f77d2eb50a0c8db986d5c51d1a479d943f0bfdf27d17bd10757f"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-DIA-02",
@@ -73,14 +71,14 @@
       "jawaban": "c",
       "panduan": "Yang diminta: nilai angka di tempat ratusan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan. Di tempat ratusan berdiri angka 9. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 9, itu angkanya, bukan nilainya di tempat ratusan. Jawaban yang diharapkan: 900.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 99.992 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratusan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "I",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_I",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 99.992 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratusan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6f55d43f65b0c32baec93bcbb766443e3db2e41f5c3614c01852794ae0f6d511",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -96,7 +94,7 @@
         "data": {
           "teks": "Bilangan: 99.992 — posisi: ratusan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 99.992 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratusan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -104,10 +102,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "28bd341dd278a22556ff9a8c2b198b8057d0b0b9c47da0bb4d86195207f9244a"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-cf1c67b3d2b9e8a2\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#725AA5\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#30254A\">99.992</text><ellipse cx=\"653\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#725AA5\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "edc50f6f72c0d5161d348a48496c5ae49ad46b0b7e74fbfcf3683be947f199aa"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-DIA-03",
@@ -126,14 +122,14 @@
       "jawaban": "b",
       "panduan": "Yang diminta: nilai angka di tempat ribuan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan. Di tempat ribuan berdiri angka 9. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 9, itu angkanya, bukan nilainya di tempat ribuan. Jawaban yang diharapkan: 9000.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 99.992 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ribuan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "I",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_I",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 99.992 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ribuan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e295d07e2c5acbcf1bf932b19ef9b676fd6fe29062d00a011acfb6f37d0009c",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -149,7 +145,7 @@
         "data": {
           "teks": "Bilangan: 99.992 — posisi: ribuan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 99.992 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ribuan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -157,10 +153,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "930ed169ccd8181b4b42e711bbfef8179c482cd46027b0751e67fbf3ace227d4"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-021e55bade1024f6\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#56836C\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#203D2C\">99.992</text><ellipse cx=\"441\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#56836C\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "1d955da9cf2b8a3eb2f9aed46357e377e02e4c6d00102cf6ac0bcb7d52c88ae8"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-DIA-04",
@@ -179,14 +173,14 @@
       "jawaban": "b",
       "panduan": "Yang diminta: nilai angka di tempat puluh ribuan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan. Di tempat puluh ribuan berdiri angka 5. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 5, itu angkanya, bukan nilainya di tempat puluh ribuan. Jawaban yang diharapkan: 50000.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 59.996 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "I",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_I",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 59.996 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "ab5d3ed264e9b15dc4a9d05aa24d5cd934136810018f9c94705811907b343c36",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -202,7 +196,7 @@
         "data": {
           "teks": "Bilangan: 59.996 — posisi: puluh ribuan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 59.996 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -210,10 +204,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "ae7475a60b37dea909d12e376f5bd997e18e3a837ae73e007f228ace39f8c7fe"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-6172f3885732e758\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#B65A46\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#4B2520\">59.996</text><ellipse cx=\"335\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#B65A46\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "4a900c7ebb2ab9317234d168f5e037c0815c1c969b9e7ebbb2054575855174e5"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-DIA-05",
@@ -232,14 +224,14 @@
       "jawaban": "b",
       "panduan": "Yang diminta: nilai angka di tempat ratusan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan. Di tempat ratusan berdiri angka 9. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 9, itu angkanya, bukan nilainya di tempat ratusan. Jawaban yang diharapkan: 900.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 89.993 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratusan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "I",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_I",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 89.993 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratusan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0427beca66726e289f0f2e16f20737decb69d181b587a918458da951a1c879e3",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -255,7 +247,7 @@
         "data": {
           "teks": "Bilangan: 89.993 — posisi: ratusan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 89.993 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratusan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -263,10 +255,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "5922e5ebfe2c18ab61e16f9ee4a47f4c7d5ae37b59a6523e13372f11f5feb7ef"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-db4b5751c7723222\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#725AA5\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#30254A\">89.993</text><ellipse cx=\"653\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#725AA5\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "29f590e05553d32aa721c5454f433e7bc37fddce1b4c942250a5ef40c87f4999"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-DIA-06",
@@ -285,14 +275,14 @@
       "jawaban": "c",
       "panduan": "Yang diminta: nilai angka di tempat puluhan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan. Di tempat puluhan berdiri angka 9. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 9, itu angkanya, bukan nilainya di tempat puluhan. Jawaban yang diharapkan: 90.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 79.994 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluhan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "I",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_I",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 79.994 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluhan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "20038fc6f806c7d606f604b5af4d72416ef7228200ba2349785af52c506e7bab",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -308,7 +298,7 @@
         "data": {
           "teks": "Bilangan: 79.994 — posisi: puluhan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 79.994 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluhan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -316,10 +306,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "bd5789dae6773f8223b6b065c7b43e6a3e86154ad34332330b11bbeadb037ba7"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-7b416d98639bff05\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#725AA5\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#30254A\">79.994</text><ellipse cx=\"759\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#725AA5\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "dea16a92734404226cbe7bf751264b69a782e37fbff8db87d118c2467284ccdd"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-DIA-07",
@@ -338,14 +326,14 @@
       "jawaban": "a",
       "panduan": "Yang diminta: nilai angka di tempat ribuan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan. Di tempat ribuan berdiri angka 9. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 9, itu angkanya, bukan nilainya di tempat ribuan. Jawaban yang diharapkan: 9000.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 29.999 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ribuan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "I",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_I",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 29.999 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ribuan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "889be2215e1104f96fe1e22ce17e3b86b159af661b3a935c11d5eedcdda242ff",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -361,7 +349,7 @@
         "data": {
           "teks": "Bilangan: 29.999 — posisi: ribuan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 29.999 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ribuan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -369,10 +357,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "87b2d14cd0baa6499cd92a7369c28e97d6968ad2a882f9b8d6e392bb1878afef"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-725679cdd6df2183\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#2E6F95\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#18343B\">29.999</text><ellipse cx=\"441\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#2E6F95\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "29ef9206e9707177839b1d87603c1e55ad8d326568ff82cc92612f4ff9e205a2"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-DIA-08",
@@ -391,14 +377,14 @@
       "jawaban": "b",
       "panduan": "Yang diminta: nilai angka di tempat puluhan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan. Di tempat puluhan berdiri angka 9. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 9, itu angkanya, bukan nilainya di tempat puluhan. Jawaban yang diharapkan: 90.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 39.998 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluhan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "I",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_I",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 39.998 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluhan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "7491f8f1d52ac001dc51520239de90b2e9496e345354db5f345b92ab3648115b",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -414,7 +400,7 @@
         "data": {
           "teks": "Bilangan: 39.998 — posisi: puluhan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 39.998 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluhan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -422,10 +408,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "37cc09a516cc7671d1a13cba9bbc4619fe0e0cef20d859d21487509685401d37"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-d970f62aa439c965\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#B65A46\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#4B2520\">39.998</text><ellipse cx=\"759\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#B65A46\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "24da6cdd4207a843bdc737fb78b6831d6507c3e455faa3de7e98217b5d01c65d"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-DIA-09",
@@ -444,14 +428,14 @@
       "jawaban": "a",
       "panduan": "Yang diminta: nilai angka di tempat ribuan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan. Di tempat ribuan berdiri angka 9. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 9, itu angkanya, bukan nilainya di tempat ribuan. Jawaban yang diharapkan: 9000.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 79.994 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ribuan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "I",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_I",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 79.994 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ribuan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b14f10a92f2f116dd8116845ab6a36889851f4eac1978bf0a8eb744176dae10d",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -467,7 +451,7 @@
         "data": {
           "teks": "Bilangan: 79.994 — posisi: ribuan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 79.994 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ribuan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -475,10 +459,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "db690dce607136785b52ac40ef5b3ff4fdfc1bba3bfe309fce34c8cf7b5e5601"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-2062a6d198ce56dc\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#56836C\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#203D2C\">79.994</text><ellipse cx=\"441\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#56836C\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "d3f940f2658a4d12c321ad4af401e118d710a8e5bd13245f21e6cba614ca8959"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-DIA-10",
@@ -497,14 +479,14 @@
       "jawaban": "c",
       "panduan": "Yang diminta: nilai angka di tempat ratusan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan. Di tempat ratusan berdiri angka 9. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 9, itu angkanya, bukan nilainya di tempat ratusan. Jawaban yang diharapkan: 900.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 49.997 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratusan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "I",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_I",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 49.997 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratusan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "1a88e534b1441b38ca82a9eb26f53af7aa40eec01eb9bd2f13044daa26368fcc",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -520,7 +502,7 @@
         "data": {
           "teks": "Bilangan: 49.997 — posisi: ratusan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 49.997 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratusan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -528,10 +510,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "60ba33ff6a14c0917d58e038652ea0784f57f0d11dbd507637141eb4d3be15a8"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-16fc5f48c3268076\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#C08327\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#4B3511\">49.997</text><ellipse cx=\"653\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#C08327\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "91f614b8f9a93bd084b0c0ef32451139320f5817a3df3e900c9f8ef943309c8a"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-PGT-01",
@@ -551,14 +531,14 @@
       "panduan": "Yang diminta: nilai angka di tempat ratus ribuan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan. Di tempat ratus ribuan berdiri angka 9. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 9, itu angkanya, bukan nilainya di tempat ratus ribuan. Jawaban yang diharapkan: 900000.",
       "penjelasan_konsep": "Bilangan besar dibaca dan ditulis dengan nilai tempat: jutaan, ratusan ribu, puluhan ribu, ribuan, ratusan, puluhan, satuan. Setiap posisi bernilai sepuluh kali posisi di sebelah kanannya.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 960.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratus ribuan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 960.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratus ribuan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "5579f7a3974e2d433afdd39b9e96943b05783bc40bf0f667be474107f4e590e0",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -574,7 +554,7 @@
         "data": {
           "teks": "Bilangan: 960.000 — posisi: ratus ribuan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 960.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratus ribuan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -582,10 +562,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "91ee299e6c5bc08c780e1941d68fffd8a4f18c3efee4529e2cacbd635a6ea0f6"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-b2b7d956ad433512\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#C08327\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#4B3511\">960.000</text><ellipse cx=\"282\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#C08327\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "1c0ef533e37c426681efdef9c2e7f5ff255e4316c14e13645c9f2456058c1423"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-PGT-02",
@@ -605,14 +583,14 @@
       "panduan": "Yang diminta: nilai angka di tempat puluh ribuan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan. Di tempat puluh ribuan berdiri angka 6. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 6, itu angkanya, bukan nilainya di tempat puluh ribuan. Jawaban yang diharapkan: 60000.",
       "penjelasan_konsep": "Bilangan besar dibaca dan ditulis dengan nilai tempat: jutaan, ratusan ribu, puluhan ribu, ribuan, ratusan, puluhan, satuan. Setiap posisi bernilai sepuluh kali posisi di sebelah kanannya.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 60.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 60.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d77196a278fdd8eb1335863eae09aaf457b81de68550f709c1c85a81afe033ea",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -628,7 +606,7 @@
         "data": {
           "teks": "Bilangan: 60.000 — posisi: puluh ribuan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 60.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -636,10 +614,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "5444901e5a8b23a8ebfdbf56632c101b5bb5178a0261b6e1c1d92137608c594d"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-ea52069a154c86b5\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#2E6F95\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#18343B\">60.000</text><ellipse cx=\"335\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#2E6F95\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "45db0dea2b60a49d32041e8660eef6e79f4b9bb2500fa68024469a0556ae666c"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-PGT-03",
@@ -659,14 +635,14 @@
       "panduan": "Yang diminta: nilai angka di tempat ratus ribuan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan. Di tempat ratus ribuan berdiri angka 2. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 2, itu angkanya, bukan nilainya di tempat ratus ribuan. Jawaban yang diharapkan: 200000.",
       "penjelasan_konsep": "Bilangan besar dibaca dan ditulis dengan nilai tempat: jutaan, ratusan ribu, puluhan ribu, ribuan, ratusan, puluhan, satuan. Setiap posisi bernilai sepuluh kali posisi di sebelah kanannya.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 260.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratus ribuan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 260.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratus ribuan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "405b41494671828bfb74f4e2fc5b110fdd74fe82900e8e9beb0afac7d7a18b94",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -682,7 +658,7 @@
         "data": {
           "teks": "Bilangan: 260.000 — posisi: ratus ribuan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 260.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratus ribuan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -690,10 +666,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "95a082383033b71ab45d3e2087977e7feb671929b68562f766456bce7f94fdca"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-3e18742117ef797a\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#56836C\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#203D2C\">260.000</text><ellipse cx=\"282\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#56836C\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "48589020063d984c517f67d1b3a5b23d519435508c7b295bf2aeec0457fd6134"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-PGT-04",
@@ -713,14 +687,14 @@
       "panduan": "Yang diminta: nilai angka di tempat ratus ribuan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan. Di tempat ratus ribuan berdiri angka 2. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 2, itu angkanya, bukan nilainya di tempat ratus ribuan. Jawaban yang diharapkan: 200000.",
       "penjelasan_konsep": "Bilangan besar dibaca dan ditulis dengan nilai tempat: jutaan, ratusan ribu, puluhan ribu, ribuan, ratusan, puluhan, satuan. Setiap posisi bernilai sepuluh kali posisi di sebelah kanannya.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 210.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratus ribuan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 210.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratus ribuan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b0758449b53e1172ff109e8217a8be3787c646d04806d195a33656d85450d4e0",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -736,7 +710,7 @@
         "data": {
           "teks": "Bilangan: 210.000 — posisi: ratus ribuan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 210.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratus ribuan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -744,10 +718,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "fc9e0585f6b60bf812e32cc974e4facfef5a006df02e10543a2c6dcc3e324064"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-b50d1268e5561556\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#B65A46\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#4B2520\">210.000</text><ellipse cx=\"282\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#B65A46\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "a09e0b504544745e9577fc783db456e8df73c6c943b93ee0c47707df3d970914"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-PGT-05",
@@ -767,14 +739,14 @@
       "panduan": "Yang diminta: nilai angka di tempat puluh ribuan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan. Di tempat puluh ribuan berdiri angka 1. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 1, itu angkanya, bukan nilainya di tempat puluh ribuan. Jawaban yang diharapkan: 10000.",
       "penjelasan_konsep": "Bilangan besar dibaca dan ditulis dengan nilai tempat: jutaan, ratusan ribu, puluhan ribu, ribuan, ratusan, puluhan, satuan. Setiap posisi bernilai sepuluh kali posisi di sebelah kanannya.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 210.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 210.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3fd92a27410cbee9faae27b9fe622b86d244ef61d9b03a41ad9108a92a5059a8",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -790,7 +762,7 @@
         "data": {
           "teks": "Bilangan: 210.000 — posisi: puluh ribuan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 210.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -798,10 +770,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "cbf0f81f43fe0857494d21cd6a25deac211f28315a1b6bfa1f8839c2504d049c"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-87a7b73e2e2a94cd\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#725AA5\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#30254A\">210.000</text><ellipse cx=\"388\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#725AA5\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "41c89e2bebe951e59a4820551498052bc49957b3cfd7216fc253a47fd234f7e8"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-PGT-06",
@@ -821,14 +791,14 @@
       "panduan": "Yang diminta: nilai angka di tempat puluh ribuan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan. Di tempat puluh ribuan berdiri angka 6. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 6, itu angkanya, bukan nilainya di tempat puluh ribuan. Jawaban yang diharapkan: 60000.",
       "penjelasan_konsep": "Bilangan besar dibaca dan ditulis dengan nilai tempat: jutaan, ratusan ribu, puluhan ribu, ribuan, ratusan, puluhan, satuan. Setiap posisi bernilai sepuluh kali posisi di sebelah kanannya.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 360.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 360.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d3651e0ff27da5ac1341e87f45dc0dcf7edf9c84c058835045e14553891f806e",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -844,7 +814,7 @@
         "data": {
           "teks": "Bilangan: 360.000 — posisi: puluh ribuan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 360.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -852,10 +822,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "8bc03af4dcc0248b5cd1c00856093fb931c588111ef2be48681e376bdd914e65"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-fae530b9a0fd2e14\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#C08327\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#4B3511\">360.000</text><ellipse cx=\"388\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#C08327\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "ae2d2e670ec41095b6e59fd0e514b3378e021947b564a1421a5b3a32759fd76e"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-PGT-07",
@@ -875,14 +843,14 @@
       "panduan": "Yang diminta: nilai angka di tempat puluh ribuan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan. Di tempat puluh ribuan berdiri angka 6. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 6, itu angkanya, bukan nilainya di tempat puluh ribuan. Jawaban yang diharapkan: 60000.",
       "penjelasan_konsep": "Bilangan besar dibaca dan ditulis dengan nilai tempat: jutaan, ratusan ribu, puluhan ribu, ribuan, ratusan, puluhan, satuan. Setiap posisi bernilai sepuluh kali posisi di sebelah kanannya.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 960.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 960.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "5c81edcb1e514ce1337514be5ed9c249d020f5d4d499f9ff59a9323a8645aa4b",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -898,7 +866,7 @@
         "data": {
           "teks": "Bilangan: 960.000 — posisi: puluh ribuan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 960.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -906,10 +874,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "8e6cb0cd7c47886c7681fdfe66fc4beaec7e290e3a4da31a54c06dcdbc3d4a74"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-c2e96ee8b4635f07\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#56836C\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#203D2C\">960.000</text><ellipse cx=\"388\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#56836C\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "154fc5f6573e773ff871b7deaf9439cab6c9713383c279763e6c5a68632cf49b"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-PGT-08",
@@ -929,14 +895,14 @@
       "panduan": "Yang diminta: nilai angka di tempat puluh ribuan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan. Di tempat puluh ribuan berdiri angka 1. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 1, itu angkanya, bukan nilainya di tempat puluh ribuan. Jawaban yang diharapkan: 10000.",
       "penjelasan_konsep": "Bilangan besar dibaca dan ditulis dengan nilai tempat: jutaan, ratusan ribu, puluhan ribu, ribuan, ratusan, puluhan, satuan. Setiap posisi bernilai sepuluh kali posisi di sebelah kanannya.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 510.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 510.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "557efd44ccf70640a296ecfd952aada1574413ee2b4e2a6964b0d3da6dd98c8f",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -952,7 +918,7 @@
         "data": {
           "teks": "Bilangan: 510.000 — posisi: puluh ribuan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 510.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -960,10 +926,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "28b759a06567f726f64ea56bba13c7c502f951c0948efd59f7ac61687fad4ece"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-00022863f1974672\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#2E6F95\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#18343B\">510.000</text><ellipse cx=\"388\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#2E6F95\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "6217a2cfdf168004886358d23daa31e94a90c7c256d56016e81edc42ee4a41c5"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-PGT-09",
@@ -983,14 +947,14 @@
       "panduan": "Yang diminta: nilai angka di tempat puluh ribuan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan. Di tempat puluh ribuan berdiri angka 1. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 1, itu angkanya, bukan nilainya di tempat puluh ribuan. Jawaban yang diharapkan: 10000.",
       "penjelasan_konsep": "Bilangan besar dibaca dan ditulis dengan nilai tempat: jutaan, ratusan ribu, puluhan ribu, ribuan, ratusan, puluhan, satuan. Setiap posisi bernilai sepuluh kali posisi di sebelah kanannya.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 910.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 910.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "369f643ae1d46775a4b3ed897336f4abcfe61dbf115bcdf649ad083fb929be7d",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -1006,7 +970,7 @@
         "data": {
           "teks": "Bilangan: 910.000 — posisi: puluh ribuan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 910.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1014,10 +978,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "e0772e81e7c6dc1e963743f50c3c7d927da2d2aba62d4908e31c4be49e075f32"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-e61d7121f9fa1e34\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#56836C\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#203D2C\">910.000</text><ellipse cx=\"388\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#56836C\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "bafa869ae71e6c0dd85e6f7c18527eb9d412baf7fb2b5d846a4becc39e1ce58c"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-PGT-10",
@@ -1037,14 +999,14 @@
       "panduan": "Yang diminta: nilai angka di tempat ratus ribuan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan. Di tempat ratus ribuan berdiri angka 5. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 5, itu angkanya, bukan nilainya di tempat ratus ribuan. Jawaban yang diharapkan: 500000.",
       "penjelasan_konsep": "Bilangan besar dibaca dan ditulis dengan nilai tempat: jutaan, ratusan ribu, puluhan ribu, ribuan, ratusan, puluhan, satuan. Setiap posisi bernilai sepuluh kali posisi di sebelah kanannya.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 560.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratus ribuan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 560.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratus ribuan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "7326c6d78e5dfdffafd8d83692ae57f8be9788034078a55f12fef77606698f3a",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -1060,7 +1022,7 @@
         "data": {
           "teks": "Bilangan: 560.000 — posisi: ratus ribuan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 560.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratus ribuan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1068,10 +1030,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "194304e57101c0cafe95e2c1640fe9fe463195d12052e8817b0c093188983324"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-538466b89be50d06\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#387E7B\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#173B3A\">560.000</text><ellipse cx=\"282\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#387E7B\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "edf3221df00b0fb62ac443f1ee3c94bea9630afd1fc2b841a61584e1cc1e6945"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-PYN-01",
@@ -1086,17 +1046,17 @@
       "panduan": "Yang diminta: nilai angka di tempat ratus ribuan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan. Di tempat ratus ribuan berdiri angka 3. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 3, itu angkanya, bukan nilainya di tempat ratus ribuan. Jawaban yang diharapkan: 300000.",
       "penerapan_nyata": "Bilangan besar dipakai untuk menyebut jarak (km), penduduk kota, atau harga rumah. Jakarta berpenduduk sekitar 10 juta jiwa - kamu sudah bisa membaca angka itu! Nilai tempat adalah kunci membaca semua bilangan, sebesar apapun.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 310.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratus ribuan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 300000."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 310.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratus ribuan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "acaf4b7175e27ae7fdae683c390e763165bbf7618010eb73b5637566910bdb30",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -1112,7 +1072,7 @@
         "data": {
           "teks": "Bilangan: 310.000 — posisi: ratus ribuan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 310.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratus ribuan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1120,10 +1080,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "a17b80e6b98cd30dfc5eb550602b75142f6c9299bf348f919f1c608e2b3eabae"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-3de711a22aef9649\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#B65A46\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#4B2520\">310.000</text><ellipse cx=\"282\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#B65A46\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "a1614369b88f34202eabf156c25feabdb76e630a292390dc67f2609632b49696"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-PYN-02",
@@ -1138,17 +1096,17 @@
       "panduan": "Yang diminta: nilai angka di tempat ratus ribuan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan. Di tempat ratus ribuan berdiri angka 1. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 1, itu angkanya, bukan nilainya di tempat ratus ribuan. Jawaban yang diharapkan: 100000.",
       "penerapan_nyata": "Bilangan besar dipakai untuk menyebut jarak (km), penduduk kota, atau harga rumah. Jakarta berpenduduk sekitar 10 juta jiwa - kamu sudah bisa membaca angka itu! Nilai tempat adalah kunci membaca semua bilangan, sebesar apapun.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 110.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratus ribuan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 100000."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 110.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratus ribuan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e8ff06439596781d1d35e584b14d6fa7837d36cf3526dfb5c0662ab7f827d0c3",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -1164,7 +1122,7 @@
         "data": {
           "teks": "Bilangan: 110.000 — posisi: ratus ribuan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 110.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratus ribuan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1172,10 +1130,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "6cccd274f41e3db2d5c67a8217d682bc327a0501f3e8af872544bf2d181095d1"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-38b7f7d6f3842650\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#56836C\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#203D2C\">110.000</text><ellipse cx=\"282\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#56836C\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "b0f9a18cec5a64b08dc19fef9e0309cb3e135d371754fe838ce0eccf1e8b3aeb"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-PYN-03",
@@ -1190,17 +1146,17 @@
       "panduan": "Yang diminta: nilai angka di tempat puluh ribuan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan. Di tempat puluh ribuan berdiri angka 6. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 6, itu angkanya, bukan nilainya di tempat puluh ribuan. Jawaban yang diharapkan: 60000.",
       "penerapan_nyata": "Bilangan besar dipakai untuk menyebut jarak (km), penduduk kota, atau harga rumah. Jakarta berpenduduk sekitar 10 juta jiwa - kamu sudah bisa membaca angka itu! Nilai tempat adalah kunci membaca semua bilangan, sebesar apapun.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 160.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 60000."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 160.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "595bb88ff9cc603b7819c59e5efc7f9523ad4d060d733b8e73813441d5f1209d",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -1216,7 +1172,7 @@
         "data": {
           "teks": "Bilangan: 160.000 — posisi: puluh ribuan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 160.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1224,10 +1180,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "1d856b1cc59b180fb20d5a733575db2cb6c209ce1d55f4f632861d78da583669"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-4aafc6ad1a141f24\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#56836C\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#203D2C\">160.000</text><ellipse cx=\"388\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#56836C\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "cd5bc22c9bbe9b1878c5b26c4040e5d8c97c05b7cf56d113edc52d78ec4818ae"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-PYN-04",
@@ -1242,17 +1196,17 @@
       "panduan": "Yang diminta: nilai angka di tempat ratus ribuan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan. Di tempat ratus ribuan berdiri angka 3. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 3, itu angkanya, bukan nilainya di tempat ratus ribuan. Jawaban yang diharapkan: 300000.",
       "penerapan_nyata": "Bilangan besar dipakai untuk menyebut jarak (km), penduduk kota, atau harga rumah. Jakarta berpenduduk sekitar 10 juta jiwa - kamu sudah bisa membaca angka itu! Nilai tempat adalah kunci membaca semua bilangan, sebesar apapun.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 360.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratus ribuan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 300000."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 360.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratus ribuan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "73603bc7163ffd3357f371ae211c8d70dcdd999664c8ee3a07952cbad906a8f6",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -1268,7 +1222,7 @@
         "data": {
           "teks": "Bilangan: 360.000 — posisi: ratus ribuan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 360.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratus ribuan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1276,10 +1230,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "be8e117fcef50b4614f92dbfb23606ecc6e1048d12cd64da37d52de15a5bcb6d"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-b7fdcdc93ca25b67\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#725AA5\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#30254A\">360.000</text><ellipse cx=\"282\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#725AA5\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "aad8ed4ad9e9a1f8a69b7e73696a5f974dfd97213c41758cc7f03a7e2883f681"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-PYN-05",
@@ -1294,17 +1246,17 @@
       "panduan": "Yang diminta: nilai angka di tempat puluh ribuan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan. Di tempat puluh ribuan berdiri angka 1. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 1, itu angkanya, bukan nilainya di tempat puluh ribuan. Jawaban yang diharapkan: 10000.",
       "penerapan_nyata": "Bilangan besar dipakai untuk menyebut jarak (km), penduduk kota, atau harga rumah. Jakarta berpenduduk sekitar 10 juta jiwa - kamu sudah bisa membaca angka itu! Nilai tempat adalah kunci membaca semua bilangan, sebesar apapun.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 310.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 10000."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 310.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0009233f5e076b3920aa74d62ddd99277da568510b136cf70b4b7d817e8e56ec",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -1320,7 +1272,7 @@
         "data": {
           "teks": "Bilangan: 310.000 — posisi: puluh ribuan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 310.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1328,10 +1280,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "9925a9b4ca5afaacddfee7949c002c310929f58d59776a1d904e63fb27a14bfc"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-bddf33f19c6290f7\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#725AA5\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#30254A\">310.000</text><ellipse cx=\"388\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#725AA5\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "7de38d258b22c61d1b1c5e020084456520097dad1ee0579b7c3f9587e3638a1b"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-PYN-06",
@@ -1346,17 +1296,17 @@
       "panduan": "Yang diminta: nilai angka di tempat puluh ribuan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan. Di tempat puluh ribuan berdiri angka 6. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 6, itu angkanya, bukan nilainya di tempat puluh ribuan. Jawaban yang diharapkan: 60000.",
       "penerapan_nyata": "Bilangan besar dipakai untuk menyebut jarak (km), penduduk kota, atau harga rumah. Jakarta berpenduduk sekitar 10 juta jiwa - kamu sudah bisa membaca angka itu! Nilai tempat adalah kunci membaca semua bilangan, sebesar apapun.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 460.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 60000."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 460.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2845df77184cd02f6020cfd99e0f0c8009b59b34333483b16aed50ff70398c57",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -1372,7 +1322,7 @@
         "data": {
           "teks": "Bilangan: 460.000 — posisi: puluh ribuan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 460.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1380,10 +1330,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "1455b1b3cf388a0752951cff07027d2677613365eb15d2654133c569e8bc6ec5"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-12864044048d6a5d\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#2E6F95\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#18343B\">460.000</text><ellipse cx=\"388\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#2E6F95\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "bf4ecfe9e6355309d1883b536e3a3629ed243f624d3b0c5dd5a40dbfc1a6b311"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-PYN-07",
@@ -1398,17 +1346,17 @@
       "panduan": "Yang diminta: nilai angka di tempat ratus ribuan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan. Di tempat ratus ribuan berdiri angka 4. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 4, itu angkanya, bukan nilainya di tempat ratus ribuan. Jawaban yang diharapkan: 400000.",
       "penerapan_nyata": "Bilangan besar dipakai untuk menyebut jarak (km), penduduk kota, atau harga rumah. Jakarta berpenduduk sekitar 10 juta jiwa - kamu sudah bisa membaca angka itu! Nilai tempat adalah kunci membaca semua bilangan, sebesar apapun.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 460.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratus ribuan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 400000."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 460.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratus ribuan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "1c02aeb48135b899c5a0d69356102d54ab9a1e8799695563b2ae28808f0c037d",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -1424,7 +1372,7 @@
         "data": {
           "teks": "Bilangan: 460.000 — posisi: ratus ribuan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 460.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratus ribuan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1432,10 +1380,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "cbd9f5e8d043edff9a4e41689531363748e7c93a4b8a25c4544bcdda5665e3c9"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-8688f1f4e8637400\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#56836C\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#203D2C\">460.000</text><ellipse cx=\"282\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#56836C\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "2710dc0c7a7199f599409a1146225bbb6f91d992d97d6487017983be4a59ea30"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-PYN-08",
@@ -1450,17 +1396,17 @@
       "panduan": "Yang diminta: nilai angka di tempat ratus ribuan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan. Di tempat ratus ribuan berdiri angka 1. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 1, itu angkanya, bukan nilainya di tempat ratus ribuan. Jawaban yang diharapkan: 100000.",
       "penerapan_nyata": "Bilangan besar dipakai untuk menyebut jarak (km), penduduk kota, atau harga rumah. Jakarta berpenduduk sekitar 10 juta jiwa - kamu sudah bisa membaca angka itu! Nilai tempat adalah kunci membaca semua bilangan, sebesar apapun.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 160.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratus ribuan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 100000."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 160.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratus ribuan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6c3581c0bb4d35bfeebc288a05cf43a563fa32b993e00441fe5b7aadab945e90",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -1476,7 +1422,7 @@
         "data": {
           "teks": "Bilangan: 160.000 — posisi: ratus ribuan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 160.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratus ribuan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1484,10 +1430,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "4ff51e6bcb89292d9fb5c447c5113ffa6bbe9945c9ff656f424f218ba80c6229"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-8cc61fc508873f11\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#56836C\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#203D2C\">160.000</text><ellipse cx=\"282\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#56836C\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "2561de3ff008c9e3731f8a744be5a02124cf78b8e033f6bc084ae705ebaaeef7"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-PYN-09",
@@ -1502,17 +1446,17 @@
       "panduan": "Yang diminta: nilai angka di tempat ratus ribuan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan. Di tempat ratus ribuan berdiri angka 5. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 5, itu angkanya, bukan nilainya di tempat ratus ribuan. Jawaban yang diharapkan: 500000.",
       "penerapan_nyata": "Bilangan besar dipakai untuk menyebut jarak (km), penduduk kota, atau harga rumah. Jakarta berpenduduk sekitar 10 juta jiwa - kamu sudah bisa membaca angka itu! Nilai tempat adalah kunci membaca semua bilangan, sebesar apapun.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 510.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratus ribuan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 500000."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 510.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratus ribuan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "ee9f957a74ce4f355cc4eeea44b36bd07f858a23e3608be20257ead71e6c394b",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -1528,7 +1472,7 @@
         "data": {
           "teks": "Bilangan: 510.000 — posisi: ratus ribuan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 510.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ratus ribuan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1536,10 +1480,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "6109c8b82c58fbcc6c092073b0d7570c94a002e8a7d476c45c60c30de37cf8c4"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-37dfc47cf3173518\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#B65A46\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#4B2520\">510.000</text><ellipse cx=\"282\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#B65A46\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "a9a91453615b4f1b1046adc6c57e05129f7a3b74a173e5bec6b8942f44d68ec0"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-PYN-10",
@@ -1554,17 +1496,17 @@
       "panduan": "Yang diminta: nilai angka di tempat puluh ribuan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan. Di tempat puluh ribuan berdiri angka 1. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 1, itu angkanya, bukan nilainya di tempat puluh ribuan. Jawaban yang diharapkan: 10000.",
       "penerapan_nyata": "Bilangan besar dipakai untuk menyebut jarak (km), penduduk kota, atau harga rumah. Jakarta berpenduduk sekitar 10 juta jiwa - kamu sudah bisa membaca angka itu! Nilai tempat adalah kunci membaca semua bilangan, sebesar apapun.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 410.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 10000."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 410.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c43821fc2e667b6d0004743bafbee639f60fcca644947dd87c6908a1ccf7ac5d",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -1580,7 +1522,7 @@
         "data": {
           "teks": "Bilangan: 410.000 — posisi: puluh ribuan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 410.000 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1588,10 +1530,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "deeb0460446a4f8aabd7fabff506aefef02d1f075973fa6449293145a01d7ef0"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-3987a8be52e5ef8b\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#725AA5\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#30254A\">410.000</text><ellipse cx=\"388\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#725AA5\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "f33578ca55a4d514259a8749bd5b02a12cab000290b776472a2450150dd1d21c"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-CU-01",
@@ -1610,14 +1550,14 @@
       "jawaban": "a",
       "panduan": "Yang diminta: nilai angka di tempat puluh ribuan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan. Di tempat puluh ribuan berdiri angka 4. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 4, itu angkanya, bukan nilainya di tempat puluh ribuan. Jawaban yang diharapkan: 40000.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 249.998 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 249.998 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8d3a649c972bb922d118a28feb030a02bce2161ff8639c7d3bd6023f72c7c085",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -1633,7 +1573,7 @@
         "data": {
           "teks": "Bilangan: 249.998 — posisi: puluh ribuan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 249.998 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1641,10 +1581,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "0b08923ef562a8e77b2162495fb3c24274250b1860ec5d6d225e813afb0e580c"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-87476bdf70f893c8\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#725AA5\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#30254A\">249.998</text><ellipse cx=\"388\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#725AA5\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "54fdc6105fa29aab83f0a344b08c3765b71efdaa9ba5072d33ee08bb95bc8569"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-CU-02",
@@ -1663,14 +1601,14 @@
       "jawaban": "a",
       "panduan": "Yang diminta: nilai angka di tempat puluh ribuan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan. Di tempat puluh ribuan berdiri angka 9. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 9, itu angkanya, bukan nilainya di tempat puluh ribuan. Jawaban yang diharapkan: 90000.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 999.983 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 999.983 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "7703168f5fad535277f55490b0a4d01433bc789a733127c1b420f56389d8d054",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -1686,7 +1624,7 @@
         "data": {
           "teks": "Bilangan: 999.983 — posisi: puluh ribuan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 999.983 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1694,10 +1632,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "81edb7ccdedd037b225907390403e6a4f1748fd9bc54a1bf96ac76a9c4a71556"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-b4dabe88e8f6a929\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#2E6F95\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#18343B\">999.983</text><ellipse cx=\"388\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#2E6F95\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "b6d109cafbb12d24385c0f5f1a620fd074bc9a0cea6b4197b82cb1e613180dc8"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-CU-03",
@@ -1716,14 +1652,14 @@
       "jawaban": "b",
       "panduan": "Yang diminta: nilai angka di tempat ribuan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan. Di tempat ribuan berdiri angka 9. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 9, itu angkanya, bukan nilainya di tempat ribuan. Jawaban yang diharapkan: 9000.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 599.991 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ribuan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 599.991 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ribuan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "843f1443e084c634c90dfb44cf03e76e47b025d69a966c71f9490672430423a8",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -1739,7 +1675,7 @@
         "data": {
           "teks": "Bilangan: 599.991 — posisi: ribuan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 599.991 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ribuan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1747,10 +1683,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "9a508bda90027ada8c0e6882bad9a71c4bc0366ab582c8b41c9a8356b34dc71f"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-94b6584686c9e83e\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#C08327\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#4B3511\">599.991</text><ellipse cx=\"494\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#C08327\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "c4de2aae79e98ecf5817bbcc70c21c5da6731fbccd11c09bed16d667c0fdfe55"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-CU-04",
@@ -1769,14 +1703,14 @@
       "jawaban": "c",
       "panduan": "Yang diminta: nilai angka di tempat puluhan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan. Di tempat puluhan berdiri angka 9. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 9, itu angkanya, bukan nilainya di tempat puluhan. Jawaban yang diharapkan: 90.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 649.990 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluhan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 649.990 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluhan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a1cfb72aac2f043a85c3fb6bc65b7c9c68665cb8e1255a71b9c7140e1cd1c8c1",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -1792,7 +1726,7 @@
         "data": {
           "teks": "Bilangan: 649.990 — posisi: puluhan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 649.990 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluhan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1800,10 +1734,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "bfe8132172bd718af7404ef53ba28840fc59698e357286b406fc9807e101e6d0"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-519d64619aa5ce19\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#725AA5\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#30254A\">649.990</text><ellipse cx=\"812\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#725AA5\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "2917e574fdbf29b0fb3c6ade413c8eb4f9f0c49f1db4c5d87ff917c9470716af"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-CU-05",
@@ -1822,14 +1754,14 @@
       "jawaban": "b",
       "panduan": "Yang diminta: nilai angka di tempat ribuan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan. Di tempat ribuan berdiri angka 9. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 9, itu angkanya, bukan nilainya di tempat ribuan. Jawaban yang diharapkan: 9000.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 199.999 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ribuan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 199.999 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ribuan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2e885eca262dfcf34447fa4e81a25d71a2cbc349314d72b730184784bda2968d",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -1845,7 +1777,7 @@
         "data": {
           "teks": "Bilangan: 199.999 — posisi: ribuan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 199.999 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ribuan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1853,10 +1785,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "dee22f7cec32e8b8dfeb031ed978909ac62284c287bf7ac793c53eb38263c861"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-f7ab99fd88b94127\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#B65A46\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#4B2520\">199.999</text><ellipse cx=\"494\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#B65A46\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "dbf50b784763ed03149bfd1db1e456b4aa78f4fc5d3d39cbe7bbd6549220bdf4"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-CU-06",
@@ -1875,14 +1805,14 @@
       "jawaban": "c",
       "panduan": "Yang diminta: nilai angka di tempat satuan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan. Di tempat satuan berdiri angka 2. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 2, itu angkanya, bukan nilainya di tempat satuan. Jawaban yang diharapkan: 2.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 549.992 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat satuan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 549.992 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat satuan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "9ac57d9acd8acbe8f6ce228101e38a9e10a850d0087fc592e0b26c19f52d888a",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -1898,7 +1828,7 @@
         "data": {
           "teks": "Bilangan: 549.992 — posisi: satuan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 549.992 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat satuan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1906,10 +1836,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "08c877be1032b193e0060508211e3757f5c3f12bf7db81131ddfafc2ce06d7b8"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-72e7709fb71daea9\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#2E6F95\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#18343B\">549.992</text><ellipse cx=\"918\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#2E6F95\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "fbc8c0ecda7de83c5e57de4751d70594acb12deefd67e3b34f00393db55b93bd"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-CU-07",
@@ -1928,14 +1856,14 @@
       "jawaban": "b",
       "panduan": "Yang diminta: nilai angka di tempat puluhan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan. Di tempat puluhan berdiri angka 9. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 9, itu angkanya, bukan nilainya di tempat puluhan. Jawaban yang diharapkan: 90.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 499.993 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluhan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 499.993 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluhan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c98ec4046fc91f6228d0794144f51ca21e559c402abce547cbf14f6bd414169c",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -1951,7 +1879,7 @@
         "data": {
           "teks": "Bilangan: 499.993 — posisi: puluhan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 499.993 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluhan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1959,10 +1887,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "3b94035d0aef4b6d4fd44b260343b8e01f251f61cf3bcfb748e332f01152f7db"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-d7f988fe93379a12\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#387E7B\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#173B3A\">499.993</text><ellipse cx=\"812\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#387E7B\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "f0bc33397c8c54a158f33a881fe9372a82d6e0afdefb653afd4d04de909e0b2f"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-CU-08",
@@ -1981,14 +1907,14 @@
       "jawaban": "b",
       "panduan": "Yang diminta: nilai angka di tempat puluh ribuan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan. Di tempat puluh ribuan berdiri angka 4. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 4, itu angkanya, bukan nilainya di tempat puluh ribuan. Jawaban yang diharapkan: 40000.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 749.988 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 749.988 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "006ad5d2a9a639db5cae294706403d8e183bd8dae4ba0708f3b776db5dd00ba7",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -2004,7 +1930,7 @@
         "data": {
           "teks": "Bilangan: 749.988 — posisi: puluh ribuan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 749.988 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluh ribuan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -2012,10 +1938,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "62c69ec0bb94e54d18f770a4fe89bf92b8db6001c621d5c9fcb0e09370dd2629"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-bba0c72a60e731d2\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#B65A46\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#4B2520\">749.988</text><ellipse cx=\"388\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#B65A46\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "83f85436d7dda802e366d23ded52a54673cfdc7db29fef2bbcfa122fd3e8287c"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-CU-09",
@@ -2034,14 +1958,14 @@
       "jawaban": "c",
       "panduan": "Yang diminta: nilai angka di tempat ribuan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan. Di tempat ribuan berdiri angka 9. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 9, itu angkanya, bukan nilainya di tempat ribuan. Jawaban yang diharapkan: 9000.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 849.986 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ribuan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 849.986 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ribuan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c6a0eeb81f26f907b0bcd6dd8b98b814b9b1ec5618dc77fedcd61e323379a1a3",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -2057,7 +1981,7 @@
         "data": {
           "teks": "Bilangan: 849.986 — posisi: ribuan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 849.986 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat ribuan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -2065,10 +1989,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "88423263a17b6b08176e95ad3fb30257ed0b0367799776b1ef43966a657b2fb6"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-f94c30844c4c41ac\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#725AA5\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#30254A\">849.986</text><ellipse cx=\"494\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#725AA5\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "ad61ac8863f45fcaa788a17ded1de108d63594849a0b5654021e9aa3f7507819"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.2-KM01-I02-CU-10",
@@ -2087,14 +2009,14 @@
       "jawaban": "c",
       "panduan": "Yang diminta: nilai angka di tempat puluhan, bukan angkanya sendiri. Cara memastikan: hitung posisi dari kanan - satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan. Di tempat puluhan berdiri angka 9. Menuntun: minta anak menutup angka lain dengan jari, lalu tanya \"angka ini berdiri di tempat apa, dan berapa nilainya di situ?\". Jika anak menjawab 9, itu angkanya, bukan nilainya di tempat puluhan. Jawaban yang diharapkan: 90.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 299.997 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluhan. Jangan menuliskan nilai angka pada tempat itu.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 299.997 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluhan. Jangan menuliskan nilai angka pada tempat itu. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "1432abeed04591d24b005e6dc54167c93dcd277fbbba05bb0f4e559955056c0f",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.2",
@@ -2110,7 +2032,7 @@
         "data": {
           "teks": "Bilangan: 299.997 — posisi: puluhan"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_place_value_1000000; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 299.997 dalam angka besar, dengan keterangan singkat bahwa yang ditanyakan adalah tempat puluhan. Jangan menuliskan nilai angka pada tempat itu.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -2118,10 +2040,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "6a6c8fce7cbff1514713d2c05ddecf8368825f1faf679406bdf4a8dae1cea438"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-a9d3e20abdf5f2e5\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect x=\"0\" y=\"0\" width=\"1200\" height=\"900\" rx=\"0\" fill=\"#F6F8F5\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"46\" y=\"46\" width=\"1108\" height=\"808\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"#B65A46\" stroke-width=\"8\"/><text x=\"600\" y=\"485\" text-anchor=\"middle\" font-family=\"DejaVu Sans,Arial,sans-serif\" font-size=\"100\" font-weight=\"700\" fill=\"#4B2520\">299.997</text><ellipse cx=\"812\" cy=\"451\" rx=\"49\" ry=\"64\" fill=\"none\" stroke=\"#B65A46\" stroke-width=\"8\"/></svg>",
-      "ilustrasi_svg_source_hash": "3bbd926ffe32632d661aecdb12b6218fc08c5349ecaa47eb13606c30202ec8b5"
+        "source_hash": "d61dac8ee22ba1a4fa0fcc7643e38c8d12909360dde49f25e4db11ab7e3f7161"
+      }
     }
   ]
 }

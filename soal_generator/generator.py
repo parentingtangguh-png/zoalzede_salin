@@ -4929,7 +4929,90 @@ def _deskripsi_gambar(soal, st):
         return (f"Tabel data dua kolom berjudul Kategori dan Jumlah dengan "
                 f"{len(pas)} baris; isi berurutan: {rincian}. Tampilkan hanya data "
                 "tersebut, tanpa hasil pengurutan, perbandingan, atau perhitungan.")
+    if st == 'b_measure_standard':
+        return _deskripsi_b_measure_standard(soal)
+    if st in ('b_place_value', 'c_place_value_1000000'):
+        hasil = _deskripsi_nilai_tempat(soal)
+        if hasil:
+            return hasil
     return f"Gambar stimulus untuk soal {st}; lihat dokumen hierarki, Lampiran B, untuk detail."
+
+
+_SALAH_PENGGARIS = {
+    'miring': 'penggaris dimiringkan terhadap arah panjang benda',
+    'tidak_nol': 'angka nol penggaris tidak sejajar dengan ujung benda',
+    'terbalik': 'penggaris dipasang terbalik sehingga skala dimulai dari ujung yang salah',
+}
+_SALAH_TIMBANGAN = {
+    'miring': 'benda diletakkan miring dan hampir jatuh dari piringan',
+    'tidak_nol': 'jarum belum dikembalikan ke nol sebelum benda diletakkan',
+    'melebihi': 'benda melampaui kapasitas timbangan sehingga jarum mentok',
+}
+
+
+def _deskripsi_nilai_tempat(soal):
+    """Isi visual untuk stimulus nilai tempat; None bila bentuknya belum ditangani.
+
+    Penandaan angka WAJIB menyebut tempatnya, bukan hanya nilai angkanya.
+    Stimulus "Bilangan: 1.999 - angka 9 ditandai" ambigu karena ada tiga angka
+    9, dan pembuat gambar tidak dapat menebak yang mana. Menyebut tempatnya di
+    sini tidak membocorkan jawaban: yang dibaca anak hanyalah gambarnya, dan
+    tugasnya justru menamai tempat itu sendiri.
+    """
+    n = soal.get('n')
+    posisi = soal.get('posisi') or soal.get('tempat')
+    angka = soal.get('angka_ditanya', soal.get('angka'))
+    if n is None:
+        return None
+    tampil = f"{int(n):,}".replace(',', '.')
+    if angka is not None and posisi:
+        return (f"Kartu bilangan menampilkan {tampil} dalam angka besar. Angka "
+                f"{angka} yang berdiri pada tempat {posisi} diberi lingkaran "
+                f"penanda; angka lain tidak ditandai. Jangan menuliskan nama "
+                f"tempat atau nilai angka mana pun pada gambar.")
+    if posisi:
+        return (f"Kartu bilangan menampilkan {tampil} dalam angka besar, dengan "
+                f"keterangan singkat bahwa yang ditanyakan adalah tempat "
+                f"{posisi}. Jangan menuliskan nilai angka pada tempat itu.")
+    return (f"Kartu bilangan menampilkan {tampil} dalam angka besar, tanpa "
+            f"penanda dan tanpa keterangan tambahan.")
+
+
+def _deskripsi_b_measure_standard(soal):
+    """Isi visual konkret untuk keempat bentuk tugas pengukuran baku."""
+    benda = soal.get('benda')
+    opsi = soal.get('opsi_benar')
+    salah = soal.get('jenis_kesalahan')
+    if opsi and salah and 'penggaris' in str(soal.get('teks', '')):
+        return (f"Tiga panel berlabel A, B, dan C, masing-masing menampilkan "
+                f"sebuah {benda} dan satu penggaris. Panel {opsi} menunjukkan "
+                f"peletakan yang benar: penggaris sejajar benda dan angka nol "
+                f"tepat di ujung kiri benda. Dua panel lain menunjukkan "
+                f"kesalahan, salah satunya {_SALAH_PENGGARIS.get(salah, salah)}. "
+                f"Jangan menandai panel mana yang benar dan jangan menuliskan "
+                f"hasil pengukuran.")
+    if opsi and salah:
+        return (f"Tiga panel berlabel A, B, dan C, masing-masing menampilkan "
+                f"sebuah timbangan dan {benda} yang akan ditimbang. Panel {opsi} "
+                f"menunjukkan prosedur yang benar: jarum mulai dari nol dan benda "
+                f"diletakkan utuh di tengah piringan. Dua panel lain menunjukkan "
+                f"kesalahan, salah satunya {_SALAH_TIMBANGAN.get(salah, salah)}. "
+                f"Jangan menandai panel mana yang benar dan jangan menuliskan "
+                f"angka beratnya.")
+    if soal.get('awal') is not None:
+        awal = soal['awal']
+        ujung = awal + soal.get('panjang', 0)
+        return (f"Sebuah penggaris sentimeter mendatar dengan skala terbaca. "
+                f"Satu benda lurus diletakkan di atasnya, ujung kirinya tepat di "
+                f"angka {awal} dan ujung kanannya tepat di angka {ujung}. "
+                f"Tampilkan angka pada skala; jangan menuliskan panjang benda.")
+    if soal.get('berat') is not None:
+        return (f"Sebuah timbangan berjarum dengan skala gram terbaca, jarum "
+                f"menunjuk tepat pada {soal['berat']} gram. Tampilkan angka pada "
+                f"skala; jangan menuliskan angka berat di luar skala.")
+    raise ValueError(
+        f"Soal {soal.get('id')}: bentuk b_measure_standard tidak dikenali, "
+        f"deskripsi gambar tidak dapat disusun")
 
 
 def tambah_stimulus_gambar(soal, st, ind_cfg):
@@ -7655,7 +7738,13 @@ def build_b_measure_standard(ind_id, jenis, no, combo):
                    f"Gambar {label_benar} menunjukkan posisi benar; yang lain menunjukkan "
                    f"kesalahan seperti {_err_pg[error_jenis]}. "
                    f"Jawaban: {label_benar}.")
+        # Opsi yang benar dan jenis kesalahan dua opsi lain dulu hanya hidup di
+        # dalam prosa panduan, sehingga hilang begitu panduan disusun ulang dan
+        # tidak pernah sampai ke pembuat gambar. Keduanya kini menjadi field
+        # soal agar deskripsi_gambar dapat menyebutnya.
         return {"id": sid, "jenis": jenis, "no": no,
+                "benda": benda, "opsi_benar": label_benar,
+                "jenis_kesalahan": error_jenis,
                 "teks": f"{n_opts} gambar cara meletakkan penggaris saat mengukur {benda}",
                 "pertanyaan": "Pilih gambar yang menunjukkan cara meletakkan penggaris yang benar.",
                 "pilihan": pil, "jawaban": jaw, "panduan": panduan}
@@ -7687,6 +7776,8 @@ def build_b_measure_standard(ind_id, jenis, no, combo):
                    f"kesalahan seperti {_err_tb[error_jenis]}. "
                    f"Jawaban: {label_benar}.")
         return {"id": sid, "jenis": jenis, "no": no,
+                "benda": benda, "opsi_benar": label_benar,
+                "jenis_kesalahan": error_jenis,
                 "teks": f"{n_opts} gambar cara menimbang {benda}",
                 "pertanyaan": "Pilih gambar yang menunjukkan cara menggunakan timbangan yang benar.",
                 "pilihan": pil, "jawaban": jaw, "panduan": panduan}

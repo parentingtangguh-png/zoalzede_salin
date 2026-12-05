@@ -13,18 +13,18 @@
       "jawaban": "2000",
       "panduan": "Yang diminta: menguraikan 2.000 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 2.000. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 2000.",
       "rubrik": [
-        "Anak menguraikan 2.000 menjadi penjumlahan nilai tempat bukan nol yang benar: 2000.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 2.000 menjadi penjumlahan nilai tempat yang benar: 2000.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 2.000 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 2.000 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8bc406cdb128eb3c0a07c16640ac3832689117368d2fb3ad4ebdcb57251e9000",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -40,7 +40,7 @@
         "data": {
           "teks": "Bilangan: 2.000"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 2.000 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -48,10 +48,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "a2219fec16531cf96ddebaba871e4e11346e52a019f91b7183fe914bcdeebd1b"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-DIA-01-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-DIA-01-title\">SOA-MTK-B-K3-B.2-KM07-I01-DIA-01</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">2.000</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "8fbe05cf8eb9811abcccbe9cdc13b221e2eb8b0ad949aee46599b42196d85320"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-DIA-02",
@@ -63,18 +61,18 @@
       "jawaban": "2000 + 500",
       "panduan": "Yang diminta: menguraikan 2.500 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 2.000 + 500. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 2000 + 500.",
       "rubrik": [
-        "Anak menguraikan 2.500 menjadi penjumlahan nilai tempat bukan nol yang benar: 2000 + 500.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 2.500 menjadi penjumlahan nilai tempat yang benar: 2000 + 500.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 2.500 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 2.500 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "117f3ba87155b3c707da6cb01bc02d0c769af3688f4827473c932994fc173fc9",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -90,7 +88,7 @@
         "data": {
           "teks": "Bilangan: 2.500"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 2.500 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -98,10 +96,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "54bbc57e30422a0a4534cd8f195ee21b955a4e8f88cd1dff3db97077561abcc5"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-DIA-02-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-DIA-02-title\">SOA-MTK-B-K3-B.2-KM07-I01-DIA-02</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">2.500</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "a29dd4827bd281b93c4a1ef60d38cfbb5f5c7e139783d5632b5e1db6ff7a468b"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-DIA-03",
@@ -113,18 +109,18 @@
       "jawaban": "5000",
       "panduan": "Yang diminta: menguraikan 5.000 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 5.000. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 5000.",
       "rubrik": [
-        "Anak menguraikan 5.000 menjadi penjumlahan nilai tempat bukan nol yang benar: 5000.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 5.000 menjadi penjumlahan nilai tempat yang benar: 5000.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 5.000 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 5.000 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "da296b2da346205004acf877ffe244a66d0d26d1a72e1dcdebfcdb01db06aee7",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -140,7 +136,7 @@
         "data": {
           "teks": "Bilangan: 5.000"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 5.000 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -148,10 +144,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "0f03187d238b6d4bf8b52d4064b20f6e74b394a5c2ccdd979586ba4a8d5a92a3"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-DIA-03-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-DIA-03-title\">SOA-MTK-B-K3-B.2-KM07-I01-DIA-03</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">5.000</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "4b16c6cd42b5089bc2021de0467dd2cbdaaaadc8bf0d056b9acab3585ad9eb53"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-DIA-04",
@@ -163,18 +157,18 @@
       "jawaban": "1000 + 500",
       "panduan": "Yang diminta: menguraikan 1.500 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 1.000 + 500. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 1000 + 500.",
       "rubrik": [
-        "Anak menguraikan 1.500 menjadi penjumlahan nilai tempat bukan nol yang benar: 1000 + 500.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 1.500 menjadi penjumlahan nilai tempat yang benar: 1000 + 500.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 1.500 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 1.500 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8efbe8fe0d9cad767562fe9cf27a491f810cb09b1f401cd062296a374b99b829",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -190,7 +184,7 @@
         "data": {
           "teks": "Bilangan: 1.500"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 1.500 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -198,10 +192,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "e0a743c2c6442dd8689e3f6e0afc533a858403a021539a5feed449cd736f616a"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-DIA-04-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-DIA-04-title\">SOA-MTK-B-K3-B.2-KM07-I01-DIA-04</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">1.500</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "001954d056d7a6c512b832b6c393f5a48982514992d3c0357cf60497c3bc28c4"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-DIA-05",
@@ -213,18 +205,18 @@
       "jawaban": "5000 + 500",
       "panduan": "Yang diminta: menguraikan 5.500 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 5.000 + 500. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 5000 + 500.",
       "rubrik": [
-        "Anak menguraikan 5.500 menjadi penjumlahan nilai tempat bukan nol yang benar: 5000 + 500.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 5.500 menjadi penjumlahan nilai tempat yang benar: 5000 + 500.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 5.500 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 5.500 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "da0858f42182df991930f8c93ba46e7efdd898b4739518edf7f925eca0180c12",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -240,7 +232,7 @@
         "data": {
           "teks": "Bilangan: 5.500"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 5.500 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -248,10 +240,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "abfa23e4f958bfc36c1058aeb5e713aefca95c58f5b5b9e001b26f892f0c30ee"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-DIA-05-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-DIA-05-title\">SOA-MTK-B-K3-B.2-KM07-I01-DIA-05</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">5.500</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "f1f33734da6956ee9e981fae744ceded64f9aae5fe56284368802584c69a2057"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-DIA-06",
@@ -263,18 +253,18 @@
       "jawaban": "4000 + 500",
       "panduan": "Yang diminta: menguraikan 4.500 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 4.000 + 500. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 4000 + 500.",
       "rubrik": [
-        "Anak menguraikan 4.500 menjadi penjumlahan nilai tempat bukan nol yang benar: 4000 + 500.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 4.500 menjadi penjumlahan nilai tempat yang benar: 4000 + 500.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 4.500 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 4.500 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "1d4f401d0306cb026297ab4930ce65067fc642bc7ecdd0aead3af054b02c9e2a",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -290,7 +280,7 @@
         "data": {
           "teks": "Bilangan: 4.500"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 4.500 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -298,10 +288,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "e2deb1309a04cdab72c9dc3f8b885adece944faa8ed6972ff568125f6797d853"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-DIA-06-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-DIA-06-title\">SOA-MTK-B-K3-B.2-KM07-I01-DIA-06</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">4.500</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "cc15a47916ffa0361d93b124fd6d0497d350f22fd87372f3400b3dc055ea520e"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-DIA-07",
@@ -313,18 +301,18 @@
       "jawaban": "1000",
       "panduan": "Yang diminta: menguraikan 1.000 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 1.000. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 1000.",
       "rubrik": [
-        "Anak menguraikan 1.000 menjadi penjumlahan nilai tempat bukan nol yang benar: 1000.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 1.000 menjadi penjumlahan nilai tempat yang benar: 1000.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 1.000 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 1.000 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e93e24c37575640e2d6bd431ffbbfeb78ec0e0a52a47c79797e60e10945e013a",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -340,7 +328,7 @@
         "data": {
           "teks": "Bilangan: 1.000"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 1.000 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -348,10 +336,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "4ad7e76b73bd6586f11bcabfe59962c84ac663b47a8c17a2d3104fd9c57a9ec7"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-DIA-07-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-DIA-07-title\">SOA-MTK-B-K3-B.2-KM07-I01-DIA-07</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">1.000</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "b314b83e27062adfaa991884cc22285554152bfd84efbdb820971a598622b47b"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-DIA-08",
@@ -363,18 +349,18 @@
       "jawaban": "3000 + 500",
       "panduan": "Yang diminta: menguraikan 3.500 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 3.000 + 500. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 3000 + 500.",
       "rubrik": [
-        "Anak menguraikan 3.500 menjadi penjumlahan nilai tempat bukan nol yang benar: 3000 + 500.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 3.500 menjadi penjumlahan nilai tempat yang benar: 3000 + 500.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 3.500 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 3.500 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "08d831052e12bddf7ed092c526c922f8862694bb710911a737352015a48d4cf9",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -390,7 +376,7 @@
         "data": {
           "teks": "Bilangan: 3.500"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 3.500 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -398,10 +384,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "68d909e6d6cff6ded28a09b7dda4236b2ea72f2ce3bbd26daad74d3b9ad4b24c"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-DIA-08-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-DIA-08-title\">SOA-MTK-B-K3-B.2-KM07-I01-DIA-08</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">3.500</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "717a6b82a9cda5f637f0ae45c573afa9bc57e272446d8249ba0f8391bc5182f2"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-DIA-09",
@@ -413,18 +397,18 @@
       "jawaban": "3000",
       "panduan": "Yang diminta: menguraikan 3.000 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 3.000. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 3000.",
       "rubrik": [
-        "Anak menguraikan 3.000 menjadi penjumlahan nilai tempat bukan nol yang benar: 3000.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 3.000 menjadi penjumlahan nilai tempat yang benar: 3000.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 3.000 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 3.000 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "407027d89e4d7a01fa2463d158840bfe48f2bb20726f815085246d19d821064d",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -440,7 +424,7 @@
         "data": {
           "teks": "Bilangan: 3.000"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 3.000 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -448,10 +432,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "a21c980c53cb3c8896f06dbab446621efc057c7a05e67afc23453e6afd9bee59"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-DIA-09-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-DIA-09-title\">SOA-MTK-B-K3-B.2-KM07-I01-DIA-09</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">3.000</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "74ffc88775fafd9c1a8d2346906112a9005f916c461ea963d15c2bb9a2bfde2c"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-DIA-10",
@@ -463,18 +445,18 @@
       "jawaban": "4000",
       "panduan": "Yang diminta: menguraikan 4.000 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 4.000. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 4000.",
       "rubrik": [
-        "Anak menguraikan 4.000 menjadi penjumlahan nilai tempat bukan nol yang benar: 4000.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 4.000 menjadi penjumlahan nilai tempat yang benar: 4000.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 4.000 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 4.000 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "201a8185a0a4c5eba58b44025aa0f85913f7a2b55e815ae93ccd973ebea23a9c",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -490,7 +472,7 @@
         "data": {
           "teks": "Bilangan: 4.000"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 4.000 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -498,10 +480,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "b79e19e1061d14e93c887d1938b7f482e03c1f68fc1720639649efc771bc74e7"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-DIA-10-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-DIA-10-title\">SOA-MTK-B-K3-B.2-KM07-I01-DIA-10</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">4.000</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "7d990bf4e38d250ee40d41591909c4a019ae82e99a4d04d710866500d68d0173"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-PGT-01",
@@ -513,19 +493,19 @@
       "jawaban": "1000 + 900",
       "panduan": "Yang diminta: menguraikan 1.900 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 1.000 + 900. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 1000 + 900.",
       "rubrik": [
-        "Anak menguraikan 1.900 menjadi penjumlahan nilai tempat bukan nol yang benar: 1000 + 900.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 1.900 menjadi penjumlahan nilai tempat yang benar: 1000 + 900.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "penjelasan_konsep": "Setiap angka dalam bilangan punya nilai tergantung posisinya. Ratusan bernilai paling besar, lalu puluhan, lalu satuan. Contoh: 357 = 3 ratusan + 5 puluhan + 7 satuan.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 1.900 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 1.900 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2f6d65e1ac3dd6418fbb27869cf985c56faeef995e9e1a9f080f4d674061737c",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -541,7 +521,7 @@
         "data": {
           "teks": "Bilangan: 1.900"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 1.900 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -549,10 +529,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "1d9d0daa91db56837ea2202e9b7d8c3b915a7b5ad17411fdde2474dcf3e0be1c"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-PGT-01-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-PGT-01-title\">SOA-MTK-B-K3-B.2-KM07-I01-PGT-01</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">1.900</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "52db471340b6b085993de66c6ea76429808573d043b957170098f5071e867329"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-PGT-02",
@@ -564,19 +542,19 @@
       "jawaban": "1000 + 300",
       "panduan": "Yang diminta: menguraikan 1.300 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 1.000 + 300. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 1000 + 300.",
       "rubrik": [
-        "Anak menguraikan 1.300 menjadi penjumlahan nilai tempat bukan nol yang benar: 1000 + 300.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 1.300 menjadi penjumlahan nilai tempat yang benar: 1000 + 300.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "penjelasan_konsep": "Setiap angka dalam bilangan punya nilai tergantung posisinya. Ratusan bernilai paling besar, lalu puluhan, lalu satuan. Contoh: 357 = 3 ratusan + 5 puluhan + 7 satuan.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 1.300 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 1.300 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "5bd0b534934010ace5b6efebf038e9a5fd52d37eb07ad6a2d933aefbaef3ccab",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -592,7 +570,7 @@
         "data": {
           "teks": "Bilangan: 1.300"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 1.300 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -600,10 +578,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "f10d1ee53cb8456da808ebb9216b55246a2b14b26667d49bd74ea6fbeb10d116"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-PGT-02-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-PGT-02-title\">SOA-MTK-B-K3-B.2-KM07-I01-PGT-02</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">1.300</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "d17bd2eff8e96a175555c30970c0a340756dc46ff3f11f6c7385f370bc83477c"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-PGT-03",
@@ -615,19 +591,19 @@
       "jawaban": "3000 + 400",
       "panduan": "Yang diminta: menguraikan 3.400 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 3.000 + 400. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 3000 + 400.",
       "rubrik": [
-        "Anak menguraikan 3.400 menjadi penjumlahan nilai tempat bukan nol yang benar: 3000 + 400.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 3.400 menjadi penjumlahan nilai tempat yang benar: 3000 + 400.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "penjelasan_konsep": "Setiap angka dalam bilangan punya nilai tergantung posisinya. Ratusan bernilai paling besar, lalu puluhan, lalu satuan. Contoh: 357 = 3 ratusan + 5 puluhan + 7 satuan.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 3.400 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 3.400 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "91b212efad755a7105d92efe172b9d28bc802ea76c1752242b466a57776f2ce4",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -643,7 +619,7 @@
         "data": {
           "teks": "Bilangan: 3.400"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 3.400 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -651,10 +627,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "d7589762e07063f2cf2015729b227e3866b98651cdd7d2e0c0272e593b2238de"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-PGT-03-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-PGT-03-title\">SOA-MTK-B-K3-B.2-KM07-I01-PGT-03</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">3.400</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "509a751b421c9248a5d435538ab543a1ab53185f293d7ea116e3b877dd09662e"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-PGT-04",
@@ -666,19 +640,19 @@
       "jawaban": "4000 + 300",
       "panduan": "Yang diminta: menguraikan 4.300 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 4.000 + 300. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 4000 + 300.",
       "rubrik": [
-        "Anak menguraikan 4.300 menjadi penjumlahan nilai tempat bukan nol yang benar: 4000 + 300.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 4.300 menjadi penjumlahan nilai tempat yang benar: 4000 + 300.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "penjelasan_konsep": "Setiap angka dalam bilangan punya nilai tergantung posisinya. Ratusan bernilai paling besar, lalu puluhan, lalu satuan. Contoh: 357 = 3 ratusan + 5 puluhan + 7 satuan.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 4.300 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 4.300 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a7a9cebae8a33a786133fcecdb324fbdd9c17a12ad2df0d50d8f31bc364528c9",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -694,7 +668,7 @@
         "data": {
           "teks": "Bilangan: 4.300"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 4.300 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -702,10 +676,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "69ff25ec8748866e7b6aebcb96df5dde50cfe2994b918e41531c96fd27fe9d2e"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-PGT-04-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-PGT-04-title\">SOA-MTK-B-K3-B.2-KM07-I01-PGT-04</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">4.300</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "182cbe1b0a303078e4ccaf2b1df4110f807f173da0849d4b6d70f0dc1b10cafb"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-PGT-05",
@@ -717,19 +689,19 @@
       "jawaban": "4000 + 900",
       "panduan": "Yang diminta: menguraikan 4.900 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 4.000 + 900. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 4000 + 900.",
       "rubrik": [
-        "Anak menguraikan 4.900 menjadi penjumlahan nilai tempat bukan nol yang benar: 4000 + 900.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 4.900 menjadi penjumlahan nilai tempat yang benar: 4000 + 900.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "penjelasan_konsep": "Setiap angka dalam bilangan punya nilai tergantung posisinya. Ratusan bernilai paling besar, lalu puluhan, lalu satuan. Contoh: 357 = 3 ratusan + 5 puluhan + 7 satuan.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 4.900 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 4.900 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "499671d7d8a6fc8223b5a137e66301148c26b77fc71b273818402d606ab67e3a",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -745,7 +717,7 @@
         "data": {
           "teks": "Bilangan: 4.900"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 4.900 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -753,10 +725,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "3932414f9f43423a03c41e63f5f9953853ce4ea1769d9e41348d91633cdd5637"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-PGT-05-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-PGT-05-title\">SOA-MTK-B-K3-B.2-KM07-I01-PGT-05</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">4.900</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "5f5a4479df0b42069c31a47ddaf2f8753662ac0a506663c3af62b01d0225d08b"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-PGT-06",
@@ -768,19 +738,19 @@
       "jawaban": "8000 + 800",
       "panduan": "Yang diminta: menguraikan 8.800 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 8.000 + 800. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 8000 + 800.",
       "rubrik": [
-        "Anak menguraikan 8.800 menjadi penjumlahan nilai tempat bukan nol yang benar: 8000 + 800.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 8.800 menjadi penjumlahan nilai tempat yang benar: 8000 + 800.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "penjelasan_konsep": "Setiap angka dalam bilangan punya nilai tergantung posisinya. Ratusan bernilai paling besar, lalu puluhan, lalu satuan. Contoh: 357 = 3 ratusan + 5 puluhan + 7 satuan.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 8.800 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 8.800 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d31976caf60321db5b9b5ccb72a9d94e846618286a2745ba1fa38b49fac36429",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -796,7 +766,7 @@
         "data": {
           "teks": "Bilangan: 8.800"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 8.800 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -804,10 +774,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "67a9d77ad5df6cde45bc03c99554338c4bf873d305b85a71cd5e1ab84a09bb6a"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-PGT-06-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-PGT-06-title\">SOA-MTK-B-K3-B.2-KM07-I01-PGT-06</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">8.800</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "3f9ce8db2caea03a10495b1ee5c431325a53b0888739aceec603a76b4962fc50"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-PGT-07",
@@ -819,19 +787,19 @@
       "jawaban": "3000 + 100",
       "panduan": "Yang diminta: menguraikan 3.100 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 3.000 + 100. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 3000 + 100.",
       "rubrik": [
-        "Anak menguraikan 3.100 menjadi penjumlahan nilai tempat bukan nol yang benar: 3000 + 100.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 3.100 menjadi penjumlahan nilai tempat yang benar: 3000 + 100.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "penjelasan_konsep": "Setiap angka dalam bilangan punya nilai tergantung posisinya. Ratusan bernilai paling besar, lalu puluhan, lalu satuan. Contoh: 357 = 3 ratusan + 5 puluhan + 7 satuan.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 3.100 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 3.100 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "515679b77a50c6617ec5f96e31e0dd9b73b424456f571c19c086183bdaf2003c",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -847,7 +815,7 @@
         "data": {
           "teks": "Bilangan: 3.100"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 3.100 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -855,10 +823,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "9cceca8bfc5ec557e635177c32a417ef3f03ebe7057c002779079af12c9eaa08"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-PGT-07-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-PGT-07-title\">SOA-MTK-B-K3-B.2-KM07-I01-PGT-07</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">3.100</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "0f9dff7750c3b0dd6ef3cbff68f17295372e0a37ffe4f3843469d7fde2fb1155"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-PGT-08",
@@ -870,19 +836,19 @@
       "jawaban": "5000 + 200",
       "panduan": "Yang diminta: menguraikan 5.200 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 5.000 + 200. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 5000 + 200.",
       "rubrik": [
-        "Anak menguraikan 5.200 menjadi penjumlahan nilai tempat bukan nol yang benar: 5000 + 200.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 5.200 menjadi penjumlahan nilai tempat yang benar: 5000 + 200.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "penjelasan_konsep": "Setiap angka dalam bilangan punya nilai tergantung posisinya. Ratusan bernilai paling besar, lalu puluhan, lalu satuan. Contoh: 357 = 3 ratusan + 5 puluhan + 7 satuan.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 5.200 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 5.200 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "22d2f3560b3ed54b9e64bae79528863c261cfbd8af788d2c07d93bbee3983581",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -898,7 +864,7 @@
         "data": {
           "teks": "Bilangan: 5.200"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 5.200 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -906,10 +872,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "e3a7bbe01ac5a874a5e3a44a83f84a6e0790a1c93564bbddb82cc15b7f1464da"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-PGT-08-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-PGT-08-title\">SOA-MTK-B-K3-B.2-KM07-I01-PGT-08</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">5.200</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "ccf4c8f0f1220b857872e545d9c3ff85a0d5ac4e2e9c8c1b4144aa1f7a9b25ab"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-PGT-09",
@@ -921,19 +885,19 @@
       "jawaban": "7000",
       "panduan": "Yang diminta: menguraikan 7.000 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 7.000. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 7000.",
       "rubrik": [
-        "Anak menguraikan 7.000 menjadi penjumlahan nilai tempat bukan nol yang benar: 7000.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 7.000 menjadi penjumlahan nilai tempat yang benar: 7000.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "penjelasan_konsep": "Setiap angka dalam bilangan punya nilai tergantung posisinya. Ratusan bernilai paling besar, lalu puluhan, lalu satuan. Contoh: 357 = 3 ratusan + 5 puluhan + 7 satuan.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 7.000 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 7.000 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e301d7a90059845bf6ebc5d8a049da492e76d7c25ecffbfc798e86424c20b4a0",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -949,7 +913,7 @@
         "data": {
           "teks": "Bilangan: 7.000"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 7.000 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -957,10 +921,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "a43dfcc2d5d45f70607affe1be5d667695c7f6ff9a9ef1e812522ab75f9cad19"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-PGT-09-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-PGT-09-title\">SOA-MTK-B-K3-B.2-KM07-I01-PGT-09</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">7.000</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "1ff7ea2092fd9d4b9047c160c9fac6c4c97ce3353b6d02d90381b4170bc4f4e9"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-PGT-10",
@@ -972,19 +934,19 @@
       "jawaban": "5000 + 800",
       "panduan": "Yang diminta: menguraikan 5.800 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 5.000 + 800. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 5000 + 800.",
       "rubrik": [
-        "Anak menguraikan 5.800 menjadi penjumlahan nilai tempat bukan nol yang benar: 5000 + 800.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 5.800 menjadi penjumlahan nilai tempat yang benar: 5000 + 800.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "penjelasan_konsep": "Setiap angka dalam bilangan punya nilai tergantung posisinya. Ratusan bernilai paling besar, lalu puluhan, lalu satuan. Contoh: 357 = 3 ratusan + 5 puluhan + 7 satuan.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 5.800 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 5.800 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a09b3ff2bb3cf916c31786e961c9595b88d3a948e75a5f340230f2c5a8bc6200",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -1000,7 +962,7 @@
         "data": {
           "teks": "Bilangan: 5.800"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 5.800 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1008,10 +970,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "6a2b835c24365f17f27cd0f0aad610826562058d3eddf9881c34fc280883b81d"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-PGT-10-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-PGT-10-title\">SOA-MTK-B-K3-B.2-KM07-I01-PGT-10</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">5.800</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "ef1518a28cdb89fac9798c4ce9791b1588d7d3f6cd5d0d480eaf2db2d8891771"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-PYN-01",
@@ -1023,19 +983,19 @@
       "jawaban": "6000 + 400",
       "panduan": "Yang diminta: menguraikan 6.400 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 6.000 + 400. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 6000 + 400.",
       "rubrik": [
-        "Anak menguraikan 6.400 menjadi penjumlahan nilai tempat bukan nol yang benar: 6000 + 400.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 6.400 menjadi penjumlahan nilai tempat yang benar: 6000 + 400.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "penerapan_nyata": "Nilai tempat dipakai setiap hari: nomor rumah, nomor halaman, harga barang. Angka 3 di harga Rp300 dan Rp30 punya arti yang sangat berbeda karena posisinya!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 6.400 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 6.400 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "846896ebe60e97cfaa27a3ad18907034860eb1a3b33b19369828d91d26cfef5f",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -1051,7 +1011,7 @@
         "data": {
           "teks": "Bilangan: 6.400"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 6.400 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1059,10 +1019,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "8247a969e8d1adedb454d3f47fca879229433cfd04fbe069e85fbab78761c401"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-PYN-01-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-PYN-01-title\">SOA-MTK-B-K3-B.2-KM07-I01-PYN-01</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">6.400</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "87d4a1956556625e86586b30d138b002ce2e20058febd99e6866daf4124d616a"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-PYN-02",
@@ -1074,19 +1032,19 @@
       "jawaban": "3000 + 700",
       "panduan": "Yang diminta: menguraikan 3.700 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 3.000 + 700. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 3000 + 700.",
       "rubrik": [
-        "Anak menguraikan 3.700 menjadi penjumlahan nilai tempat bukan nol yang benar: 3000 + 700.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 3.700 menjadi penjumlahan nilai tempat yang benar: 3000 + 700.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "penerapan_nyata": "Nilai tempat dipakai setiap hari: nomor rumah, nomor halaman, harga barang. Angka 3 di harga Rp300 dan Rp30 punya arti yang sangat berbeda karena posisinya!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 3.700 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 3.700 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "ce902e87fec48551b9a8498538de9d08b16128d31507820edc3e29665e558ed3",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -1102,7 +1060,7 @@
         "data": {
           "teks": "Bilangan: 3.700"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 3.700 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1110,10 +1068,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "62227c79c21bcf155342c84b0fdc050747aab4fef9a4aca332693f82414d0a7a"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-PYN-02-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-PYN-02-title\">SOA-MTK-B-K3-B.2-KM07-I01-PYN-02</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">3.700</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "f8c9a394d2660c9d95bdb3ba5f88108e40b62bc8cfd4c3a3d199b4d8284ac762"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-PYN-03",
@@ -1125,19 +1081,19 @@
       "jawaban": "9000 + 100",
       "panduan": "Yang diminta: menguraikan 9.100 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 9.000 + 100. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 9000 + 100.",
       "rubrik": [
-        "Anak menguraikan 9.100 menjadi penjumlahan nilai tempat bukan nol yang benar: 9000 + 100.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 9.100 menjadi penjumlahan nilai tempat yang benar: 9000 + 100.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "penerapan_nyata": "Nilai tempat dipakai setiap hari: nomor rumah, nomor halaman, harga barang. Angka 3 di harga Rp300 dan Rp30 punya arti yang sangat berbeda karena posisinya!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 9.100 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 9.100 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f2b9cd245c21ad97f7f88e5b3e5c41793a837d9a305b694a61ea835146f5aaef",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -1153,7 +1109,7 @@
         "data": {
           "teks": "Bilangan: 9.100"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 9.100 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1161,10 +1117,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "591863260d1b302af4ed5c4d1773de7c23c5639679b916c631b5c6c7cb1774b4"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-PYN-03-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-PYN-03-title\">SOA-MTK-B-K3-B.2-KM07-I01-PYN-03</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">9.100</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "d959cf8fdd269f630357b9c08a724574546c7ae8c343e5bf1fdf2b6f5ed8e202"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-PYN-04",
@@ -1176,19 +1130,19 @@
       "jawaban": "7000 + 300",
       "panduan": "Yang diminta: menguraikan 7.300 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 7.000 + 300. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 7000 + 300.",
       "rubrik": [
-        "Anak menguraikan 7.300 menjadi penjumlahan nilai tempat bukan nol yang benar: 7000 + 300.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 7.300 menjadi penjumlahan nilai tempat yang benar: 7000 + 300.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "penerapan_nyata": "Nilai tempat dipakai setiap hari: nomor rumah, nomor halaman, harga barang. Angka 3 di harga Rp300 dan Rp30 punya arti yang sangat berbeda karena posisinya!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 7.300 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 7.300 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d408133500f116788ec78b600ad24f09b29133acdc241981972160d98dc24089",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -1204,7 +1158,7 @@
         "data": {
           "teks": "Bilangan: 7.300"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 7.300 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1212,10 +1166,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "751b868599e83daa0d3bf0be80e293ac60afbd762c290c46cc96c338047807e7"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-PYN-04-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-PYN-04-title\">SOA-MTK-B-K3-B.2-KM07-I01-PYN-04</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">7.300</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "2b5f144164679ccd79858fe6d0c69a57313eb7e9960dee07c530cfcbaf179b66"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-PYN-05",
@@ -1227,19 +1179,19 @@
       "jawaban": "8000 + 500",
       "panduan": "Yang diminta: menguraikan 8.500 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 8.000 + 500. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 8000 + 500.",
       "rubrik": [
-        "Anak menguraikan 8.500 menjadi penjumlahan nilai tempat bukan nol yang benar: 8000 + 500.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 8.500 menjadi penjumlahan nilai tempat yang benar: 8000 + 500.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "penerapan_nyata": "Nilai tempat dipakai setiap hari: nomor rumah, nomor halaman, harga barang. Angka 3 di harga Rp300 dan Rp30 punya arti yang sangat berbeda karena posisinya!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 8.500 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 8.500 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c6349aae38209385256aacbed9e326e7456862177f3f11079c7dc3b6cd0eb372",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -1255,7 +1207,7 @@
         "data": {
           "teks": "Bilangan: 8.500"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 8.500 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1263,10 +1215,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "8ac16aff778eda4f62927605598e1c84de11bc2f93e8c2dbb1fffcb50a98c300"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-PYN-05-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-PYN-05-title\">SOA-MTK-B-K3-B.2-KM07-I01-PYN-05</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">8.500</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "021ad85ba70fda70dfac9d61d12461db0edbe60dec346e565f0aca11c125822e"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-PYN-06",
@@ -1278,19 +1228,19 @@
       "jawaban": "6000 + 700",
       "panduan": "Yang diminta: menguraikan 6.700 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 6.000 + 700. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 6000 + 700.",
       "rubrik": [
-        "Anak menguraikan 6.700 menjadi penjumlahan nilai tempat bukan nol yang benar: 6000 + 700.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 6.700 menjadi penjumlahan nilai tempat yang benar: 6000 + 700.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "penerapan_nyata": "Nilai tempat dipakai setiap hari: nomor rumah, nomor halaman, harga barang. Angka 3 di harga Rp300 dan Rp30 punya arti yang sangat berbeda karena posisinya!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 6.700 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 6.700 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "ae92d4529c2857c380b3a392e8edb0d176c76d1b56d6a1a8c5551617154afba3",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -1306,7 +1256,7 @@
         "data": {
           "teks": "Bilangan: 6.700"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 6.700 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1314,10 +1264,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "c2cc521e55bd4aba1714eedbe7c37a9c8deb8656e9d75a5f37ad728a5db53e74"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-PYN-06-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-PYN-06-title\">SOA-MTK-B-K3-B.2-KM07-I01-PYN-06</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">6.700</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "ab54fcc7871e754fc052316c378f4d496e7f7ccf527f86b93d1f664cbd6c01af"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-PYN-07",
@@ -1329,19 +1277,19 @@
       "jawaban": "4000 + 600",
       "panduan": "Yang diminta: menguraikan 4.600 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 4.000 + 600. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 4000 + 600.",
       "rubrik": [
-        "Anak menguraikan 4.600 menjadi penjumlahan nilai tempat bukan nol yang benar: 4000 + 600.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 4.600 menjadi penjumlahan nilai tempat yang benar: 4000 + 600.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "penerapan_nyata": "Nilai tempat dipakai setiap hari: nomor rumah, nomor halaman, harga barang. Angka 3 di harga Rp300 dan Rp30 punya arti yang sangat berbeda karena posisinya!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 4.600 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 4.600 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "96df4d37038a44e69185f790fefb09a549c31aa745664be2716d4cc8137f65ca",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -1357,7 +1305,7 @@
         "data": {
           "teks": "Bilangan: 4.600"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 4.600 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1365,10 +1313,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "3d83cb1303296ebbc269bbf8f429c8b8e4c939cea04e54092a1abca5eb627091"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-PYN-07-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-PYN-07-title\">SOA-MTK-B-K3-B.2-KM07-I01-PYN-07</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">4.600</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "9c15152b85e387a049054b8152dcf97929d514fdad72acf6da65f1cd83e2d5a2"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-PYN-08",
@@ -1380,19 +1326,19 @@
       "jawaban": "9000 + 400",
       "panduan": "Yang diminta: menguraikan 9.400 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 9.000 + 400. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 9000 + 400.",
       "rubrik": [
-        "Anak menguraikan 9.400 menjadi penjumlahan nilai tempat bukan nol yang benar: 9000 + 400.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 9.400 menjadi penjumlahan nilai tempat yang benar: 9000 + 400.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "penerapan_nyata": "Nilai tempat dipakai setiap hari: nomor rumah, nomor halaman, harga barang. Angka 3 di harga Rp300 dan Rp30 punya arti yang sangat berbeda karena posisinya!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 9.400 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 9.400 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "cc01b405b78a57a35526058c7a7eba0815a12e0a049e292df448f9647ee3dbe3",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -1408,7 +1354,7 @@
         "data": {
           "teks": "Bilangan: 9.400"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 9.400 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1416,10 +1362,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "06210c78a942fdf062421b568e7ea8b0eb7043c35b25f1dbd6af5d45fbca21b5"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-PYN-08-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-PYN-08-title\">SOA-MTK-B-K3-B.2-KM07-I01-PYN-08</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">9.400</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "4ad1288e3205e428040fd1b812d0a1e188eb9628f6139b0fc725bab9323095c5"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-PYN-09",
@@ -1431,19 +1375,19 @@
       "jawaban": "2000 + 800",
       "panduan": "Yang diminta: menguraikan 2.800 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 2.000 + 800. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 2000 + 800.",
       "rubrik": [
-        "Anak menguraikan 2.800 menjadi penjumlahan nilai tempat bukan nol yang benar: 2000 + 800.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 2.800 menjadi penjumlahan nilai tempat yang benar: 2000 + 800.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "penerapan_nyata": "Nilai tempat dipakai setiap hari: nomor rumah, nomor halaman, harga barang. Angka 3 di harga Rp300 dan Rp30 punya arti yang sangat berbeda karena posisinya!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 2.800 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 2.800 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "cff65f79b9c0db51c52a32292d797f214e5cd8e1abe457797cebc10507570726",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -1459,7 +1403,7 @@
         "data": {
           "teks": "Bilangan: 2.800"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 2.800 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1467,10 +1411,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "c0fd173a4c1372ccb913cf11ea5848596e51dbd961c4f8af51c842dedd622d60"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-PYN-09-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-PYN-09-title\">SOA-MTK-B-K3-B.2-KM07-I01-PYN-09</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">2.800</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "fce8c4b94ccea95e14532db0f468aaf69c331e9c3d4c5d04a48998827f46ce25"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-PYN-10",
@@ -1482,19 +1424,19 @@
       "jawaban": "7000 + 900",
       "panduan": "Yang diminta: menguraikan 7.900 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 7.000 + 900. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 7000 + 900.",
       "rubrik": [
-        "Anak menguraikan 7.900 menjadi penjumlahan nilai tempat bukan nol yang benar: 7000 + 900.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 7.900 menjadi penjumlahan nilai tempat yang benar: 7000 + 900.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "penerapan_nyata": "Nilai tempat dipakai setiap hari: nomor rumah, nomor halaman, harga barang. Angka 3 di harga Rp300 dan Rp30 punya arti yang sangat berbeda karena posisinya!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 7.900 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 7.900 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "daa82711dc6ae5caf780cf770c8a929db096da6a2ca47b0f23f4002c59795810",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -1510,7 +1452,7 @@
         "data": {
           "teks": "Bilangan: 7.900"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 7.900 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1518,10 +1460,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "d3a3c2ca82a5a59405c10e3e950775d14fa02f1ad3bbedfeb151702e7c0f0943"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-PYN-10-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-PYN-10-title\">SOA-MTK-B-K3-B.2-KM07-I01-PYN-10</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">7.900</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "08116e13fbf45f7f086e0ec54ea81ca3d8f23964b736ab79953ffd0b722d13e7"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-CU-01",
@@ -1533,18 +1473,18 @@
       "jawaban": "7000 + 900 + 90 + 4",
       "panduan": "Yang diminta: menguraikan 7.994 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 7.000 + 900 + 90 + 4. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 7000 + 900 + 90 + 4.",
       "rubrik": [
-        "Anak menguraikan 7.994 menjadi penjumlahan nilai tempat bukan nol yang benar: 7000 + 900 + 90 + 4.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 7.994 menjadi penjumlahan nilai tempat yang benar: 7000 + 900 + 90 + 4.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 7.994 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 7.994 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8c145fb5660d62b710fc91504ad908c0b7fc70a25fa20d22e87d7b5e48d9ff74",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -1560,7 +1500,7 @@
         "data": {
           "teks": "Bilangan: 7.994"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 7.994 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1568,10 +1508,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "d7381b38c13735f1e17dd7fe612b0ce31d24fc1a5cde8b72243e1927e6778c12"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-CU-01-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-CU-01-title\">SOA-MTK-B-K3-B.2-KM07-I01-CU-01</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">7.994</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "090ba5135f6237626c48999c94c5fcb37d66a71edeb5a3a4d6701b3b904dbc16"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-CU-02",
@@ -1583,18 +1521,18 @@
       "jawaban": "5000 + 300 + 30",
       "panduan": "Yang diminta: menguraikan 5.330 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 5.000 + 300 + 30. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 5000 + 300 + 30.",
       "rubrik": [
-        "Anak menguraikan 5.330 menjadi penjumlahan nilai tempat bukan nol yang benar: 5000 + 300 + 30.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 5.330 menjadi penjumlahan nilai tempat yang benar: 5000 + 300 + 30.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 5.330 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 5.330 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a8e3eb29b622990c9e54d21247d9b1434e37b295a758bedc1e1ddaa837783774",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -1610,7 +1548,7 @@
         "data": {
           "teks": "Bilangan: 5.330"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 5.330 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1618,10 +1556,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "950b6656144b6d2d93c5334ab7c5962375be34e7ee0b1cc95a0757fbf5c4ff82"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-CU-02-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-CU-02-title\">SOA-MTK-B-K3-B.2-KM07-I01-CU-02</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">5.330</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "9127edb91df417ba217f9086a86df2b346b55a71533c18c94baf17cea958c935"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-CU-03",
@@ -1633,18 +1569,18 @@
       "jawaban": "1000 + 1",
       "panduan": "Yang diminta: menguraikan 1.001 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 1.000 + 1. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 1000 + 1.",
       "rubrik": [
-        "Anak menguraikan 1.001 menjadi penjumlahan nilai tempat bukan nol yang benar: 1000 + 1.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 1.001 menjadi penjumlahan nilai tempat yang benar: 1000 + 1.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 1.001 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 1.001 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0aba5c0d33b657a27d1b975d6328dc5ba90ccc751d99aa38755dec6cead4b2f2",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -1660,7 +1596,7 @@
         "data": {
           "teks": "Bilangan: 1.001"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 1.001 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1668,10 +1604,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "9ed3120011464050d690286fd425139e4dfe1339df606a0fe03ac6ba45a95766"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-CU-03-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-CU-03-title\">SOA-MTK-B-K3-B.2-KM07-I01-CU-03</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">1.001</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "b37102efc9a7f87433c269faad5fe33c6cd4faf7e1c9f91fc2f91b7f688e62ee"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-CU-04",
@@ -1683,18 +1617,18 @@
       "jawaban": "1000 + 300 + 30 + 4",
       "panduan": "Yang diminta: menguraikan 1.334 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 1.000 + 300 + 30 + 4. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 1000 + 300 + 30 + 4.",
       "rubrik": [
-        "Anak menguraikan 1.334 menjadi penjumlahan nilai tempat bukan nol yang benar: 1000 + 300 + 30 + 4.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 1.334 menjadi penjumlahan nilai tempat yang benar: 1000 + 300 + 30 + 4.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 1.334 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 1.334 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "350449bb419d9354316ff473b332a919442074ce8800373d4af46a846090699e",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -1710,7 +1644,7 @@
         "data": {
           "teks": "Bilangan: 1.334"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 1.334 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1718,10 +1652,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "4be1f5e385b87421da717a4e201e873b9621911f7dfda0835843becbda3349b0"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-CU-04-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-CU-04-title\">SOA-MTK-B-K3-B.2-KM07-I01-CU-04</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">1.334</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "ca7eb1d74335292ef641dee830d815c8c87fc291a04224c029d37ff8aed619b1"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-CU-05",
@@ -1733,18 +1665,18 @@
       "jawaban": "2000 + 600 + 60 + 6",
       "panduan": "Yang diminta: menguraikan 2.666 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 2.000 + 600 + 60 + 6. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 2000 + 600 + 60 + 6.",
       "rubrik": [
-        "Anak menguraikan 2.666 menjadi penjumlahan nilai tempat bukan nol yang benar: 2000 + 600 + 60 + 6.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 2.666 menjadi penjumlahan nilai tempat yang benar: 2000 + 600 + 60 + 6.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 2.666 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 2.666 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8c7c16f1e9d40f8b162e366fba58dcd36f897d74a10d5a08114b341fd8ea7732",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -1760,7 +1692,7 @@
         "data": {
           "teks": "Bilangan: 2.666"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 2.666 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1768,10 +1700,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "db81d5b481ea557cab260640b013ff857897e1ad7e26926aad31fb54c22184fc"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-CU-05-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-CU-05-title\">SOA-MTK-B-K3-B.2-KM07-I01-CU-05</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">2.666</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "ce813a9a97b824069b3c33e88519c731773172559dbe71a52296c472a08fa5b3"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-CU-06",
@@ -1783,18 +1713,18 @@
       "jawaban": "4000 + 900 + 90 + 7",
       "panduan": "Yang diminta: menguraikan 4.997 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 4.000 + 900 + 90 + 7. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 4000 + 900 + 90 + 7.",
       "rubrik": [
-        "Anak menguraikan 4.997 menjadi penjumlahan nilai tempat bukan nol yang benar: 4000 + 900 + 90 + 7.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 4.997 menjadi penjumlahan nilai tempat yang benar: 4000 + 900 + 90 + 7.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 4.997 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 4.997 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "1f7b9b54b7c61ba4e1f974cd2b296076c2abf962137c992574152073121e4752",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -1810,7 +1740,7 @@
         "data": {
           "teks": "Bilangan: 4.997"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 4.997 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1818,10 +1748,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "3e035d788729bd09d4a04ab853b905b32a6e9c8ee1eb359d21bede977d3b87cd"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-CU-06-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-CU-06-title\">SOA-MTK-B-K3-B.2-KM07-I01-CU-06</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">4.997</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "4d01869fa4e70c1f2598861b3b25889b44568da7b9f153f385c8c2f7167fa4e7"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-CU-07",
@@ -1833,18 +1761,18 @@
       "jawaban": "5000 + 900 + 90 + 6",
       "panduan": "Yang diminta: menguraikan 5.996 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 5.000 + 900 + 90 + 6. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 5000 + 900 + 90 + 6.",
       "rubrik": [
-        "Anak menguraikan 5.996 menjadi penjumlahan nilai tempat bukan nol yang benar: 5000 + 900 + 90 + 6.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 5.996 menjadi penjumlahan nilai tempat yang benar: 5000 + 900 + 90 + 6.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 5.996 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 5.996 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "5157258a7785be1d1cf0cacd038999b42f599b99d2e7f74874146d21c685fa6b",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -1860,7 +1788,7 @@
         "data": {
           "teks": "Bilangan: 5.996"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 5.996 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1868,10 +1796,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "c53f1af6625eea835948371cbaaf07103407e72a0d7fff68dfd7566724d065b8"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-CU-07-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-CU-07-title\">SOA-MTK-B-K3-B.2-KM07-I01-CU-07</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">5.996</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "80ec90e807c22a25aab4c0dfb6c2b0a113c903e74631c8372e3a484f6ca766d1"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-CU-08",
@@ -1883,18 +1809,18 @@
       "jawaban": "7000 + 600 + 60 + 1",
       "panduan": "Yang diminta: menguraikan 7.661 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 7.000 + 600 + 60 + 1. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 7000 + 600 + 60 + 1.",
       "rubrik": [
-        "Anak menguraikan 7.661 menjadi penjumlahan nilai tempat bukan nol yang benar: 7000 + 600 + 60 + 1.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 7.661 menjadi penjumlahan nilai tempat yang benar: 7000 + 600 + 60 + 1.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 7.661 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 7.661 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2fe13e47fdff5f5306e1787ea28d7e109d7831e9a73828905a17512ae8b205b5",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -1910,7 +1836,7 @@
         "data": {
           "teks": "Bilangan: 7.661"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 7.661 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1918,10 +1844,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "4f8ed523be5f1eeed40137a79e5519a66d97d840dc1e3e539a890bce11503348"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-CU-08-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-CU-08-title\">SOA-MTK-B-K3-B.2-KM07-I01-CU-08</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">7.661</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "ec6d625c5dadb6e5128bbbb4942559dbc039e15da59aa98cab7570b06adda773"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-CU-09",
@@ -1933,18 +1857,18 @@
       "jawaban": "9000 + 300 + 20 + 6",
       "panduan": "Yang diminta: menguraikan 9.326 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 9.000 + 300 + 20 + 6. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 9000 + 300 + 20 + 6.",
       "rubrik": [
-        "Anak menguraikan 9.326 menjadi penjumlahan nilai tempat bukan nol yang benar: 9000 + 300 + 20 + 6.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 9.326 menjadi penjumlahan nilai tempat yang benar: 9000 + 300 + 20 + 6.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 9.326 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 9.326 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "4b6a299b58688d505ba1ec09fd503bc117739134ecbef07afb2f8ccac48fb71a",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -1960,7 +1884,7 @@
         "data": {
           "teks": "Bilangan: 9.326"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 9.326 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1968,10 +1892,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "1e5721a2f6fbf07bde5cd992b49628aae8fdadc21cd8f4289f9ae0d7f5edcb76"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-CU-09-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-CU-09-title\">SOA-MTK-B-K3-B.2-KM07-I01-CU-09</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">9.326</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "5a2570261910757ad51d020f93e0cc9362fdaa452cb56ade79d50b14c08832b7"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-B.2-KM07-I01-CU-10",
@@ -1983,18 +1905,18 @@
       "jawaban": "6000 + 300 + 20 + 9",
       "panduan": "Yang diminta: menguraikan 6.329 menjadi jumlah nilai tempatnya. Cara memastikan: ambil tiap angka yang bukan nol, kalikan dengan nilai tempatnya, lalu jumlahkan: 6.000 + 300 + 20 + 9. Menuntun: minta anak menyebut nilai satu angka saja lebih dahulu, lalu lanjut ke angka berikutnya. Tempat bernilai nol tidak ditulis sebagai suku, tetapi tetap menentukan posisi angka lainnya. Jawaban yang diharapkan: 6000 + 300 + 20 + 9.",
       "rubrik": [
-        "Anak menguraikan 6.329 menjadi penjumlahan nilai tempat bukan nol yang benar: 6000 + 300 + 20 + 9.",
-        "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."
+        "Anak menguraikan 6.329 menjadi penjumlahan nilai tempat yang benar: 6000 + 300 + 20 + 9.",
+        "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Kartu bilangan menampilkan 6.329 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan menampilkan 6.329 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "389593a54ca25308deae6cf1887902bf90d73a7acc22753f6ae98c389bc97980",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-B.2",
@@ -2010,7 +1932,7 @@
         "data": {
           "teks": "Bilangan: 6.329"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_place_value; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Kartu bilangan menampilkan 6.329 dalam angka besar, tanpa penanda dan tanpa keterangan tambahan.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -2018,10 +1940,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "37aba6898cb0748c2272a849edf2919cd3e4a5ba51b883e21c0e78e53f238ae2"
-      },
-      "ilustrasi_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-labelledby=\"SOA-MTK-B-K3-B.2-KM07-I01-CU-10-title\"><title id=\"SOA-MTK-B-K3-B.2-KM07-I01-CU-10-title\">SOA-MTK-B-K3-B.2-KM07-I01-CU-10</title><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><text text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Trebuchet MS, Arial, sans-serif\" font-size=\"130\" font-weight=\"700\" fill=\"#117b83\"><tspan x=\"600\" y=\"450.0\">6.329</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "a8f497561fe2b3a03173f65c7770bfdd31254d6a915c24d7e5ef258ac1aab00a"
+        "source_hash": "1325dde5b900aae962e513acbe5044f62971bf1da229c259e87ff75d516f05fb"
+      }
     }
   ]
 }
