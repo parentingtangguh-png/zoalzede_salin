@@ -1,0 +1,2017 @@
+{
+  "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+  "metode_penilaian": "Bervariasi",
+  "total_soal": 40,
+  "soal": [
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-DIA-01",
+      "jenis": "DIA",
+      "no": 1,
+      "teks": "Desimal: 0,09, 0,08, 0,07",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terkecil ke terbesar.",
+      "jawaban": "c",
+      "panduan": "Tampilkan desimal: 0,09, 0,08, 0,07. Minta diurutkan terkecil ke terbesar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,09, 0,08, 0,07; jangan menambahkan urutan atau simbol jawaban.",
+      "pilihan": {
+        "a": "0,07, 0,08, 0,09 (pengecoh A)",
+        "b": "0,07, 0,08, 0,09 (pengecoh B)",
+        "c": "0,07, 0,08, 0,09"
+      },
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,09, 0,08, 0,07; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "dce8f11a14f3bbf0c85b266ece4c055f953b95cac378a0da9b24607a297e681f",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-DIA-01",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,09, 0,08, 0,07"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,09, 0,08, 0,07; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "422188abeece82711a46a7b73e3cea4346155883019792effd813280d243daee"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-DIA-01\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ffedd5\" stroke=\"#c2410c\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,09</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ffedd5\" stroke=\"#c2410c\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,08</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ffedd5\" stroke=\"#c2410c\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,07</text></svg>",
+      "ilustrasi_svg_source_hash": "dce8f11a14f3bbf0c85b266ece4c055f953b95cac378a0da9b24607a297e681f"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-DIA-02",
+      "jenis": "DIA",
+      "no": 2,
+      "teks": "Desimal: 0,01, 0,03, 0,02",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terkecil ke terbesar.",
+      "jawaban": "a",
+      "panduan": "Tampilkan desimal: 0,01, 0,03, 0,02. Minta diurutkan terkecil ke terbesar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,01, 0,03, 0,02; jangan menambahkan urutan atau simbol jawaban.",
+      "pilihan": {
+        "a": "0,01, 0,02, 0,03",
+        "b": "0,01, 0,02, 0,03 (pengecoh B)",
+        "c": "0,01, 0,02, 0,03 (pengecoh A)"
+      },
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,01, 0,03, 0,02; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "824182a011265180a3b6969a6341c32a63efa95b63be424b7e5019a8fcfa91b5",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-DIA-02",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,01, 0,03, 0,02"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,01, 0,03, 0,02; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "67cf583214651aa872e0d4c619c39d110ab8c02ca2a876266e2eaee9976836b5"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-DIA-02\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ecfccb\" stroke=\"#4d7c0f\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,01</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ecfccb\" stroke=\"#4d7c0f\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,03</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ecfccb\" stroke=\"#4d7c0f\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,02</text></svg>",
+      "ilustrasi_svg_source_hash": "824182a011265180a3b6969a6341c32a63efa95b63be424b7e5019a8fcfa91b5"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-DIA-03",
+      "jenis": "DIA",
+      "no": 3,
+      "teks": "Desimal: 0,21, 0,20, 0,19",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terkecil ke terbesar.",
+      "jawaban": "c",
+      "panduan": "Tampilkan desimal: 0,21, 0,20, 0,19. Minta diurutkan terkecil ke terbesar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,21, 0,20, 0,19; jangan menambahkan urutan atau simbol jawaban.",
+      "pilihan": {
+        "a": "0,19, 0,20, 0,21 (pengecoh A)",
+        "b": "0,19, 0,20, 0,21 (pengecoh B)",
+        "c": "0,19, 0,20, 0,21"
+      },
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,21, 0,20, 0,19; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "56dbe7b0865dcd45dedc23e99ab7d23528279ddc4cff64b6a9ef234d2869c9e4",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-DIA-03",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,21, 0,20, 0,19"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,21, 0,20, 0,19; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "edbb9d81ff528ed43308fbb5e9bfd270f7debe5fded236a9ee3ac82d5ddc5fe8"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-DIA-03\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,21</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,20</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,19</text></svg>",
+      "ilustrasi_svg_source_hash": "56dbe7b0865dcd45dedc23e99ab7d23528279ddc4cff64b6a9ef234d2869c9e4"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-DIA-04",
+      "jenis": "DIA",
+      "no": 4,
+      "teks": "Desimal: 0,15, 0,14, 0,13",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terbesar ke terkecil.",
+      "jawaban": "a",
+      "panduan": "Tampilkan desimal: 0,15, 0,14, 0,13. Minta diurutkan terbesar ke terkecil. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,15, 0,14, 0,13; jangan menambahkan urutan atau simbol jawaban.",
+      "pilihan": {
+        "a": "0,15, 0,14, 0,13",
+        "b": "0,15, 0,14, 0,13 (pengecoh A)",
+        "c": "0,15, 0,14, 0,13 (pengecoh B)"
+      },
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,15, 0,14, 0,13; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b18434b6c63090ee95fd1799b174680029c58c06673fbf3ec6a6dc327d46e5c6",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-DIA-04",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,15, 0,14, 0,13"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,15, 0,14, 0,13; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "02a035c6ee24a3cd7be287044f9d9cee4306e68b2c43136728b5f02d53982d74"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-DIA-04\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ede9fe\" stroke=\"#7c3aed\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,15</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ede9fe\" stroke=\"#7c3aed\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,14</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ede9fe\" stroke=\"#7c3aed\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,13</text></svg>",
+      "ilustrasi_svg_source_hash": "b18434b6c63090ee95fd1799b174680029c58c06673fbf3ec6a6dc327d46e5c6"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-DIA-05",
+      "jenis": "DIA",
+      "no": 5,
+      "teks": "Desimal: 0,12, 0,10, 0,11",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terbesar ke terkecil.",
+      "jawaban": "a",
+      "panduan": "Tampilkan desimal: 0,12, 0,10, 0,11. Minta diurutkan terbesar ke terkecil. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,12, 0,10, 0,11; jangan menambahkan urutan atau simbol jawaban.",
+      "pilihan": {
+        "a": "0,12, 0,11, 0,10",
+        "b": "0,12, 0,11, 0,10 (pengecoh A)",
+        "c": "0,12, 0,11, 0,10 (pengecoh B)"
+      },
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,12, 0,10, 0,11; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "cec1646e4af08eb1d212bda84f6dde75882c3b4e767edcb21745f30c3b08a047",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-DIA-05",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,12, 0,10, 0,11"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,12, 0,10, 0,11; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "445b8c02cf2dff8a50f9e4e4095f898d67e488db8804dd0cfc78e35ea6279765"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-DIA-05\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,12</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,10</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,11</text></svg>",
+      "ilustrasi_svg_source_hash": "cec1646e4af08eb1d212bda84f6dde75882c3b4e767edcb21745f30c3b08a047"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-DIA-06",
+      "jenis": "DIA",
+      "no": 6,
+      "teks": "Desimal: 0,01, 0,03, 0,02",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terbesar ke terkecil.",
+      "jawaban": "c",
+      "panduan": "Tampilkan desimal: 0,01, 0,03, 0,02. Minta diurutkan terbesar ke terkecil. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,01, 0,03, 0,02; jangan menambahkan urutan atau simbol jawaban.",
+      "pilihan": {
+        "a": "0,03, 0,02, 0,01 (pengecoh B)",
+        "b": "0,03, 0,02, 0,01 (pengecoh A)",
+        "c": "0,03, 0,02, 0,01"
+      },
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,01, 0,03, 0,02; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "824182a011265180a3b6969a6341c32a63efa95b63be424b7e5019a8fcfa91b5",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-DIA-06",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,01, 0,03, 0,02"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,01, 0,03, 0,02; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "99ccf966ff559f94f55014e349424aee93211eaf063c24b8ae40ab4f8195726e"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-DIA-06\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,01</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,03</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,02</text></svg>",
+      "ilustrasi_svg_source_hash": "824182a011265180a3b6969a6341c32a63efa95b63be424b7e5019a8fcfa91b5"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-DIA-07",
+      "jenis": "DIA",
+      "no": 7,
+      "teks": "Desimal: 0,12, 0,10, 0,11",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terkecil ke terbesar.",
+      "jawaban": "b",
+      "panduan": "Tampilkan desimal: 0,12, 0,10, 0,11. Minta diurutkan terkecil ke terbesar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,12, 0,10, 0,11; jangan menambahkan urutan atau simbol jawaban.",
+      "pilihan": {
+        "a": "0,10, 0,11, 0,12 (pengecoh B)",
+        "b": "0,10, 0,11, 0,12",
+        "c": "0,10, 0,11, 0,12 (pengecoh A)"
+      },
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,12, 0,10, 0,11; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "cec1646e4af08eb1d212bda84f6dde75882c3b4e767edcb21745f30c3b08a047",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-DIA-07",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,12, 0,10, 0,11"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,12, 0,10, 0,11; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ca9818f03e53c7760d9824200fd89357b9c5bb8e9f7e0f2dcfa6fb1389e27c61"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-DIA-07\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ede9fe\" stroke=\"#7c3aed\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,12</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ede9fe\" stroke=\"#7c3aed\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,10</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ede9fe\" stroke=\"#7c3aed\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,11</text></svg>",
+      "ilustrasi_svg_source_hash": "cec1646e4af08eb1d212bda84f6dde75882c3b4e767edcb21745f30c3b08a047"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-DIA-08",
+      "jenis": "DIA",
+      "no": 8,
+      "teks": "Desimal: 0,22, 0,23, 0,24",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terbesar ke terkecil.",
+      "jawaban": "b",
+      "panduan": "Tampilkan desimal: 0,22, 0,23, 0,24. Minta diurutkan terbesar ke terkecil. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,22, 0,23, 0,24; jangan menambahkan urutan atau simbol jawaban.",
+      "pilihan": {
+        "a": "0,24, 0,23, 0,22 (pengecoh B)",
+        "b": "0,24, 0,23, 0,22",
+        "c": "0,24, 0,23, 0,22 (pengecoh A)"
+      },
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,22, 0,23, 0,24; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "1401ea61a0eb3176f78a93261464a82236bf0c1c3682f143db765f3ae6988b41",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-DIA-08",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,22, 0,23, 0,24"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,22, 0,23, 0,24; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6a618eed12ecab382e8e98d59900b6542fe01436fd7ca683f69d7d00d93c0162"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-DIA-08\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ccfbf1\" stroke=\"#0f766e\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,22</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ccfbf1\" stroke=\"#0f766e\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,23</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ccfbf1\" stroke=\"#0f766e\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,24</text></svg>",
+      "ilustrasi_svg_source_hash": "1401ea61a0eb3176f78a93261464a82236bf0c1c3682f143db765f3ae6988b41"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-DIA-09",
+      "jenis": "DIA",
+      "no": 9,
+      "teks": "Desimal: 0,04, 0,05, 0,06",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terbesar ke terkecil.",
+      "jawaban": "a",
+      "panduan": "Tampilkan desimal: 0,04, 0,05, 0,06. Minta diurutkan terbesar ke terkecil. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,04, 0,05, 0,06; jangan menambahkan urutan atau simbol jawaban.",
+      "pilihan": {
+        "a": "0,06, 0,05, 0,04",
+        "b": "0,06, 0,05, 0,04 (pengecoh B)",
+        "c": "0,06, 0,05, 0,04 (pengecoh A)"
+      },
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,04, 0,05, 0,06; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c232f3534cdd5c71956240a3e5bc8bf7c62bd5eb2adeccecde3c786fbc57a5a9",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-DIA-09",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,04, 0,05, 0,06"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,04, 0,05, 0,06; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1879f53079382c45ed4a79bd4935d5e6027bc4bda19787a61e5205f748d5a0a6"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-DIA-09\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ede9fe\" stroke=\"#7c3aed\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,04</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ede9fe\" stroke=\"#7c3aed\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,05</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ede9fe\" stroke=\"#7c3aed\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,06</text></svg>",
+      "ilustrasi_svg_source_hash": "c232f3534cdd5c71956240a3e5bc8bf7c62bd5eb2adeccecde3c786fbc57a5a9"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-DIA-10",
+      "jenis": "DIA",
+      "no": 10,
+      "teks": "Desimal: 0,17, 0,18, 0,16",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terbesar ke terkecil.",
+      "jawaban": "c",
+      "panduan": "Tampilkan desimal: 0,17, 0,18, 0,16. Minta diurutkan terbesar ke terkecil. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,17, 0,18, 0,16; jangan menambahkan urutan atau simbol jawaban.",
+      "pilihan": {
+        "a": "0,18, 0,17, 0,16 (pengecoh A)",
+        "b": "0,18, 0,17, 0,16 (pengecoh B)",
+        "c": "0,18, 0,17, 0,16"
+      },
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,17, 0,18, 0,16; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d80625448c9e80e243dee0dac75d8c0bc570e6481c1b193759ab8568f05a0ad2",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-DIA-10",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,17, 0,18, 0,16"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,17, 0,18, 0,16; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8ef18a5b991d7e36aa367d84da40ec27705fcb6bfc74868e9ee06930929683c9"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-DIA-10\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ecfccb\" stroke=\"#4d7c0f\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,17</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ecfccb\" stroke=\"#4d7c0f\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,18</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ecfccb\" stroke=\"#4d7c0f\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,16</text></svg>",
+      "ilustrasi_svg_source_hash": "d80625448c9e80e243dee0dac75d8c0bc570e6481c1b193759ab8568f05a0ad2"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-PGT-01",
+      "jenis": "PGT",
+      "no": 1,
+      "teks": "Desimal: 0,45, 0,44, 0,46",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terbesar ke terkecil.",
+      "jawaban": "a",
+      "panduan": "Tampilkan desimal: 0,45, 0,44, 0,46. Minta diurutkan terbesar ke terkecil. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,45, 0,44, 0,46; jangan menambahkan urutan atau simbol jawaban.",
+      "pilihan": {
+        "a": "0,46, 0,45, 0,44",
+        "b": "0,46, 0,45, 0,44 (pengecoh B)",
+        "c": "0,46, 0,45, 0,44 (pengecoh A)"
+      },
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,45, 0,44, 0,46; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d3e2d26859446f7b4762817141efa4ec3b7c7ec6d647038b3c80bab072e6c7b6",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-PGT-01",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,45, 0,44, 0,46"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,45, 0,44, 0,46; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5968ea2cad752b88387a8fa32d1df2c16a0a4d5e5d177d3d762b8693e7ee8634"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-PGT-01\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ffedd5\" stroke=\"#c2410c\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,45</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ffedd5\" stroke=\"#c2410c\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,44</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ffedd5\" stroke=\"#c2410c\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,46</text></svg>",
+      "ilustrasi_svg_source_hash": "d3e2d26859446f7b4762817141efa4ec3b7c7ec6d647038b3c80bab072e6c7b6"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-PGT-02",
+      "jenis": "PGT",
+      "no": 2,
+      "teks": "Desimal: 0,45, 0,44, 0,46",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terkecil ke terbesar.",
+      "jawaban": "b",
+      "panduan": "Tampilkan desimal: 0,45, 0,44, 0,46. Minta diurutkan terkecil ke terbesar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,45, 0,44, 0,46; jangan menambahkan urutan atau simbol jawaban.",
+      "pilihan": {
+        "a": "0,44, 0,45, 0,46 (pengecoh A)",
+        "b": "0,44, 0,45, 0,46",
+        "c": "0,44, 0,45, 0,46 (pengecoh B)"
+      },
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,45, 0,44, 0,46; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d3e2d26859446f7b4762817141efa4ec3b7c7ec6d647038b3c80bab072e6c7b6",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-PGT-02",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,45, 0,44, 0,46"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,45, 0,44, 0,46; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a4c2aeb2774fdc4e338e5765ea8ec65985dc5c9ce8a8b052117db700a2be35e9"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-PGT-02\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,45</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,44</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,46</text></svg>",
+      "ilustrasi_svg_source_hash": "d3e2d26859446f7b4762817141efa4ec3b7c7ec6d647038b3c80bab072e6c7b6"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-PGT-03",
+      "jenis": "PGT",
+      "no": 3,
+      "teks": "Desimal: 0,35, 0,36, 0,37",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terkecil ke terbesar.",
+      "jawaban": "c",
+      "panduan": "Tampilkan desimal: 0,35, 0,36, 0,37. Minta diurutkan terkecil ke terbesar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,35, 0,36, 0,37; jangan menambahkan urutan atau simbol jawaban.",
+      "pilihan": {
+        "a": "0,35, 0,36, 0,37 (pengecoh A)",
+        "b": "0,35, 0,36, 0,37 (pengecoh B)",
+        "c": "0,35, 0,36, 0,37"
+      },
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,35, 0,36, 0,37; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "4bec577913f48a16b002a9260eb78f9c884229035e2edc228d34b668eae6b588",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-PGT-03",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,35, 0,36, 0,37"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,35, 0,36, 0,37; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0545c1e0aa1d55398f7a6d4084a6ac0eafb275352e0c96a4cc9bd20459b42932"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-PGT-03\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,35</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,36</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,37</text></svg>",
+      "ilustrasi_svg_source_hash": "4bec577913f48a16b002a9260eb78f9c884229035e2edc228d34b668eae6b588"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-PGT-04",
+      "jenis": "PGT",
+      "no": 4,
+      "teks": "Desimal: 0,39, 0,40, 0,38",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terbesar ke terkecil.",
+      "jawaban": "c",
+      "panduan": "Tampilkan desimal: 0,39, 0,40, 0,38. Minta diurutkan terbesar ke terkecil. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,39, 0,40, 0,38; jangan menambahkan urutan atau simbol jawaban.",
+      "pilihan": {
+        "a": "0,40, 0,39, 0,38 (pengecoh B)",
+        "b": "0,40, 0,39, 0,38 (pengecoh A)",
+        "c": "0,40, 0,39, 0,38"
+      },
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,39, 0,40, 0,38; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3e956f27e42951cd275b8b25a1d0be8f178830e7fd73577020ff422082f1c380",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-PGT-04",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,39, 0,40, 0,38"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,39, 0,40, 0,38; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a4630e08e60db98f0bbd4f15b5b19eb733d25bffb0a771712ee8c374edc7a810"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-PGT-04\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ffedd5\" stroke=\"#c2410c\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,39</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ffedd5\" stroke=\"#c2410c\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,40</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ffedd5\" stroke=\"#c2410c\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,38</text></svg>",
+      "ilustrasi_svg_source_hash": "3e956f27e42951cd275b8b25a1d0be8f178830e7fd73577020ff422082f1c380"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-PGT-05",
+      "jenis": "PGT",
+      "no": 5,
+      "teks": "Desimal: 0,42, 0,43, 0,41",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terbesar ke terkecil.",
+      "jawaban": "b",
+      "panduan": "Tampilkan desimal: 0,42, 0,43, 0,41. Minta diurutkan terbesar ke terkecil. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,42, 0,43, 0,41; jangan menambahkan urutan atau simbol jawaban.",
+      "pilihan": {
+        "a": "0,43, 0,42, 0,41 (pengecoh B)",
+        "b": "0,43, 0,42, 0,41",
+        "c": "0,43, 0,42, 0,41 (pengecoh A)"
+      },
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,42, 0,43, 0,41; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "33e92e7c70dc4eee3c48ef22133c07d22d30b78d34eb4b9f76115980890bbfe3",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-PGT-05",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,42, 0,43, 0,41"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,42, 0,43, 0,41; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6236b0adb858d86c765cb0f8a02f25bfe34cb13102e1ad0c89157fe943ff4233"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-PGT-05\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,42</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,43</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,41</text></svg>",
+      "ilustrasi_svg_source_hash": "33e92e7c70dc4eee3c48ef22133c07d22d30b78d34eb4b9f76115980890bbfe3"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-PGT-06",
+      "jenis": "PGT",
+      "no": 6,
+      "teks": "Desimal: 0,30, 0,31, 0,29",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terbesar ke terkecil.",
+      "jawaban": "c",
+      "panduan": "Tampilkan desimal: 0,30, 0,31, 0,29. Minta diurutkan terbesar ke terkecil. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,30, 0,31, 0,29; jangan menambahkan urutan atau simbol jawaban.",
+      "pilihan": {
+        "a": "0,31, 0,30, 0,29 (pengecoh B)",
+        "b": "0,31, 0,30, 0,29 (pengecoh A)",
+        "c": "0,31, 0,30, 0,29"
+      },
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,30, 0,31, 0,29; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "72d949fe70e75785c3202aadcbe3c2624b603fe5fd36b90c691bed53fbd804eb",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-PGT-06",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,30, 0,31, 0,29"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,30, 0,31, 0,29; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f2e672ead1ea570ef8372a959f94d0ae20ca1242e8f3806ade35533324984ca2"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-PGT-06\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ffedd5\" stroke=\"#c2410c\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,30</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ffedd5\" stroke=\"#c2410c\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,31</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ffedd5\" stroke=\"#c2410c\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,29</text></svg>",
+      "ilustrasi_svg_source_hash": "72d949fe70e75785c3202aadcbe3c2624b603fe5fd36b90c691bed53fbd804eb"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-PGT-07",
+      "jenis": "PGT",
+      "no": 7,
+      "teks": "Desimal: 0,26, 0,27, 0,28",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terkecil ke terbesar.",
+      "jawaban": "c",
+      "panduan": "Tampilkan desimal: 0,26, 0,27, 0,28. Minta diurutkan terkecil ke terbesar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,26, 0,27, 0,28; jangan menambahkan urutan atau simbol jawaban.",
+      "pilihan": {
+        "a": "0,26, 0,27, 0,28 (pengecoh B)",
+        "b": "0,26, 0,27, 0,28 (pengecoh A)",
+        "c": "0,26, 0,27, 0,28"
+      },
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,26, 0,27, 0,28; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "49264de775c86e35b15bb20bb57d4538dad0584f1d0630c8451d4eeefba6fb63",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-PGT-07",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,26, 0,27, 0,28"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,26, 0,27, 0,28; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "14803d3315bc3863c47879972f4a0c59ab39dcdff1a21dc10666b712edfc8877"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-PGT-07\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,26</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,27</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,28</text></svg>",
+      "ilustrasi_svg_source_hash": "49264de775c86e35b15bb20bb57d4538dad0584f1d0630c8451d4eeefba6fb63"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-PGT-08",
+      "jenis": "PGT",
+      "no": 8,
+      "teks": "Desimal: 0,30, 0,31, 0,29",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terkecil ke terbesar.",
+      "jawaban": "a",
+      "panduan": "Tampilkan desimal: 0,30, 0,31, 0,29. Minta diurutkan terkecil ke terbesar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,30, 0,31, 0,29; jangan menambahkan urutan atau simbol jawaban.",
+      "pilihan": {
+        "a": "0,29, 0,30, 0,31",
+        "b": "0,29, 0,30, 0,31 (pengecoh A)",
+        "c": "0,29, 0,30, 0,31 (pengecoh B)"
+      },
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,30, 0,31, 0,29; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "72d949fe70e75785c3202aadcbe3c2624b603fe5fd36b90c691bed53fbd804eb",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-PGT-08",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,30, 0,31, 0,29"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,30, 0,31, 0,29; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "423e9b9b8e908b02e0b9fee7de6055179e265e468f909b44a8f54c60f80a12b8"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-PGT-08\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,30</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,31</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,29</text></svg>",
+      "ilustrasi_svg_source_hash": "72d949fe70e75785c3202aadcbe3c2624b603fe5fd36b90c691bed53fbd804eb"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-PGT-09",
+      "jenis": "PGT",
+      "no": 9,
+      "teks": "Desimal: 0,26, 0,27, 0,28",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terbesar ke terkecil.",
+      "jawaban": "a",
+      "panduan": "Tampilkan desimal: 0,26, 0,27, 0,28. Minta diurutkan terbesar ke terkecil. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,26, 0,27, 0,28; jangan menambahkan urutan atau simbol jawaban.",
+      "pilihan": {
+        "a": "0,28, 0,27, 0,26",
+        "b": "0,28, 0,27, 0,26 (pengecoh A)",
+        "c": "0,28, 0,27, 0,26 (pengecoh B)"
+      },
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,26, 0,27, 0,28; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "49264de775c86e35b15bb20bb57d4538dad0584f1d0630c8451d4eeefba6fb63",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-PGT-09",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,26, 0,27, 0,28"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,26, 0,27, 0,28; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a242a780aaa9015c2505e25cf6cdc67471a705cb946a86e044c5d4e6d9fdac65"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-PGT-09\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ccfbf1\" stroke=\"#0f766e\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,26</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ccfbf1\" stroke=\"#0f766e\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,27</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ccfbf1\" stroke=\"#0f766e\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,28</text></svg>",
+      "ilustrasi_svg_source_hash": "49264de775c86e35b15bb20bb57d4538dad0584f1d0630c8451d4eeefba6fb63"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-PGT-10",
+      "jenis": "PGT",
+      "no": 10,
+      "teks": "Desimal: 0,39, 0,40, 0,38",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terkecil ke terbesar.",
+      "jawaban": "a",
+      "panduan": "Tampilkan desimal: 0,39, 0,40, 0,38. Minta diurutkan terkecil ke terbesar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,39, 0,40, 0,38; jangan menambahkan urutan atau simbol jawaban.",
+      "pilihan": {
+        "a": "0,38, 0,39, 0,40",
+        "b": "0,38, 0,39, 0,40 (pengecoh A)",
+        "c": "0,38, 0,39, 0,40 (pengecoh B)"
+      },
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,39, 0,40, 0,38; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3e956f27e42951cd275b8b25a1d0be8f178830e7fd73577020ff422082f1c380",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-PGT-10",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,39, 0,40, 0,38"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,39, 0,40, 0,38; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7b3038e18b434e54259e88c9011b48f126f5801d065e18128c8fba2ca32cf070"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-PGT-10\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ede9fe\" stroke=\"#7c3aed\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,39</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ede9fe\" stroke=\"#7c3aed\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,40</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ede9fe\" stroke=\"#7c3aed\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,38</text></svg>",
+      "ilustrasi_svg_source_hash": "3e956f27e42951cd275b8b25a1d0be8f178830e7fd73577020ff422082f1c380"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-PYN-01",
+      "jenis": "PYN",
+      "no": 1,
+      "teks": "Desimal: 0,70, 0,69, 0,71",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terbesar ke terkecil. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "0,71, 0,70, 0,69",
+      "panduan": "Tampilkan desimal: 0,70, 0,69, 0,71. Minta diurutkan terbesar ke terkecil. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,70, 0,69, 0,71; jangan menambahkan urutan atau simbol jawaban.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 0,71, 0,70, 0,69.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,70, 0,69, 0,71; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a10bacb974450bec09943268a65286994eb93f6be3c5e55b14dd7260e92656cc",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-PYN-01",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,70, 0,69, 0,71"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,70, 0,69, 0,71; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9da4f37e426003567a3274e5e44f7c0a57cab3027cbbd48fb9cb6bb8f6e2004e"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-PYN-01\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ecfccb\" stroke=\"#4d7c0f\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,70</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ecfccb\" stroke=\"#4d7c0f\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,69</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ecfccb\" stroke=\"#4d7c0f\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,71</text></svg>",
+      "ilustrasi_svg_source_hash": "a10bacb974450bec09943268a65286994eb93f6be3c5e55b14dd7260e92656cc"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-PYN-02",
+      "jenis": "PYN",
+      "no": 2,
+      "teks": "Desimal: 0,58, 0,57, 0,59",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terkecil ke terbesar. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "0,57, 0,58, 0,59",
+      "panduan": "Tampilkan desimal: 0,58, 0,57, 0,59. Minta diurutkan terkecil ke terbesar. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,58, 0,57, 0,59; jangan menambahkan urutan atau simbol jawaban.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 0,57, 0,58, 0,59.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,58, 0,57, 0,59; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0b59265a1c530924c1553c2daac591d1a6bb778f472adfa59b569b4e3ff6d12a",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-PYN-02",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,58, 0,57, 0,59"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,58, 0,57, 0,59; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "75032bd7426f86b4ce57dc4f4985cc4792329279c8959040c63dd7512abb1aba"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-PYN-02\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ede9fe\" stroke=\"#7c3aed\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,58</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ede9fe\" stroke=\"#7c3aed\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,57</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ede9fe\" stroke=\"#7c3aed\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,59</text></svg>",
+      "ilustrasi_svg_source_hash": "0b59265a1c530924c1553c2daac591d1a6bb778f472adfa59b569b4e3ff6d12a"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-PYN-03",
+      "jenis": "PYN",
+      "no": 3,
+      "teks": "Desimal: 0,70, 0,69, 0,71",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terkecil ke terbesar. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "0,69, 0,70, 0,71",
+      "panduan": "Tampilkan desimal: 0,70, 0,69, 0,71. Minta diurutkan terkecil ke terbesar. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,70, 0,69, 0,71; jangan menambahkan urutan atau simbol jawaban.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 0,69, 0,70, 0,71.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,70, 0,69, 0,71; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a10bacb974450bec09943268a65286994eb93f6be3c5e55b14dd7260e92656cc",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-PYN-03",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,70, 0,69, 0,71"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,70, 0,69, 0,71; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7bedaaaacaf5a5545d86d91b060e7893e11586ebbcc07750d25bf605db284f2c"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-PYN-03\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ccfbf1\" stroke=\"#0f766e\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,70</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ccfbf1\" stroke=\"#0f766e\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,69</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ccfbf1\" stroke=\"#0f766e\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,71</text></svg>",
+      "ilustrasi_svg_source_hash": "a10bacb974450bec09943268a65286994eb93f6be3c5e55b14dd7260e92656cc"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-PYN-04",
+      "jenis": "PYN",
+      "no": 4,
+      "teks": "Desimal: 0,67, 0,68, 0,66",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terbesar ke terkecil. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "0,68, 0,67, 0,66",
+      "panduan": "Tampilkan desimal: 0,67, 0,68, 0,66. Minta diurutkan terbesar ke terkecil. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,67, 0,68, 0,66; jangan menambahkan urutan atau simbol jawaban.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 0,68, 0,67, 0,66.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,67, 0,68, 0,66; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "264cd9855bb7725791613f77df9f254763f80c0005e60dbd65b232d362312b8b",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-PYN-04",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,67, 0,68, 0,66"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,67, 0,68, 0,66; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b30b5c971da790e1b1ed9f01b2e5da8cb3d1cb94467a0d7ef622788710644813"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-PYN-04\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,67</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,68</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,66</text></svg>",
+      "ilustrasi_svg_source_hash": "264cd9855bb7725791613f77df9f254763f80c0005e60dbd65b232d362312b8b"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-PYN-05",
+      "jenis": "PYN",
+      "no": 5,
+      "teks": "Desimal: 0,74, 0,72, 0,73",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terbesar ke terkecil. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "0,74, 0,73, 0,72",
+      "panduan": "Tampilkan desimal: 0,74, 0,72, 0,73. Minta diurutkan terbesar ke terkecil. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,74, 0,72, 0,73; jangan menambahkan urutan atau simbol jawaban.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 0,74, 0,73, 0,72.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,74, 0,72, 0,73; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c8b1523037bf88708588c257404acdb2b232bf4441d538f3b3e4a9382cb778ab",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-PYN-05",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,74, 0,72, 0,73"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,74, 0,72, 0,73; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "92151335c3cf78c2a4552f7a4a903dda62062999b5905216233fef3061b35b01"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-PYN-05\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ffedd5\" stroke=\"#c2410c\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,74</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ffedd5\" stroke=\"#c2410c\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,72</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ffedd5\" stroke=\"#c2410c\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,73</text></svg>",
+      "ilustrasi_svg_source_hash": "c8b1523037bf88708588c257404acdb2b232bf4441d538f3b3e4a9382cb778ab"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-PYN-06",
+      "jenis": "PYN",
+      "no": 6,
+      "teks": "Desimal: 0,74, 0,72, 0,73",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terkecil ke terbesar. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "0,72, 0,73, 0,74",
+      "panduan": "Tampilkan desimal: 0,74, 0,72, 0,73. Minta diurutkan terkecil ke terbesar. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,74, 0,72, 0,73; jangan menambahkan urutan atau simbol jawaban.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 0,72, 0,73, 0,74.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,74, 0,72, 0,73; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c8b1523037bf88708588c257404acdb2b232bf4441d538f3b3e4a9382cb778ab",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-PYN-06",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,74, 0,72, 0,73"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,74, 0,72, 0,73; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c944fc24b3d9e62219d60287e0339f0062b9cf3acdc028d2abc5ad9957e6d0f1"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-PYN-06\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#fef3c7\" stroke=\"#a16207\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,74</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#fef3c7\" stroke=\"#a16207\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,72</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#fef3c7\" stroke=\"#a16207\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,73</text></svg>",
+      "ilustrasi_svg_source_hash": "c8b1523037bf88708588c257404acdb2b232bf4441d538f3b3e4a9382cb778ab"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-PYN-07",
+      "jenis": "PYN",
+      "no": 7,
+      "teks": "Desimal: 0,52, 0,53, 0,51",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terkecil ke terbesar. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "0,51, 0,52, 0,53",
+      "panduan": "Tampilkan desimal: 0,52, 0,53, 0,51. Minta diurutkan terkecil ke terbesar. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,52, 0,53, 0,51; jangan menambahkan urutan atau simbol jawaban.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 0,51, 0,52, 0,53.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,52, 0,53, 0,51; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "bb14dd433ba931af81953f66b07f3e1c4526a7ab1477c4e798ebd97d1c522579",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-PYN-07",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,52, 0,53, 0,51"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,52, 0,53, 0,51; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8a16992295b4428688b3f0104585c3267d958c55afc6794e31db18a57a624e7e"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-PYN-07\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,52</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,53</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,51</text></svg>",
+      "ilustrasi_svg_source_hash": "bb14dd433ba931af81953f66b07f3e1c4526a7ab1477c4e798ebd97d1c522579"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-PYN-08",
+      "jenis": "PYN",
+      "no": 8,
+      "teks": "Desimal: 0,67, 0,68, 0,66",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terkecil ke terbesar. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "0,66, 0,67, 0,68",
+      "panduan": "Tampilkan desimal: 0,67, 0,68, 0,66. Minta diurutkan terkecil ke terbesar. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,67, 0,68, 0,66; jangan menambahkan urutan atau simbol jawaban.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 0,66, 0,67, 0,68.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,67, 0,68, 0,66; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "264cd9855bb7725791613f77df9f254763f80c0005e60dbd65b232d362312b8b",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-PYN-08",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,67, 0,68, 0,66"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,67, 0,68, 0,66; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6fc3091e05140c788957805401ba7bc677ab1adb873f37e40f2d33a59a14ab69"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-PYN-08\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ffe4e6\" stroke=\"#be123c\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,67</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ffe4e6\" stroke=\"#be123c\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,68</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ffe4e6\" stroke=\"#be123c\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,66</text></svg>",
+      "ilustrasi_svg_source_hash": "264cd9855bb7725791613f77df9f254763f80c0005e60dbd65b232d362312b8b"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-PYN-09",
+      "jenis": "PYN",
+      "no": 9,
+      "teks": "Desimal: 0,52, 0,53, 0,51",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terbesar ke terkecil. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "0,53, 0,52, 0,51",
+      "panduan": "Tampilkan desimal: 0,52, 0,53, 0,51. Minta diurutkan terbesar ke terkecil. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,52, 0,53, 0,51; jangan menambahkan urutan atau simbol jawaban.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 0,53, 0,52, 0,51.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,52, 0,53, 0,51; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "bb14dd433ba931af81953f66b07f3e1c4526a7ab1477c4e798ebd97d1c522579",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-PYN-09",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,52, 0,53, 0,51"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,52, 0,53, 0,51; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "441c3e2597d0d8e09917607a16c9a86051b6e3f7c5a0839107de2d18781adad2"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-PYN-09\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ffe4e6\" stroke=\"#be123c\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,52</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ffe4e6\" stroke=\"#be123c\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,53</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ffe4e6\" stroke=\"#be123c\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,51</text></svg>",
+      "ilustrasi_svg_source_hash": "bb14dd433ba931af81953f66b07f3e1c4526a7ab1477c4e798ebd97d1c522579"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-PYN-10",
+      "jenis": "PYN",
+      "no": 10,
+      "teks": "Desimal: 0,63, 0,64, 0,65",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terkecil ke terbesar. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "0,63, 0,64, 0,65",
+      "panduan": "Tampilkan desimal: 0,63, 0,64, 0,65. Minta diurutkan terkecil ke terbesar. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,63, 0,64, 0,65; jangan menambahkan urutan atau simbol jawaban.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 0,63, 0,64, 0,65.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,63, 0,64, 0,65; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2185a71ed5d27816a5005594ebad66151bb64a1c0daa11b361220016094c92f3",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-PYN-10",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,63, 0,64, 0,65"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,63, 0,64, 0,65; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "56fa18c8d218270011c51c29726db97e22b85f8384d925fa7735e9421223834f"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-PYN-10\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#fef3c7\" stroke=\"#a16207\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,63</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#fef3c7\" stroke=\"#a16207\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,64</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#fef3c7\" stroke=\"#a16207\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,65</text></svg>",
+      "ilustrasi_svg_source_hash": "2185a71ed5d27816a5005594ebad66151bb64a1c0daa11b361220016094c92f3"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-CU-01",
+      "jenis": "CU",
+      "no": 1,
+      "teks": "Desimal: 0,90, 0,89, 0,88",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terkecil ke terbesar.",
+      "jawaban": "a",
+      "panduan": "Tampilkan desimal: 0,90, 0,89, 0,88. Minta diurutkan terkecil ke terbesar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,90, 0,89, 0,88; jangan menambahkan urutan atau simbol jawaban.",
+      "pilihan": {
+        "a": "0,88, 0,89, 0,90",
+        "b": "0,88, 0,89, 0,90 (pengecoh B)",
+        "c": "0,88, 0,89, 0,90 (pengecoh A)"
+      },
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,90, 0,89, 0,88; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "5eb76e0f45ebe4424a0974e4706cb80dc51dfc63db2ba69483c302e61ec88cc0",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-CU-01",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,90, 0,89, 0,88"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,90, 0,89, 0,88; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "fcf8669d67d3c1d8f8c24a7e83a61fbe7003fd58af9683f2d941333a23ef70b3"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-CU-01\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ede9fe\" stroke=\"#7c3aed\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,90</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ede9fe\" stroke=\"#7c3aed\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,89</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ede9fe\" stroke=\"#7c3aed\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,88</text></svg>",
+      "ilustrasi_svg_source_hash": "5eb76e0f45ebe4424a0974e4706cb80dc51dfc63db2ba69483c302e61ec88cc0"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-CU-02",
+      "jenis": "CU",
+      "no": 2,
+      "teks": "Desimal: 0,81, 0,79, 0,80",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terbesar ke terkecil.",
+      "jawaban": "c",
+      "panduan": "Tampilkan desimal: 0,81, 0,79, 0,80. Minta diurutkan terbesar ke terkecil. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,81, 0,79, 0,80; jangan menambahkan urutan atau simbol jawaban.",
+      "pilihan": {
+        "a": "0,81, 0,80, 0,79 (pengecoh A)",
+        "b": "0,81, 0,80, 0,79 (pengecoh B)",
+        "c": "0,81, 0,80, 0,79"
+      },
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,81, 0,79, 0,80; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b31a63cfdc802951a7e2fe4368b64a0fdb833065ae08a76d3d1f77c69f4a796a",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-CU-02",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,81, 0,79, 0,80"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,81, 0,79, 0,80; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "795a2eaed4c560af88885aec7bdae2611ea6c43743c5073903287753cdb7f47c"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-CU-02\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ecfccb\" stroke=\"#4d7c0f\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,81</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ecfccb\" stroke=\"#4d7c0f\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,79</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ecfccb\" stroke=\"#4d7c0f\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,80</text></svg>",
+      "ilustrasi_svg_source_hash": "b31a63cfdc802951a7e2fe4368b64a0fdb833065ae08a76d3d1f77c69f4a796a"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-CU-03",
+      "jenis": "CU",
+      "no": 3,
+      "teks": "Desimal: 0,98, 0,99, 0,97",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terkecil ke terbesar.",
+      "jawaban": "c",
+      "panduan": "Tampilkan desimal: 0,98, 0,99, 0,97. Minta diurutkan terkecil ke terbesar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,98, 0,99, 0,97; jangan menambahkan urutan atau simbol jawaban.",
+      "pilihan": {
+        "a": "0,97, 0,98, 0,99 (pengecoh B)",
+        "b": "0,97, 0,98, 0,99 (pengecoh A)",
+        "c": "0,97, 0,98, 0,99"
+      },
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,98, 0,99, 0,97; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "85bd32590c12ec1537f5edf51eead5697d153a11277faee48902c12b94487790",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-CU-03",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,98, 0,99, 0,97"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,98, 0,99, 0,97; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1215a6c52b6b4adaac470650fa0db8758dd1eb36cab61ca5e279c98bdfcf8082"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-CU-03\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ffedd5\" stroke=\"#c2410c\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,98</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ffedd5\" stroke=\"#c2410c\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,99</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ffedd5\" stroke=\"#c2410c\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,97</text></svg>",
+      "ilustrasi_svg_source_hash": "85bd32590c12ec1537f5edf51eead5697d153a11277faee48902c12b94487790"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-CU-04",
+      "jenis": "CU",
+      "no": 4,
+      "teks": "Desimal: 0,83, 0,82, 0,84",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terkecil ke terbesar.",
+      "jawaban": "c",
+      "panduan": "Tampilkan desimal: 0,83, 0,82, 0,84. Minta diurutkan terkecil ke terbesar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,83, 0,82, 0,84; jangan menambahkan urutan atau simbol jawaban.",
+      "pilihan": {
+        "a": "0,82, 0,83, 0,84 (pengecoh A)",
+        "b": "0,82, 0,83, 0,84 (pengecoh B)",
+        "c": "0,82, 0,83, 0,84"
+      },
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,83, 0,82, 0,84; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0771e0aee411f61b5abc8a3764c4d5da705f1afa312effd09197f293ca1c96e6",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-CU-04",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,83, 0,82, 0,84"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,83, 0,82, 0,84; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d445f247a61abc695805c0b029d90bcbb0aae87213b804244ab35531407d7211"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-CU-04\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ecfccb\" stroke=\"#4d7c0f\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,83</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ecfccb\" stroke=\"#4d7c0f\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,82</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ecfccb\" stroke=\"#4d7c0f\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,84</text></svg>",
+      "ilustrasi_svg_source_hash": "0771e0aee411f61b5abc8a3764c4d5da705f1afa312effd09197f293ca1c96e6"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-CU-05",
+      "jenis": "CU",
+      "no": 5,
+      "teks": "Desimal: 0,86, 0,85, 0,87",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terbesar ke terkecil.",
+      "jawaban": "b",
+      "panduan": "Tampilkan desimal: 0,86, 0,85, 0,87. Minta diurutkan terbesar ke terkecil. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,86, 0,85, 0,87; jangan menambahkan urutan atau simbol jawaban.",
+      "pilihan": {
+        "a": "0,87, 0,86, 0,85 (pengecoh A)",
+        "b": "0,87, 0,86, 0,85",
+        "c": "0,87, 0,86, 0,85 (pengecoh B)"
+      },
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,86, 0,85, 0,87; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "207f782692fcf4675dc81811a9d05cddbafc94041704b9a97ab74b0507aab5b9",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-CU-05",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,86, 0,85, 0,87"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,86, 0,85, 0,87; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4952523e114842378807285e3d66d1aafc2dfe0f32f88372f9f98fb726fac622"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-CU-05\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ffedd5\" stroke=\"#c2410c\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,86</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ffedd5\" stroke=\"#c2410c\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,85</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ffedd5\" stroke=\"#c2410c\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,87</text></svg>",
+      "ilustrasi_svg_source_hash": "207f782692fcf4675dc81811a9d05cddbafc94041704b9a97ab74b0507aab5b9"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-CU-06",
+      "jenis": "CU",
+      "no": 6,
+      "teks": "Desimal: 0,83, 0,82, 0,84",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terbesar ke terkecil.",
+      "jawaban": "a",
+      "panduan": "Tampilkan desimal: 0,83, 0,82, 0,84. Minta diurutkan terbesar ke terkecil. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,83, 0,82, 0,84; jangan menambahkan urutan atau simbol jawaban.",
+      "pilihan": {
+        "a": "0,84, 0,83, 0,82",
+        "b": "0,84, 0,83, 0,82 (pengecoh A)",
+        "c": "0,84, 0,83, 0,82 (pengecoh B)"
+      },
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,83, 0,82, 0,84; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0771e0aee411f61b5abc8a3764c4d5da705f1afa312effd09197f293ca1c96e6",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-CU-06",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,83, 0,82, 0,84"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,83, 0,82, 0,84; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "92cfc7ea8db6e7a680d99773e4544d340cb65fdebbceba60378c5923e77830e9"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-CU-06\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ecfccb\" stroke=\"#4d7c0f\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,83</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ecfccb\" stroke=\"#4d7c0f\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,82</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ecfccb\" stroke=\"#4d7c0f\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,84</text></svg>",
+      "ilustrasi_svg_source_hash": "0771e0aee411f61b5abc8a3764c4d5da705f1afa312effd09197f293ca1c96e6"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-CU-07",
+      "jenis": "CU",
+      "no": 7,
+      "teks": "Desimal: 0,90, 0,89, 0,88",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terbesar ke terkecil.",
+      "jawaban": "c",
+      "panduan": "Tampilkan desimal: 0,90, 0,89, 0,88. Minta diurutkan terbesar ke terkecil. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,90, 0,89, 0,88; jangan menambahkan urutan atau simbol jawaban.",
+      "pilihan": {
+        "a": "0,90, 0,89, 0,88 (pengecoh B)",
+        "b": "0,90, 0,89, 0,88 (pengecoh A)",
+        "c": "0,90, 0,89, 0,88"
+      },
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,90, 0,89, 0,88; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "5eb76e0f45ebe4424a0974e4706cb80dc51dfc63db2ba69483c302e61ec88cc0",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-CU-07",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,90, 0,89, 0,88"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,90, 0,89, 0,88; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8f16dae37be8afe0c0f601087605f4ba1b73bc26f3aca75a6120d1ffa9c8ad2e"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-CU-07\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ecfccb\" stroke=\"#4d7c0f\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,90</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ecfccb\" stroke=\"#4d7c0f\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,89</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ecfccb\" stroke=\"#4d7c0f\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,88</text></svg>",
+      "ilustrasi_svg_source_hash": "5eb76e0f45ebe4424a0974e4706cb80dc51dfc63db2ba69483c302e61ec88cc0"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-CU-08",
+      "jenis": "CU",
+      "no": 8,
+      "teks": "Desimal: 0,76, 0,77, 0,78",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terkecil ke terbesar.",
+      "jawaban": "a",
+      "panduan": "Tampilkan desimal: 0,76, 0,77, 0,78. Minta diurutkan terkecil ke terbesar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,76, 0,77, 0,78; jangan menambahkan urutan atau simbol jawaban.",
+      "pilihan": {
+        "a": "0,76, 0,77, 0,78",
+        "b": "0,76, 0,77, 0,78 (pengecoh B)",
+        "c": "0,76, 0,77, 0,78 (pengecoh A)"
+      },
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,76, 0,77, 0,78; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "7e2b670fc03733ea745755a81ca113a9295d9018d090cbc94ac214fa41be5919",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-CU-08",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,76, 0,77, 0,78"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,76, 0,77, 0,78; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5df8fac113a09897c79a12e8d7b9e7528f8766961204e145d0da2816d9f97681"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-CU-08\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ecfccb\" stroke=\"#4d7c0f\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,76</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ecfccb\" stroke=\"#4d7c0f\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,77</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ecfccb\" stroke=\"#4d7c0f\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,78</text></svg>",
+      "ilustrasi_svg_source_hash": "7e2b670fc03733ea745755a81ca113a9295d9018d090cbc94ac214fa41be5919"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-CU-09",
+      "jenis": "CU",
+      "no": 9,
+      "teks": "Desimal: 0,81, 0,79, 0,80",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terkecil ke terbesar.",
+      "jawaban": "b",
+      "panduan": "Tampilkan desimal: 0,81, 0,79, 0,80. Minta diurutkan terkecil ke terbesar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,81, 0,79, 0,80; jangan menambahkan urutan atau simbol jawaban.",
+      "pilihan": {
+        "a": "0,79, 0,80, 0,81 (pengecoh B)",
+        "b": "0,79, 0,80, 0,81",
+        "c": "0,79, 0,80, 0,81 (pengecoh A)"
+      },
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,81, 0,79, 0,80; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b31a63cfdc802951a7e2fe4368b64a0fdb833065ae08a76d3d1f77c69f4a796a",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-CU-09",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,81, 0,79, 0,80"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,81, 0,79, 0,80; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b9752950f183d3fdcad31722998269e666e7443ba9363da83378b1fafc859986"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-CU-09\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,81</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,79</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,80</text></svg>",
+      "ilustrasi_svg_source_hash": "b31a63cfdc802951a7e2fe4368b64a0fdb833065ae08a76d3d1f77c69f4a796a"
+    },
+    {
+      "id": "SOA-MTK-B-K4-B.9-KM05-I01-CU-10",
+      "jenis": "CU",
+      "no": 10,
+      "teks": "Desimal: 0,76, 0,77, 0,78",
+      "pertanyaan": "Urutkan bilangan desimal tersebut dari terbesar ke terkecil.",
+      "jawaban": "a",
+      "panduan": "Tampilkan desimal: 0,76, 0,77, 0,78. Minta diurutkan terbesar ke terkecil. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,76, 0,77, 0,78; jangan menambahkan urutan atau simbol jawaban.",
+      "pilihan": {
+        "a": "0,78, 0,77, 0,76",
+        "b": "0,78, 0,77, 0,76 (pengecoh A)",
+        "c": "0,78, 0,77, 0,76 (pengecoh B)"
+      },
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,76, 0,77, 0,78; jangan menambahkan urutan atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "7e2b670fc03733ea745755a81ca113a9295d9018d090cbc94ac214fa41be5919",
+      "prompt_aset": [],
+      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-B.9",
+      "tp_rumusan": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal.",
+      "km_id": "KM-MTK-B-K4-B.9-05",
+      "km_rumusan": "Murid mampu mengurutkan beberapa bilangan desimal sampai perseratusan.",
+      "indikator_rumusan": "Diberikan tiga sampai lima bilangan desimal sampai perseratusan, murid mengurutkan bilangan-bilangan tersebut dari nilai terkecil ke terbesar atau sebaliknya sesuai instruksi.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-B.9-KM05-I01-CU-10",
+        "indikator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+        "template": "b_decimal_sense",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Desimal: 0,76, 0,77, 0,78"
+        },
+        "deskripsi_gambar": "Kartu-kartu stimulus menampilkan daftar persis: Desimal: 0,76, 0,77, 0,78; jangan menambahkan urutan atau simbol jawaban.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e40c91793310ae0bb39d2092d495f4854c2d13343a0e8483c2f908944ae30eb2"
+      },
+      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM05-I01-CU-10\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"120.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ffedd5\" stroke=\"#c2410c\" stroke-width=\"5\"/><text x=\"270.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,76</text><rect x=\"450.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ffedd5\" stroke=\"#c2410c\" stroke-width=\"5\"/><text x=\"600.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,77</text><rect x=\"780.0\" y=\"335.0\" width=\"300.0\" height=\"230.0\" rx=\"22\" fill=\"#ffedd5\" stroke=\"#c2410c\" stroke-width=\"5\"/><text x=\"930.0\" y=\"484.5\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"78\" font-weight=\"700\" fill=\"#1f2937\">0,78</text></svg>",
+      "ilustrasi_svg_source_hash": "7e2b670fc03733ea745755a81ca113a9295d9018d090cbc94ac214fa41be5919"
+    }
+  ]
+}
