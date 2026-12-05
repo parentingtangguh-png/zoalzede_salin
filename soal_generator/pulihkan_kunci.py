@@ -26,6 +26,7 @@ Usage:
 """
 import json
 import pathlib
+import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
@@ -45,7 +46,21 @@ SPEC_BOLEH_BERGESER = {'source_hash'}
 
 
 def perlu_dipulihkan(soal):
-    return str(soal.get('jawaban', '')).strip() in LABEL and not soal.get('pilihan')
+    """Soal yang kuncinya tidak dapat dipakai orang tua apa adanya.
+
+    Dua keadaan. Pertama, `jawaban` tertinggal berupa label pilihan sementara
+    pilihannya sudah dibuang, sehingga jawaban sebenarnya tidak ada di mana pun.
+    Kedua, kalimat kunci bukan kalimat penutup panduan - dokumen induk
+    mensyaratkan posisi itu, dan kalimat yang menyusul membuat kuncinya terbaca
+    bersambung dengan instruksi lain.
+    """
+    if str(soal.get('jawaban', '')).strip() in LABEL and not soal.get('pilihan'):
+        return True
+    panduan = (soal.get('panduan') or '').strip()
+    if 'Jawaban yang diharapkan' not in panduan:
+        return False
+    kalimat = [k for k in re.split(r'(?<=[.!?])\s+', panduan) if k.strip()]
+    return 'Jawaban yang diharapkan' not in kalimat[-1]
 
 
 def cari_indikator():

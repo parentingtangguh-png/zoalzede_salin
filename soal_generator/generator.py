@@ -2058,8 +2058,20 @@ def pisahkan_pertanyaan_dari_panduan(soal):
 
 
 def rapikan_panduan(soal):
-    """Jaga panduan tetap berupa tindakan orang tua, bukan salinan soal/kunci."""
+    """Jaga panduan tetap berupa tindakan orang tua, bukan salinan soal/kunci.
+
+    Fungsi ini yang terakhir menyentuh panduan, dan ia memindahkan kalimat
+    "Sampaikan pertanyaan/tugas ..." ke akhir. Pemindahan itu menggeser kalimat
+    kunci yang sudah lebih dulu disisipkan, padahal dokumen induk mensyaratkan
+    kunci berada pada kalimat penutup. Karena itu kalimat kunci dilepas di awal
+    dan dipasang kembali paling belakang.
+    """
     panduan = str(soal.get('panduan') or '').strip()
+    kunci_kalimat = ''
+    cocok = re.search(r'\s*Jawaban yang diharapkan:[^.!?]*[.!?]', panduan)
+    if cocok:
+        kunci_kalimat = cocok.group(0).strip()
+        panduan = (panduan[:cocok.start()] + ' ' + panduan[cocok.end():]).strip()
     panduan = panduan.replace(
         "Amati penjelasan anak tentang cara memperoleh jawaban dari gambar atau informasi yang ditampilkan.",
         "Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban.")
@@ -2095,6 +2107,8 @@ def rapikan_panduan(soal):
     if soal.get('metode_penilaian') == 'Orang tua' and not re.search(
             r'\b(?:rubrik|ceklis)\b', panduan, re.I):
         panduan += ' Amati respons dan nilai sesuai rubrik ceklis.'
+    if kunci_kalimat:
+        panduan = panduan.strip() + ' ' + kunci_kalimat
     soal['panduan'] = panduan.strip()
     return soal
 
