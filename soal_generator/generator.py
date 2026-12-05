@@ -4312,6 +4312,75 @@ def _deskripsi_gambar(soal, st):
         return (f"Tabel data dua kolom berjudul Kategori dan Jumlah dengan "
                 f"{len(pas)} baris; isi berurutan: {rincian}. Tampilkan hanya data "
                 "tersebut, tanpa hasil pengurutan, perbandingan, atau perhitungan.")
+=    if st == 'b_shape_properties':
+        return (f"Gambar geometris yang akurat untuk bangun pada stimulus: "
+                f"{soal.get('teks', '')}. Tampilkan sisi dan sudut utuh serta jelas; "
+                "jangan menambahkan sifat, nama, atau jawaban yang tidak tercantum.")
+    if st == 'b_compose_decompose_shapes':
+        teks = str(soal.get('teks', ''))
+        if teks.startswith('Tersedia:'):
+            return (f"Tampilkan hanya keping bangun yang disebutkan pada stimulus: {teks}. "
+                    "Letakkan keping terpisah dengan ruang kerja kosong di sampingnya; "
+                    "jangan menggambar atau memberi label hasil susunan.")
+        return (f"Tampilkan bangun sumber persis seperti stimulus: {teks}. "
+                "Biarkan bangun tetap utuh tanpa garis potong atau hasil uraian; "
+                "jangan tampilkan jawaban.")
+    if st == 'b_measure_standard':
+        teks = str(soal.get('teks', ''))
+        if teks.startswith('3 gambar cara meletakkan penggaris'):
+            label = str(soal.get('jawaban', 'A')).upper()
+            return (f"Tiga panel berlabel A, B, C yang menunjukkan cara meletakkan "
+                    f"penggaris saat mengukur benda yang disebut pada stimulus ({teks}). "
+                    f"Panel {label} harus benar: penggaris lurus, titik awal benda tepat "
+                    "di nol, ujung benda sejajar dengan skala. Dua panel lain harus "
+                    "jelas salah dengan jenis kesalahan berbeda, misalnya penggaris "
+                    "miring dan titik awal bukan nol. Jangan menulis panjang benda.")
+        if teks.startswith('3 gambar cara menimbang'):
+            label = str(soal.get('jawaban', 'A')).upper()
+            benda = teks.removeprefix('3 gambar cara menimbang ')
+            return (f"Tiga panel berlabel A, B, C yang menunjukkan cara menimbang {benda}. "
+                    f"Panel {label} harus benar: timbangan stabil, benda berada di tengah "
+                    "wadah, dan pembacaan dilakukan setelah jarum stabil. Dua panel lain "
+                    "memakai kesalahan prosedur yang berbeda. Jangan menulis berat benda.")
+        if teks.startswith('Penggaris:'):
+            import re
+            m = re.search(r'mulai\s+(\d+),\s*ujung benda di\s+(\d+)', teks)
+            if not m:
+                raise ValueError(f"Data penggaris tidak terbaca pada {soal.get('id')}")
+            return (f"Gambar penggaris sentimeter dengan ujung kiri benda tepat pada "
+                    f"angka {m.group(1)} dan ujung kanan tepat pada angka {m.group(2)}; "
+                    "tampilkan benda sejajar dengan skala dan jangan menulis panjangnya.")
+        if teks.startswith('Gambar timbangan:'):
+            return (f"Gambar timbangan analog dengan benda yang ditimbang dan skala "
+                    f"graduasi jelas. Jarum tepat menunjuk berat {soal.get('jawaban')} g, "
+                    "tetapi jangan mencetak nilai berat di dekat jarum atau menampilkan "
+                    "jawaban sebagai teks.")
+    if st == 'b_unit_conversion':
+        teks = str(soal.get('teks', '')).replace('...', '[ruang kosong]')
+        return (f"Kartu soal menampilkan persis kalimat konversi satuan: "
+                f"{teks}. Pertahankan ruang kosong sebagai tempat "
+                "jawaban dan jangan mengisinya.")
+    if st == 'b_area_volume':
+        teks = str(soal.get('teks', ''))
+        if teks.startswith('Bidang tidak teratur pada grid'):
+            import re
+            m = re.search(r'grid\s+(\d+)\s+satuan persegi', teks)
+            total = int(m.group(1)) if m else 0
+            terisi = int(soal.get('luas_acuan', 0))
+            return (f"Gambar bidang tidak teratur pada grid berisi {total} petak satuan; "
+                    f"bentuk bidang menutupi kira-kira {terisi} petak secara utuh atau "
+                    "sebagian. Buat kontur tidak beraturan dan tidak menuliskan luas "
+                    "atau jumlah petak yang tertutup.")
+        if teks.startswith('Susunan kubus satuan:'):
+            return (f"Gambar satu balok padat dari kubus satuan sesuai ukuran pada "
+                    f"stimulus: {teks}. Tampilkan susunan rapat tanpa kubus hilang "
+                    "atau menggantung; jangan menulis hasil volumenya.")
+    if st in ('c_operation_properties', 'c_unknown_operations',
+              'c_multiplicative_patterns', 'c_pattern_neighbors',
+              'c_fraction_mult_div', 'c_fraction_conversion'):
+        return (f"Kartu stimulus menampilkan persis: {soal.get('teks', '')}. "
+                "Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis "
+                "kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.")
     return f"Gambar stimulus untuk soal {st}; lihat dokumen hierarki, Lampiran B, untuk detail."
 
 
