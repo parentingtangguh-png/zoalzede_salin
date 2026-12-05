@@ -5121,8 +5121,8 @@ def build_b_place_value(ind_id, jenis, no, combo):
                 f"{s}" if s else "",
             ] if x
         ) or "0"
-        rubrik = [f"Anak menguraikan {_fmt(n)} menjadi penjumlahan nilai tempat yang benar: {urai}.",
-                  "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."]
+        rubrik = [f"Anak menguraikan {_fmt(n)} menjadi penjumlahan nilai tempat bukan nol yang benar: {urai}.",
+                  "Anak menyebutkan atau menuliskan setiap nilai tempat bukan nol secara tepat; tempat bernilai nol boleh dihilangkan."]
         panduan = (f"Tampilkan bilangan {_fmt(n)}. "
                    f"Minta anak menguraikannya menurut nilai tempat. Jawaban acuan: {urai}. Nilai sesuai rubrik.")
         return {"id": sid, "jenis": jenis, "no": no, "n": n,
