@@ -4219,6 +4219,99 @@ def _deskripsi_gambar(soal, st):
                 + "; ".join(f"{k} = {v}" for k, v in pas)
                 + f"; disediakan area kosong bergaris untuk jawaban "
                   f"{soal.get('mode', 'turus')}.")
+    if st == 'b_mult_div_100':
+        if 'c' in soal:
+            return (f"Model pembagian berupa {soal['c']} keping hitung identik yang "
+                    f"dibagikan sama rata ke {soal['b']} kelompok; tampilkan semua "
+                    "keping dan batas tiap kelompok dengan jelas, tanpa menuliskan "
+                    "hasil pembagian.")
+        if 'a' in soal and soal.get('teks', '').startswith('Model gambar:'):
+            return (f"Model perkalian berupa {soal['a']} kelompok terpisah, masing-masing "
+                    f"berisi tepat {soal['b']} keping hitung identik; susun kelompok "
+                    "dalam baris rapi dan jangan menuliskan hasil perkalian.")
+        return f"Kartu stimulus menampilkan kalimat matematika persis: {soal.get('teks', '')}."
+    if st == 'b_multiples_factors':
+        n = soal.get('n')
+        uji = soal.get('uji')
+        batas = soal.get('batas')
+        if uji is not None:
+            return (f"Dua kartu angka berdampingan: kartu pertama bertuliskan {n}; "
+                    f"kartu kedua bertuliskan {uji}. Jangan menampilkan jawaban atau "
+                    "daftar faktor/kelipatan.")
+        if batas is not None:
+            if soal.get('tokoh') and soal.get('benda'):
+                return (f"Ilustrasi {soal['tokoh']} dengan benda berupa {soal['benda']}; "
+                        f"dua kartu informasi bertuliskan ukuran kelompok {n} dan "
+                        f"batas jumlah {batas}. Jangan menggambar susunan kelompok "
+                        "atau daftar kelipatan yang mengungkap jawaban.")
+            return (f"Dua kartu angka berdampingan: bilangan {n} dan batas {batas}; "
+                    "jangan menampilkan daftar kelipatan atau faktor.")
+        if soal.get('tokoh') and soal.get('benda'):
+            return (f"Ilustrasi {soal['tokoh']} di samping tepat {n} benda berupa "
+                    f"{soal['benda']} yang belum dikelompokkan; jangan membagi benda "
+                    "menjadi kelompok atau menampilkan faktor/jawaban.")
+        return (f"Satu kartu angka besar bertuliskan {n}; jangan menampilkan "
+                "daftar faktor atau jawaban.")
+    if st == 'b_money_thousands':
+        return (f"Tampilan seperti struk belanja sederhana untuk {soal.get('tokoh', '')}: "
+                f"baris {soal.get('benda1', '')} berharga Rp{_fmt(soal.get('harga1', 0))}, "
+                f"baris {soal.get('benda2', '')} berharga Rp{soal.get('harga2', 0)}, "
+                f"dan keterangan pembayaran Rp{_fmt(soal.get('uang', 0))}. "
+                "Jangan menampilkan total belanja atau uang kembalian.")
+    if st == 'b_tenths_hundredths_percent':
+        if 'pembilang' in soal and 'penyebut' in soal:
+            return (f"Kartu pecahan menampilkan {soal['pembilang']}/{soal['penyebut']} "
+                    "dengan pembilang di atas garis pecahan dan penyebut di bawahnya.")
+        return f"Kartu angka menampilkan teks stimulus persis: {soal.get('teks', '')}."
+    if st == 'b_equivalent_fractions':
+        return (f"Kartu pecahan menampilkan {soal.get('p', '')}/{soal.get('q', '')}, "
+                "dengan pembilang di atas garis pecahan dan penyebut di bawahnya; "
+                "jangan menampilkan pecahan hasil atau faktor pengali.")
+    if st == 'b_fraction_compare':
+        return (f"Deret kartu stimulus berisi pecahan persis seperti tertulis: "
+                f"{soal.get('teks', '')}. Pertahankan tanda garis kosong sebagai ruang "
+                "kosong dan jangan mengisinya dengan simbol perbandingan.")
+    if st == 'b_decimal_sense':
+        desimal = soal.get('desimal')
+        if desimal is not None and soal.get('tempat'):
+            tempat = soal['tempat']
+            digit_index = 0 if tempat == 'persepuluhan' else 1
+            digit = str(desimal).replace(',', '.').split('.')[-1][digit_index]
+            posisi = 'digit pertama' if digit_index == 0 else 'digit kedua'
+            return (f"Kartu bilangan desimal bertuliskan {desimal}; lingkari hanya angka "
+                    f"{digit} pada {posisi} setelah tanda koma. Jangan menambahkan "
+                    "nama nilai tempat atau nilai angka.")
+        teks = str(soal.get('teks', ''))
+        if teks.startswith('Model luas area:'):
+            import re as _re
+            m = _re.search(r'(\d+) bagian dari 100', teks)
+            if not m:
+                raise ValueError(f"Data model luas area tidak terbaca pada {soal.get('id')}")
+            arsiran = int(m.group(1))
+            return (f"Kisi persegi 10×10 berisi tepat 100 petak sama besar; arsir "
+                    f"{arsiran} petak secara berurutan dari kiri atas per baris, "
+                    "tanpa menampilkan lambang desimal.")
+        if teks.startswith('Garis bilangan:'):
+            import re as _re
+            batas = _re.findall(r'\d+,\d{2}', teks)
+            if len(batas) != 2:
+                raise ValueError(f"Batas garis bilangan tidak terbaca pada {soal.get('id')}")
+            return (f"Garis bilangan mendatar dari {batas[0]} di kiri sampai {batas[1]} "
+                    "di kanan, dengan 10 interval sama panjang dan label pada kedua "
+                    "ujung; jangan menandai posisi target atau menulis bilangan target.")
+        if desimal is not None:
+            return (f"Kartu stimulus menampilkan bilangan desimal {desimal} secara utuh; "
+                    "jangan menambahkan jawaban atau pilihan jawaban.")
+        return (f"Kartu-kartu stimulus menampilkan daftar persis: {teks}; "
+                "jangan menambahkan urutan atau simbol jawaban.")
+    if st in ('b_data_analyze', 'b_data_construct'):
+        pas = list(zip(soal.get('kategori', []), soal.get('jumlah', [])))
+        if not pas:
+            raise ValueError(f"Data kategori/jumlah kosong pada {soal.get('id')}")
+        rincian = '; '.join(f"{kategori}: {jumlah}" for kategori, jumlah in pas)
+        return (f"Tabel data dua kolom berjudul Kategori dan Jumlah dengan "
+                f"{len(pas)} baris; isi berurutan: {rincian}. Tampilkan hanya data "
+                "tersebut, tanpa hasil pengurutan, perbandingan, atau perhitungan.")
     return f"Gambar stimulus untuk soal {st}; lihat dokumen hierarki, Lampiran B, untuk detail."
 
 
