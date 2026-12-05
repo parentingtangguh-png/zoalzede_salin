@@ -87,6 +87,8 @@ Ditetapkan 2026-12-05 setelah evaluasi field didaktis. Setiap butir di bawah lah
 | T2 | 250 soal panduannya tidak memuat kalimat `Jawaban yang diharapkan` sama sekali (butir A3 tertahan di 96%) | panduan |
 | T3 | **Data tersimpan melenceng dari generator** pada 4 indikator — pembentukan ulang menghasilkan isi berbeda, sehingga tambalan berbasis regenerasi tidak aman di sana: `IDR-MTK-C-K5-B.6-KM01-I01` dan `-KM02-I01` (`c_lcm_gcf`, stimulus berbeda); `IDR-MTK-B-K3-B.4-KM01-I01` (`b_mult_div_100`) dan `IDR-MTK-B-K4-D.2-KM02-I01` (`b_data_analyze`) (`deskripsi_gambar` dan `prompt_gambar_hash` berbeda) | integritas data |
 
+| T4 | **120 soal konversi waktu terbalik**: `N hari = ___ minggu` dijawab N x 7, yaitu konversi minggu ke hari. Seluruh 120 soal salah, di `IDR-MTK-C-K6-P.4-KM02-I01`, `-I02`, `-I03`. Panduan berslot sengaja TIDAK ditulis untuk varian ini selama kuncinya masih salah | isi soal |
+
 T3 ditemukan karena penjaga tambalan menolak menulis, bukan karena diperiksa khusus. Selama belum beres, **setiap tambalan yang bersumber dari pembentukan ulang wajib memakai penjaga** yang membandingkan `teks`, `prompt_gambar_hash`, dan isi `spesifikasi_visual` lebih dahulu.
 13. **Satu langkah per commit**, agar setiap langkah dapat ditinjau dan dibatalkan sendiri.
 

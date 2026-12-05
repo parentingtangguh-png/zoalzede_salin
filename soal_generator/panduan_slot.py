@@ -80,7 +80,31 @@ def _angka_pada(n, posisi):
 
 # ── slot per varian ─────────────────────────────────────────────────────────
 
+TEMPAT_DESIMAL = ['persepuluhan', 'perseratusan', 'perseribuan']
+
+
+def _desimal_dari_teks(soal):
+    """Nilai desimal pada stimulus, atau None bila soalnya bukan desimal."""
+    cocok = re.search(r'(\d+,\d+)', str(soal.get('teks') or ''))
+    return cocok.group(1) if cocok else None
+
+
 def _slot_nama_tempat(soal):
+    desimal = _desimal_dari_teks(soal)
+    if desimal:
+        posisi = soal.get('posisi') or soal.get('tempat')
+        angka = soal.get('angka_ditanya', soal.get('angka'))
+        belakang = desimal.split(',')[1]
+        runut = ', '.join(TEMPAT_DESIMAL[:len(belakang)])
+        return {
+            'ditanyakan': 'nama tempat angka yang ditandai pada bilangan desimal',
+            'memastikan': f'hitung dari koma ke kanan - {runut}. Angka {angka} '
+                          f'berdiri di tempat {posisi}',
+            'menuntun': 'minta anak menunjuk koma, lalu bergeser satu angka ke '
+                        'kanan sambil menyebut nama tempatnya',
+            'miskonsepsi': 'Di belakang koma urutannya dibaca dari koma ke kanan, '
+                           'kebalikan dari bilangan bulat yang dibaca dari kanan.',
+        }
     n = soal.get('n')
     posisi = soal.get('posisi')
     angka = soal.get('angka_ditanya', soal.get('angka'))
@@ -98,8 +122,25 @@ def _slot_nama_tempat(soal):
 
 
 def _slot_nilai_tempat(soal):
+    desimal = _desimal_dari_teks(soal)
+    # Soal desimal menyimpan nama tempat pada `tempat`, soal bilangan bulat
+    # pada `posisi`. Keduanya dibaca agar satu slot melayani kedua bentuk.
+    posisi = soal.get('posisi') or soal.get('tempat')
+    if desimal and posisi in TEMPAT_DESIMAL:
+        belakang = desimal.split(',')[1]
+        idx = TEMPAT_DESIMAL.index(posisi)
+        angka = int(belakang[idx]) if idx < len(belakang) else 0
+        satuan = '0,' + '0' * idx + '1'
+        return {
+            'ditanyakan': f'nilai angka di tempat {posisi}, bukan angkanya sendiri',
+            'memastikan': f'di tempat {posisi} berdiri angka {angka}, dan satu '
+                          f'satuan di tempat itu bernilai {satuan}',
+            'menuntun': 'minta anak menyebut angka itu, lalu bertanya "satu bagian '
+                        'di tempat ini bernilai berapa?"',
+            'miskonsepsi': f'{angka} adalah angkanya; nilainya mengecil mengikuti '
+                           f'tempatnya di belakang koma.',
+        }
     n = soal.get('n')
-    posisi = soal.get('posisi')
     angka = _angka_pada(n, posisi)
     runut = ', '.join(_urut_tempat(n))
     return {
@@ -183,7 +224,7 @@ def _slot_banding_simbol(soal):
     """
     kiri, kanan = soal.get('a'), soal.get('b')
     if kiri is None or kanan is None:
-        cocok = re.match(r'\s*(\S+)\s*_{2,}\s*(\S+)\s*$', str(soal.get('teks') or ''))
+        cocok = re.match(r'\s*(.+?)\s*_{2,}\s*(.+?)\s*$', str(soal.get('teks') or ''))
         if not cocok:
             raise ValueError('dua nilai yang dibandingkan tidak terbaca')
         kiri, kanan = cocok.group(1), cocok.group(2)
@@ -233,7 +274,279 @@ def _slot_faktor(soal):
     }
 
 
+def _pecahan_dari_teks(soal):
+    """Ambil dua ruas dan operatornya dari teks "A op B = ___"."""
+    cocok = re.match(r'\s*(\S+)\s*([+\-−x×÷:/])\s*(\S+)\s*=',
+                     str(soal.get('teks') or ''))
+    if not cocok:
+        raise ValueError('ruas operasi tidak terbaca dari teks')
+    return cocok.group(1), cocok.group(2), cocok.group(3)
+
+
+def _slot_hasil_operasi(soal):
+    """Dua tugas berbeda memakai pertanyaan "Berapa hasilnya?".
+
+    Yang satu hitungan langsung dengan field `operasi`, `a`, dan `b`. Yang lain
+    soal cerita KPK yang seluruh datanya hanya ada di stimulus. Keduanya
+    dibedakan di sini, sebab panduannya tidak boleh tertukar.
+    """
+    a, b, operasi = soal.get('a'), soal.get('b'), soal.get('operasi')
+    if operasi and a is not None and b is not None:
+        if operasi == 'penj':
+            return {
+                'ditanyakan': f'hasil {_angka(a)} ditambah {_angka(b)}',
+                'memastikan': 'jumlahkan kolom per kolom mulai dari satuan; '
+                              'bila satu kolom lebih dari 9, simpan 1 ke kolom kiri',
+                'menuntun': 'minta anak menulis kedua bilangan bertingkat lurus '
+                            'menurut nilai tempat, lalu mengerjakan dari kanan',
+                'miskonsepsi': 'Simpanan paling sering terlupa - periksa ulang '
+                               'kolom yang hasilnya dua angka.',
+            }
+        return {
+            'ditanyakan': f'hasil {_angka(a)} dikurangi {_angka(b)}',
+            'memastikan': 'kurangi kolom per kolom mulai dari satuan; bila tidak '
+                          'cukup, pinjam satu dari kolom kiri',
+            'menuntun': 'minta anak menulis kedua bilangan bertingkat lurus '
+                        'menurut nilai tempat, lalu mengerjakan dari kanan',
+            'miskonsepsi': 'Sesudah meminjam, angka di kolom kiri harus berkurang '
+                           'satu - langkah itu sering dilewati.',
+        }
+
+    menit = re.findall(r'setiap\s+(\d+)\s+menit', str(soal.get('teks') or ''))
+    if len(menit) == 2:
+        x, y = menit
+        return {
+            'ditanyakan': 'kapan kedua kejadian bertemu lagi pertama kali, '
+                          'yaitu KPK-nya',
+            'memastikan': f'sebut kelipatan {x} dan kelipatan {y}, lalu cari '
+                          f'bilangan terkecil yang muncul di kedua daftar',
+            'menuntun': 'minta anak menulis dua baris kelipatan sejajar, lalu '
+                        'menunjuk angka pertama yang sama',
+            'miskonsepsi': f'Mengalikan {x} dengan {y} belum tentu yang terkecil; '
+                           f'yang dicari pertemuan paling awal.',
+        }
+    kelompok = re.search(r'(\d+)\D+?(\d+)\D+?kelompok sama rata',
+                         str(soal.get('teks') or ''))
+    if kelompok:
+        x, y = kelompok.group(1), kelompok.group(2)
+        return {
+            'ditanyakan': 'kelompok terbanyak yang bisa dibentuk sama rata, '
+                          'yaitu FPB-nya',
+            'memastikan': f'daftar pembagi {x} dan pembagi {y}, lalu ambil yang '
+                          f'terbesar dan muncul di kedua daftar',
+            'menuntun': 'minta anak mencari pembagi bersama satu per satu, mulai '
+                        'dari yang kecil, lalu memilih yang terbesar',
+            'miskonsepsi': 'Yang dicari pembagi bersama terbesar, bukan hasil '
+                           'kali atau selisih kedua bilangan.',
+        }
+    raise ValueError('bentuk tugas "Berapa hasilnya?" tidak dikenali')
+
+
+def _slot_kotak_kosong(soal):
+    kiri, op, kanan = None, None, None
+    cocok = re.match(r'\s*(\S+)\s*([+\-−x×:÷])\s*(\S+)\s*=\s*(\S+)',
+                     str(soal.get('teks') or ''))
+    if cocok:
+        kiri, op, kanan, hasil = cocok.groups()
+    else:
+        raise ValueError('kalimat matematika tidak terbaca')
+    kotak_di_hasil = '_' in hasil
+    diketahui = kiri if '_' in kanan else kanan
+    if op == '+':
+        cara = ('kurangi hasilnya dengan suku yang diketahui'
+                if not kotak_di_hasil else 'jumlahkan kedua suku yang diketahui')
+    elif op in ('-', '−'):
+        cara = ('kurangi kedua bilangan yang diketahui' if not kotak_di_hasil
+                else 'kurangi bilangan pertama dengan bilangan kedua')
+    elif op in ('x', '×'):
+        cara = ('bagi hasilnya dengan faktor yang diketahui'
+                if not kotak_di_hasil else 'kalikan kedua faktor yang diketahui')
+    else:
+        cara = ('bagi bilangan pertama dengan hasilnya' if not kotak_di_hasil
+                else 'bagi bilangan pertama dengan pembaginya')
+    return {
+        'ditanyakan': 'bilangan yang membuat kalimat matematika itu benar',
+        'memastikan': cara + ', lalu uji dengan memasukkannya kembali',
+        'menuntun': 'minta anak menutup kotak dengan jari dan bertanya "berapa '
+                    'lagi yang dibutuhkan agar sama?"',
+        'miskonsepsi': f'Kotak pada a {op} ___ = b tidak dicari dengan operasi '
+                       f'yang sama seperti tanda yang terlihat; periksa ulang '
+                       f'dengan memasukkan jawabannya.',
+    }
+
+
+def _slot_luas_bangun(soal):
+    teks = str(soal.get('teks') or '')
+    angka = [int(x) for x in re.findall(r'(\d+)\s*cm', teks)]
+    if not angka:
+        raise ValueError('ukuran bangun tidak terbaca')
+    if teks.lower().startswith('persegi:') and len(angka) == 1:
+        sisi = angka[0]
+        return {
+            'ditanyakan': 'luas persegi itu, bukan kelilingnya',
+            'memastikan': f'seluruh sisi persegi sama panjang, jadi luas = sisi x '
+                          f'sisi, yaitu {sisi} x {sisi}',
+            'menuntun': 'minta anak menyebut panjang satu sisi, lalu bertanya '
+                        '"berapa petak satuan muat per baris, dan ada berapa baris?"',
+            'miskonsepsi': f'Mengalikan sisi dengan 4 menghasilkan keliling, '
+                           f'bukan luas.',
+        }
+    if len(angka) < 2:
+        raise ValueError('ukuran bangun tidak terbaca')
+    if teks.lower().startswith('segitiga'):
+        alas, tinggi = angka[0], angka[1]
+        return {
+            'ditanyakan': 'luas segitiga itu, bukan kelilingnya',
+            'memastikan': f'luas segitiga = alas x tinggi : 2, yaitu '
+                          f'{alas} x {tinggi} : 2',
+            'menuntun': 'minta anak menunjuk mana alas dan mana tinggi lebih '
+                        'dahulu, baru menghitung',
+            'miskonsepsi': 'Pembagian dua paling sering terlupa; tinggi juga '
+                           'harus tegak lurus pada alas, bukan sisi miringnya.',
+        }
+    p, l = angka[0], angka[1]
+    return {
+        'ditanyakan': 'luas bangun itu, bukan kelilingnya',
+        'memastikan': f'luas = panjang x lebar, yaitu {p} x {l}',
+        'menuntun': 'minta anak membayangkan bangun itu ditutup petak satuan, '
+                    'lalu menghitung banyak petak per baris dikali jumlah baris',
+        'miskonsepsi': 'Menjumlahkan sisi menghasilkan keliling, bukan luas.',
+    }
+
+
+def _slot_perkiraan_luas(soal):
+    total = soal.get('total_grid')
+    return {
+        'ditanyakan': 'perkiraan luas bidang, bukan hitungan yang tepat',
+        'memastikan': f'hitung petak yang penuh, lalu pasangkan petak-petak '
+                      f'separuh menjadi petak utuh; seluruh grid {total} petak',
+        'menuntun': 'minta anak menandai petak penuh lebih dahulu, baru menimbang '
+                    'petak yang terpotong',
+        'miskonsepsi': 'Perkiraan yang dekat sudah benar; petak separuh tidak '
+                       'dihitung utuh dan tidak pula diabaikan.',
+    }
+
+
+def _slot_kelipatan_uji(soal):
+    n, uji = soal.get('n'), soal.get('uji')
+    return {
+        'ditanyakan': f'apakah {uji} termasuk kelipatan {n}',
+        'memastikan': f'bagi {uji} dengan {n}; bila tidak bersisa, ia kelipatan',
+        'menuntun': f'minta anak menyebut {n}, lalu menambah {n} berulang sampai '
+                    f'melewati {uji}, dan melihat apakah {uji} terucap',
+        'miskonsepsi': f'Kelipatan {n} selalu {n} atau lebih besar - jangan '
+                       f'tertukar dengan faktor, yang justru membagi habis.',
+    }
+
+
+def _slot_faktor_uji(soal):
+    n, uji = soal.get('n'), soal.get('uji')
+    return {
+        'ditanyakan': f'apakah {uji} membagi {n} tanpa sisa',
+        'memastikan': f'bagi {n} dengan {uji}; bila sisanya nol, ia faktor',
+        'menuntun': f'minta anak mencari pasangan: "{uji} dikali berapa hasilnya '
+                    f'{n}?" Bila tidak ada bilangan bulat, bukan faktor',
+        'miskonsepsi': f'Faktor {n} tidak pernah lebih besar daripada {n} - '
+                       f'jangan tertukar dengan kelipatan.',
+    }
+
+
+def _slot_jenis_sudut(soal):
+    besar = soal.get('besar_sudut')
+    return {
+        'ditanyakan': f'jenis sudut {besar} derajat, bukan besarnya',
+        'memastikan': 'kurang dari 90 lancip, tepat 90 siku-siku, antara 90 dan '
+                      '180 tumpul, tepat 180 lurus',
+        'menuntun': 'minta anak membandingkan sudut itu dengan pojok kertas, '
+                    'yang besarnya tepat 90 derajat',
+        'miskonsepsi': 'Sudut yang digambar panjang kakinya tidak menjadi lebih '
+                       'besar; yang menentukan hanya bukaannya.',
+    }
+
+
+def _slot_pecahan_tambah(soal):
+    kiri, _, kanan = _pecahan_dari_teks(soal)
+    return {
+        'ditanyakan': f'hasil {kiri} ditambah {kanan}',
+        'memastikan': 'samakan penyebutnya lebih dahulu, lalu jumlahkan '
+                      'pembilangnya saja; penyebut tidak dijumlahkan',
+        'menuntun': 'minta anak mencari penyebut yang sama, lalu mengubah kedua '
+                    'pecahan sebelum menjumlahkan',
+        'miskonsepsi': 'Menjumlahkan penyebut adalah kekeliruan paling sering: '
+                       '1/2 + 1/4 bukan 2/6.',
+    }
+
+
+def _slot_pecahan_kurang(soal):
+    kiri, _, kanan = _pecahan_dari_teks(soal)
+    return {
+        'ditanyakan': f'hasil {kiri} dikurangi {kanan}',
+        'memastikan': 'samakan penyebutnya lebih dahulu, lalu kurangi '
+                      'pembilangnya saja; penyebut tidak dikurangi',
+        'menuntun': 'minta anak menggambar dua batang sama panjang yang dibagi '
+                    'menurut penyebutnya, lalu mencoret bagian yang diambil',
+        'miskonsepsi': 'Penyebut tetap, hanya pembilang yang berkurang.',
+    }
+
+
+def _slot_pecahan_kali(soal):
+    kiri, _, kanan = _pecahan_dari_teks(soal)
+    return {
+        'ditanyakan': f'hasil {kiri} dikali {kanan}',
+        'memastikan': 'kalikan pembilang dengan pembilang dan penyebut dengan '
+                      'penyebut; bilangan bulat dianggap berpenyebut 1',
+        'menuntun': f'minta anak membaca {kiri} dikali {kanan} sebagai "sebanyak '
+                    f'{kanan} kali {kiri}", lalu menyederhanakannya',
+        'miskonsepsi': 'Perkalian pecahan tidak menuntut penyebut disamakan - '
+                       'aturan itu hanya untuk penjumlahan dan pengurangan.',
+    }
+
+
+def _slot_pecahan_bagi(soal):
+    kiri, _, kanan = _pecahan_dari_teks(soal)
+    return {
+        'ditanyakan': f'hasil {kiri} dibagi {kanan}',
+        'memastikan': f'membagi dengan {kanan} sama dengan mengali kebalikannya, '
+                      f'lalu sederhanakan',
+        'menuntun': f'minta anak membacanya sebagai "{kiri} dibagi rata menjadi '
+                    f'{kanan} bagian, berapa satu bagiannya?"',
+        'miskonsepsi': 'Kebalikan hanya diambil pada bilangan pembagi, bukan '
+                       'pada keduanya.',
+    }
+
+
+def _slot_urut_pecahan(soal):
+    teks = str(soal.get('teks') or '')
+    daftar = ', '.join(re.findall(r'\d+/\d+', teks))
+    turun = 'terbesar ke' in str(soal.get('pertanyaan') or '')
+    arah = 'terbesar lebih dahulu' if turun else 'terkecil lebih dahulu'
+    return {
+        'ditanyakan': f'mengurutkan {daftar}, {arah}',
+        'memastikan': 'samakan penyebutnya, lalu bandingkan pembilangnya; bila '
+                      'pembilangnya sama, penyebut lebih kecil berarti lebih besar',
+        'menuntun': 'minta anak membayangkan satu kue yang dipotong sebanyak '
+                    'penyebutnya, lalu membandingkan besar potongannya',
+        'miskonsepsi': 'Penyebut lebih besar tidak berarti pecahannya lebih '
+                       'besar: 1/4 lebih kecil daripada 1/3.',
+    }
+
+
 _SLOT = {
+    'Berapa hasilnya?': _slot_hasil_operasi,
+    'Tentukan nilai yang belum diketahui.': _slot_kotak_kosong,
+    'Tentukan nilai bilangan yang belum diketahui.': _slot_kotak_kosong,
+    'Tentukan luas bangun datar tersebut.': _slot_luas_bangun,
+    'Perkirakan luas bidang tersebut dalam satuan persegi.': _slot_perkiraan_luas,
+    'Apakah N merupakan kelipatan dari N?': _slot_kelipatan_uji,
+    'Apakah N merupakan faktor dari N?': _slot_faktor_uji,
+    'Termasuk jenis sudut apakah sudut tersebut?': _slot_jenis_sudut,
+    'Tentukan hasil penjumlahan pecahan tersebut.': _slot_pecahan_tambah,
+    'Tentukan hasil pengurangan pecahan tersebut.': _slot_pecahan_kurang,
+    'Tentukan hasil perkalian tersebut.': _slot_pecahan_kali,
+    'Tentukan hasil pembagian tersebut.': _slot_pecahan_bagi,
+    'Urutkan pecahan-pecahan tersebut dari yang terkecil ke yang terbesar.': _slot_urut_pecahan,
+    'Urutkan pecahan-pecahan tersebut dari terbesar ke terkecil.': _slot_urut_pecahan,
+    'Pilih simbol yang tepat: <, >, atau =.': _slot_banding_simbol,
     'Apa nama tempat angka N yang ditandai?': _slot_nama_tempat,
     'Apa nama bilangan tersebut dalam bahasa Indonesia?': _slot_nama_bilangan,
     'Tuliskan lambang bilangan tersebut dengan angka.': _slot_lambang_bilangan,
