@@ -12,7 +12,7 @@
       "jawaban": 10,
       "panduan": "FPB(20, 50) = 10 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 20 bel merah dan 50 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 20 bel merah dan 50 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -20,8 +20,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 20 bel merah dan 50 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "522ab29ba8e919295ef7cf8d45b058fc239977d349174ce863dcd173d054580b",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi dengan tepat 20 bel merah dan 50 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8a6b98e1fa2a719f1ea6c2f848b69e90f37fe423c4343a01e15e1470d41db97d",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -37,9 +37,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi punya 20 bel merah dan 50 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Rafi",
+            "merah": {
+              "benda": "bel",
+              "jumlah": 20
+            },
+            "putih": {
+              "benda": "bel",
+              "jumlah": 50
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 20 bel merah dan 50 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 20 bel merah dan 50 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -47,7 +57,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "44358b45af95d0e3f911e7385b3c6da05492d738e0c55b5ba643b393270f1f24"
+        "source_hash": "730dc63da4c186ea4337ea948434e6b252c90800b9799e7eea77997becf03341"
       }
     },
     {
@@ -59,7 +69,7 @@
       "jawaban": 10,
       "panduan": "FPB(50, 60) = 10 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 50 bel merah dan 60 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 50 bel merah dan 60 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -67,8 +77,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 50 bel merah dan 60 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "127385e4ab11785abc4506dd1cdcef73fb8a259f7aa97c10c7faba43724b2431",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi dengan tepat 50 bel merah dan 60 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "31a62ffc018a19191712ff0a96d5ab5131cca9bdc6f6b5a32352993f484c7198",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -84,9 +94,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi punya 50 bel merah dan 60 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Rafi",
+            "merah": {
+              "benda": "bel",
+              "jumlah": 50
+            },
+            "putih": {
+              "benda": "bel",
+              "jumlah": 60
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 50 bel merah dan 60 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 50 bel merah dan 60 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -94,7 +114,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "68f64b286e5d4781593459f310d7c862b5773ca39e324cae92d60d634c3d29d3"
+        "source_hash": "603d016067a48fef02a67038b507d4302b65fb79da7a306853a1a625e694b539"
       }
     },
     {
@@ -106,7 +126,7 @@
       "jawaban": 10,
       "panduan": "FPB(30, 40) = 10 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 30 bel merah dan 40 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 30 bel merah dan 40 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -114,8 +134,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 30 bel merah dan 40 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afda419daf3638692bf4616e7353d78b45f15d1d0ddc5f091bb49a7a3d0456c4",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi dengan tepat 30 bel merah dan 40 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "51652c90aaa7c25ebf121faf20bcf47cb85eb9ff76b1e6d9830af980b7aba2e4",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -131,9 +151,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi punya 30 bel merah dan 40 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Rafi",
+            "merah": {
+              "benda": "bel",
+              "jumlah": 30
+            },
+            "putih": {
+              "benda": "bel",
+              "jumlah": 40
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 30 bel merah dan 40 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 30 bel merah dan 40 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -141,7 +171,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "11d049ac1898a95a58c34f257bec65c1a2c551182339d914365a8051081efbac"
+        "source_hash": "2dd6c4d990861ede5fbe2c8c381663f63b03fae542fc8775f167706574d178ec"
       }
     },
     {
@@ -153,7 +183,7 @@
       "jawaban": 10,
       "panduan": "FPB(50, 60) = 10 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 50 lampu merah dan 60 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 50 lampu merah dan 60 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -161,8 +191,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 50 lampu merah dan 60 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3ba9588d14b52374805e6a687f36e836459f967294628049b637d7ef660217a4",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi dengan tepat 50 lampu merah dan 60 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb093f7d5e27fd2d2f6f34b5cfb85f7bb2b93de206a9b36783fca1bfb7daf7fe",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -178,9 +208,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi punya 50 lampu merah dan 60 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Rafi",
+            "merah": {
+              "benda": "lampu",
+              "jumlah": 50
+            },
+            "putih": {
+              "benda": "lampu",
+              "jumlah": 60
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 50 lampu merah dan 60 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 50 lampu merah dan 60 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -188,7 +228,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "00622ff721ea06533b41382a2c3afcaa698795bf66351d7b428a04caee46ead5"
+        "source_hash": "c1e00bbc312e3cfd348c44bc1ca4ed397e6f8ab67fed78e93dc597a154859517"
       }
     },
     {
@@ -200,7 +240,7 @@
       "jawaban": 10,
       "panduan": "FPB(50, 60) = 10 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 50 lampu merah dan 60 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 50 lampu merah dan 60 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -208,8 +248,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 50 lampu merah dan 60 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "f4cacb55ce48e26e3defe9a188186c7c96cb991074240c35d3fbf677f82e7683",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti dengan tepat 50 lampu merah dan 60 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d21dbbc7989ce5cbbb162980cd8b423eedea2bf59451aed7e8d4f34b025c53e8",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -225,9 +265,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti punya 50 lampu merah dan 60 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Siti",
+            "merah": {
+              "benda": "lampu",
+              "jumlah": 50
+            },
+            "putih": {
+              "benda": "lampu",
+              "jumlah": 60
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 50 lampu merah dan 60 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 50 lampu merah dan 60 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -235,7 +285,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "d01d3100d7b618ac06fe61ca49fea14ef13c07b68e18f3c72b24cca51a1f63fc"
+        "source_hash": "b270505664f928b134f975fad5c2e422c2a497fec7eccdb1ef82723a4cef7641"
       }
     },
     {
@@ -247,7 +297,7 @@
       "jawaban": 10,
       "panduan": "FPB(40, 50) = 10 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 40 lampu merah dan 50 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 40 lampu merah dan 50 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -255,8 +305,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 40 lampu merah dan 50 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a84196dca9be96d05537205159b27ef3095472ea01e8da87aad2f8422d00a0e6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi dengan tepat 40 lampu merah dan 50 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f096e5b979c7725f8c5c8044634555c60e57f6878dd4cf740fc4c174484331a4",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -272,9 +322,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi punya 40 lampu merah dan 50 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Rafi",
+            "merah": {
+              "benda": "lampu",
+              "jumlah": 40
+            },
+            "putih": {
+              "benda": "lampu",
+              "jumlah": 50
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 40 lampu merah dan 50 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 40 lampu merah dan 50 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -282,7 +342,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "723faec1bbe2de8641b7b95cf23b2ebe8228f08ce5ae0428726bf53d45f9ce4f"
+        "source_hash": "c8fc3a1ecb1f685aff73373b653d3479a049412481d050bac1cca9ea40d6846b"
       }
     },
     {
@@ -294,7 +354,7 @@
       "jawaban": 20,
       "panduan": "FPB(60, 80) = 20 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 60 bel merah dan 80 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 60 bel merah dan 80 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -302,8 +362,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 60 bel merah dan 80 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "eb8fb01a5e151bdd6d32bc27143a3b89066860235a86de51ecc74b0e8e5eab69",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti dengan tepat 60 bel merah dan 80 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "573ac29173a8fd8b35671128f0444d2be7122d657bf8ea0a2eddf55b8f766773",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -319,9 +379,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti punya 60 bel merah dan 80 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Siti",
+            "merah": {
+              "benda": "bel",
+              "jumlah": 60
+            },
+            "putih": {
+              "benda": "bel",
+              "jumlah": 80
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 60 bel merah dan 80 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 60 bel merah dan 80 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -329,7 +399,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "d5fc5b82a285d72ff38d91df83df8c79edf5cab5cf256677389aaa426d5e505c"
+        "source_hash": "3440fef78e7d133a815593c1a18f22303e48bc92bb69f3a1d4f87389e16b0d66"
       }
     },
     {
@@ -341,7 +411,7 @@
       "jawaban": 10,
       "panduan": "FPB(20, 70) = 10 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 20 lampu merah dan 70 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 20 lampu merah dan 70 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -349,8 +419,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 20 lampu merah dan 70 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "85f6f3da867390d8c73c4ee84c1d82f6f0babba564e60b12a3227d8bf95e56a7",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti dengan tepat 20 lampu merah dan 70 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "5cc13486f2f3c8f2c24e66de4e6de722612d533b08d328747a1b09656680df36",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -366,9 +436,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti punya 20 lampu merah dan 70 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Siti",
+            "merah": {
+              "benda": "lampu",
+              "jumlah": 20
+            },
+            "putih": {
+              "benda": "lampu",
+              "jumlah": 70
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 20 lampu merah dan 70 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 20 lampu merah dan 70 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -376,7 +456,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "b2d9a63a59eb5ad26f1a68ab9e9fd0338a77bd43b0998ed7fec94d0311180b5a"
+        "source_hash": "d209b216c0097eaa71e4123c73d0334cacff01bde50a3b8a3cad5dc5feab7468"
       }
     },
     {
@@ -388,7 +468,7 @@
       "jawaban": 10,
       "panduan": "FPB(20, 50) = 10 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 20 lampu merah dan 50 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 20 lampu merah dan 50 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -396,8 +476,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 20 lampu merah dan 50 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "974135ee75609007ca116caf42f1433e6f89cc3266e615fe14a38c42f7514606",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi dengan tepat 20 lampu merah dan 50 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "5e48c5ef44f5e07ebd679a43fbfd8d3dfc0b994b6336cfa71f94390c492715d0",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -413,9 +493,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi punya 20 lampu merah dan 50 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Rafi",
+            "merah": {
+              "benda": "lampu",
+              "jumlah": 20
+            },
+            "putih": {
+              "benda": "lampu",
+              "jumlah": 50
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 20 lampu merah dan 50 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 20 lampu merah dan 50 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -423,7 +513,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "6ec921f3273d50996d0394ef3fd4e1ea74af296238386a6ba5239aadffbf020c"
+        "source_hash": "f3bbf174e0dc3c6891d4658056963c61197a9537c5639ca10ca01eefb08cc62f"
       }
     },
     {
@@ -435,7 +525,7 @@
       "jawaban": 10,
       "panduan": "FPB(20, 30) = 10 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 20 bel merah dan 30 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 20 bel merah dan 30 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -443,8 +533,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 20 bel merah dan 30 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "d506071cb96a437e50a564e21d3efade6160f392f1504488d2095de8b7445ed4",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti dengan tepat 20 bel merah dan 30 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3921a6e5297d8a10f9f3c62546c8cbb073a1f2d5ad54f0f91219d7d6f5c51ae6",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -460,9 +550,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti punya 20 bel merah dan 30 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Siti",
+            "merah": {
+              "benda": "bel",
+              "jumlah": 20
+            },
+            "putih": {
+              "benda": "bel",
+              "jumlah": 30
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 20 bel merah dan 30 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 20 bel merah dan 30 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -470,7 +570,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "318524d2821dbf23040cb259cd525714ebb47cb90c75f91f27e14ceb44eb3278"
+        "source_hash": "78bf5be5cddd5c18f75154e90ed27c8edc7cdba13df4c7519efde5fcd46c0b5b"
       }
     },
     {
@@ -483,7 +583,7 @@
       "panduan": "FPB(50, 90) = 10 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 50 bel merah dan 90 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 50 bel merah dan 90 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -491,8 +591,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 50 bel merah dan 90 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "c8f95f0bc06ab26b67088ff101ff2c2cec83542d30ca32d2ce27580b1b0644f7",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi dengan tepat 50 bel merah dan 90 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "ea606d5d02c21d15dbaa52c2cb597eebb1789f347e20ef6c624f474334b201cb",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -508,9 +608,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi punya 50 bel merah dan 90 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Rafi",
+            "merah": {
+              "benda": "bel",
+              "jumlah": 50
+            },
+            "putih": {
+              "benda": "bel",
+              "jumlah": 90
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 50 bel merah dan 90 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 50 bel merah dan 90 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -518,7 +628,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "e71f77bb8414701d9f5238c95aae178aa6efe869bc8163df1e395c08a9d5b6ee"
+        "source_hash": "6d9d04407971d62f6c5b4b1ca4efd657834a8a86f70345b36401842e09608042"
       }
     },
     {
@@ -531,7 +641,7 @@
       "panduan": "FPB(30, 100) = 10 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 30 bel merah dan 100 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 30 bel merah dan 100 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -539,8 +649,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 30 bel merah dan 100 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "dad6707a647b3a0c2e4fe160af83c410a59eb9c7d44d4a546a00a8d9200c95d0",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi dengan tepat 30 bel merah dan 100 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "43fa8480c632238ac5853915ac66907d7d598c1ce4973d8e63ecd2e27cda7f6f",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -556,9 +666,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi punya 30 bel merah dan 100 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Rafi",
+            "merah": {
+              "benda": "bel",
+              "jumlah": 30
+            },
+            "putih": {
+              "benda": "bel",
+              "jumlah": 100
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 30 bel merah dan 100 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 30 bel merah dan 100 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -566,7 +686,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "dcac4698f4783c5014762b8d6bc07d7fdac9dc0bf0d062951b2b9befcc46dde7"
+        "source_hash": "4647dbd73acd6a8993276892d682d8bef543ea465e9e70afc62547242ac6e849"
       }
     },
     {
@@ -579,7 +699,7 @@
       "panduan": "FPB(70, 90) = 10 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 70 bel merah dan 90 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 70 bel merah dan 90 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -587,8 +707,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 70 bel merah dan 90 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "4e8ed662dfb4a0da2fa207a24df01b18e0e7b44611b58cdc09b96873f12ddfb4",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti dengan tepat 70 bel merah dan 90 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "92f8fa39a922a9ecf7d4933fc62ef91696688321472a1b20a8aa558e54fdd0f5",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -604,9 +724,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti punya 70 bel merah dan 90 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Siti",
+            "merah": {
+              "benda": "bel",
+              "jumlah": 70
+            },
+            "putih": {
+              "benda": "bel",
+              "jumlah": 90
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 70 bel merah dan 90 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 70 bel merah dan 90 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -614,7 +744,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "263df5fff3332470ec020666377e64fc042bd8e9b8b27b0804d97633a03c805b"
+        "source_hash": "28005b730ca14eeaa38ef8c83583e915f3ba63c86d9b9bf558e587acf9656214"
       }
     },
     {
@@ -627,7 +757,7 @@
       "panduan": "FPB(60, 90) = 30 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 60 lampu merah dan 90 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 60 lampu merah dan 90 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -635,8 +765,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 60 lampu merah dan 90 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "278bb0af7143a30f7f0e8751994737b846bfd623271b0e861b5623197816151a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti dengan tepat 60 lampu merah dan 90 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "021db649717920245305bcac8f9f964e2d1351b0bacbb9696b0708fbd98b693c",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -652,9 +782,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti punya 60 lampu merah dan 90 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Siti",
+            "merah": {
+              "benda": "lampu",
+              "jumlah": 60
+            },
+            "putih": {
+              "benda": "lampu",
+              "jumlah": 90
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 60 lampu merah dan 90 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 60 lampu merah dan 90 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -662,7 +802,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "5727f80e25879d96d1f00403daa2c5cd9baf7d94e4654ad3a05438636b166a71"
+        "source_hash": "cec23678abf7f31de97531cf4780c8c66151740c067036f3450bca2e003f01f8"
       }
     },
     {
@@ -675,7 +815,7 @@
       "panduan": "FPB(40, 90) = 10 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 40 bel merah dan 90 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 40 bel merah dan 90 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -683,8 +823,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 40 bel merah dan 90 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ec0d19741327233b39aee303385e2c49cba891f57efc267ae61d7e2ee63912f0",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti dengan tepat 40 bel merah dan 90 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "bf37bb98fc7b2bbdf89c8d1c84fa73df55f9fe10e82d927996b0c39916294670",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -700,9 +840,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti punya 40 bel merah dan 90 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Siti",
+            "merah": {
+              "benda": "bel",
+              "jumlah": 40
+            },
+            "putih": {
+              "benda": "bel",
+              "jumlah": 90
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 40 bel merah dan 90 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 40 bel merah dan 90 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -710,7 +860,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "921b6145e433ed37b7c881749673ccd42f493f8f00169b363f113a0828d52b3c"
+        "source_hash": "d84607ad01e991c8cf9674198a29c6d7c11f2ec79dd315e062e13a358fb8f92f"
       }
     },
     {
@@ -723,7 +873,7 @@
       "panduan": "FPB(80, 90) = 10 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 80 lampu merah dan 90 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 80 lampu merah dan 90 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -731,8 +881,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 80 lampu merah dan 90 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "dfd54d1edabc05b5d0204b1ae23bd9f57105b27d3f61eeb52a98b680af4cb7b9",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti dengan tepat 80 lampu merah dan 90 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b979813029e72f52d94d50650c3215d10db45dd037fc6f9aa8045e17df1b4c7d",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -748,9 +898,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti punya 80 lampu merah dan 90 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Siti",
+            "merah": {
+              "benda": "lampu",
+              "jumlah": 80
+            },
+            "putih": {
+              "benda": "lampu",
+              "jumlah": 90
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 80 lampu merah dan 90 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 80 lampu merah dan 90 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -758,7 +918,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "9fc73b80f3af63fd197387bed2d1e933a59f9813ce33f9691253f372a33fc670"
+        "source_hash": "29742128199534dc6c64fb48c9e66c27acce16d6659f958828bda614d42496ee"
       }
     },
     {
@@ -771,7 +931,7 @@
       "panduan": "FPB(40, 100) = 20 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 40 lampu merah dan 100 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 40 lampu merah dan 100 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -779,8 +939,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 40 lampu merah dan 100 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "677767146fd3307ab671ffead8c9632ce89179b12a8507197164f2177d550b67",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi dengan tepat 40 lampu merah dan 100 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "bb05aae10db8adf2fde88425107de1571ccc3ea2de47ab97f2d3236606a097b2",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -796,9 +956,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi punya 40 lampu merah dan 100 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Rafi",
+            "merah": {
+              "benda": "lampu",
+              "jumlah": 40
+            },
+            "putih": {
+              "benda": "lampu",
+              "jumlah": 100
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 40 lampu merah dan 100 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 40 lampu merah dan 100 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -806,7 +976,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "9d1fd16cc4cc049cdeb71f6eeebd3f9d6f74a001d0e4df9f49114de346af7daa"
+        "source_hash": "a7623fc752e8e20bd462bf1fe5bdae8975c80a6e7502f2938936df9cd7034654"
       }
     },
     {
@@ -819,7 +989,7 @@
       "panduan": "FPB(70, 80) = 10 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 70 bel merah dan 80 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 70 bel merah dan 80 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -827,8 +997,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 70 bel merah dan 80 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "fe45b0831929ea281582cabf277ef9a0ec2873de03e56c455a9d9593b4c47b0c",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi dengan tepat 70 bel merah dan 80 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "229f3d1acc8204e823f0ff08fd0993988d2954c55e68b14bb02a89828225146b",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -844,9 +1014,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi punya 70 bel merah dan 80 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Rafi",
+            "merah": {
+              "benda": "bel",
+              "jumlah": 70
+            },
+            "putih": {
+              "benda": "bel",
+              "jumlah": 80
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 70 bel merah dan 80 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 70 bel merah dan 80 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -854,7 +1034,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "1457f7040b053029641ac4e90148fd2877d332803a87c35973e3b0440180d62b"
+        "source_hash": "eafc448927ef28c2cc9e4646da3e0a2c53f6ceb6680cc58c81f16ce31da2daf3"
       }
     },
     {
@@ -867,7 +1047,7 @@
       "panduan": "FPB(40, 100) = 20 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 40 lampu merah dan 100 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 40 lampu merah dan 100 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -875,8 +1055,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 40 lampu merah dan 100 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "c560d9b67e7d93d711177c4746ef0a6cd477c3591557e77f8011d7d8c18cd962",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti dengan tepat 40 lampu merah dan 100 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "7d2f4afc94ba806bf42f23d930b4e01f71edfb1804ab585c21a20e3855d0bfa3",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -892,9 +1072,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti punya 40 lampu merah dan 100 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Siti",
+            "merah": {
+              "benda": "lampu",
+              "jumlah": 40
+            },
+            "putih": {
+              "benda": "lampu",
+              "jumlah": 100
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 40 lampu merah dan 100 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 40 lampu merah dan 100 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -902,7 +1092,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "bc2e2cb04deca76cb07e786cf0b2395dd454e6634825f39f7c2bb4e3a059b8fa"
+        "source_hash": "f3377be771ed05e2b15042e98c9e69da301b2f51e1982fbe12a14e8ac3cfa851"
       }
     },
     {
@@ -915,7 +1105,7 @@
       "panduan": "FPB(50, 100) = 50 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 50 lampu merah dan 100 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 50 lampu merah dan 100 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -923,8 +1113,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 50 lampu merah dan 100 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "18fbbaf48fcd83c2f000b10c275092f17ca44236564087611359bb4dc39ab2b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti dengan tepat 50 lampu merah dan 100 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "24be6d6dbacfc1c99adf6ef652f03f6e8e33da529bbd4e7dd3c0499af64856a4",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -940,9 +1130,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti punya 50 lampu merah dan 100 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Siti",
+            "merah": {
+              "benda": "lampu",
+              "jumlah": 50
+            },
+            "putih": {
+              "benda": "lampu",
+              "jumlah": 100
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 50 lampu merah dan 100 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 50 lampu merah dan 100 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -950,7 +1150,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "cbabfa4c21ccd8424ae431460272bcec653f163d99c583172522faab5db1a73a"
+        "source_hash": "f60bdcef710d9f28b803c05a58a85c180ea67d59d2703cd8674517c37c842f89"
       }
     },
     {
@@ -963,7 +1163,7 @@
       "panduan": "FPB(70, 100) = 10 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 70 bel merah dan 100 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 70 bel merah dan 100 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -971,8 +1171,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 70 bel merah dan 100 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "124367b5352627568734b9a2d35d4dde16b3393833eb97052758eb22d4bfa1c5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti dengan tepat 70 bel merah dan 100 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "52d41904e04d398ca4878a32319ecb3c4ea6460e2d5cfb1b5692f50c69ecaa2a",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -988,9 +1188,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti punya 70 bel merah dan 100 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Siti",
+            "merah": {
+              "benda": "bel",
+              "jumlah": 70
+            },
+            "putih": {
+              "benda": "bel",
+              "jumlah": 100
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 70 bel merah dan 100 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 70 bel merah dan 100 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -998,7 +1208,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "e508e69da1ddd082c0599d1ac4e92e52c779aa0be4d538e4663ff8832b07e702"
+        "source_hash": "f4a139d897ead1f2fb149705d780ea9fa3a65387d1872fca2ef2e8613209b8f1"
       }
     },
     {
@@ -1011,7 +1221,7 @@
       "panduan": "FPB(40, 110) = 10 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 40 lampu merah dan 110 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 40 lampu merah dan 110 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1019,8 +1229,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 40 lampu merah dan 110 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "93e7e59479a4d6615cf8fcc3084a4f7096c0de00936919baf89ea9bea7932a67",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi dengan tepat 40 lampu merah dan 110 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "791eca741fd1e54848b66c449f2015f7eb921be34298a3c741a1ab28e4a7d603",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1036,9 +1246,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi punya 40 lampu merah dan 110 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Rafi",
+            "merah": {
+              "benda": "lampu",
+              "jumlah": 40
+            },
+            "putih": {
+              "benda": "lampu",
+              "jumlah": 110
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 40 lampu merah dan 110 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 40 lampu merah dan 110 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1046,7 +1266,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "215502b16b5db964ea5384aab5f7c16e402c4fbbfdd03458d2ad19e64565fbd5"
+        "source_hash": "6424cdff5fc3146301a5d67a450da52d07d36b9c7d68fa2306dba040d7b8f4e1"
       }
     },
     {
@@ -1059,7 +1279,7 @@
       "panduan": "FPB(60, 110) = 10 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 60 lampu merah dan 110 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 60 lampu merah dan 110 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1067,8 +1287,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 60 lampu merah dan 110 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "15eebc2d293d62798123a9691d79a6f021c45ff548117ee236b531625cf02dd3",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi dengan tepat 60 lampu merah dan 110 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b42dcb1b767be4827205563f37389e011ab247b6dce7fa0f17970cd1abbbe82a",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1084,9 +1304,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi punya 60 lampu merah dan 110 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Rafi",
+            "merah": {
+              "benda": "lampu",
+              "jumlah": 60
+            },
+            "putih": {
+              "benda": "lampu",
+              "jumlah": 110
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 60 lampu merah dan 110 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 60 lampu merah dan 110 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1094,7 +1324,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "37760cb3e07ea10aa1c860157b7da96e789a703702b2b52f8baa52b9425634f2"
+        "source_hash": "37fb6c899a50126a915eb336733dd345515bcfe64efb3979e9060c8b0884083b"
       }
     },
     {
@@ -1107,7 +1337,7 @@
       "panduan": "FPB(50, 110) = 10 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 50 bel merah dan 110 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 50 bel merah dan 110 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1115,8 +1345,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 50 bel merah dan 110 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "04317209942dc92cf1a8745a4f604464ebc9cc44b0831a1151f92349e29723bf",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti dengan tepat 50 bel merah dan 110 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "9b5bd50a740e1dfd34f9be85b7f12eb77dd67509cbdeb515dcd4c94df045d80d",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1132,9 +1362,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti punya 50 bel merah dan 110 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Siti",
+            "merah": {
+              "benda": "bel",
+              "jumlah": 50
+            },
+            "putih": {
+              "benda": "bel",
+              "jumlah": 110
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 50 bel merah dan 110 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 50 bel merah dan 110 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1142,7 +1382,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "0fd94d934478edaff035a2c6e4b2205bbc258885660cc79f63462206061e7605"
+        "source_hash": "0cec3d84f1bacfcf05bb90e3e1ce6780fc0e0123cfa54b8bbd3edb9859caa124"
       }
     },
     {
@@ -1155,7 +1395,7 @@
       "panduan": "FPB(80, 100) = 20 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 80 lampu merah dan 100 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 80 lampu merah dan 100 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1163,8 +1403,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 80 lampu merah dan 100 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "9605567b6e05b6d977b703088567343acb02238c8bd8daf438d45f734fd09719",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi dengan tepat 80 lampu merah dan 100 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b41248438dba4a301cb0bd8ccfe71bd5bff2c08abf8ce62e63939a71c8800931",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1180,9 +1420,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi punya 80 lampu merah dan 100 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Rafi",
+            "merah": {
+              "benda": "lampu",
+              "jumlah": 80
+            },
+            "putih": {
+              "benda": "lampu",
+              "jumlah": 100
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 80 lampu merah dan 100 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 80 lampu merah dan 100 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1190,7 +1440,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "ebc4a34d22f77e5f76f663d0d798a13464e8e72b0722b49ec52de28aa5934289"
+        "source_hash": "a06a15924e02b44e44c79d0fe7c305a4671a3f9db3166d41175391b6ce47b790"
       }
     },
     {
@@ -1203,7 +1453,7 @@
       "panduan": "FPB(60, 110) = 10 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 60 bel merah dan 110 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 60 bel merah dan 110 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1211,8 +1461,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 60 bel merah dan 110 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3f1f9e9c45b8a5fa65940be9854d4104b816df3472131b3870f392856c7c0685",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti dengan tepat 60 bel merah dan 110 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f91756c35e2dd31c656497ad2b448380a27e3e23810affa572d57e8821c3f2ee",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1228,9 +1478,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti punya 60 bel merah dan 110 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Siti",
+            "merah": {
+              "benda": "bel",
+              "jumlah": 60
+            },
+            "putih": {
+              "benda": "bel",
+              "jumlah": 110
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 60 bel merah dan 110 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 60 bel merah dan 110 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1238,7 +1498,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "ddd8c6e7c3e3ed68eec19d12d316dd17eb3e4d85768e228a180967e030d2e930"
+        "source_hash": "496e52659c746c4fe93221e8aac14707b8722400f047a9f90d318f7faf0b7bde"
       }
     },
     {
@@ -1251,7 +1511,7 @@
       "panduan": "FPB(50, 110) = 10 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 50 lampu merah dan 110 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 50 lampu merah dan 110 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1259,8 +1519,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 50 lampu merah dan 110 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "5f1ae7aa7e4cb7162bb4789b4c21cc742b82465ff77cd2e4a198143f01dcdbfc",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti dengan tepat 50 lampu merah dan 110 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "9d8f4bd5155d0da6f19b68c7929dbbf6fc2c429339f9aff542949abbcc5440a9",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1276,9 +1536,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti punya 50 lampu merah dan 110 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Siti",
+            "merah": {
+              "benda": "lampu",
+              "jumlah": 50
+            },
+            "putih": {
+              "benda": "lampu",
+              "jumlah": 110
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 50 lampu merah dan 110 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 50 lampu merah dan 110 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1286,7 +1556,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "9d97d59261b00e13741066fa801289b3675b3ae874ef54f47d9b691ff78bd899"
+        "source_hash": "7abe9a5acbb7fb35a87c0548aa3e0fc2fadb8c31e4f8fd89b7b530708668d20d"
       }
     },
     {
@@ -1299,7 +1569,7 @@
       "panduan": "FPB(40, 120) = 40 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 40 lampu merah dan 120 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 40 lampu merah dan 120 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1307,8 +1577,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 40 lampu merah dan 120 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "752591f30d4e2892c0507cc7d6fe0684d085ffc7118a102e5d452a1bb73c5000",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti dengan tepat 40 lampu merah dan 120 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6114b3e0b0ae429a076d88d72c91f77ed4f475c782548aadc36f4e66375983bc",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1324,9 +1594,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti punya 40 lampu merah dan 120 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Siti",
+            "merah": {
+              "benda": "lampu",
+              "jumlah": 40
+            },
+            "putih": {
+              "benda": "lampu",
+              "jumlah": 120
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 40 lampu merah dan 120 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 40 lampu merah dan 120 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1334,7 +1614,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "8185e416c1b854a7719ee37625d0fe5162dcf7a0704575491f2aabc20790a9a3"
+        "source_hash": "2c7657909b7596f98d3ee1ab47ca641361c13358279d1dd0caf80aeababcdf3a"
       }
     },
     {
@@ -1347,7 +1627,7 @@
       "panduan": "FPB(40, 110) = 10 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 40 lampu merah dan 110 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 40 lampu merah dan 110 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1355,8 +1635,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 40 lampu merah dan 110 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "c3d3d2799c1a0c8da20c8aa06d84cb2e675e31fd399fa97f0f78c99a5e6b6573",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti dengan tepat 40 lampu merah dan 110 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0d66916054d6dbbbc10eaeb82d3299a922810a0351e8e6e31c8ad5d1bbfb3e72",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1372,9 +1652,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti punya 40 lampu merah dan 110 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Siti",
+            "merah": {
+              "benda": "lampu",
+              "jumlah": 40
+            },
+            "putih": {
+              "benda": "lampu",
+              "jumlah": 110
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 40 lampu merah dan 110 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 40 lampu merah dan 110 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1382,7 +1672,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "bb978673a36f201b38f9b047431843cda4cc01cc624db570b435d9e4780e483e"
+        "source_hash": "b75e1097536570497312e4e9c94484d2769cbbce79d88767b7438729dcb38c38"
       }
     },
     {
@@ -1395,7 +1685,7 @@
       "panduan": "FPB(60, 100) = 20 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 60 bel merah dan 100 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 60 bel merah dan 100 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1403,8 +1693,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 60 bel merah dan 100 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "85f37381299de3832e999c1aee198359ae04b1c73c307b12ef491a0ccd23adfd",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti dengan tepat 60 bel merah dan 100 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c54e9bf785c0a11f696f903cc00e697efddd914970c1131abc70683e9dc91612",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1420,9 +1710,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti punya 60 bel merah dan 100 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Siti",
+            "merah": {
+              "benda": "bel",
+              "jumlah": 60
+            },
+            "putih": {
+              "benda": "bel",
+              "jumlah": 100
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 60 bel merah dan 100 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 60 bel merah dan 100 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1430,7 +1730,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "0e2ccc5f133f430cf1b4de1a28fd00dd6eff02ac3a9e9de4cd44c9576a64ed91"
+        "source_hash": "4da11f631e7a9bece89d410d0b200b3531ed831925d037f982ba33f93cdb34c6"
       }
     },
     {
@@ -1442,7 +1742,7 @@
       "jawaban": 10,
       "panduan": "FPB(30, 140) = 10 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 30 bel merah dan 140 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 30 bel merah dan 140 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1450,8 +1750,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 30 bel merah dan 140 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "6c5c2d9a04faa6aac937eb05f328ade8618250cb475a115d19d0ec69b8a1573a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti dengan tepat 30 bel merah dan 140 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "ff0dd15c527d676d4e093ef5e383f2984144618147586fe0800605f58b01893a",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1467,9 +1767,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti punya 30 bel merah dan 140 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Siti",
+            "merah": {
+              "benda": "bel",
+              "jumlah": 30
+            },
+            "putih": {
+              "benda": "bel",
+              "jumlah": 140
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 30 bel merah dan 140 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 30 bel merah dan 140 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1477,7 +1787,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "0e1c1aa5e474d147de833443925713bdb2607f5935f7a0169b6ab65df9825546"
+        "source_hash": "e1b5a85e9e7f7e4bb42701e138b5a09e17a2c72850e32d4498dd4313846acf81"
       }
     },
     {
@@ -1489,7 +1799,7 @@
       "jawaban": 30,
       "panduan": "FPB(60, 150) = 30 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 60 lampu merah dan 150 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 60 lampu merah dan 150 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1497,8 +1807,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 60 lampu merah dan 150 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "af79b59c0acc9d23b071dadf574a593d8d367d6bbead12c53d15e28727ea96dc",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti dengan tepat 60 lampu merah dan 150 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "797647bb469a67fa3658ccc718ba4252c508c8cbeea5351c38e8aa81735735af",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1514,9 +1824,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti punya 60 lampu merah dan 150 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Siti",
+            "merah": {
+              "benda": "lampu",
+              "jumlah": 60
+            },
+            "putih": {
+              "benda": "lampu",
+              "jumlah": 150
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 60 lampu merah dan 150 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 60 lampu merah dan 150 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1524,7 +1844,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "b479346cfb6813f1c59a98bc0a739178151fd98b9aa147445bf7cd71bdf32491"
+        "source_hash": "63f72745c094f8a100e5bd741d29c27ec96a4b5843c203e02bdc52acc0ab6721"
       }
     },
     {
@@ -1536,7 +1856,7 @@
       "jawaban": 30,
       "panduan": "FPB(60, 150) = 30 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 60 bel merah dan 150 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 60 bel merah dan 150 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1544,8 +1864,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 60 bel merah dan 150 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "fbba9417153be95b8f61b68138e9b0293defae10893f8c8bdc898ee3c28d65ea",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi dengan tepat 60 bel merah dan 150 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "1363ddbded140612cd4e043346551c93f0692433b7bb914826ac993af4c13ef2",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1561,9 +1881,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi punya 60 bel merah dan 150 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Rafi",
+            "merah": {
+              "benda": "bel",
+              "jumlah": 60
+            },
+            "putih": {
+              "benda": "bel",
+              "jumlah": 150
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 60 bel merah dan 150 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 60 bel merah dan 150 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1571,7 +1901,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "0562de7fd77c8daf5b9ee878cf92f4c6c465a2e0b92c2f5c2d553a8d893f3709"
+        "source_hash": "e0e4b60a1613e943667b2b520139d8ca44913499e61ec358d346600e630b1323"
       }
     },
     {
@@ -1583,7 +1913,7 @@
       "jawaban": 60,
       "panduan": "FPB(60, 120) = 60 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 60 bel merah dan 120 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 60 bel merah dan 120 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1591,8 +1921,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 60 bel merah dan 120 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "295de47322ae9311a658ebe3cd34db5c12cb7a053495bd1dff23a5e5cf330dee",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi dengan tepat 60 bel merah dan 120 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "259c4d018f6fbcacbac746022964f4a611e2ecc18e22fe4a42118eda38bfb4d0",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1608,9 +1938,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi punya 60 bel merah dan 120 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Rafi",
+            "merah": {
+              "benda": "bel",
+              "jumlah": 60
+            },
+            "putih": {
+              "benda": "bel",
+              "jumlah": 120
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 60 bel merah dan 120 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 60 bel merah dan 120 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1618,7 +1958,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "ff269e7c37fca55ecc805d5bfde66f9d08a609b2bab94e443ed3310e167ae02d"
+        "source_hash": "69074ec7a08de37ba6349c27e50bbbf44a441b6f458775ea551afa6aef431699"
       }
     },
     {
@@ -1630,7 +1970,7 @@
       "jawaban": 40,
       "panduan": "FPB(80, 120) = 40 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 80 lampu merah dan 120 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 80 lampu merah dan 120 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1638,8 +1978,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 80 lampu merah dan 120 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "4099f209100f0ac22085f02df5e26dab8ef5f10951a646f16432fe79ae924a1f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi dengan tepat 80 lampu merah dan 120 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b5f70f5f9f8c696bf65d061b8192d0e62a4df04525b43350b4c06949735209bd",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1655,9 +1995,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi punya 80 lampu merah dan 120 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Rafi",
+            "merah": {
+              "benda": "lampu",
+              "jumlah": 80
+            },
+            "putih": {
+              "benda": "lampu",
+              "jumlah": 120
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 80 lampu merah dan 120 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 80 lampu merah dan 120 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1665,7 +2015,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "81069f7f5d30860efb9371df0e7b9e52383b8149613dec3e032935a23826c774"
+        "source_hash": "9c1a8c6191fa08eaf84fd3709967e2f149bd4d036d7b4cf960a5bbd4bc27a73e"
       }
     },
     {
@@ -1677,7 +2027,7 @@
       "jawaban": 10,
       "panduan": "FPB(30, 140) = 10 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 30 bel merah dan 140 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 30 bel merah dan 140 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1685,8 +2035,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 30 bel merah dan 140 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "d7217a24d222480331bc401918733d73e974fab55628cbd18ed715e2572c9aec",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi dengan tepat 30 bel merah dan 140 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "99dfec99b9ff97287b1bfd351683dd1867cc7e3191a48175bfaa678fb41bdb4f",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1702,9 +2052,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi punya 30 bel merah dan 140 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Rafi",
+            "merah": {
+              "benda": "bel",
+              "jumlah": 30
+            },
+            "putih": {
+              "benda": "bel",
+              "jumlah": 140
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 30 bel merah dan 140 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 30 bel merah dan 140 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1712,7 +2072,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "ccc1e51b0995c3b19ee9447f82a20113e873c5a61cd48722bd54fb1e6d2fb650"
+        "source_hash": "94796053480462b641237b3722415e907b55436dbd83ba1f6862f91ae3e6e04a"
       }
     },
     {
@@ -1724,7 +2084,7 @@
       "jawaban": 30,
       "panduan": "FPB(60, 150) = 30 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 60 bel merah dan 150 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 60 bel merah dan 150 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1732,8 +2092,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 60 bel merah dan 150 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "e66f9d3fc5b148f9815bdb5748ef86d8c8740f37cc6a7d960caf71f0e41ed62f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti dengan tepat 60 bel merah dan 150 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fbfdc5f5341201eb10331388d9f60495b33e824e6a95675f9a962dab5d5ca0a7",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1749,9 +2109,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti punya 60 bel merah dan 150 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Siti",
+            "merah": {
+              "benda": "bel",
+              "jumlah": 60
+            },
+            "putih": {
+              "benda": "bel",
+              "jumlah": 150
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 60 bel merah dan 150 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 60 bel merah dan 150 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1759,7 +2129,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "5a073dea3448a5f7e82310e41978129747da2e0164b9e067f68a895a13c5be31"
+        "source_hash": "07d2a4a3cadff2416ecc03d911e06a0b29e79a5e3a4543412c42fbb2eba37000"
       }
     },
     {
@@ -1771,7 +2141,7 @@
       "jawaban": 60,
       "panduan": "FPB(60, 120) = 60 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 60 lampu merah dan 120 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 60 lampu merah dan 120 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1779,8 +2149,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 60 lampu merah dan 120 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "617ad8bd6495fa3acca3bcb0ead20ca8ace5c20c0336f7b61a077e951371a607",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti dengan tepat 60 lampu merah dan 120 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "561d40effee0a0d920d795bcb1d9c71a364f08378df6df8c3707e1dac7cda651",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1796,9 +2166,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti punya 60 lampu merah dan 120 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Siti",
+            "merah": {
+              "benda": "lampu",
+              "jumlah": 60
+            },
+            "putih": {
+              "benda": "lampu",
+              "jumlah": 120
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 60 lampu merah dan 120 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 60 lampu merah dan 120 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1806,7 +2186,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "1f06df440c0f06af098f57d162f536bb0ddc7456dff4fc85ac341b94c19db4c3"
+        "source_hash": "85ac7fa2ed09214ad842e059e2658f27308746a99156d434c8a6f76552604afa"
       }
     },
     {
@@ -1818,7 +2198,7 @@
       "jawaban": 40,
       "panduan": "FPB(80, 120) = 40 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 80 lampu merah dan 120 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 80 lampu merah dan 120 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1826,8 +2206,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 80 lampu merah dan 120 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "9def98d22f227042b872c04923b38b65072819c3ff83b14c7c08ee18d148831d",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti dengan tepat 80 lampu merah dan 120 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "02aa1ecc337883548eebd5285651c2c18f2d1d4d7c56aa977b9e8cf8b3472582",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1843,9 +2223,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti punya 80 lampu merah dan 120 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Siti",
+            "merah": {
+              "benda": "lampu",
+              "jumlah": 80
+            },
+            "putih": {
+              "benda": "lampu",
+              "jumlah": 120
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti punya 80 lampu merah dan 120 lampu putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti dengan tepat 80 lampu merah dan 120 lampu putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1853,7 +2243,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "353699871d29f194a2d5ecf664ab918402d55de33bb41f4f71d27667607166f5"
+        "source_hash": "e6e66ec879635402afddf195e014a8bded600d355040010ab607633a1e627644"
       }
     },
     {
@@ -1865,7 +2255,7 @@
       "jawaban": 50,
       "panduan": "FPB(50, 150) = 50 kelompok. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 50 bel merah dan 150 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 50 bel merah dan 150 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1873,8 +2263,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 50 bel merah dan 150 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "4b6094e03637d7e6b126eea634024d76132089d7309949324e1e523fdcc120ad",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi dengan tepat 50 bel merah dan 150 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "07821f60b717b220a5d0f2f780fb3059bdc5c240b4d7f9d03278e41876f31f11",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1890,9 +2280,19 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi punya 50 bel merah dan 150 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?"
+          "dua_kumpulan": {
+            "tokoh": "Rafi",
+            "merah": {
+              "benda": "bel",
+              "jumlah": 50
+            },
+            "putih": {
+              "benda": "bel",
+              "jumlah": 150
+            }
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi punya 50 bel merah dan 150 bel putih. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin. Berapa kelompok paling banyak yang bisa dibuat?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi dengan tepat 50 bel merah dan 150 bel putih dalam dua kumpulan terpisah. Jangan membagi benda ke kelompok hasil, menampilkan pertanyaan, atau menuliskan hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1900,7 +2300,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "a6ca68b719d4e710a6fbf741f1b369cd996e4ee6bf99d06b1da2020622c746e0"
+        "source_hash": "8373db7e84561679918f50ada84991fe2bc94376436b5271a73c00934f1c7853"
       }
     }
   ]

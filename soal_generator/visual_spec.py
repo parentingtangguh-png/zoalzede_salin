@@ -77,6 +77,89 @@ def build_visual_spec(indicator_id, soal_type, item):
     if allowed is None:
         raise ValueError(f"Belum ada aturan field visual untuk soal_type '{soal_type}'")
     source = {key: item[key] for key in allowed if key in item}
+    if soal_type == 'c_lcm_gcf_problems':
+        import re
+        teks = str(item.get('teks', ''))
+        interval = re.fullmatch(
+            r'(?P<tokoh>\w+) menyalakan (?P<objek_a>(?:bel|lampu) [AB]) setiap (?P<interval_a>\d+) menit dan (?P<objek_b>(?:bel|lampu) [AB]) setiap (?P<interval_b>\d+) menit\. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali\?',
+            teks)
+        kumpulan = re.fullmatch(
+            r'(?P<tokoh>\w+) punya (?P<jumlah_merah>\d+) (?P<benda_merah>bel|lampu) merah dan (?P<jumlah_putih>\d+) (?P<benda_putih>bel|lampu) putih\. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin\. Berapa kelompok paling banyak yang bisa dibuat\?',
+            teks)
+        if interval:
+            d = interval.groupdict()
+            source = {
+                'sinyal_berulang': {
+                    'tokoh': d['tokoh'],
+                    'alat_a': d['objek_a'],
+                    'interval_a_menit': int(d['interval_a']),
+                    'alat_b': d['objek_b'],
+                    'interval_b_menit': int(d['interval_b']),
+                },
+            }
+        elif kumpulan:
+            d = kumpulan.groupdict()
+            source = {
+                'dua_kumpulan': {
+                    'tokoh': d['tokoh'],
+                    'merah': {'benda': d['benda_merah'], 'jumlah': int(d['jumlah_merah'])},
+                    'putih': {'benda': d['benda_putih'], 'jumlah': int(d['jumlah_putih'])},
+                },
+            }
+        elif '?' in teks:
+            raise ValueError(f"Data c_lcm_gcf_problems belum dipetakan aman pada {item.get('id')}")
+    if soal_type == 'c_place_value_1000000':
+        import re
+        teks = str(item.get('teks', ''))
+        panduan = str(item.get('panduan', ''))
+        m_tanda = re.fullmatch(r'Bilangan:\s*([\d.]+)\s*[—-]\s*angka\s+(\d+)\s+ditandai', teks)
+        if m_tanda:
+            m_posisi = re.search(r'angka\s+(\d+)\s*\(posisi\s+([^)]+)\)\s+ditandai', panduan, re.I)
+            if not m_posisi or m_posisi.group(1) != m_tanda.group(2):
+                raise ValueError(f"Posisi digit sasaran tidak konsisten pada {item.get('id')}")
+            source = {
+                'penandaan_digit': {
+                    'bilangan': m_tanda.group(1),
+                    'digit': int(m_tanda.group(2)),
+                    'posisi_dari_kanan': m_posisi.group(2).strip(),
+                },
+            }
+        else:
+            m_posisi = re.fullmatch(r'Bilangan:\s*([\d.]+)\s*[—-]\s*posisi:\s*([^\n]+)', teks)
+            if m_posisi:
+                source = {
+                    'penandaan_digit': {
+                        'bilangan': m_posisi.group(1),
+                        'posisi_dari_kanan': m_posisi.group(2).strip(),
+                    },
+                }
+    if soal_type == 'c_equivalent_ratio_table':
+        import re
+        teks = str(item.get('teks', ''))
+        m = re.fullmatch(r'Tabel rasio dasar (\d+):(\d+)\. Nilai kedua diketahui: (\d+)\.', teks)
+        if m:
+            a, b, known_second = map(int, m.groups())
+            source = {
+                'tabel_rasio': {
+                    'baris_acuan': {'nilai_pertama': a, 'nilai_kedua': b},
+                    'baris_target': {'nilai_pertama': None, 'nilai_kedua': known_second},
+                    'posisi_kosong': 'nilai_pertama',
+                },
+            }
+    if soal_type == 'c_unit_rate':
+        import re
+        teks = str(item.get('teks', ''))
+        m = re.fullmatch(r'(\d+)\s+(.+?)\s+seharga\s+([\d,]+)\s+(rupiah|km|meter)\.', teks)
+        if m:
+            jumlah, objek, total, satuan = m.groups()
+            source = {
+                'data_satuan': {
+                    'jumlah_objek': int(jumlah),
+                    'objek': objek,
+                    'total': int(total.replace(',', '')),
+                    'satuan_total': satuan,
+                },
+            }
     return {
         'id': item['id'],
         'indikator_id': indicator_id,

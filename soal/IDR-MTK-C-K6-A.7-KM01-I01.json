@@ -10,9 +10,9 @@
       "teks": "6 kg seharga 48,000 rupiah.",
       "pertanyaan": "Berapa harga satu kg? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 8000,
-      "panduan": "Harga per kg = 48,000 ÷ 6 = 8,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per kg = 48,000 Ã· 6 = 8,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 6 kg seharga 48,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 6 kg seharga 48,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -20,8 +20,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 6 kg seharga 48,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "9e0fcfb00c2f266812b82e23d8faff1e72fe4a7d9f2eb6358f59f6e8522bb476",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 6 kg seharga 48,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b031b2bbb1fc2edb433f07d4e5513edb5c85f522d7892109f0e74e083a4a666a",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -37,9 +37,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "6 kg seharga 48,000 rupiah."
+          "data_satuan": {
+            "jumlah_objek": 6,
+            "objek": "kg",
+            "total": 48000,
+            "satuan_total": "rupiah"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 6 kg seharga 48,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 6 kg seharga 48,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -47,7 +52,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "77781d7d16c4712ef684611e51d2d42f902856bcca66c85e7320cbaca3f943d0"
+        "source_hash": "8ec3f34485e1113a9859010f182f57788daae51cd733235641435853eca0f4a6"
       }
     },
     {
@@ -57,9 +62,9 @@
       "teks": "5 meter seharga 60,000 rupiah.",
       "pertanyaan": "Berapa harga satu meter? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 12000,
-      "panduan": "Harga per meter = 60,000 ÷ 5 = 12,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per meter = 60,000 Ã· 5 = 12,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 meter seharga 60,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 meter seharga 60,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -67,8 +72,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 meter seharga 60,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "15b007af4005027431185f5807e02a152eabb0c4c23cf2d17084e88ca177d4e5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 meter seharga 60,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fab95d68d259168e9d3e43e0174806c6baa66daa8ff845019d05c8935201c767",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -84,9 +89,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "5 meter seharga 60,000 rupiah."
+          "data_satuan": {
+            "jumlah_objek": 5,
+            "objek": "meter",
+            "total": 60000,
+            "satuan_total": "rupiah"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 meter seharga 60,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 meter seharga 60,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -94,7 +104,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "adf0390c7e93808b85585f9f45a167257bea30edb06b9594a29b4af4ef2c7c62"
+        "source_hash": "2eafbb290cffbfb1e254cd1c3258441b0b32dc2067944d49ab3353475f8e8e0f"
       }
     },
     {
@@ -104,9 +114,9 @@
       "teks": "4 menit seharga 200 meter.",
       "pertanyaan": "Berapa harga satu menit? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 50,
-      "panduan": "Harga per menit = 200 ÷ 4 = 50 meter. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per menit = 200 Ã· 4 = 50 meter. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 4 menit seharga 200 meter.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 4 menit seharga 200 meter.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -114,8 +124,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 4 menit seharga 200 meter.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "de3bf68ac06cb068d4d799ef3d3706306f293e20e09d4b3fb130cd96deb1b508",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 4 menit seharga 200 meter.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e2e450eb20f33855dd12b273ee10a54ee09e30c728a89784b9a07d3097446088",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -131,9 +141,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "4 menit seharga 200 meter."
+          "data_satuan": {
+            "jumlah_objek": 4,
+            "objek": "menit",
+            "total": 200,
+            "satuan_total": "meter"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 4 menit seharga 200 meter.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 4 menit seharga 200 meter.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -141,7 +156,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "71f19c4af8f1bec071f82df1e82ca7645fff218ebb7f56578a133944458514d5"
+        "source_hash": "288e585dbf658abbba1b5ad9228e33ac6ec9e0b092eb68aacd70194b7172895c"
       }
     },
     {
@@ -151,9 +166,9 @@
       "teks": "5 liter seharga 35,000 rupiah.",
       "pertanyaan": "Berapa harga satu liter? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 7000,
-      "panduan": "Harga per liter = 35,000 ÷ 5 = 7,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per liter = 35,000 Ã· 5 = 7,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 liter seharga 35,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 liter seharga 35,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -161,8 +176,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 liter seharga 35,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "6ac972090aebbc2c8688fd31d64f37d79ee6d83996fa49702fd2bc60001249c9",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 liter seharga 35,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "dd370d5781248c01301c792886daaa42c6248ab4414ea83a37c6da454be9d382",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -178,9 +193,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "5 liter seharga 35,000 rupiah."
+          "data_satuan": {
+            "jumlah_objek": 5,
+            "objek": "liter",
+            "total": 35000,
+            "satuan_total": "rupiah"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 liter seharga 35,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 liter seharga 35,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -188,7 +208,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "40dad310bffdf0dc2426d208f73819afd80688d63c79b9117b9cf487f0791502"
+        "source_hash": "62eb9751f3c695245df2250aa74a0150e824076163b5fc504a912478046a2372"
       }
     },
     {
@@ -198,9 +218,9 @@
       "teks": "3 kotak seharga 45,000 rupiah.",
       "pertanyaan": "Berapa harga satu kotak? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 15000,
-      "panduan": "Harga per kotak = 45,000 ÷ 3 = 15,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per kotak = 45,000 Ã· 3 = 15,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 3 kotak seharga 45,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 3 kotak seharga 45,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -208,8 +228,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 3 kotak seharga 45,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "9f9647b6f54196cb66253e6fd2c8ee439ce2696d7a3b7d0ee90856c0c64a4caf",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 3 kotak seharga 45,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8722e75bc2fb0933c08dbc222c31207d7f1bd811ae60f7cfd980eadac1b04232",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -225,9 +245,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "3 kotak seharga 45,000 rupiah."
+          "data_satuan": {
+            "jumlah_objek": 3,
+            "objek": "kotak",
+            "total": 45000,
+            "satuan_total": "rupiah"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 3 kotak seharga 45,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 3 kotak seharga 45,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -235,7 +260,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "2cb72615ef14a9aa610afeb854785bf3f3e32ce60a9abb9ee337ae9d553ba7b0"
+        "source_hash": "a61afdbb6139fc3f8399787b9b86cc29f2902accb9d43507750bab7b31b0a2a3"
       }
     },
     {
@@ -245,9 +270,9 @@
       "teks": "8 buku seharga 120,000 rupiah.",
       "pertanyaan": "Berapa harga satu buku? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 15000,
-      "panduan": "Harga per buku = 120,000 ÷ 8 = 15,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per buku = 120,000 Ã· 8 = 15,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 8 buku seharga 120,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 8 buku seharga 120,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -255,8 +280,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 8 buku seharga 120,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "6bb305f37b179d63ca48fb4f683e02f4798e96bd3677b082d0e9006abb8a7575",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 8 buku seharga 120,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8a22cc00d32920203465997c96c1f29d357a76c40c80a66d300c26526c615c2a",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -272,9 +297,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "8 buku seharga 120,000 rupiah."
+          "data_satuan": {
+            "jumlah_objek": 8,
+            "objek": "buku",
+            "total": 120000,
+            "satuan_total": "rupiah"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 8 buku seharga 120,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 8 buku seharga 120,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -282,7 +312,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "b4d2f3c8cea236f5dd02a735161f55019ae2ee700c4203cadd466fe198e415de"
+        "source_hash": "45413b5443bb043565be4ca09ed385367dad92fc8811b6fc6d9852c5fac22d5c"
       }
     },
     {
@@ -292,9 +322,9 @@
       "teks": "5 hari seharga 125 km.",
       "pertanyaan": "Berapa harga satu hari? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 25,
-      "panduan": "Harga per hari = 125 ÷ 5 = 25 km. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per hari = 125 Ã· 5 = 25 km. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 hari seharga 125 km.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 hari seharga 125 km.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -302,8 +332,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 hari seharga 125 km.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "cccb4728c5aeecabe3c085d729c34d663ce1bd5a64b73188052925122179e334",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 hari seharga 125 km.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c650884886c43b8ec27f978df5ff52a3d647a388c6d765350bb12167d42246aa",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -319,9 +349,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "5 hari seharga 125 km."
+          "data_satuan": {
+            "jumlah_objek": 5,
+            "objek": "hari",
+            "total": 125,
+            "satuan_total": "km"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 hari seharga 125 km.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 hari seharga 125 km.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -329,7 +364,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "f59b260560699d00129c2b9b0bf544e8f8117dfb7aca288f7314b49939e29162"
+        "source_hash": "12677b852d03e9dcd0836bdda683077d18e79109237133cb30f2bf96a558b2ba"
       }
     },
     {
@@ -339,9 +374,9 @@
       "teks": "3 pensil seharga 9,000 rupiah.",
       "pertanyaan": "Berapa harga satu pensil? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 3000,
-      "panduan": "Harga per pensil = 9,000 ÷ 3 = 3,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per pensil = 9,000 Ã· 3 = 3,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 3 pensil seharga 9,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 3 pensil seharga 9,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -349,8 +384,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 3 pensil seharga 9,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "7cbbfb966f379960a2f94f2ae2242634aab0727ad9fd0976e86fb0ac7eba0969",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 3 pensil seharga 9,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "ba7351cd2417202bbfed28309f88e331e9d8eed5586ae8d728bc15b6f141cfc3",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -366,9 +401,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "3 pensil seharga 9,000 rupiah."
+          "data_satuan": {
+            "jumlah_objek": 3,
+            "objek": "pensil",
+            "total": 9000,
+            "satuan_total": "rupiah"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 3 pensil seharga 9,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 3 pensil seharga 9,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -376,7 +416,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "013ad4e4ad11bf0869de59af7fa722e709d9fa96e0fd22a7a47c811e61658543"
+        "source_hash": "40a147ff1bedffa61f4701ac2e7585d050182af06f8d1544a5ad22a7bfb05543"
       }
     },
     {
@@ -386,9 +426,9 @@
       "teks": "6 jam seharga 180 km.",
       "pertanyaan": "Berapa harga satu jam? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 30,
-      "panduan": "Harga per jam = 180 ÷ 6 = 30 km. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per jam = 180 Ã· 6 = 30 km. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 6 jam seharga 180 km.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 6 jam seharga 180 km.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -396,8 +436,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 6 jam seharga 180 km.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a3c47bc21433becb3dded2708c1c9348e6e15ac7d5b78fccf0fad092429454ba",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 6 jam seharga 180 km.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8d704a12b228ce29d5fdca71297b34244966e34dc73cd0aede43eaa62ac4377f",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -413,9 +453,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "6 jam seharga 180 km."
+          "data_satuan": {
+            "jumlah_objek": 6,
+            "objek": "jam",
+            "total": 180,
+            "satuan_total": "km"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 6 jam seharga 180 km.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 6 jam seharga 180 km.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -423,7 +468,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "f7c1a44bdd5deed7ef002d7b36f81f7588f04a4c44342e2ae4ec00a7cfd26cca"
+        "source_hash": "81240f2fcfef0d7f00568212e67f52391bf06fecd17defe9302bfb55f3c0f4e5"
       }
     },
     {
@@ -433,9 +478,9 @@
       "teks": "6 liter seharga 54,000 rupiah.",
       "pertanyaan": "Berapa harga satu liter? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 9000,
-      "panduan": "Harga per liter = 54,000 ÷ 6 = 9,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per liter = 54,000 Ã· 6 = 9,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 6 liter seharga 54,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 6 liter seharga 54,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -443,8 +488,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 6 liter seharga 54,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "49d3ee5a1c94fa395fdb54592d3bbf92e7b9cbee78443b1cbf3427e5f7cf0ccf",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 6 liter seharga 54,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "53061063f0f56ef220311307a0a9c250e50d5d1e2d0a8407a9f74214041dfed4",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -460,9 +505,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "6 liter seharga 54,000 rupiah."
+          "data_satuan": {
+            "jumlah_objek": 6,
+            "objek": "liter",
+            "total": 54000,
+            "satuan_total": "rupiah"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 6 liter seharga 54,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 6 liter seharga 54,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -470,7 +520,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "c7f38586f323ee4c1799e736ac497786d051d533d735b1622cf09e9323ebc377"
+        "source_hash": "b86ac69d16178ad8495c1681b746121880c97130300ceed8c781c9f2f82361e8"
       }
     },
     {
@@ -480,10 +530,10 @@
       "teks": "5 apel seharga 15,000 rupiah.",
       "pertanyaan": "Tentukan harga per apel! Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 3000,
-      "panduan": "Harga per apel = 15,000 ÷ 5 = 3,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per apel = 15,000 Ã· 5 = 3,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 apel seharga 15,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 apel seharga 15,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -491,8 +541,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 apel seharga 15,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "f4d64621ed8b894ad0077e2cc8408b2a98a739ada1c93f49904dd825315ea551",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 apel seharga 15,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "08c59cf2dc94220f04133ce205c0c16e4aa932e08e70a5cdcd40f7b69ed6798a",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -508,9 +558,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "5 apel seharga 15,000 rupiah."
+          "data_satuan": {
+            "jumlah_objek": 5,
+            "objek": "apel",
+            "total": 15000,
+            "satuan_total": "rupiah"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 apel seharga 15,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 apel seharga 15,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -518,7 +573,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "3bc2eea7545ccbda6cf220b333e415844204698deecb24c0b79e9f1216ed0d67"
+        "source_hash": "2737329fce6881ead5f61d6832b0bad09f394251a5d148e28b8e2305bd264862"
       }
     },
     {
@@ -528,10 +583,10 @@
       "teks": "4 hari seharga 120 km.",
       "pertanyaan": "Tentukan harga per hari! Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 30,
-      "panduan": "Harga per hari = 120 ÷ 4 = 30 km. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per hari = 120 Ã· 4 = 30 km. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 4 hari seharga 120 km.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 4 hari seharga 120 km.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -539,8 +594,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 4 hari seharga 120 km.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "7341a19f358ffbdbb90dc2a94eb8518d624c62b8570bc32704cefe3aae3e9f05",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 4 hari seharga 120 km.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "06399116887872e095b2fcc798e601805dea6c330a78e0294b89a30d1bd41082",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -556,9 +611,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "4 hari seharga 120 km."
+          "data_satuan": {
+            "jumlah_objek": 4,
+            "objek": "hari",
+            "total": 120,
+            "satuan_total": "km"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 4 hari seharga 120 km.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 4 hari seharga 120 km.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -566,7 +626,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "d9b020b22b26e036644a12a62be3bb81f45602d91168851a7061f1892e558ecd"
+        "source_hash": "eb6fb84d2c9f06aa90d6ec7ffeccbbfb2770321eb732b02cada5c72da7ced5b3"
       }
     },
     {
@@ -576,10 +636,10 @@
       "teks": "5 hari seharga 125 km.",
       "pertanyaan": "Tentukan harga per hari! Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 25,
-      "panduan": "Harga per hari = 125 ÷ 5 = 25 km. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per hari = 125 Ã· 5 = 25 km. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 hari seharga 125 km.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 hari seharga 125 km.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -587,8 +647,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 hari seharga 125 km.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "cccb4728c5aeecabe3c085d729c34d663ce1bd5a64b73188052925122179e334",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 hari seharga 125 km.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c650884886c43b8ec27f978df5ff52a3d647a388c6d765350bb12167d42246aa",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -604,9 +664,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "5 hari seharga 125 km."
+          "data_satuan": {
+            "jumlah_objek": 5,
+            "objek": "hari",
+            "total": 125,
+            "satuan_total": "km"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 hari seharga 125 km.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 hari seharga 125 km.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -614,7 +679,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "5d62fb56ff5dc3a4310b68cbfa9d45cdb28cd1526ed6f5c85d8cb1c688ee4bcc"
+        "source_hash": "8acc821ea7ad27934a287dbf4b3e7a4a77b4540b2bd462c16380a41fb7f19008"
       }
     },
     {
@@ -624,10 +689,10 @@
       "teks": "7 buku seharga 105,000 rupiah.",
       "pertanyaan": "Tentukan harga per buku! Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 15000,
-      "panduan": "Harga per buku = 105,000 ÷ 7 = 15,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per buku = 105,000 Ã· 7 = 15,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 7 buku seharga 105,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 7 buku seharga 105,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -635,8 +700,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 7 buku seharga 105,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "e4ee608cb64fff67471f6b620095f6ce567e0424d6baa282e85c808c89abd865",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 7 buku seharga 105,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "443516482ac01423c0856db73f7d1bbd1cec71327eed1146f1a3de934546aedd",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -652,9 +717,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "7 buku seharga 105,000 rupiah."
+          "data_satuan": {
+            "jumlah_objek": 7,
+            "objek": "buku",
+            "total": 105000,
+            "satuan_total": "rupiah"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 7 buku seharga 105,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 7 buku seharga 105,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -662,7 +732,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "21e92d06dd5e8fa84ed3c60c8621b3052113e391a7e64e9b91b796ca336e487e"
+        "source_hash": "19c5e57d7282c7bca2334f080f3c4e659c080728673293f4df106ba86b5e6259"
       }
     },
     {
@@ -672,10 +742,10 @@
       "teks": "4 menit seharga 200 meter.",
       "pertanyaan": "Tentukan harga per menit! Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 50,
-      "panduan": "Harga per menit = 200 ÷ 4 = 50 meter. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per menit = 200 Ã· 4 = 50 meter. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 4 menit seharga 200 meter.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 4 menit seharga 200 meter.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -683,8 +753,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 4 menit seharga 200 meter.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "de3bf68ac06cb068d4d799ef3d3706306f293e20e09d4b3fb130cd96deb1b508",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 4 menit seharga 200 meter.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e2e450eb20f33855dd12b273ee10a54ee09e30c728a89784b9a07d3097446088",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -700,9 +770,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "4 menit seharga 200 meter."
+          "data_satuan": {
+            "jumlah_objek": 4,
+            "objek": "menit",
+            "total": 200,
+            "satuan_total": "meter"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 4 menit seharga 200 meter.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 4 menit seharga 200 meter.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -710,7 +785,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "1f7e425a5e886adae2bbbd0fa06a80fd30a168855367fabafb055979d417c023"
+        "source_hash": "118131dcf418489297fa7639b508c2f4c7c4a9953c16193ab172fc5eda796d53"
       }
     },
     {
@@ -720,10 +795,10 @@
       "teks": "8 buku seharga 120,000 rupiah.",
       "pertanyaan": "Tentukan harga per buku! Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 15000,
-      "panduan": "Harga per buku = 120,000 ÷ 8 = 15,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per buku = 120,000 Ã· 8 = 15,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 8 buku seharga 120,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 8 buku seharga 120,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -731,8 +806,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 8 buku seharga 120,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "6bb305f37b179d63ca48fb4f683e02f4798e96bd3677b082d0e9006abb8a7575",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 8 buku seharga 120,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8a22cc00d32920203465997c96c1f29d357a76c40c80a66d300c26526c615c2a",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -748,9 +823,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "8 buku seharga 120,000 rupiah."
+          "data_satuan": {
+            "jumlah_objek": 8,
+            "objek": "buku",
+            "total": 120000,
+            "satuan_total": "rupiah"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 8 buku seharga 120,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 8 buku seharga 120,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -758,7 +838,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "1c979fe249e9ba1abd682bc5adae55b95049d5b4b9fe32d431e93321f220beea"
+        "source_hash": "99329c42a52b4d981b138120f8781efadf6d92adebe570f11fb64bed2d9dbe89"
       }
     },
     {
@@ -768,10 +848,10 @@
       "teks": "6 kg seharga 48,000 rupiah.",
       "pertanyaan": "Tentukan harga per kg! Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 8000,
-      "panduan": "Harga per kg = 48,000 ÷ 6 = 8,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per kg = 48,000 Ã· 6 = 8,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 6 kg seharga 48,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 6 kg seharga 48,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -779,8 +859,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 6 kg seharga 48,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "9e0fcfb00c2f266812b82e23d8faff1e72fe4a7d9f2eb6358f59f6e8522bb476",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 6 kg seharga 48,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b031b2bbb1fc2edb433f07d4e5513edb5c85f522d7892109f0e74e083a4a666a",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -796,9 +876,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "6 kg seharga 48,000 rupiah."
+          "data_satuan": {
+            "jumlah_objek": 6,
+            "objek": "kg",
+            "total": 48000,
+            "satuan_total": "rupiah"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 6 kg seharga 48,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 6 kg seharga 48,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -806,7 +891,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "af248c1466db1cbe5dd1391382a66a0f681cf720ed94de8ec2baace7d54625a4"
+        "source_hash": "e61fe913efec97173b68157bd3d441254bd5b2dd532912cdd47925d295abd051"
       }
     },
     {
@@ -816,10 +901,10 @@
       "teks": "6 botol seharga 36,000 rupiah.",
       "pertanyaan": "Tentukan harga per botol! Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 6000,
-      "panduan": "Harga per botol = 36,000 ÷ 6 = 6,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per botol = 36,000 Ã· 6 = 6,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 6 botol seharga 36,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 6 botol seharga 36,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -827,8 +912,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 6 botol seharga 36,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "83c9bdcc8809cececfeeb8873e1a4c19bb40e26c449b7217b9ae8ae05a6e77b0",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 6 botol seharga 36,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "1e3379f856e034aa59aa94a70fbdcd9b392188fedb17ffc089daef1eb2d46a3e",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -844,9 +929,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "6 botol seharga 36,000 rupiah."
+          "data_satuan": {
+            "jumlah_objek": 6,
+            "objek": "botol",
+            "total": 36000,
+            "satuan_total": "rupiah"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 6 botol seharga 36,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 6 botol seharga 36,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -854,7 +944,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "76dfe5a379d60ef7a6407637fea9dac6cb64fdba03db43eaa0203a950253fadb"
+        "source_hash": "fa1dadc14fb0428552fea2c357ad6b9d21a2c3792eca4d6cb6b25bfa7c966d51"
       }
     },
     {
@@ -864,10 +954,10 @@
       "teks": "4 jam seharga 200 km.",
       "pertanyaan": "Tentukan harga per jam! Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 50,
-      "panduan": "Harga per jam = 200 ÷ 4 = 50 km. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per jam = 200 Ã· 4 = 50 km. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 4 jam seharga 200 km.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 4 jam seharga 200 km.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -875,8 +965,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 4 jam seharga 200 km.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "95e56a7053fc00925ad6e0a598a9ffde823e6bcd0ff9518166144d1db73a3068",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 4 jam seharga 200 km.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "18d80e29892caa7d910801fe3a648d7fb0f075b497c57db5cd64ef15c6353ae2",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -892,9 +982,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "4 jam seharga 200 km."
+          "data_satuan": {
+            "jumlah_objek": 4,
+            "objek": "jam",
+            "total": 200,
+            "satuan_total": "km"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 4 jam seharga 200 km.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 4 jam seharga 200 km.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -902,7 +997,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "442dcfcfe22c66e0c2149d0db6e8c982b0c49d192921b4fdd1ecbc00f5837bb4"
+        "source_hash": "8c0422f10dd98655e976f86755ccccf60eecaa38018154d0492feec16cb9aa3d"
       }
     },
     {
@@ -912,10 +1007,10 @@
       "teks": "5 piring seharga 50,000 rupiah.",
       "pertanyaan": "Tentukan harga per piring! Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 10000,
-      "panduan": "Harga per piring = 50,000 ÷ 5 = 10,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per piring = 50,000 Ã· 5 = 10,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 piring seharga 50,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 piring seharga 50,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -923,8 +1018,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 piring seharga 50,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "d24607cfe4c3425390b0fd37ef61bb5a59ac8a852b793f4448dfc9ac3afdbee2",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 piring seharga 50,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "4c67a3b60d79ceb605a75e35fd7d2d1cd9ec218a8143cc4f67d318f4d956805d",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -940,9 +1035,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "5 piring seharga 50,000 rupiah."
+          "data_satuan": {
+            "jumlah_objek": 5,
+            "objek": "piring",
+            "total": 50000,
+            "satuan_total": "rupiah"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 piring seharga 50,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 piring seharga 50,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -950,7 +1050,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "d54eead2c122922e7f1d30fa74c144eecc37c7e8dab9697ab54d37d493d4b913"
+        "source_hash": "6221ba572aa7584903ef3666eb208f53ad2bffe24f535b061cd196ecb3871927"
       }
     },
     {
@@ -960,10 +1060,10 @@
       "teks": "5 piring seharga 50,000 rupiah.",
       "pertanyaan": "Hitung nilai satuan satu piring. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 10000,
-      "panduan": "Harga per piring = 50,000 ÷ 5 = 10,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per piring = 50,000 Ã· 5 = 10,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 piring seharga 50,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 piring seharga 50,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -971,8 +1071,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 piring seharga 50,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "d24607cfe4c3425390b0fd37ef61bb5a59ac8a852b793f4448dfc9ac3afdbee2",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 piring seharga 50,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "4c67a3b60d79ceb605a75e35fd7d2d1cd9ec218a8143cc4f67d318f4d956805d",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -988,9 +1088,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "5 piring seharga 50,000 rupiah."
+          "data_satuan": {
+            "jumlah_objek": 5,
+            "objek": "piring",
+            "total": 50000,
+            "satuan_total": "rupiah"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 piring seharga 50,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 piring seharga 50,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -998,7 +1103,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "c5ca17681df8eb0a56ef4c305895cd37049409a8f9ddf544ee42a5b755a8fcbb"
+        "source_hash": "d83171f36233c6a3b7391761541f8a7d089da9a02254535728667fa9b46c210d"
       }
     },
     {
@@ -1008,10 +1113,10 @@
       "teks": "7 buku seharga 105,000 rupiah.",
       "pertanyaan": "Hitung nilai satuan satu buku. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 15000,
-      "panduan": "Harga per buku = 105,000 ÷ 7 = 15,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per buku = 105,000 Ã· 7 = 15,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 7 buku seharga 105,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 7 buku seharga 105,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1019,8 +1124,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 7 buku seharga 105,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "e4ee608cb64fff67471f6b620095f6ce567e0424d6baa282e85c808c89abd865",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 7 buku seharga 105,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "443516482ac01423c0856db73f7d1bbd1cec71327eed1146f1a3de934546aedd",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1036,9 +1141,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "7 buku seharga 105,000 rupiah."
+          "data_satuan": {
+            "jumlah_objek": 7,
+            "objek": "buku",
+            "total": 105000,
+            "satuan_total": "rupiah"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 7 buku seharga 105,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 7 buku seharga 105,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1046,7 +1156,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "73312c4b3ddaa2c89edd6258fa2f7c437173cd3895e59f5dbe140d5b9c9d757e"
+        "source_hash": "93aeeae3b4e10ae35b483ec2512728387c6e780777f06bd3bdd10038111a6435"
       }
     },
     {
@@ -1056,10 +1166,10 @@
       "teks": "3 hari seharga 75 km.",
       "pertanyaan": "Hitung nilai satuan satu hari. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 25,
-      "panduan": "Harga per hari = 75 ÷ 3 = 25 km. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per hari = 75 Ã· 3 = 25 km. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 3 hari seharga 75 km.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 3 hari seharga 75 km.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1067,8 +1177,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 3 hari seharga 75 km.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "7922528f17bbf08017fa504455272c75923a586fa98b922cdf2cceed602dff0f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 3 hari seharga 75 km.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f992bc9db49d5a7e805b412f023ecce8bf05e1e5a8b1e2f536c244234055fa2f",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1084,9 +1194,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "3 hari seharga 75 km."
+          "data_satuan": {
+            "jumlah_objek": 3,
+            "objek": "hari",
+            "total": 75,
+            "satuan_total": "km"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 3 hari seharga 75 km.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 3 hari seharga 75 km.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1094,7 +1209,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "0c75f9d4055f2ef7170dd33782796a10bed8184e37a31e935c5a589f35eead1f"
+        "source_hash": "ecadba57f0bfcc2d5a7ce341622e9cba810a5915a9015ab7be1b635812157355"
       }
     },
     {
@@ -1104,10 +1219,10 @@
       "teks": "3 pena seharga 7,500 rupiah.",
       "pertanyaan": "Hitung nilai satuan satu pena. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 2500,
-      "panduan": "Harga per pena = 7,500 ÷ 3 = 2,500 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per pena = 7,500 Ã· 3 = 2,500 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 3 pena seharga 7,500 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 3 pena seharga 7,500 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1115,8 +1230,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 3 pena seharga 7,500 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "2096078ee84c69b5d1a28151fa358bb52c6acd8a986c4ec7e48b9a7eb2b23445",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 3 pena seharga 7,500 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3e92c8c6bf11c2f3421224c5df74d6171abb38e2114219c99704f45582d1d281",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1132,9 +1247,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "3 pena seharga 7,500 rupiah."
+          "data_satuan": {
+            "jumlah_objek": 3,
+            "objek": "pena",
+            "total": 7500,
+            "satuan_total": "rupiah"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 3 pena seharga 7,500 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 3 pena seharga 7,500 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1142,7 +1262,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "53f44983f464a471c2a4bcc7c929b42ff4873df7085f5262ef18b7d3a9e09507"
+        "source_hash": "21c79a8f4383c035cbb8a6612b58c6f025e41f68db194d81afbb886f02fe4093"
       }
     },
     {
@@ -1152,10 +1272,10 @@
       "teks": "3 jam seharga 90 km.",
       "pertanyaan": "Hitung nilai satuan satu jam. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 30,
-      "panduan": "Harga per jam = 90 ÷ 3 = 30 km. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per jam = 90 Ã· 3 = 30 km. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 3 jam seharga 90 km.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 3 jam seharga 90 km.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1163,8 +1283,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 3 jam seharga 90 km.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "02de86f0b36cdbd38d9f2030aae9bcb731b942e89ab9e991426afa9ab215984e",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 3 jam seharga 90 km.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c54e42515a9f2a0d7746d269333f27bce08d98459b3f29456814450485e7e2e3",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1180,9 +1300,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "3 jam seharga 90 km."
+          "data_satuan": {
+            "jumlah_objek": 3,
+            "objek": "jam",
+            "total": 90,
+            "satuan_total": "km"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 3 jam seharga 90 km.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 3 jam seharga 90 km.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1190,7 +1315,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "aa849d0ca6584458f83a8f89995e7f7b8b4fa2f1e93a581cfbc46c1fc1d2e880"
+        "source_hash": "4ebe0357eaeb1ea878c0e7b0536f2680f9499806c8dd0a38f9ea0670af6b99ae"
       }
     },
     {
@@ -1200,10 +1325,10 @@
       "teks": "2 liter seharga 24,000 rupiah.",
       "pertanyaan": "Hitung nilai satuan satu liter. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 12000,
-      "panduan": "Harga per liter = 24,000 ÷ 2 = 12,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per liter = 24,000 Ã· 2 = 12,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 2 liter seharga 24,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 2 liter seharga 24,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1211,8 +1336,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 2 liter seharga 24,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "74f6a0b37991593b371c034a9752492a2444364955b26f5e45841e3e0cdef3df",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 2 liter seharga 24,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "dc5890f4d64c8d504870c0b8e6689c126e22907cc4638d5d74ff2e3550efff96",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1228,9 +1353,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "2 liter seharga 24,000 rupiah."
+          "data_satuan": {
+            "jumlah_objek": 2,
+            "objek": "liter",
+            "total": 24000,
+            "satuan_total": "rupiah"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 2 liter seharga 24,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 2 liter seharga 24,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1238,7 +1368,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "325d0d31f164b1bdacec931ebfadf11ff7acb2c434960f6be78c213fa4ef48d1"
+        "source_hash": "5e27d266881cb55ab1a61b1ca40ba18b54153b7c9b6ce27ad4cccc47c298ff59"
       }
     },
     {
@@ -1248,10 +1378,10 @@
       "teks": "4 meja seharga 400,000 rupiah.",
       "pertanyaan": "Hitung nilai satuan satu meja. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 100000,
-      "panduan": "Harga per meja = 400,000 ÷ 4 = 100,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per meja = 400,000 Ã· 4 = 100,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 4 meja seharga 400,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 4 meja seharga 400,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1259,8 +1389,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 4 meja seharga 400,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "08332ee2f211026e6535ebc543054c2339b0a6fd79b9ff8d894dc1003268cf42",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 4 meja seharga 400,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c5e7da6beefa888322fdcfb232094ad897eacfa09d29747965ac59629b2a75b5",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1276,9 +1406,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "4 meja seharga 400,000 rupiah."
+          "data_satuan": {
+            "jumlah_objek": 4,
+            "objek": "meja",
+            "total": 400000,
+            "satuan_total": "rupiah"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 4 meja seharga 400,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 4 meja seharga 400,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1286,7 +1421,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "a9d0e8207515e0cba41a98280311fa712f1adf8d4df09630142aa04012d61bd7"
+        "source_hash": "6686d180608c314932c2cc9715709dedcb7550bd4998152197b8be5cf3e4b644"
       }
     },
     {
@@ -1296,10 +1431,10 @@
       "teks": "5 liter seharga 35,000 rupiah.",
       "pertanyaan": "Hitung nilai satuan satu liter. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 7000,
-      "panduan": "Harga per liter = 35,000 ÷ 5 = 7,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per liter = 35,000 Ã· 5 = 7,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 liter seharga 35,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 liter seharga 35,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1307,8 +1442,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 liter seharga 35,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "6ac972090aebbc2c8688fd31d64f37d79ee6d83996fa49702fd2bc60001249c9",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 liter seharga 35,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "dd370d5781248c01301c792886daaa42c6248ab4414ea83a37c6da454be9d382",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1324,9 +1459,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "5 liter seharga 35,000 rupiah."
+          "data_satuan": {
+            "jumlah_objek": 5,
+            "objek": "liter",
+            "total": 35000,
+            "satuan_total": "rupiah"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 liter seharga 35,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 liter seharga 35,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1334,7 +1474,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "8c4e277ee9b15554a1520d4a165a7241101ecea0130ed028ba4c7ae2f94cc0c6"
+        "source_hash": "41e363e109bc3c05b436113395292ba5e067ffe6aec0d3d411bf9b15513eda8f"
       }
     },
     {
@@ -1344,10 +1484,10 @@
       "teks": "5 mingggu seharga 150 km.",
       "pertanyaan": "Hitung nilai satuan satu mingggu. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 30,
-      "panduan": "Harga per mingggu = 150 ÷ 5 = 30 km. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per mingggu = 150 Ã· 5 = 30 km. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 mingggu seharga 150 km.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 mingggu seharga 150 km.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1355,8 +1495,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 mingggu seharga 150 km.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "9e818bb1e7c7064b806a29dde7e3fec7e19a87fdc0ef7672c8ba0f0be90e332b",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 mingggu seharga 150 km.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "256378477f05b8f101a9753a5aa51ab8ce99ff1127a4208f5d81e1b5855fee5f",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1372,9 +1512,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "5 mingggu seharga 150 km."
+          "data_satuan": {
+            "jumlah_objek": 5,
+            "objek": "mingggu",
+            "total": 150,
+            "satuan_total": "km"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 mingggu seharga 150 km.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 mingggu seharga 150 km.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1382,7 +1527,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "faaacccc4905dee00ccc2fce39e49c1d4fe832d73c52c3078c6631906bf6a099"
+        "source_hash": "9471d2c382dd887a6ca8fa05a2086ef0e284a41c64d2a1b81047fcdb09f82b31"
       }
     },
     {
@@ -1392,10 +1537,10 @@
       "teks": "6 kg seharga 48,000 rupiah.",
       "pertanyaan": "Hitung nilai satuan satu kg. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 8000,
-      "panduan": "Harga per kg = 48,000 ÷ 6 = 8,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per kg = 48,000 Ã· 6 = 8,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 6 kg seharga 48,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 6 kg seharga 48,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1403,8 +1548,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 6 kg seharga 48,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "9e0fcfb00c2f266812b82e23d8faff1e72fe4a7d9f2eb6358f59f6e8522bb476",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 6 kg seharga 48,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b031b2bbb1fc2edb433f07d4e5513edb5c85f522d7892109f0e74e083a4a666a",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1420,9 +1565,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "6 kg seharga 48,000 rupiah."
+          "data_satuan": {
+            "jumlah_objek": 6,
+            "objek": "kg",
+            "total": 48000,
+            "satuan_total": "rupiah"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 6 kg seharga 48,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 6 kg seharga 48,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1430,7 +1580,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "4d450a20c8e3b4643506ba4076f646d31f7c51ac88a111031a9f77436996e232"
+        "source_hash": "6bf9c983097e0e836d16c42fc4f08b7d40f96bd3e3a34b5d1ae7187ef386e748"
       }
     },
     {
@@ -1440,9 +1590,9 @@
       "teks": "4 menit seharga 200 meter.",
       "pertanyaan": "Berapa meter yang diperlukan untuk membeli satu menit? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 50,
-      "panduan": "Harga per menit = 200 ÷ 4 = 50 meter. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per menit = 200 Ã· 4 = 50 meter. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 4 menit seharga 200 meter.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 4 menit seharga 200 meter.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1450,8 +1600,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 4 menit seharga 200 meter.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "de3bf68ac06cb068d4d799ef3d3706306f293e20e09d4b3fb130cd96deb1b508",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 4 menit seharga 200 meter.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e2e450eb20f33855dd12b273ee10a54ee09e30c728a89784b9a07d3097446088",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1467,9 +1617,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "4 menit seharga 200 meter."
+          "data_satuan": {
+            "jumlah_objek": 4,
+            "objek": "menit",
+            "total": 200,
+            "satuan_total": "meter"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 4 menit seharga 200 meter.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 4 menit seharga 200 meter.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1477,7 +1632,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "e3e3a9d4a46b89648c3b0bfd9fd969e1a231694c35ba1962c5a468e0e6607a04"
+        "source_hash": "0b4778ef9ead9908fc6ec3d8820a66180c2929aa2472e72e2aa3ebbb946af6be"
       }
     },
     {
@@ -1487,9 +1642,9 @@
       "teks": "4 hari seharga 120 km.",
       "pertanyaan": "Berapa km yang diperlukan untuk membeli satu hari? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 30,
-      "panduan": "Harga per hari = 120 ÷ 4 = 30 km. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per hari = 120 Ã· 4 = 30 km. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 4 hari seharga 120 km.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 4 hari seharga 120 km.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1497,8 +1652,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 4 hari seharga 120 km.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "7341a19f358ffbdbb90dc2a94eb8518d624c62b8570bc32704cefe3aae3e9f05",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 4 hari seharga 120 km.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "06399116887872e095b2fcc798e601805dea6c330a78e0294b89a30d1bd41082",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1514,9 +1669,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "4 hari seharga 120 km."
+          "data_satuan": {
+            "jumlah_objek": 4,
+            "objek": "hari",
+            "total": 120,
+            "satuan_total": "km"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 4 hari seharga 120 km.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 4 hari seharga 120 km.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1524,7 +1684,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "932d24a2f4ff25e90d0be22958b65f8dde86b3bdaecfa1792eb628751fb6e142"
+        "source_hash": "c3f9d47b70fdfb163d77c3ee735cd6fd53acbec9ae05e9ef85aaaff1f69b238a"
       }
     },
     {
@@ -1534,9 +1694,9 @@
       "teks": "5 kg seharga 30,000 rupiah.",
       "pertanyaan": "Berapa rupiah yang diperlukan untuk membeli satu kg? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 6000,
-      "panduan": "Harga per kg = 30,000 ÷ 5 = 6,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per kg = 30,000 Ã· 5 = 6,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 kg seharga 30,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 kg seharga 30,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1544,8 +1704,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 kg seharga 30,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "bf3f284215bad0ee83e6cd77201b028d5fb962fdac6c620e00a1ead1d524b036",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 kg seharga 30,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b3f69dc83bcf19e02bd1a5662c312bea7a52120d6672c6f9b06139054aeb2bb7",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1561,9 +1721,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "5 kg seharga 30,000 rupiah."
+          "data_satuan": {
+            "jumlah_objek": 5,
+            "objek": "kg",
+            "total": 30000,
+            "satuan_total": "rupiah"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 kg seharga 30,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 kg seharga 30,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1571,7 +1736,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "2165c96758f923054caf7b93a710c27ec68701f43decf5743bf7288ef5af6d00"
+        "source_hash": "2f14401c62dfc980e0d9af213c95bd545f589f9917032b83887322bbd289f2b2"
       }
     },
     {
@@ -1581,9 +1746,9 @@
       "teks": "5 kue seharga 25,000 rupiah.",
       "pertanyaan": "Berapa rupiah yang diperlukan untuk membeli satu kue? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 5000,
-      "panduan": "Harga per kue = 25,000 ÷ 5 = 5,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per kue = 25,000 Ã· 5 = 5,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 kue seharga 25,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 kue seharga 25,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1591,8 +1756,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 kue seharga 25,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "7a0b0a61e81b5203d188c7e49f05c6f9ba48e21ee6a9b60d82ac2b9b8707503a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 kue seharga 25,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "027599f61852c84c859a82b51c39ec4a851826e6b435ba7cfb99098041b56145",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1608,9 +1773,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "5 kue seharga 25,000 rupiah."
+          "data_satuan": {
+            "jumlah_objek": 5,
+            "objek": "kue",
+            "total": 25000,
+            "satuan_total": "rupiah"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 kue seharga 25,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 kue seharga 25,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1618,7 +1788,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "0c292fb9d80edb83d1a86b5cd81bf2cc4cab06ec5833a6a76742d18f89834037"
+        "source_hash": "d140bf2de80f694513ecb3ecc0927617c9fb9dd96e99dc8b23b0b7907a840569"
       }
     },
     {
@@ -1628,9 +1798,9 @@
       "teks": "4 meja seharga 400,000 rupiah.",
       "pertanyaan": "Berapa rupiah yang diperlukan untuk membeli satu meja? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 100000,
-      "panduan": "Harga per meja = 400,000 ÷ 4 = 100,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per meja = 400,000 Ã· 4 = 100,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 4 meja seharga 400,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 4 meja seharga 400,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1638,8 +1808,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 4 meja seharga 400,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "08332ee2f211026e6535ebc543054c2339b0a6fd79b9ff8d894dc1003268cf42",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 4 meja seharga 400,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c5e7da6beefa888322fdcfb232094ad897eacfa09d29747965ac59629b2a75b5",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1655,9 +1825,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "4 meja seharga 400,000 rupiah."
+          "data_satuan": {
+            "jumlah_objek": 4,
+            "objek": "meja",
+            "total": 400000,
+            "satuan_total": "rupiah"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 4 meja seharga 400,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 4 meja seharga 400,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1665,7 +1840,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "16a02f8e8100f6fde7d7bae0b778143c80910f96a63eae6186b471ac33ef2a29"
+        "source_hash": "3dbc7c2ae9a50844b87ed0dc213ad060b72377f0dd8aa29bb33af9d0dacc09fd"
       }
     },
     {
@@ -1675,9 +1850,9 @@
       "teks": "6 kg seharga 48,000 rupiah.",
       "pertanyaan": "Berapa rupiah yang diperlukan untuk membeli satu kg? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 8000,
-      "panduan": "Harga per kg = 48,000 ÷ 6 = 8,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per kg = 48,000 Ã· 6 = 8,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 6 kg seharga 48,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 6 kg seharga 48,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1685,8 +1860,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 6 kg seharga 48,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "9e0fcfb00c2f266812b82e23d8faff1e72fe4a7d9f2eb6358f59f6e8522bb476",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 6 kg seharga 48,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b031b2bbb1fc2edb433f07d4e5513edb5c85f522d7892109f0e74e083a4a666a",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1702,9 +1877,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "6 kg seharga 48,000 rupiah."
+          "data_satuan": {
+            "jumlah_objek": 6,
+            "objek": "kg",
+            "total": 48000,
+            "satuan_total": "rupiah"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 6 kg seharga 48,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 6 kg seharga 48,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1712,7 +1892,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "a8f9dbca6c51a18cd37550819cdba7102856126b03221cf1a1b25a9d69d59f31"
+        "source_hash": "cda177470c510e9e1f7e4eddc0250d363c1699abdb0873a93b2fd2e05e10371f"
       }
     },
     {
@@ -1722,9 +1902,9 @@
       "teks": "5 piring seharga 50,000 rupiah.",
       "pertanyaan": "Berapa rupiah yang diperlukan untuk membeli satu piring? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 10000,
-      "panduan": "Harga per piring = 50,000 ÷ 5 = 10,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per piring = 50,000 Ã· 5 = 10,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 piring seharga 50,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 piring seharga 50,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1732,8 +1912,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 piring seharga 50,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "d24607cfe4c3425390b0fd37ef61bb5a59ac8a852b793f4448dfc9ac3afdbee2",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 piring seharga 50,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "4c67a3b60d79ceb605a75e35fd7d2d1cd9ec218a8143cc4f67d318f4d956805d",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1749,9 +1929,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "5 piring seharga 50,000 rupiah."
+          "data_satuan": {
+            "jumlah_objek": 5,
+            "objek": "piring",
+            "total": 50000,
+            "satuan_total": "rupiah"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 5 piring seharga 50,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 5 piring seharga 50,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1759,7 +1944,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "793e9a355a845afac4cc8b83eed70963ee7786ad4294ff8dae4f382e7215f8c2"
+        "source_hash": "b66d90723c006d7f6c969f3fff79bbc1c8713cfc5d10e8ccf96526e82f1ade87"
       }
     },
     {
@@ -1769,9 +1954,9 @@
       "teks": "4 kaos seharga 80,000 rupiah.",
       "pertanyaan": "Berapa rupiah yang diperlukan untuk membeli satu kaos? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 20000,
-      "panduan": "Harga per kaos = 80,000 ÷ 4 = 20,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per kaos = 80,000 Ã· 4 = 20,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 4 kaos seharga 80,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 4 kaos seharga 80,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1779,8 +1964,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 4 kaos seharga 80,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "dada3dec39a38db3b50141bff39e4c8421be289981e6db74415e7e37d433f944",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 4 kaos seharga 80,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "480894dda806d2fa364a4d6e00fc5e7fb3e8ad87f87cbf3a661c2e3340425001",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1796,9 +1981,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "4 kaos seharga 80,000 rupiah."
+          "data_satuan": {
+            "jumlah_objek": 4,
+            "objek": "kaos",
+            "total": 80000,
+            "satuan_total": "rupiah"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 4 kaos seharga 80,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 4 kaos seharga 80,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1806,7 +1996,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "eed93229aeb3b957793a4a7c4c9a16208c984dccb3456eb19cdcbd8a782486db"
+        "source_hash": "3ff80d990c898ed3e2e9a3b2f92dcb5a4a69d6aeb615c0bc798fc5db9be19b1d"
       }
     },
     {
@@ -1816,9 +2006,9 @@
       "teks": "3 cangkir seharga 30,000 rupiah.",
       "pertanyaan": "Berapa rupiah yang diperlukan untuk membeli satu cangkir? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 10000,
-      "panduan": "Harga per cangkir = 30,000 ÷ 3 = 10,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per cangkir = 30,000 Ã· 3 = 10,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 3 cangkir seharga 30,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 3 cangkir seharga 30,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1826,8 +2016,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 3 cangkir seharga 30,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b6e03429f17c04967013bf6071bbaf5006ba7f75f49ad7996b2d28dec04a98a1",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 3 cangkir seharga 30,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "bac780216df7a5a356c93b2867c87d1fec8421b504fe76d3050e15cdf354211f",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1843,9 +2033,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "3 cangkir seharga 30,000 rupiah."
+          "data_satuan": {
+            "jumlah_objek": 3,
+            "objek": "cangkir",
+            "total": 30000,
+            "satuan_total": "rupiah"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 3 cangkir seharga 30,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 3 cangkir seharga 30,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1853,7 +2048,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "1483c6b81989b9b8500971e5a5ae4433df8aad04b0a732a1e188e0b6eaa6956e"
+        "source_hash": "148a73c842dc2ff856ef3f606f2d194e01776377333f61e5e2ff7b8e7583818b"
       }
     },
     {
@@ -1863,9 +2058,9 @@
       "teks": "6 botol seharga 36,000 rupiah.",
       "pertanyaan": "Berapa rupiah yang diperlukan untuk membeli satu botol? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": 6000,
-      "panduan": "Harga per botol = 36,000 ÷ 6 = 6,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Harga per botol = 36,000 Ã· 6 = 6,000 rupiah. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 6 botol seharga 36,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+      "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 6 botol seharga 36,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1873,8 +2068,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 6 botol seharga 36,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "83c9bdcc8809cececfeeb8873e1a4c19bb40e26c449b7217b9ae8ae05a6e77b0",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 6 botol seharga 36,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "1e3379f856e034aa59aa94a70fbdcd9b392188fedb17ffc089daef1eb2d46a3e",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1890,9 +2085,14 @@
         "template": "c_unit_rate",
         "stimulus": "Gambar",
         "data": {
-          "teks": "6 botol seharga 36,000 rupiah."
+          "data_satuan": {
+            "jumlah_objek": 6,
+            "objek": "botol",
+            "total": 36000,
+            "satuan_total": "rupiah"
+          }
         },
-        "deskripsi_gambar": "Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: 6 botol seharga 36,000 rupiah.. Sisakan ruang kosong untuk nilai per satu satuan; jangan menghitung atau mencetak nilai tersebut.",
+        "deskripsi_gambar": "Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: 6 botol seharga 36,000 rupiah.. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per satu satuan atau perhitungan jawabannya.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1900,7 +2100,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "8db30d4ee35a4e425a9d69caee9aef0877f09912c0f486fe09d60c7a087c5abe"
+        "source_hash": "7c2bc059a1244201f9e408f227c212d88816098b6750dd0f8363f417c4186395"
       }
     }
   ]

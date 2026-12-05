@@ -4372,9 +4372,31 @@ def _deskripsi_gambar(soal, st):
                 f"{soal.get('teks', '')}. Jangan menambahkan daftar kelipatan, faktor, KPK, "
                 "atau FPB.")
     if st == 'c_lcm_gcf_problems':
-        return (f"Panel cerita menampilkan seluruh stimulus secara persis: "
-                f"{soal.get('teks', '')}. Ilustrasikan hanya orang atau benda yang disebut; "
-                "jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.")
+        import re
+        teks = str(soal.get('teks', ''))
+        m_interval = re.fullmatch(
+            r'(?P<tokoh>\w+) menyalakan (?P<objek_a>(?:bel|lampu) [AB]) setiap (?P<interval_a>\d+) menit dan (?P<objek_b>(?:bel|lampu) [AB]) setiap (?P<interval_b>\d+) menit\. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali\?',
+            teks)
+        if m_interval:
+            d = m_interval.groupdict()
+            return (f"Panel cerita menampilkan {d['tokoh']} di samping dua alat sinyal: "
+                    f"{d['objek_a']} berlabel setiap {d['interval_a']} menit dan "
+                    f"{d['objek_b']} berlabel setiap {d['interval_b']} menit. "
+                    "Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.")
+        m_kumpulan = re.fullmatch(
+            r'(?P<tokoh>\w+) punya (?P<jumlah_merah>\d+) (?P<benda_merah>bel|lampu) merah dan (?P<jumlah_putih>\d+) (?P<benda_putih>bel|lampu) putih\. Ia ingin membagi ke dalam kelompok sama rata sebanyak mungkin\. Berapa kelompok paling banyak yang bisa dibuat\?',
+            teks)
+        if m_kumpulan:
+            d = m_kumpulan.groupdict()
+            return (f"Panel cerita menampilkan {d['tokoh']} dengan tepat "
+                    f"{d['jumlah_merah']} {d['benda_merah']} merah dan "
+                    f"{d['jumlah_putih']} {d['benda_putih']} putih dalam dua kumpulan "
+                    "terpisah. Jangan membagi benda ke kelompok hasil, menampilkan "
+                    "pertanyaan, atau menuliskan hasil hitung.")
+        if '?' in teks:
+            raise ValueError(f"Stimulus cerita belum dipetakan tanpa pertanyaan pada {soal.get('id')}")
+        return (f"Panel cerita menampilkan konteks dan data benda persis seperti stimulus: {teks}. "
+                "Jangan menampilkan pertanyaan, pembagian kelompok, atau hasil hitung.")
     if st == 'c_fraction_compare':
         teks = str(soal.get('teks', ''))
         if '___' in teks:
@@ -4390,13 +4412,23 @@ def _deskripsi_gambar(soal, st):
                 f"{teks}. Pertahankan urutan kedua kategori dan angkanya; "
                 "jangan mengembangkan rasio menjadi kelompok atau menuliskan maknanya.")
     if st == 'c_equivalent_ratio_table':
+        import re
+        teks = str(soal.get('teks', ''))
+        m = re.fullmatch(r'Tabel rasio dasar (\d+):(\d+)\. Nilai kedua diketahui: (\d+)\.', teks)
+        if m:
+            a, b, known_second = map(int, m.groups())
+            return ("Tabel rasio dua kolom berjudul Nilai pertama dan Nilai kedua. "
+                    f"Baris acuan berisi {a} dan {b}. Baris target berisi kotak kosong "
+                    f"pada kolom Nilai pertama dan {known_second} pada kolom Nilai kedua. "
+                    "Biarkan kotak kosong tetap kosong dan jangan menghitung nilainya.")
         return (f"Tabel dua kolom menampilkan pasangan rasio persis sesuai stimulus, "
                 f"termasuk baris kosong: {soal.get('teks', '')}. Pertahankan urutan baris "
                 "dan jangan mengisi sel yang kosong.")
     if st == 'c_unit_rate':
-        return (f"Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: "
-                f"{soal.get('teks', '')}. Sisakan ruang kosong untuk nilai per satu satuan; "
-                "jangan menghitung atau mencetak nilai tersebut.")
+        teks = str(soal.get('teks', ''))
+        return (f"Kartu cerita menampilkan data jumlah dan total persis seperti stimulus: "
+                f"{teks}. Tampilkan label jumlah dan total dengan jelas, tanpa nilai per "
+                "satu satuan atau perhitungan jawabannya.")
     if st == 'c_part_part_whole_ratio':
         return (f"Tampilkan kelompok benda sesuai jumlah dan kategori pada stimulus: "
                 f"{soal.get('teks', '')}. Pisahkan kategori dengan jelas tetapi jangan "

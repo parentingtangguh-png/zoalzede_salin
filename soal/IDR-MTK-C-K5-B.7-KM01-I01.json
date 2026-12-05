@@ -12,7 +12,7 @@
       "jawaban": 30,
       "panduan": "KPK(5, 6) = 30 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan bel A setiap 5 menit dan bel B setiap 6 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: bel A berlabel setiap 5 menit dan bel B berlabel setiap 6 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -20,8 +20,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan bel A setiap 5 menit dan bel B setiap 6 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "8f3bd1093e65064e6c7ec5a113243c873a3276d64f934d34a7bb7410e4222e89",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti di samping dua alat sinyal: bel A berlabel setiap 5 menit dan bel B berlabel setiap 6 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e15a9ab8211b0ddc432e0d33e613e335c36c9491d1b1782751d673ea3e4aa711",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -37,9 +37,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti menyalakan bel A setiap 5 menit dan bel B setiap 6 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Siti",
+            "alat_a": "bel A",
+            "interval_a_menit": 5,
+            "alat_b": "bel B",
+            "interval_b_menit": 6
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan bel A setiap 5 menit dan bel B setiap 6 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: bel A berlabel setiap 5 menit dan bel B berlabel setiap 6 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -47,7 +53,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "30bff1ea6dddf9a5a71265726d241ee0362613b409da7b81f6d1b4ca4a418d54"
+        "source_hash": "2e761438d18094da53436daf5400c2011a2bbe34856c1476d0f92e07b1970f68"
       }
     },
     {
@@ -59,7 +65,7 @@
       "jawaban": 10,
       "panduan": "KPK(2, 5) = 10 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan lampu A setiap 2 menit dan lampu B setiap 5 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: lampu A berlabel setiap 2 menit dan lampu B berlabel setiap 5 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -67,8 +73,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan lampu A setiap 2 menit dan lampu B setiap 5 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "d7a1355cc9226ead028b8e2036f2df7156341408f0458aab81944c11cef753f2",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi di samping dua alat sinyal: lampu A berlabel setiap 2 menit dan lampu B berlabel setiap 5 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6ee4b242b370adbc543971b6d7a8ec8aa65479a840e9bd4c5b46a11a12750ee5",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -84,9 +90,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi menyalakan lampu A setiap 2 menit dan lampu B setiap 5 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Rafi",
+            "alat_a": "lampu A",
+            "interval_a_menit": 2,
+            "alat_b": "lampu B",
+            "interval_b_menit": 5
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan lampu A setiap 2 menit dan lampu B setiap 5 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: lampu A berlabel setiap 2 menit dan lampu B berlabel setiap 5 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -94,7 +106,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "f436b5e640acbf6d0173f761cacf50c25f8a7ad0fedfb9022695eba81b1eef15"
+        "source_hash": "f0bc0c2ebcb8fc684ddcdfdc1af166ed2dcc61e713b1cb7f097f4ef4ccb41f2f"
       }
     },
     {
@@ -106,7 +118,7 @@
       "jawaban": 15,
       "panduan": "KPK(3, 5) = 15 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan bel A setiap 3 menit dan bel B setiap 5 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: bel A berlabel setiap 3 menit dan bel B berlabel setiap 5 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -114,8 +126,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan bel A setiap 3 menit dan bel B setiap 5 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ef467be74b53717e39bdc205ded9374804eefa89e213490b2ef3f1d9b3966de4",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi di samping dua alat sinyal: bel A berlabel setiap 3 menit dan bel B berlabel setiap 5 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8c2be2b16bf8b36f8dc2530e8fb7c808dcfba4f61c90f53d1a31b66f681e8fe0",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -131,9 +143,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi menyalakan bel A setiap 3 menit dan bel B setiap 5 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Rafi",
+            "alat_a": "bel A",
+            "interval_a_menit": 3,
+            "alat_b": "bel B",
+            "interval_b_menit": 5
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan bel A setiap 3 menit dan bel B setiap 5 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: bel A berlabel setiap 3 menit dan bel B berlabel setiap 5 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -141,7 +159,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "f49c7a98b8565bff158d74b3f9f92b2dce6e33c634a4af7459b44c808a162bf2"
+        "source_hash": "bf3196c2fd2d89e20cd1751ff88a03cdc2308e6a86b870da54b04793572f3974"
       }
     },
     {
@@ -153,7 +171,7 @@
       "jawaban": 6,
       "panduan": "KPK(2, 3) = 6 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan bel A setiap 2 menit dan bel B setiap 3 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: bel A berlabel setiap 2 menit dan bel B berlabel setiap 3 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -161,8 +179,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan bel A setiap 2 menit dan bel B setiap 3 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "2717b87f892e45a5261c7cbedea61275701e2d212d237649f01ba0589416f16b",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi di samping dua alat sinyal: bel A berlabel setiap 2 menit dan bel B berlabel setiap 3 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "bfe951b92235a2305baf5b056ac84cbdcadf819c04073cbc38b6690aebc657a0",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -178,9 +196,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi menyalakan bel A setiap 2 menit dan bel B setiap 3 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Rafi",
+            "alat_a": "bel A",
+            "interval_a_menit": 2,
+            "alat_b": "bel B",
+            "interval_b_menit": 3
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan bel A setiap 2 menit dan bel B setiap 3 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: bel A berlabel setiap 2 menit dan bel B berlabel setiap 3 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -188,7 +212,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "fadf24c139ccf93a0ee7fa7f1d65fbf9f01892df82effe9f55a4bd6222c97b45"
+        "source_hash": "75770b0c18a51a29b3d7885de540ad4c1caa8c415f23bce87622d77404a22d88"
       }
     },
     {
@@ -200,7 +224,7 @@
       "jawaban": 10,
       "panduan": "KPK(2, 5) = 10 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan bel A setiap 2 menit dan bel B setiap 5 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: bel A berlabel setiap 2 menit dan bel B berlabel setiap 5 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -208,8 +232,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan bel A setiap 2 menit dan bel B setiap 5 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "162db07f4a0861677ccc49e396a3fd0e866e073f6cab8626d489a211af7b3857",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi di samping dua alat sinyal: bel A berlabel setiap 2 menit dan bel B berlabel setiap 5 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "53ea05fec80456151b56c0e0c4d2d1890c972e47e853084d9fa58c0a199769d6",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -225,9 +249,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi menyalakan bel A setiap 2 menit dan bel B setiap 5 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Rafi",
+            "alat_a": "bel A",
+            "interval_a_menit": 2,
+            "alat_b": "bel B",
+            "interval_b_menit": 5
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan bel A setiap 2 menit dan bel B setiap 5 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: bel A berlabel setiap 2 menit dan bel B berlabel setiap 5 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -235,7 +265,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "cdad0f98b04ba588db1b9ab686b3c42ad416a55523779fe107bb4fe945bd6ffc"
+        "source_hash": "bc77113d3ef38fda41704244ccac5acb37ce3c6893cd21a469427e18c041fbc4"
       }
     },
     {
@@ -247,7 +277,7 @@
       "jawaban": 12,
       "panduan": "KPK(4, 6) = 12 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan lampu A setiap 4 menit dan lampu B setiap 6 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: lampu A berlabel setiap 4 menit dan lampu B berlabel setiap 6 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -255,8 +285,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan lampu A setiap 4 menit dan lampu B setiap 6 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "4c92b45c651c6d8eb683c85c516d3c3eff221fc716f13387e9b236586e196d9f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi di samping dua alat sinyal: lampu A berlabel setiap 4 menit dan lampu B berlabel setiap 6 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8cab2570217af6967a1b915698e5f1d3808852825fb4d4fdc1980a82a5f15d7f",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -272,9 +302,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi menyalakan lampu A setiap 4 menit dan lampu B setiap 6 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Rafi",
+            "alat_a": "lampu A",
+            "interval_a_menit": 4,
+            "alat_b": "lampu B",
+            "interval_b_menit": 6
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan lampu A setiap 4 menit dan lampu B setiap 6 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: lampu A berlabel setiap 4 menit dan lampu B berlabel setiap 6 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -282,7 +318,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "5fe5e0fbd056ef772d659de94f4e683b911af3837b837be00d3fc455abe7b29e"
+        "source_hash": "69ab9c1dd027ef42ec2f34da9cdc5aa34bce01f98ad1bccba7a1342c8740ba21"
       }
     },
     {
@@ -294,7 +330,7 @@
       "jawaban": 12,
       "panduan": "KPK(3, 4) = 12 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan lampu A setiap 3 menit dan lampu B setiap 4 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: lampu A berlabel setiap 3 menit dan lampu B berlabel setiap 4 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -302,8 +338,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan lampu A setiap 3 menit dan lampu B setiap 4 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "cce50fad9e4966dffbf59a15f80644622f6829b7306d2489905bad184871e0d1",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti di samping dua alat sinyal: lampu A berlabel setiap 3 menit dan lampu B berlabel setiap 4 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "ec3f1b84768979930d97ad4aa48711a5ade4f921d4e5f64fae6c44ee83ef8cf3",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -319,9 +355,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti menyalakan lampu A setiap 3 menit dan lampu B setiap 4 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Siti",
+            "alat_a": "lampu A",
+            "interval_a_menit": 3,
+            "alat_b": "lampu B",
+            "interval_b_menit": 4
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan lampu A setiap 3 menit dan lampu B setiap 4 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: lampu A berlabel setiap 3 menit dan lampu B berlabel setiap 4 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -329,7 +371,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "6498b5eb930125c08230ec9965c56f304181a010064bc0acf2b2be92d90558fa"
+        "source_hash": "249db32465532a762014eb549d357521a66f68227392ce637cb3c9cb7cb01eae"
       }
     },
     {
@@ -341,7 +383,7 @@
       "jawaban": 30,
       "panduan": "KPK(5, 6) = 30 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan lampu A setiap 5 menit dan lampu B setiap 6 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: lampu A berlabel setiap 5 menit dan lampu B berlabel setiap 6 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -349,8 +391,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan lampu A setiap 5 menit dan lampu B setiap 6 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "23d020da95de58ac0a653a3d45ac6bbc1106a65fb332a9301fb87896cc239cdf",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi di samping dua alat sinyal: lampu A berlabel setiap 5 menit dan lampu B berlabel setiap 6 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6a2f7e9e38306f5a1437d0e4790c3644572f49dba095196dbb7283a0c53d5795",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -366,9 +408,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi menyalakan lampu A setiap 5 menit dan lampu B setiap 6 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Rafi",
+            "alat_a": "lampu A",
+            "interval_a_menit": 5,
+            "alat_b": "lampu B",
+            "interval_b_menit": 6
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan lampu A setiap 5 menit dan lampu B setiap 6 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: lampu A berlabel setiap 5 menit dan lampu B berlabel setiap 6 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -376,7 +424,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "5cebdc60254d3ec2f223c1f70e1627e4a5d757f2248fa6969342fc6d0304ac64"
+        "source_hash": "43a45374cbabb7c3651f045d193ab5f7d27818f9e603f7badc974d085af0a033"
       }
     },
     {
@@ -388,7 +436,7 @@
       "jawaban": 12,
       "panduan": "KPK(3, 4) = 12 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan bel A setiap 3 menit dan bel B setiap 4 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: bel A berlabel setiap 3 menit dan bel B berlabel setiap 4 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -396,8 +444,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan bel A setiap 3 menit dan bel B setiap 4 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "367641728b18c60c8be9c1fca954b8c22633008ce3e3a2f53ed7243b7be47dec",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi di samping dua alat sinyal: bel A berlabel setiap 3 menit dan bel B berlabel setiap 4 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "43787e5d745b2512f9a495bb45d52f04a834d425646ddd5009a18b0a0dd8ec2d",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -413,9 +461,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi menyalakan bel A setiap 3 menit dan bel B setiap 4 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Rafi",
+            "alat_a": "bel A",
+            "interval_a_menit": 3,
+            "alat_b": "bel B",
+            "interval_b_menit": 4
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan bel A setiap 3 menit dan bel B setiap 4 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: bel A berlabel setiap 3 menit dan bel B berlabel setiap 4 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -423,7 +477,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "7ba723c69dac39050bbcaea9b59d2dd16709f76acf3aac1fc9ff2bd9c06ddf8f"
+        "source_hash": "e74aa061d89ecf2a61c1775bef5db20ce39a8756612d9445e9f3a95fbc89eaf2"
       }
     },
     {
@@ -435,7 +489,7 @@
       "jawaban": 14,
       "panduan": "KPK(2, 7) = 14 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan lampu A setiap 2 menit dan lampu B setiap 7 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: lampu A berlabel setiap 2 menit dan lampu B berlabel setiap 7 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -443,8 +497,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan lampu A setiap 2 menit dan lampu B setiap 7 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "19d1d5478da9574d186823f3479593cdc05282680ae5633dde71024ee32c287f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi di samping dua alat sinyal: lampu A berlabel setiap 2 menit dan lampu B berlabel setiap 7 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "767c3170c5c2b88785dbc79cb03b33bd2e8ad5f71cb915e15d35ecc6a62bc6c5",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -460,9 +514,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi menyalakan lampu A setiap 2 menit dan lampu B setiap 7 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Rafi",
+            "alat_a": "lampu A",
+            "interval_a_menit": 2,
+            "alat_b": "lampu B",
+            "interval_b_menit": 7
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan lampu A setiap 2 menit dan lampu B setiap 7 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: lampu A berlabel setiap 2 menit dan lampu B berlabel setiap 7 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -470,7 +530,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "8ec61a20a765f2c5fe180a551b47d41498b24c4ccbfaa442204e72652532cdec"
+        "source_hash": "ae5ebc2da39ca9c373f847e16d3622f83cf6f2d537b4f33b09ec4cb8befadd2b"
       }
     },
     {
@@ -483,7 +543,7 @@
       "panduan": "KPK(5, 9) = 45 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan lampu A setiap 5 menit dan lampu B setiap 9 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: lampu A berlabel setiap 5 menit dan lampu B berlabel setiap 9 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -491,8 +551,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan lampu A setiap 5 menit dan lampu B setiap 9 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "036bb21935fcc77599cf4329521598feb50839e96b9b98b8e265a4604ef0d247",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti di samping dua alat sinyal: lampu A berlabel setiap 5 menit dan lampu B berlabel setiap 9 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "db9938c618f293dd2a38968ba104d5ccfafc6df4f4a85a9cdaf3d17b0e8a8ddc",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -508,9 +568,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti menyalakan lampu A setiap 5 menit dan lampu B setiap 9 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Siti",
+            "alat_a": "lampu A",
+            "interval_a_menit": 5,
+            "alat_b": "lampu B",
+            "interval_b_menit": 9
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan lampu A setiap 5 menit dan lampu B setiap 9 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: lampu A berlabel setiap 5 menit dan lampu B berlabel setiap 9 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -518,7 +584,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "5e3b7afc02d1f84ac987a49ff1efe72af7f1ee7de05a2a51332792fbf367cd8d"
+        "source_hash": "4b0ab7073df97691eb5b129fb5985c584cc3da9bb2e267c403271988a129e12e"
       }
     },
     {
@@ -531,7 +597,7 @@
       "panduan": "KPK(3, 10) = 30 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan bel A setiap 3 menit dan bel B setiap 10 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: bel A berlabel setiap 3 menit dan bel B berlabel setiap 10 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -539,8 +605,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan bel A setiap 3 menit dan bel B setiap 10 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "5ae002f4725cb8d52ca906ef8a033e700837e3087113d20ff053a6d6524c2057",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi di samping dua alat sinyal: bel A berlabel setiap 3 menit dan bel B berlabel setiap 10 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "1165a7dbeeb06d5e6aaf674b8de87e1da636472769b99815994dbf3f5b8c24f2",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -556,9 +622,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi menyalakan bel A setiap 3 menit dan bel B setiap 10 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Rafi",
+            "alat_a": "bel A",
+            "interval_a_menit": 3,
+            "alat_b": "bel B",
+            "interval_b_menit": 10
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan bel A setiap 3 menit dan bel B setiap 10 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: bel A berlabel setiap 3 menit dan bel B berlabel setiap 10 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -566,7 +638,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "ef704213ec5a279d26e2d9bb975b5ec8959a11637b277d298c1b8ad3f34619a0"
+        "source_hash": "ec4a077cc30c78185d0558238667224f69bda279967f695393da1537c0a2753a"
       }
     },
     {
@@ -579,7 +651,7 @@
       "panduan": "KPK(7, 9) = 63 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan bel A setiap 7 menit dan bel B setiap 9 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: bel A berlabel setiap 7 menit dan bel B berlabel setiap 9 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -587,8 +659,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan bel A setiap 7 menit dan bel B setiap 9 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "36445737c1e1ded2f87c249f21b3a928a84d85b5dccc1be5892a0d3d9a6dfc8c",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti di samping dua alat sinyal: bel A berlabel setiap 7 menit dan bel B berlabel setiap 9 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "7350020569edcab389f82ee63565aadf517297868ea9e0ff9063016173f1d99c",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -604,9 +676,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti menyalakan bel A setiap 7 menit dan bel B setiap 9 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Siti",
+            "alat_a": "bel A",
+            "interval_a_menit": 7,
+            "alat_b": "bel B",
+            "interval_b_menit": 9
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan bel A setiap 7 menit dan bel B setiap 9 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: bel A berlabel setiap 7 menit dan bel B berlabel setiap 9 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -614,7 +692,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "226e64d7f4e0d9c2c8421962bf63e819450bf38f32635d47167a81178ff7264b"
+        "source_hash": "c7495fde78c0d317439ee391694e71c2f62de1043d58acd6015e4eb0ad8c9370"
       }
     },
     {
@@ -627,7 +705,7 @@
       "panduan": "KPK(6, 9) = 18 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan bel A setiap 6 menit dan bel B setiap 9 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: bel A berlabel setiap 6 menit dan bel B berlabel setiap 9 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -635,8 +713,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan bel A setiap 6 menit dan bel B setiap 9 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "824b178d6bd6c329a618d4ac8ad06dd83a01bdd22c46aeacdb497b1eae2c966c",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi di samping dua alat sinyal: bel A berlabel setiap 6 menit dan bel B berlabel setiap 9 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "13d06dee4f75dd8e70a980344cd7b99848aa61e2a450a089684cebea7a7b30d7",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -652,9 +730,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi menyalakan bel A setiap 6 menit dan bel B setiap 9 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Rafi",
+            "alat_a": "bel A",
+            "interval_a_menit": 6,
+            "alat_b": "bel B",
+            "interval_b_menit": 9
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan bel A setiap 6 menit dan bel B setiap 9 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: bel A berlabel setiap 6 menit dan bel B berlabel setiap 9 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -662,7 +746,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "03639852c3da08a10fba77f9690eaa2e534ee5416d209f0130bf35cb6217fe4c"
+        "source_hash": "1b2e94ed53a557bf9dbd219865a0b01835a5bc49f5a9d4e0dda973b4b87fc3cd"
       }
     },
     {
@@ -675,7 +759,7 @@
       "panduan": "KPK(7, 8) = 56 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan bel A setiap 7 menit dan bel B setiap 8 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: bel A berlabel setiap 7 menit dan bel B berlabel setiap 8 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -683,8 +767,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan bel A setiap 7 menit dan bel B setiap 8 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b5ba5c8b548420d58004fc713b940508bd92facd8883ad4235cc67f2f7e2fe54",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti di samping dua alat sinyal: bel A berlabel setiap 7 menit dan bel B berlabel setiap 8 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "538abdbb02dc9f5045d28d949ca44ce4a1df082e785881cb79887edc6d60e525",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -700,9 +784,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti menyalakan bel A setiap 7 menit dan bel B setiap 8 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Siti",
+            "alat_a": "bel A",
+            "interval_a_menit": 7,
+            "alat_b": "bel B",
+            "interval_b_menit": 8
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan bel A setiap 7 menit dan bel B setiap 8 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: bel A berlabel setiap 7 menit dan bel B berlabel setiap 8 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -710,7 +800,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "2fa2e05e5467fc25a52bf271f12eabc97f0d4cca34390383743754bec2a9d327"
+        "source_hash": "c6c41e6b1e1240c7abc1af143251396bf937b5ca2843dee23dc4e1229165a859"
       }
     },
     {
@@ -723,7 +813,7 @@
       "panduan": "KPK(8, 9) = 72 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan bel A setiap 8 menit dan bel B setiap 9 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: bel A berlabel setiap 8 menit dan bel B berlabel setiap 9 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -731,8 +821,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan bel A setiap 8 menit dan bel B setiap 9 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "f5383e300c5b5dde6cb3534fc09c3cec97be8ffa759422755e62f50a5e16f82e",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi di samping dua alat sinyal: bel A berlabel setiap 8 menit dan bel B berlabel setiap 9 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "79aabb676c7f0aa42a7d89d6b303be44a9b15a6fb19c121091260ed7c02c4c4f",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -748,9 +838,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi menyalakan bel A setiap 8 menit dan bel B setiap 9 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Rafi",
+            "alat_a": "bel A",
+            "interval_a_menit": 8,
+            "alat_b": "bel B",
+            "interval_b_menit": 9
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan bel A setiap 8 menit dan bel B setiap 9 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: bel A berlabel setiap 8 menit dan bel B berlabel setiap 9 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -758,7 +854,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "255a36c45dcb1ea4bbbe4a643be115c9f9eb80176fb84db87bac7db7dcb186da"
+        "source_hash": "df9e63779a632082f62e952cba5fb4d35541efee9f30b728e6b0cc124d004a3c"
       }
     },
     {
@@ -771,7 +867,7 @@
       "panduan": "KPK(7, 8) = 56 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan bel A setiap 7 menit dan bel B setiap 8 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: bel A berlabel setiap 7 menit dan bel B berlabel setiap 8 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -779,8 +875,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan bel A setiap 7 menit dan bel B setiap 8 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "1f1c6879c6ebef6cb7bd1a495f5d302fc409c82ff58fd679f5594ad5db31efab",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi di samping dua alat sinyal: bel A berlabel setiap 7 menit dan bel B berlabel setiap 8 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0f2825568dea10efdd99db5b76091793b53b032d9485ac1a0e2c3011391f088d",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -796,9 +892,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi menyalakan bel A setiap 7 menit dan bel B setiap 8 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Rafi",
+            "alat_a": "bel A",
+            "interval_a_menit": 7,
+            "alat_b": "bel B",
+            "interval_b_menit": 8
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan bel A setiap 7 menit dan bel B setiap 8 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: bel A berlabel setiap 7 menit dan bel B berlabel setiap 8 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -806,7 +908,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "bb9007416b82b2bd6f6b27e28528ee98dc1ff6fcdee7d80c296ca9489bc0acb7"
+        "source_hash": "959dc418250f9c6c9f6901fbd363ce750b224f1059ea45d5948afcd32d5b7c14"
       }
     },
     {
@@ -819,7 +921,7 @@
       "panduan": "KPK(7, 8) = 56 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan lampu A setiap 7 menit dan lampu B setiap 8 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: lampu A berlabel setiap 7 menit dan lampu B berlabel setiap 8 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -827,8 +929,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan lampu A setiap 7 menit dan lampu B setiap 8 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "cb5ea4ac29cb4687a4ad3aa0ad106aac1e3e25612b129d82121d120501a916fe",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti di samping dua alat sinyal: lampu A berlabel setiap 7 menit dan lampu B berlabel setiap 8 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "17aec5b0a3c8f8a2596d899b2a4846eee05cc446ae3966e50e06bd9a785e2764",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -844,9 +946,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti menyalakan lampu A setiap 7 menit dan lampu B setiap 8 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Siti",
+            "alat_a": "lampu A",
+            "interval_a_menit": 7,
+            "alat_b": "lampu B",
+            "interval_b_menit": 8
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan lampu A setiap 7 menit dan lampu B setiap 8 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: lampu A berlabel setiap 7 menit dan lampu B berlabel setiap 8 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -854,7 +962,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "7a2c99e525bfc0b221fe18d5af73accf355dbe7f23dde43be95420eaba2d68ab"
+        "source_hash": "d467fbfa94b1a7e0024d0c89e229eb91100d9cec3116cde652ef78296b8bc674"
       }
     },
     {
@@ -867,7 +975,7 @@
       "panduan": "KPK(3, 10) = 30 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan lampu A setiap 3 menit dan lampu B setiap 10 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: lampu A berlabel setiap 3 menit dan lampu B berlabel setiap 10 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -875,8 +983,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan lampu A setiap 3 menit dan lampu B setiap 10 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "df0bbbcdc7396db61206813f0db9512dc8449b304054705e7919b26d95f8959c",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi di samping dua alat sinyal: lampu A berlabel setiap 3 menit dan lampu B berlabel setiap 10 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fba906d6f40c8ae6b26c8151d65a00a514e39e41155f32c7ed7043e9f326d344",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -892,9 +1000,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi menyalakan lampu A setiap 3 menit dan lampu B setiap 10 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Rafi",
+            "alat_a": "lampu A",
+            "interval_a_menit": 3,
+            "alat_b": "lampu B",
+            "interval_b_menit": 10
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan lampu A setiap 3 menit dan lampu B setiap 10 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: lampu A berlabel setiap 3 menit dan lampu B berlabel setiap 10 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -902,7 +1016,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "48c8da2e57629176b2a31ea5f9658be6c3e8d61a9163aef446ffdba5d0ab93b1"
+        "source_hash": "6e64e02f6ef069bdb3528b1830f2847817cfa05f0a5b9ea21432071ce3d4ee10"
       }
     },
     {
@@ -915,7 +1029,7 @@
       "panduan": "KPK(4, 10) = 20 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan lampu A setiap 4 menit dan lampu B setiap 10 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: lampu A berlabel setiap 4 menit dan lampu B berlabel setiap 10 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -923,8 +1037,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan lampu A setiap 4 menit dan lampu B setiap 10 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "f20a7916b79eb839d3bd6eeca3d8169b2bb962472d56fc30c4fa7ca7de0b9d43",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti di samping dua alat sinyal: lampu A berlabel setiap 4 menit dan lampu B berlabel setiap 10 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "9a33075ee790c96b567fa888485de91fd1ab775c883b2f3dcacd9052b5a96a92",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -940,9 +1054,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti menyalakan lampu A setiap 4 menit dan lampu B setiap 10 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Siti",
+            "alat_a": "lampu A",
+            "interval_a_menit": 4,
+            "alat_b": "lampu B",
+            "interval_b_menit": 10
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan lampu A setiap 4 menit dan lampu B setiap 10 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: lampu A berlabel setiap 4 menit dan lampu B berlabel setiap 10 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -950,7 +1070,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "19d65a5e0d8ee197721b2902554e0ed75696b01504b831a6c038d6cefdffdfc7"
+        "source_hash": "77c0f60872dab032cad718b1207023cc833f698cf8d238631e603d71ee5d3729"
       }
     },
     {
@@ -963,7 +1083,7 @@
       "panduan": "KPK(7, 11) = 77 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan lampu A setiap 7 menit dan lampu B setiap 11 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: lampu A berlabel setiap 7 menit dan lampu B berlabel setiap 11 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -971,8 +1091,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan lampu A setiap 7 menit dan lampu B setiap 11 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "f590d65ea8352665819f3f960d15f3ff9c461870c0bc3748a6068b7351a96758",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi di samping dua alat sinyal: lampu A berlabel setiap 7 menit dan lampu B berlabel setiap 11 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0ec334dde3d882777982969eb15c21a527e0d301d273a038cfd3c088d63a5ef6",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -988,9 +1108,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi menyalakan lampu A setiap 7 menit dan lampu B setiap 11 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Rafi",
+            "alat_a": "lampu A",
+            "interval_a_menit": 7,
+            "alat_b": "lampu B",
+            "interval_b_menit": 11
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan lampu A setiap 7 menit dan lampu B setiap 11 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: lampu A berlabel setiap 7 menit dan lampu B berlabel setiap 11 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -998,7 +1124,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "424514e14fdc05c64875137878bd836d34246056e91c8eec8b6156b1347945ea"
+        "source_hash": "a2051e49a653e55683be976457909aa298645627866f6e2511167707b685b845"
       }
     },
     {
@@ -1011,7 +1137,7 @@
       "panduan": "KPK(6, 10) = 30 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan lampu A setiap 6 menit dan lampu B setiap 10 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: lampu A berlabel setiap 6 menit dan lampu B berlabel setiap 10 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1019,8 +1145,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan lampu A setiap 6 menit dan lampu B setiap 10 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ad8469c52a82546bc0b9c05e7512a5332f62fff769fb42d67928c3d011be39c4",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti di samping dua alat sinyal: lampu A berlabel setiap 6 menit dan lampu B berlabel setiap 10 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f91f44343a1e1e46246fcbc2909dc609ee5067db0c6c6550a223980a27f42465",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1036,9 +1162,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti menyalakan lampu A setiap 6 menit dan lampu B setiap 10 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Siti",
+            "alat_a": "lampu A",
+            "interval_a_menit": 6,
+            "alat_b": "lampu B",
+            "interval_b_menit": 10
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan lampu A setiap 6 menit dan lampu B setiap 10 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: lampu A berlabel setiap 6 menit dan lampu B berlabel setiap 10 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1046,7 +1178,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "4b8d914ea982261d8b7e9ec24d8ea02a1d0bd26c6ea83a9cd438b9c1b60c7405"
+        "source_hash": "7e6502d28f451af35d3b4d67148c208d16554c7973e10419ad95d9829f12d14c"
       }
     },
     {
@@ -1059,7 +1191,7 @@
       "panduan": "KPK(6, 11) = 66 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan lampu A setiap 6 menit dan lampu B setiap 11 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: lampu A berlabel setiap 6 menit dan lampu B berlabel setiap 11 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1067,8 +1199,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan lampu A setiap 6 menit dan lampu B setiap 11 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "d0f78f2b58414baaea58d29f70a92ea123621cdbe1176add6552fa0687194794",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi di samping dua alat sinyal: lampu A berlabel setiap 6 menit dan lampu B berlabel setiap 11 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "cb99a1603aaa15102244f8dafc6f447cacecde8d031341667fa0212359f7b94c",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1084,9 +1216,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi menyalakan lampu A setiap 6 menit dan lampu B setiap 11 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Rafi",
+            "alat_a": "lampu A",
+            "interval_a_menit": 6,
+            "alat_b": "lampu B",
+            "interval_b_menit": 11
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan lampu A setiap 6 menit dan lampu B setiap 11 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: lampu A berlabel setiap 6 menit dan lampu B berlabel setiap 11 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1094,7 +1232,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "e59c289c5660f26bd5df8b418576c8690c89457825364eb8220f1f014a7c43ce"
+        "source_hash": "353a2704b3efe4348b1185e99001a875068494b0aa1149a8535353f0feee271b"
       }
     },
     {
@@ -1107,7 +1245,7 @@
       "panduan": "KPK(8, 10) = 40 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan bel A setiap 8 menit dan bel B setiap 10 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: bel A berlabel setiap 8 menit dan bel B berlabel setiap 10 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1115,8 +1253,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan bel A setiap 8 menit dan bel B setiap 10 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "6ccab433402eeeab3e47d25e50ec9a1ec5d3338038f00cdd33fcc241a977e661",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti di samping dua alat sinyal: bel A berlabel setiap 8 menit dan bel B berlabel setiap 10 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "1609d941ceb4631474bf63a96e15908c478daafc2c2d8da86b24168be30f6d5f",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1132,9 +1270,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti menyalakan bel A setiap 8 menit dan bel B setiap 10 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Siti",
+            "alat_a": "bel A",
+            "interval_a_menit": 8,
+            "alat_b": "bel B",
+            "interval_b_menit": 10
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan bel A setiap 8 menit dan bel B setiap 10 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: bel A berlabel setiap 8 menit dan bel B berlabel setiap 10 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1142,7 +1286,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "6278e1f21c63b05e3c7d8be28774bbf62a1c16e7e6a029ccce40a029efefaf21"
+        "source_hash": "9005b69f4807822ad22941af114a89c8fa78ca1ad3fd20d94179f8ad40551460"
       }
     },
     {
@@ -1155,7 +1299,7 @@
       "panduan": "KPK(7, 10) = 70 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan lampu A setiap 7 menit dan lampu B setiap 10 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: lampu A berlabel setiap 7 menit dan lampu B berlabel setiap 10 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1163,8 +1307,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan lampu A setiap 7 menit dan lampu B setiap 10 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "dac86e8c7abc8f317510c59db71583eb11832e72423446a2702118660b21c16c",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti di samping dua alat sinyal: lampu A berlabel setiap 7 menit dan lampu B berlabel setiap 10 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "06ae5f2e438b0015691f56eb17d5dd62e57e495f0d2c5396a4327a6867fe3a4e",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1180,9 +1324,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti menyalakan lampu A setiap 7 menit dan lampu B setiap 10 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Siti",
+            "alat_a": "lampu A",
+            "interval_a_menit": 7,
+            "alat_b": "lampu B",
+            "interval_b_menit": 10
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan lampu A setiap 7 menit dan lampu B setiap 10 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: lampu A berlabel setiap 7 menit dan lampu B berlabel setiap 10 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1190,7 +1340,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "bdc45fae82af0ac6dd010dc47ac84066bb70aac5f3e6c80beaef9ff0827c92b1"
+        "source_hash": "4d35abb8044d3aa42947acdd5415e624ed99aee930b5bb1281c77658028fa296"
       }
     },
     {
@@ -1203,7 +1353,7 @@
       "panduan": "KPK(4, 11) = 44 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan lampu A setiap 4 menit dan lampu B setiap 11 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: lampu A berlabel setiap 4 menit dan lampu B berlabel setiap 11 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1211,8 +1361,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan lampu A setiap 4 menit dan lampu B setiap 11 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "53da0e7473308e43efd118d0ebe7268d73ce1400afd78762766d94f4e5d68ee9",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi di samping dua alat sinyal: lampu A berlabel setiap 4 menit dan lampu B berlabel setiap 11 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "7e663dc8700e8b4384b07fe585ee5505b0b8e1e65be89289435b7bb5afc90cb8",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1228,9 +1378,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi menyalakan lampu A setiap 4 menit dan lampu B setiap 11 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Rafi",
+            "alat_a": "lampu A",
+            "interval_a_menit": 4,
+            "alat_b": "lampu B",
+            "interval_b_menit": 11
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan lampu A setiap 4 menit dan lampu B setiap 11 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: lampu A berlabel setiap 4 menit dan lampu B berlabel setiap 11 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1238,7 +1394,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "d4260efdbb5331cfe083981c4cced1bd74293cb79be5b492e5c2961bfbb58009"
+        "source_hash": "41025a628e068d5239287f7f21c5da00e7ac6fd3e0434aee3b426bb1f564dcdc"
       }
     },
     {
@@ -1251,7 +1407,7 @@
       "panduan": "KPK(4, 11) = 44 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan lampu A setiap 4 menit dan lampu B setiap 11 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: lampu A berlabel setiap 4 menit dan lampu B berlabel setiap 11 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1259,8 +1415,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan lampu A setiap 4 menit dan lampu B setiap 11 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "e7f2fed5e1f6e98d91e297d92629351ac1bf231a8fb7edc0229c685ac30de58d",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti di samping dua alat sinyal: lampu A berlabel setiap 4 menit dan lampu B berlabel setiap 11 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2cdb468b0d256c79b9d77408b704f09af73eee6fb332f8e9831d1e273370349c",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1276,9 +1432,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti menyalakan lampu A setiap 4 menit dan lampu B setiap 11 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Siti",
+            "alat_a": "lampu A",
+            "interval_a_menit": 4,
+            "alat_b": "lampu B",
+            "interval_b_menit": 11
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan lampu A setiap 4 menit dan lampu B setiap 11 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: lampu A berlabel setiap 4 menit dan lampu B berlabel setiap 11 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1286,7 +1448,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "b081af8d4a7ab4dcb9df9ef8acb80ae6cc96556b6952ef6703f7701d196b0f3d"
+        "source_hash": "ba681ecaface1d74d87a809249e2967e9fd73f204efceecf30efddb1345490a4"
       }
     },
     {
@@ -1299,7 +1461,7 @@
       "panduan": "KPK(6, 10) = 30 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan lampu A setiap 6 menit dan lampu B setiap 10 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: lampu A berlabel setiap 6 menit dan lampu B berlabel setiap 10 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1307,8 +1469,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan lampu A setiap 6 menit dan lampu B setiap 10 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "9162ddcd8b531d0dd66283c18599ac157218ee1437adb04729495a663ff93d69",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi di samping dua alat sinyal: lampu A berlabel setiap 6 menit dan lampu B berlabel setiap 10 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d0890bba21c157fc4a72c022a814b869f5acaef3afe1566dfde0bad6e9141946",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1324,9 +1486,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi menyalakan lampu A setiap 6 menit dan lampu B setiap 10 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Rafi",
+            "alat_a": "lampu A",
+            "interval_a_menit": 6,
+            "alat_b": "lampu B",
+            "interval_b_menit": 10
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan lampu A setiap 6 menit dan lampu B setiap 10 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: lampu A berlabel setiap 6 menit dan lampu B berlabel setiap 10 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1334,7 +1502,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "ea1c9cd89f0485af6f30d473591779156aa4dc007a2a35a48487d328583d8412"
+        "source_hash": "f7753aa76a68ec2d20283a433f4ae01b438ac6468562e70f728709a5b5dc6c48"
       }
     },
     {
@@ -1347,7 +1515,7 @@
       "panduan": "KPK(7, 11) = 77 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan lampu A setiap 7 menit dan lampu B setiap 11 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: lampu A berlabel setiap 7 menit dan lampu B berlabel setiap 11 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1355,8 +1523,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan lampu A setiap 7 menit dan lampu B setiap 11 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "7f4245bf1c7de8bdce406a7f52c31cb865bd345f6059cd771bee3463f5373a8a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti di samping dua alat sinyal: lampu A berlabel setiap 7 menit dan lampu B berlabel setiap 11 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "ac9ed494947e152af0823e360b274914c5cb4603aab433ea39946fa958585f66",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1372,9 +1540,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti menyalakan lampu A setiap 7 menit dan lampu B setiap 11 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Siti",
+            "alat_a": "lampu A",
+            "interval_a_menit": 7,
+            "alat_b": "lampu B",
+            "interval_b_menit": 11
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan lampu A setiap 7 menit dan lampu B setiap 11 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: lampu A berlabel setiap 7 menit dan lampu B berlabel setiap 11 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1382,7 +1556,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "6527b6c546eccdcbe89d318cf619248680a3032f66269cc14b0902359fef30c2"
+        "source_hash": "fcd4da413187d61bbd16b7b0a59428c5deb72a979cbf36bee8909b27ed71c19d"
       }
     },
     {
@@ -1395,7 +1569,7 @@
       "panduan": "KPK(4, 12) = 12 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan bel A setiap 4 menit dan bel B setiap 12 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: bel A berlabel setiap 4 menit dan bel B berlabel setiap 12 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1403,8 +1577,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan bel A setiap 4 menit dan bel B setiap 12 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "d22575385aaa36ecd53d4370610306e679621c8e373ec118b3c18ed4e91c648c",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti di samping dua alat sinyal: bel A berlabel setiap 4 menit dan bel B berlabel setiap 12 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "02cfe71638bfea8cba1f07d2576321a445ef6675e426dbbcbb74834cbfcd23f3",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1420,9 +1594,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti menyalakan bel A setiap 4 menit dan bel B setiap 12 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Siti",
+            "alat_a": "bel A",
+            "interval_a_menit": 4,
+            "alat_b": "bel B",
+            "interval_b_menit": 12
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan bel A setiap 4 menit dan bel B setiap 12 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: bel A berlabel setiap 4 menit dan bel B berlabel setiap 12 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1430,7 +1610,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "e47ca9b80001b00c85fc7bd9c0de747976817a9fc457dc1f55e9169ecdc8b79e"
+        "source_hash": "8d68ffd6dbfcccb85fa4625902195178bd2b5bc809ff340ed072b5349bd1e067"
       }
     },
     {
@@ -1442,7 +1622,7 @@
       "jawaban": 12,
       "panduan": "KPK(6, 12) = 12 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan bel A setiap 6 menit dan bel B setiap 12 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: bel A berlabel setiap 6 menit dan bel B berlabel setiap 12 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1450,8 +1630,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan bel A setiap 6 menit dan bel B setiap 12 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "01e666f472c5082eea816584de379f8cd8ce26df88440d6af610c906fd7c4f96",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti di samping dua alat sinyal: bel A berlabel setiap 6 menit dan bel B berlabel setiap 12 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "83ba15e7f7fa435845fa41541f3b2799e9e1da6da26c1b37976307a3c4371a09",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1467,9 +1647,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti menyalakan bel A setiap 6 menit dan bel B setiap 12 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Siti",
+            "alat_a": "bel A",
+            "interval_a_menit": 6,
+            "alat_b": "bel B",
+            "interval_b_menit": 12
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan bel A setiap 6 menit dan bel B setiap 12 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: bel A berlabel setiap 6 menit dan bel B berlabel setiap 12 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1477,7 +1663,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "20978080af8a392e107e0f1a4b19c9a4bbc1bd948fbac2cc5145a791101c24df"
+        "source_hash": "b3bc2ffdce9164f8da1207e60bbaf37dd0e19f2abade7f3491d30f3e78c77c2e"
       }
     },
     {
@@ -1489,7 +1675,7 @@
       "jawaban": 42,
       "panduan": "KPK(3, 14) = 42 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan bel A setiap 3 menit dan bel B setiap 14 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: bel A berlabel setiap 3 menit dan bel B berlabel setiap 14 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1497,8 +1683,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan bel A setiap 3 menit dan bel B setiap 14 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "474b9081ee599a5f7c1aa6bf6d3a20bfee621e22d46948c9a6518000863f95b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi di samping dua alat sinyal: bel A berlabel setiap 3 menit dan bel B berlabel setiap 14 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb393f6874715c6f7af010a264d709819f7d7734172d94faf1d03887d672ea7b",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1514,9 +1700,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi menyalakan bel A setiap 3 menit dan bel B setiap 14 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Rafi",
+            "alat_a": "bel A",
+            "interval_a_menit": 3,
+            "alat_b": "bel B",
+            "interval_b_menit": 14
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan bel A setiap 3 menit dan bel B setiap 14 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: bel A berlabel setiap 3 menit dan bel B berlabel setiap 14 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1524,7 +1716,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "6ee7a8d6de17a725c3fca6cea3f1fcc97130ee5a7fba6b3ebb8b5914d0d908ba"
+        "source_hash": "adf32afa786d7fd3ce5a29adf55c25cc2478f635f4a7a7448ef51779fe0a8475"
       }
     },
     {
@@ -1536,7 +1728,7 @@
       "jawaban": 24,
       "panduan": "KPK(8, 12) = 24 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan bel A setiap 8 menit dan bel B setiap 12 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: bel A berlabel setiap 8 menit dan bel B berlabel setiap 12 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1544,8 +1736,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan bel A setiap 8 menit dan bel B setiap 12 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "70a9c427da25a6f0d5c6fb6378c0b5ebc3b9ed371a941cddf8b8ecb7e3035c61",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti di samping dua alat sinyal: bel A berlabel setiap 8 menit dan bel B berlabel setiap 12 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "900db067c0325fca0ee7fae9fc3950c33b10130d3a2447fc48f620ff952094bd",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1561,9 +1753,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti menyalakan bel A setiap 8 menit dan bel B setiap 12 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Siti",
+            "alat_a": "bel A",
+            "interval_a_menit": 8,
+            "alat_b": "bel B",
+            "interval_b_menit": 12
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan bel A setiap 8 menit dan bel B setiap 12 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: bel A berlabel setiap 8 menit dan bel B berlabel setiap 12 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1571,7 +1769,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "1a1832a1e4409d9ba3bea3111f8c2fb7b3e1b3fb7b6528d78db427aec649f1f9"
+        "source_hash": "c8b1fdc5f57c57152390b7559a43980999922ed688af36e553065fa426104c82"
       }
     },
     {
@@ -1583,7 +1781,7 @@
       "jawaban": 30,
       "panduan": "KPK(6, 15) = 30 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan bel A setiap 6 menit dan bel B setiap 15 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: bel A berlabel setiap 6 menit dan bel B berlabel setiap 15 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1591,8 +1789,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan bel A setiap 6 menit dan bel B setiap 15 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "8aeb5ddac043530f5396e9914f67b9a1f987e6f28427e4dc10610e371b25800f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi di samping dua alat sinyal: bel A berlabel setiap 6 menit dan bel B berlabel setiap 15 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b9ac5e9c170a12fac5ad90db660ce1de287ed3169f77b77d1f58935fa6e2b3d8",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1608,9 +1806,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi menyalakan bel A setiap 6 menit dan bel B setiap 15 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Rafi",
+            "alat_a": "bel A",
+            "interval_a_menit": 6,
+            "alat_b": "bel B",
+            "interval_b_menit": 15
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan bel A setiap 6 menit dan bel B setiap 15 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: bel A berlabel setiap 6 menit dan bel B berlabel setiap 15 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1618,7 +1822,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "880058b855b8069bf8651718b2343f69dc8163e34b580f8a6e804cec5487dfc0"
+        "source_hash": "1779debf2eccae7fd8a128ec121a03726a812018badcb54bcd9479fd33d4feed"
       }
     },
     {
@@ -1630,7 +1834,7 @@
       "jawaban": 36,
       "panduan": "KPK(9, 12) = 36 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan lampu A setiap 9 menit dan lampu B setiap 12 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: lampu A berlabel setiap 9 menit dan lampu B berlabel setiap 12 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1638,8 +1842,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan lampu A setiap 9 menit dan lampu B setiap 12 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a7d6f32ac942271eedaecdfdd9ae1339a13aacc613a3d567b65d2eb48f7bf7ad",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti di samping dua alat sinyal: lampu A berlabel setiap 9 menit dan lampu B berlabel setiap 12 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "1cc4b05e85f825716d9894db27a30d46ffe9c494ad95f2d9a79a21ce519b238e",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1655,9 +1859,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti menyalakan lampu A setiap 9 menit dan lampu B setiap 12 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Siti",
+            "alat_a": "lampu A",
+            "interval_a_menit": 9,
+            "alat_b": "lampu B",
+            "interval_b_menit": 12
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan lampu A setiap 9 menit dan lampu B setiap 12 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: lampu A berlabel setiap 9 menit dan lampu B berlabel setiap 12 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1665,7 +1875,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "c0e4c33d569823b12784e0f925a9ee0a77f2b0914f2fccaf58c9bf7a3a09d471"
+        "source_hash": "4c4c374a7658f42b9478d14ed9e1163bbaf6b028ada360d78e9f722a77c41f3f"
       }
     },
     {
@@ -1677,7 +1887,7 @@
       "jawaban": 42,
       "panduan": "KPK(3, 14) = 42 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan bel A setiap 3 menit dan bel B setiap 14 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: bel A berlabel setiap 3 menit dan bel B berlabel setiap 14 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1685,8 +1895,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan bel A setiap 3 menit dan bel B setiap 14 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "1e135254c5f42db77a86bca39220ef8502d0164c0c3c1b20f625af39d9bbddaf",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti di samping dua alat sinyal: bel A berlabel setiap 3 menit dan bel B berlabel setiap 14 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "35579c799bff3420ab3ffc3b21734d28e3616af9d42ea7240c1472e11ca96f0f",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1702,9 +1912,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti menyalakan bel A setiap 3 menit dan bel B setiap 14 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Siti",
+            "alat_a": "bel A",
+            "interval_a_menit": 3,
+            "alat_b": "bel B",
+            "interval_b_menit": 14
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan bel A setiap 3 menit dan bel B setiap 14 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: bel A berlabel setiap 3 menit dan bel B berlabel setiap 14 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1712,7 +1928,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "7be74142595ad9f3b8d9fc8bb89b6b2a53966af4aa03c9148161bcea056ee248"
+        "source_hash": "4e51c35e13eb5d3ac73244cbe2c32f1a6654b12f88efc3397eacbcc5f835bd73"
       }
     },
     {
@@ -1724,7 +1940,7 @@
       "jawaban": 12,
       "panduan": "KPK(6, 12) = 12 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan lampu A setiap 6 menit dan lampu B setiap 12 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: lampu A berlabel setiap 6 menit dan lampu B berlabel setiap 12 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1732,8 +1948,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan lampu A setiap 6 menit dan lampu B setiap 12 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "62b5bbdfb309d2d068bb5d5c1f7d45bcfd6c88850885c2cafb41f626abf36034",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Rafi di samping dua alat sinyal: lampu A berlabel setiap 6 menit dan lampu B berlabel setiap 12 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "1954d07d7c6d699f52f4f73daf9b972dc50bf219bcd3e037fb702be8a20c83db",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1749,9 +1965,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Rafi menyalakan lampu A setiap 6 menit dan lampu B setiap 12 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Rafi",
+            "alat_a": "lampu A",
+            "interval_a_menit": 6,
+            "alat_b": "lampu B",
+            "interval_b_menit": 12
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Rafi menyalakan lampu A setiap 6 menit dan lampu B setiap 12 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Rafi di samping dua alat sinyal: lampu A berlabel setiap 6 menit dan lampu B berlabel setiap 12 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1759,7 +1981,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "4b8da5cba557130eb5e178893d6939c8a50178d978a7eddba09ae2fcda25f185"
+        "source_hash": "4d8205bf1c44f8a9b48cf445804b27148e55e797fd37487bec3d934685e691ff"
       }
     },
     {
@@ -1771,7 +1993,7 @@
       "jawaban": 60,
       "panduan": "KPK(4, 15) = 60 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan bel A setiap 4 menit dan bel B setiap 15 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: bel A berlabel setiap 4 menit dan bel B berlabel setiap 15 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1779,8 +2001,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan bel A setiap 4 menit dan bel B setiap 15 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "cae1f1a0fd3729139d4d575ab1b47421c3020bb965fcf3e8161b14db8b7d363a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti di samping dua alat sinyal: bel A berlabel setiap 4 menit dan bel B berlabel setiap 15 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "453754220133d74b6ee1d36e614f644849e0016a79c25411f2ea99f1c93b6cc2",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1796,9 +2018,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti menyalakan bel A setiap 4 menit dan bel B setiap 15 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Siti",
+            "alat_a": "bel A",
+            "interval_a_menit": 4,
+            "alat_b": "bel B",
+            "interval_b_menit": 15
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan bel A setiap 4 menit dan bel B setiap 15 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: bel A berlabel setiap 4 menit dan bel B berlabel setiap 15 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1806,7 +2034,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "713ee688a21fb6a4155495255863500b9e820aee124d7cdd74521d2cfac8dc50"
+        "source_hash": "14d8e1a586cb67f03fc1188d409d651d401be961d458dbc000c68572e30181d9"
       }
     },
     {
@@ -1818,7 +2046,7 @@
       "jawaban": 24,
       "panduan": "KPK(8, 12) = 24 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan lampu A setiap 8 menit dan lampu B setiap 12 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: lampu A berlabel setiap 8 menit dan lampu B berlabel setiap 12 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1826,8 +2054,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan lampu A setiap 8 menit dan lampu B setiap 12 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "185d2e58bad3f68b1dffeba75c71a1f3a11cb521e901d480cd7849ef25aaaed3",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti di samping dua alat sinyal: lampu A berlabel setiap 8 menit dan lampu B berlabel setiap 12 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e7190b1e2b0bdc038b005852e9595ae00d1d20222bf09232eb5ce03f51543528",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1843,9 +2071,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti menyalakan lampu A setiap 8 menit dan lampu B setiap 12 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Siti",
+            "alat_a": "lampu A",
+            "interval_a_menit": 8,
+            "alat_b": "lampu B",
+            "interval_b_menit": 12
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan lampu A setiap 8 menit dan lampu B setiap 12 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: lampu A berlabel setiap 8 menit dan lampu B berlabel setiap 12 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1853,7 +2087,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "ac87e4792e26ef328b3e76cec5bdd7f87117f26162b0ec3b6a212ab306360bba"
+        "source_hash": "0be9b6bfa7e23baddb290b70d25e72bbc2cdea156bceeef6e1a8c6966200da80"
       }
     },
     {
@@ -1865,7 +2099,7 @@
       "jawaban": 60,
       "panduan": "KPK(5, 12) = 60 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan lampu A setiap 5 menit dan lampu B setiap 12 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+      "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: lampu A berlabel setiap 5 menit dan lampu B berlabel setiap 12 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1873,8 +2107,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan lampu A setiap 5 menit dan lampu B setiap 12 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "2788484707130dc24e5c40c6d3f1f5512e733076dccfafdf4243b1bec2bf67f1",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Panel cerita menampilkan Siti di samping dua alat sinyal: lampu A berlabel setiap 5 menit dan lampu B berlabel setiap 12 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "01037dab792943e39d488ea67d5db1b1cb297259b45663a6fe2c931e283cb9d7",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1890,9 +2124,15 @@
         "template": "c_lcm_gcf_problems",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Siti menyalakan lampu A setiap 5 menit dan lampu B setiap 12 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?"
+          "sinyal_berulang": {
+            "tokoh": "Siti",
+            "alat_a": "lampu A",
+            "interval_a_menit": 5,
+            "alat_b": "lampu B",
+            "interval_b_menit": 12
+          }
         },
-        "deskripsi_gambar": "Panel cerita menampilkan seluruh stimulus secara persis: Siti menyalakan lampu A setiap 5 menit dan lampu B setiap 12 menit. Jika keduanya dinyalakan bersamaan, setelah berapa menit keduanya akan menyala bersama untuk pertama kali?. Ilustrasikan hanya orang atau benda yang disebut; jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.",
+        "deskripsi_gambar": "Panel cerita menampilkan Siti di samping dua alat sinyal: lampu A berlabel setiap 5 menit dan lampu B berlabel setiap 12 menit. Jangan menampilkan pertanyaan, jadwal pertemuan, atau waktu hasil hitung.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1900,7 +2140,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "c1a71db41db151e60a464fd8e2c46b6095fde2a42692c182c902b3cc7454d860"
+        "source_hash": "77c420c44aca1a631e30bdd1202eb4cceb129538bcb4f6bf194cf65bdf7baf61"
       }
     }
   ]
