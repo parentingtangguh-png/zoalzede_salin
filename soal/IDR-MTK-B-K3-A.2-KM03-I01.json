@@ -9,10 +9,18 @@
       "no": 1,
       "objek": "hati",
       "unit": 2,
-      "teks": "Susunan pola hati dengan 2 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "hati",
+        "unit": 2,
+        "n_grup": 4,
+        "posisi_kosong": [
+          1
+        ]
+      },
+      "teks": "Susunan pola hati dengan 2 per kelompok (4 kelompok, 8 posisi): posisi ke-1 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "hati sesuai aturan 2 per kelompok",
-      "panduan": "Tampilkan susunan pola hati (2 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola hati (2 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-1 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan hati sesuai aturan pola (2 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -40,7 +48,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola hati dengan 2 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola hati dengan 2 per kelompok (4 kelompok, 8 posisi): posisi ke-1 kosong.",
+          "pola": {
+            "objek": "hati",
+            "unit": 2,
+            "n_grup": 4,
+            "posisi_kosong": [
+              1
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -50,7 +66,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "da5099de8969824d04f7b3ab08f7c2deca04296adf66ed8b9b5285cff02bbd01"
+        "source_hash": "6221a11b873a749f05a707d56e657846fda2287b289408a9f537a94690cdf8bb"
       }
     },
     {
@@ -59,10 +75,18 @@
       "no": 2,
       "objek": "segitiga",
       "unit": 2,
-      "teks": "Susunan pola segitiga dengan 2 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "segitiga",
+        "unit": 2,
+        "n_grup": 4,
+        "posisi_kosong": [
+          5
+        ]
+      },
+      "teks": "Susunan pola segitiga dengan 2 per kelompok (4 kelompok, 8 posisi): posisi ke-5 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "segitiga sesuai aturan 2 per kelompok",
-      "panduan": "Tampilkan susunan pola segitiga (2 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola segitiga (2 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-5 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan segitiga sesuai aturan pola (2 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -90,7 +114,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola segitiga dengan 2 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola segitiga dengan 2 per kelompok (4 kelompok, 8 posisi): posisi ke-5 kosong.",
+          "pola": {
+            "objek": "segitiga",
+            "unit": 2,
+            "n_grup": 4,
+            "posisi_kosong": [
+              5
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -100,7 +132,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "39f909e611ad3738ee800d0ed8b53c53a3cf20c95321484eecf04672735c45f9"
+        "source_hash": "9e732a5911076e0627f365507f9eaa8d02dba59589a1d2de245acf7daf6c3205"
       }
     },
     {
@@ -109,10 +141,18 @@
       "no": 3,
       "objek": "persegi",
       "unit": 3,
-      "teks": "Susunan pola persegi dengan 3 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "persegi",
+        "unit": 3,
+        "n_grup": 4,
+        "posisi_kosong": [
+          2
+        ]
+      },
+      "teks": "Susunan pola persegi dengan 3 per kelompok (4 kelompok, 12 posisi): posisi ke-2 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "persegi sesuai aturan 3 per kelompok",
-      "panduan": "Tampilkan susunan pola persegi (3 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola persegi (3 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-2 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan persegi sesuai aturan pola (3 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -140,7 +180,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola persegi dengan 3 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola persegi dengan 3 per kelompok (4 kelompok, 12 posisi): posisi ke-2 kosong.",
+          "pola": {
+            "objek": "persegi",
+            "unit": 3,
+            "n_grup": 4,
+            "posisi_kosong": [
+              2
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -150,7 +198,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "12e118984fb2b9324d57cbf9b596744749a764edf6897ceabc08ef50ec592070"
+        "source_hash": "1b385e965c8374f6624c8e37afb0f509513d859c8b5b75fec588c3290bc5bae3"
       }
     },
     {
@@ -159,10 +207,18 @@
       "no": 4,
       "objek": "segitiga",
       "unit": 3,
-      "teks": "Susunan pola segitiga dengan 3 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "segitiga",
+        "unit": 3,
+        "n_grup": 4,
+        "posisi_kosong": [
+          8
+        ]
+      },
+      "teks": "Susunan pola segitiga dengan 3 per kelompok (4 kelompok, 12 posisi): posisi ke-8 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "segitiga sesuai aturan 3 per kelompok",
-      "panduan": "Tampilkan susunan pola segitiga (3 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola segitiga (3 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-8 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan segitiga sesuai aturan pola (3 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -190,7 +246,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola segitiga dengan 3 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola segitiga dengan 3 per kelompok (4 kelompok, 12 posisi): posisi ke-8 kosong.",
+          "pola": {
+            "objek": "segitiga",
+            "unit": 3,
+            "n_grup": 4,
+            "posisi_kosong": [
+              8
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -200,7 +264,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "f0e927b6e1ef910bf40dc23e437871bd827fff29e603d14a0526650c76854175"
+        "source_hash": "1da794167d2724d692ada179d0cadd2333c03eb0f9758b9f61d8f8ac1a1b0ce7"
       }
     },
     {
@@ -209,10 +273,18 @@
       "no": 5,
       "objek": "hati",
       "unit": 3,
-      "teks": "Susunan pola hati dengan 3 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "hati",
+        "unit": 3,
+        "n_grup": 4,
+        "posisi_kosong": [
+          10
+        ]
+      },
+      "teks": "Susunan pola hati dengan 3 per kelompok (4 kelompok, 12 posisi): posisi ke-10 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "hati sesuai aturan 3 per kelompok",
-      "panduan": "Tampilkan susunan pola hati (3 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola hati (3 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-10 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan hati sesuai aturan pola (3 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -240,7 +312,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola hati dengan 3 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola hati dengan 3 per kelompok (4 kelompok, 12 posisi): posisi ke-10 kosong.",
+          "pola": {
+            "objek": "hati",
+            "unit": 3,
+            "n_grup": 4,
+            "posisi_kosong": [
+              10
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -250,7 +330,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "75eaac4ca929c3da49b1df480f1c92bbf8cf714fdcef3109e59295c285dda5ee"
+        "source_hash": "6f066369e890fad62d15b8ddabcc6c8e7e4ffeec1382460cd834a3f9a17c3e2b"
       }
     },
     {
@@ -259,10 +339,18 @@
       "no": 6,
       "objek": "bintang",
       "unit": 3,
-      "teks": "Susunan pola bintang dengan 3 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "bintang",
+        "unit": 3,
+        "n_grup": 4,
+        "posisi_kosong": [
+          4
+        ]
+      },
+      "teks": "Susunan pola bintang dengan 3 per kelompok (4 kelompok, 12 posisi): posisi ke-4 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "bintang sesuai aturan 3 per kelompok",
-      "panduan": "Tampilkan susunan pola bintang (3 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola bintang (3 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-4 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan bintang sesuai aturan pola (3 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -290,7 +378,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola bintang dengan 3 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola bintang dengan 3 per kelompok (4 kelompok, 12 posisi): posisi ke-4 kosong.",
+          "pola": {
+            "objek": "bintang",
+            "unit": 3,
+            "n_grup": 4,
+            "posisi_kosong": [
+              4
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -300,7 +396,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "6cfbc8b833bc2e394682ada553d25cd762b42ac01c1fe620b3d399abc9faa0ea"
+        "source_hash": "354b3b0cb215880a420f6f92fbbac934d9abea62fe0d6fb7681d36a5d40f64cd"
       }
     },
     {
@@ -309,10 +405,18 @@
       "no": 7,
       "objek": "bintang",
       "unit": 2,
-      "teks": "Susunan pola bintang dengan 2 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "bintang",
+        "unit": 2,
+        "n_grup": 4,
+        "posisi_kosong": [
+          4
+        ]
+      },
+      "teks": "Susunan pola bintang dengan 2 per kelompok (4 kelompok, 8 posisi): posisi ke-4 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "bintang sesuai aturan 2 per kelompok",
-      "panduan": "Tampilkan susunan pola bintang (2 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola bintang (2 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-4 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan bintang sesuai aturan pola (2 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -340,7 +444,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola bintang dengan 2 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola bintang dengan 2 per kelompok (4 kelompok, 8 posisi): posisi ke-4 kosong.",
+          "pola": {
+            "objek": "bintang",
+            "unit": 2,
+            "n_grup": 4,
+            "posisi_kosong": [
+              4
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -350,7 +462,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "2ca55d769a8161b8f3eb14257253febf2426f613d2a95a2f5be1e451515494ca"
+        "source_hash": "1af516a8d2bfd3c173928ab0d60f424d46b787e0bd272d25b23c4a2316327a55"
       }
     },
     {
@@ -359,10 +471,18 @@
       "no": 8,
       "objek": "lingkaran",
       "unit": 2,
-      "teks": "Susunan pola lingkaran dengan 2 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "lingkaran",
+        "unit": 2,
+        "n_grup": 4,
+        "posisi_kosong": [
+          3
+        ]
+      },
+      "teks": "Susunan pola lingkaran dengan 2 per kelompok (4 kelompok, 8 posisi): posisi ke-3 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "lingkaran sesuai aturan 2 per kelompok",
-      "panduan": "Tampilkan susunan pola lingkaran (2 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola lingkaran (2 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-3 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan lingkaran sesuai aturan pola (2 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -390,7 +510,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola lingkaran dengan 2 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola lingkaran dengan 2 per kelompok (4 kelompok, 8 posisi): posisi ke-3 kosong.",
+          "pola": {
+            "objek": "lingkaran",
+            "unit": 2,
+            "n_grup": 4,
+            "posisi_kosong": [
+              3
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -400,7 +528,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "eb845b9fa28c127478c171a0e08ab5f772fd6181d2aa4ffd10bca40e5d6b0f33"
+        "source_hash": "2ba43a208d18ce3d718dd588af29db24b093f53c0285c458da64aefef75f02ab"
       }
     },
     {
@@ -409,10 +537,18 @@
       "no": 9,
       "objek": "lingkaran",
       "unit": 3,
-      "teks": "Susunan pola lingkaran dengan 3 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "lingkaran",
+        "unit": 3,
+        "n_grup": 4,
+        "posisi_kosong": [
+          10
+        ]
+      },
+      "teks": "Susunan pola lingkaran dengan 3 per kelompok (4 kelompok, 12 posisi): posisi ke-10 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "lingkaran sesuai aturan 3 per kelompok",
-      "panduan": "Tampilkan susunan pola lingkaran (3 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola lingkaran (3 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-10 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan lingkaran sesuai aturan pola (3 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -440,7 +576,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola lingkaran dengan 3 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola lingkaran dengan 3 per kelompok (4 kelompok, 12 posisi): posisi ke-10 kosong.",
+          "pola": {
+            "objek": "lingkaran",
+            "unit": 3,
+            "n_grup": 4,
+            "posisi_kosong": [
+              10
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -450,7 +594,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "d0431fd85cd2ffa3be6cb2574782bbfcdaf1f2ffa9fe11ab8b3f2872dbfed545"
+        "source_hash": "f4e170712a4937b466de85a4563674a644578cb4786b88d61e057dd38a4455f8"
       }
     },
     {
@@ -459,10 +603,18 @@
       "no": 10,
       "objek": "persegi",
       "unit": 2,
-      "teks": "Susunan pola persegi dengan 2 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "persegi",
+        "unit": 2,
+        "n_grup": 4,
+        "posisi_kosong": [
+          3
+        ]
+      },
+      "teks": "Susunan pola persegi dengan 2 per kelompok (4 kelompok, 8 posisi): posisi ke-3 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "persegi sesuai aturan 2 per kelompok",
-      "panduan": "Tampilkan susunan pola persegi (2 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola persegi (2 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-3 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan persegi sesuai aturan pola (2 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -490,7 +642,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola persegi dengan 2 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola persegi dengan 2 per kelompok (4 kelompok, 8 posisi): posisi ke-3 kosong.",
+          "pola": {
+            "objek": "persegi",
+            "unit": 2,
+            "n_grup": 4,
+            "posisi_kosong": [
+              3
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -500,7 +660,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "0a06ef46adb4daea97634f0d51216db1ff1d951e6c3e9d67447c9886d8538846"
+        "source_hash": "eac9ce9c7df4f5edfe5fd37df2ff2fc97df4d5fecb6b19c3c4f607f6b39e176f"
       }
     },
     {
@@ -509,10 +669,18 @@
       "no": 1,
       "objek": "bintang",
       "unit": 5,
-      "teks": "Susunan pola bintang dengan 5 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "bintang",
+        "unit": 5,
+        "n_grup": 4,
+        "posisi_kosong": [
+          14
+        ]
+      },
+      "teks": "Susunan pola bintang dengan 5 per kelompok (4 kelompok, 20 posisi): posisi ke-14 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "bintang sesuai aturan 5 per kelompok",
-      "panduan": "Tampilkan susunan pola bintang (5 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola bintang (5 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-14 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan bintang sesuai aturan pola (5 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -541,7 +709,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola bintang dengan 5 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola bintang dengan 5 per kelompok (4 kelompok, 20 posisi): posisi ke-14 kosong.",
+          "pola": {
+            "objek": "bintang",
+            "unit": 5,
+            "n_grup": 4,
+            "posisi_kosong": [
+              14
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -551,7 +727,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "2879bf22f31e15d3c3c0767b77e302eec4c3668db61c8c1dfbf735e767b1e73c"
+        "source_hash": "0be54f6a5d29d2a2acf61fcbb3a4492f9cbbcac2edab4aa112c99e1a3922d48e"
       }
     },
     {
@@ -560,10 +736,18 @@
       "no": 2,
       "objek": "hati",
       "unit": 4,
-      "teks": "Susunan pola hati dengan 4 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "hati",
+        "unit": 4,
+        "n_grup": 4,
+        "posisi_kosong": [
+          4
+        ]
+      },
+      "teks": "Susunan pola hati dengan 4 per kelompok (4 kelompok, 16 posisi): posisi ke-4 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "hati sesuai aturan 4 per kelompok",
-      "panduan": "Tampilkan susunan pola hati (4 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola hati (4 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-4 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan hati sesuai aturan pola (4 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -592,7 +776,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola hati dengan 4 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola hati dengan 4 per kelompok (4 kelompok, 16 posisi): posisi ke-4 kosong.",
+          "pola": {
+            "objek": "hati",
+            "unit": 4,
+            "n_grup": 4,
+            "posisi_kosong": [
+              4
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -602,7 +794,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "4c2d67add672f2caf73be64eb2960da638927f6156295e2f944fd1d03423dbff"
+        "source_hash": "d9c47a4f63609053750c12172233ccf66ae92a20fdf43308cca7a3ff42b4da7e"
       }
     },
     {
@@ -611,10 +803,18 @@
       "no": 3,
       "objek": "bintang",
       "unit": 6,
-      "teks": "Susunan pola bintang dengan 6 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "bintang",
+        "unit": 6,
+        "n_grup": 4,
+        "posisi_kosong": [
+          16
+        ]
+      },
+      "teks": "Susunan pola bintang dengan 6 per kelompok (4 kelompok, 24 posisi): posisi ke-16 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "bintang sesuai aturan 6 per kelompok",
-      "panduan": "Tampilkan susunan pola bintang (6 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola bintang (6 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-16 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan bintang sesuai aturan pola (6 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -643,7 +843,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola bintang dengan 6 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola bintang dengan 6 per kelompok (4 kelompok, 24 posisi): posisi ke-16 kosong.",
+          "pola": {
+            "objek": "bintang",
+            "unit": 6,
+            "n_grup": 4,
+            "posisi_kosong": [
+              16
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -653,7 +861,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "de17dfed5e441ebe6ee119947760010805631c4b961b7b6c77b69a11848f494a"
+        "source_hash": "14e67d17a3c17bd12d255482b457870589074c70302eb1af86c33b03a06f9a14"
       }
     },
     {
@@ -662,10 +870,18 @@
       "no": 4,
       "objek": "persegi",
       "unit": 4,
-      "teks": "Susunan pola persegi dengan 4 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "persegi",
+        "unit": 4,
+        "n_grup": 4,
+        "posisi_kosong": [
+          9
+        ]
+      },
+      "teks": "Susunan pola persegi dengan 4 per kelompok (4 kelompok, 16 posisi): posisi ke-9 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "persegi sesuai aturan 4 per kelompok",
-      "panduan": "Tampilkan susunan pola persegi (4 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola persegi (4 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-9 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan persegi sesuai aturan pola (4 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -694,7 +910,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola persegi dengan 4 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola persegi dengan 4 per kelompok (4 kelompok, 16 posisi): posisi ke-9 kosong.",
+          "pola": {
+            "objek": "persegi",
+            "unit": 4,
+            "n_grup": 4,
+            "posisi_kosong": [
+              9
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -704,7 +928,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "6534c73a04bb45bb5e1a4de6d516761857939bed6ac4fd2e3ff74ce1784ef111"
+        "source_hash": "dc75f2d601cf2e980a558c3dcff2d4872579825d94912d357daf63e885e9250b"
       }
     },
     {
@@ -713,10 +937,18 @@
       "no": 5,
       "objek": "hati",
       "unit": 6,
-      "teks": "Susunan pola hati dengan 6 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "hati",
+        "unit": 6,
+        "n_grup": 4,
+        "posisi_kosong": [
+          10
+        ]
+      },
+      "teks": "Susunan pola hati dengan 6 per kelompok (4 kelompok, 24 posisi): posisi ke-10 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "hati sesuai aturan 6 per kelompok",
-      "panduan": "Tampilkan susunan pola hati (6 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola hati (6 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-10 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan hati sesuai aturan pola (6 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -745,7 +977,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola hati dengan 6 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola hati dengan 6 per kelompok (4 kelompok, 24 posisi): posisi ke-10 kosong.",
+          "pola": {
+            "objek": "hati",
+            "unit": 6,
+            "n_grup": 4,
+            "posisi_kosong": [
+              10
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -755,7 +995,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "7b4ead1d9485e8c8f1070673b960289f80e3e3ea3d8e95508650db3456e80578"
+        "source_hash": "d55bdf3e35db084ecfda22fcc7baae7c75d6c0964d3e036c23b1498c3ad093ff"
       }
     },
     {
@@ -764,10 +1004,18 @@
       "no": 6,
       "objek": "lingkaran",
       "unit": 4,
-      "teks": "Susunan pola lingkaran dengan 4 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "lingkaran",
+        "unit": 4,
+        "n_grup": 4,
+        "posisi_kosong": [
+          12
+        ]
+      },
+      "teks": "Susunan pola lingkaran dengan 4 per kelompok (4 kelompok, 16 posisi): posisi ke-12 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "lingkaran sesuai aturan 4 per kelompok",
-      "panduan": "Tampilkan susunan pola lingkaran (4 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola lingkaran (4 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-12 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan lingkaran sesuai aturan pola (4 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -796,7 +1044,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola lingkaran dengan 4 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola lingkaran dengan 4 per kelompok (4 kelompok, 16 posisi): posisi ke-12 kosong.",
+          "pola": {
+            "objek": "lingkaran",
+            "unit": 4,
+            "n_grup": 4,
+            "posisi_kosong": [
+              12
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -806,7 +1062,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "ce0e449731b3c8e8b568a9a55c08c8667a0bfb8e6e29537a320fc64ecfed3e2e"
+        "source_hash": "08fd108f06ff4ef75807e6f69d1686484ce093a486b27be3fdfd8d5a2e7072b5"
       }
     },
     {
@@ -815,10 +1071,18 @@
       "no": 7,
       "objek": "segitiga",
       "unit": 4,
-      "teks": "Susunan pola segitiga dengan 4 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "segitiga",
+        "unit": 4,
+        "n_grup": 4,
+        "posisi_kosong": [
+          14
+        ]
+      },
+      "teks": "Susunan pola segitiga dengan 4 per kelompok (4 kelompok, 16 posisi): posisi ke-14 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "segitiga sesuai aturan 4 per kelompok",
-      "panduan": "Tampilkan susunan pola segitiga (4 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola segitiga (4 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-14 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan segitiga sesuai aturan pola (4 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -847,7 +1111,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola segitiga dengan 4 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola segitiga dengan 4 per kelompok (4 kelompok, 16 posisi): posisi ke-14 kosong.",
+          "pola": {
+            "objek": "segitiga",
+            "unit": 4,
+            "n_grup": 4,
+            "posisi_kosong": [
+              14
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -857,7 +1129,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "7f784d30e48cde731f74701e95e11399555b8853dd7ccdfaad0faef18492219c"
+        "source_hash": "4a620e4c53a29b9b1ba1e64a07e2532bc8bb7f77a2e8f366f3442393c435ccf3"
       }
     },
     {
@@ -866,10 +1138,18 @@
       "no": 8,
       "objek": "hati",
       "unit": 5,
-      "teks": "Susunan pola hati dengan 5 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "hati",
+        "unit": 5,
+        "n_grup": 4,
+        "posisi_kosong": [
+          1
+        ]
+      },
+      "teks": "Susunan pola hati dengan 5 per kelompok (4 kelompok, 20 posisi): posisi ke-1 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "hati sesuai aturan 5 per kelompok",
-      "panduan": "Tampilkan susunan pola hati (5 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola hati (5 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-1 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan hati sesuai aturan pola (5 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -898,7 +1178,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola hati dengan 5 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola hati dengan 5 per kelompok (4 kelompok, 20 posisi): posisi ke-1 kosong.",
+          "pola": {
+            "objek": "hati",
+            "unit": 5,
+            "n_grup": 4,
+            "posisi_kosong": [
+              1
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -908,7 +1196,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "ef097218a452f81b5ea55b62fe71b6e44eda25c170edb3c10e45ed68e8a52201"
+        "source_hash": "920740c8e31e455e6c40de6dce407e5c430929c16dae93aec5c3aa6e52e14b42"
       }
     },
     {
@@ -917,10 +1205,18 @@
       "no": 9,
       "objek": "lingkaran",
       "unit": 5,
-      "teks": "Susunan pola lingkaran dengan 5 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "lingkaran",
+        "unit": 5,
+        "n_grup": 4,
+        "posisi_kosong": [
+          14
+        ]
+      },
+      "teks": "Susunan pola lingkaran dengan 5 per kelompok (4 kelompok, 20 posisi): posisi ke-14 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "lingkaran sesuai aturan 5 per kelompok",
-      "panduan": "Tampilkan susunan pola lingkaran (5 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola lingkaran (5 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-14 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan lingkaran sesuai aturan pola (5 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -949,7 +1245,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola lingkaran dengan 5 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola lingkaran dengan 5 per kelompok (4 kelompok, 20 posisi): posisi ke-14 kosong.",
+          "pola": {
+            "objek": "lingkaran",
+            "unit": 5,
+            "n_grup": 4,
+            "posisi_kosong": [
+              14
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -959,7 +1263,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "a8f60567243a1a899b33fe95d3da211371af9cdb64a3b1f4b6a751f6596ec868"
+        "source_hash": "2206630c55d2fa4d0862c7859c8575e8f8595a95c1be1e2a80f59e372b9742c3"
       }
     },
     {
@@ -968,10 +1272,18 @@
       "no": 10,
       "objek": "persegi",
       "unit": 5,
-      "teks": "Susunan pola persegi dengan 5 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "persegi",
+        "unit": 5,
+        "n_grup": 4,
+        "posisi_kosong": [
+          5
+        ]
+      },
+      "teks": "Susunan pola persegi dengan 5 per kelompok (4 kelompok, 20 posisi): posisi ke-5 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "persegi sesuai aturan 5 per kelompok",
-      "panduan": "Tampilkan susunan pola persegi (5 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola persegi (5 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-5 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan persegi sesuai aturan pola (5 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -1000,7 +1312,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola persegi dengan 5 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola persegi dengan 5 per kelompok (4 kelompok, 20 posisi): posisi ke-5 kosong.",
+          "pola": {
+            "objek": "persegi",
+            "unit": 5,
+            "n_grup": 4,
+            "posisi_kosong": [
+              5
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -1010,7 +1330,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "65a42c2cf393427eb75a15ec866ef7ddf733d65ae5257f7ffaecbd2d9dae0640"
+        "source_hash": "3eeeceae337c11fddfa9c1c383c8b7c86530304e68377bf08aa49bc35d06fb40"
       }
     },
     {
@@ -1019,10 +1339,18 @@
       "no": 1,
       "objek": "segitiga",
       "unit": 9,
-      "teks": "Susunan pola segitiga dengan 9 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "segitiga",
+        "unit": 9,
+        "n_grup": 4,
+        "posisi_kosong": [
+          31
+        ]
+      },
+      "teks": "Susunan pola segitiga dengan 9 per kelompok (4 kelompok, 36 posisi): posisi ke-31 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "segitiga sesuai aturan 9 per kelompok",
-      "panduan": "Tampilkan susunan pola segitiga (9 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola segitiga (9 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-31 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan segitiga sesuai aturan pola (9 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -1051,7 +1379,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola segitiga dengan 9 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola segitiga dengan 9 per kelompok (4 kelompok, 36 posisi): posisi ke-31 kosong.",
+          "pola": {
+            "objek": "segitiga",
+            "unit": 9,
+            "n_grup": 4,
+            "posisi_kosong": [
+              31
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -1061,7 +1397,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "a574d87dd7d106e115ca8f68c248d4ab7b976f70db0d42db900d1ad6034d6435"
+        "source_hash": "efa99d2793bcbb319335348314587be379b1beeb806e263afbda68cb089bede7"
       }
     },
     {
@@ -1070,10 +1406,18 @@
       "no": 2,
       "objek": "persegi",
       "unit": 9,
-      "teks": "Susunan pola persegi dengan 9 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "persegi",
+        "unit": 9,
+        "n_grup": 4,
+        "posisi_kosong": [
+          3
+        ]
+      },
+      "teks": "Susunan pola persegi dengan 9 per kelompok (4 kelompok, 36 posisi): posisi ke-3 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "persegi sesuai aturan 9 per kelompok",
-      "panduan": "Tampilkan susunan pola persegi (9 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola persegi (9 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-3 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan persegi sesuai aturan pola (9 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -1102,7 +1446,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola persegi dengan 9 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola persegi dengan 9 per kelompok (4 kelompok, 36 posisi): posisi ke-3 kosong.",
+          "pola": {
+            "objek": "persegi",
+            "unit": 9,
+            "n_grup": 4,
+            "posisi_kosong": [
+              3
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -1112,7 +1464,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "d70ca29a27b0797fb2a3efedb6fe61622fe26d429353c6bc79a7807d02644ea6"
+        "source_hash": "135846b7cab4e221364e0f2b6da8af1048daea6105d33926254ce3798ff519c4"
       }
     },
     {
@@ -1121,10 +1473,18 @@
       "no": 3,
       "objek": "segitiga",
       "unit": 7,
-      "teks": "Susunan pola segitiga dengan 7 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "segitiga",
+        "unit": 7,
+        "n_grup": 4,
+        "posisi_kosong": [
+          22
+        ]
+      },
+      "teks": "Susunan pola segitiga dengan 7 per kelompok (4 kelompok, 28 posisi): posisi ke-22 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "segitiga sesuai aturan 7 per kelompok",
-      "panduan": "Tampilkan susunan pola segitiga (7 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola segitiga (7 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-22 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan segitiga sesuai aturan pola (7 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -1153,7 +1513,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola segitiga dengan 7 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola segitiga dengan 7 per kelompok (4 kelompok, 28 posisi): posisi ke-22 kosong.",
+          "pola": {
+            "objek": "segitiga",
+            "unit": 7,
+            "n_grup": 4,
+            "posisi_kosong": [
+              22
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -1163,7 +1531,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "c2c4a8d69922136d360431b358e4875a18bfae62c5a37dc81faf7e0655a58e64"
+        "source_hash": "4cf392b09e641ddb250263b2eaa8403c94db3410b319b25a4e5db0b5a263b071"
       }
     },
     {
@@ -1172,10 +1540,18 @@
       "no": 4,
       "objek": "persegi",
       "unit": 8,
-      "teks": "Susunan pola persegi dengan 8 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "persegi",
+        "unit": 8,
+        "n_grup": 4,
+        "posisi_kosong": [
+          29
+        ]
+      },
+      "teks": "Susunan pola persegi dengan 8 per kelompok (4 kelompok, 32 posisi): posisi ke-29 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "persegi sesuai aturan 8 per kelompok",
-      "panduan": "Tampilkan susunan pola persegi (8 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola persegi (8 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-29 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan persegi sesuai aturan pola (8 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -1204,7 +1580,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola persegi dengan 8 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola persegi dengan 8 per kelompok (4 kelompok, 32 posisi): posisi ke-29 kosong.",
+          "pola": {
+            "objek": "persegi",
+            "unit": 8,
+            "n_grup": 4,
+            "posisi_kosong": [
+              29
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -1214,7 +1598,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "a9bb45da99b8a019c4298d2a35ff298b8cdd6d954da33e8b0f77dbc8b002c78f"
+        "source_hash": "c48fc9d71796e6b93476e4824bb9e23d8fca5e76ccf22d2da7513b92803f250d"
       }
     },
     {
@@ -1223,10 +1607,18 @@
       "no": 5,
       "objek": "bintang",
       "unit": 8,
-      "teks": "Susunan pola bintang dengan 8 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "bintang",
+        "unit": 8,
+        "n_grup": 4,
+        "posisi_kosong": [
+          15
+        ]
+      },
+      "teks": "Susunan pola bintang dengan 8 per kelompok (4 kelompok, 32 posisi): posisi ke-15 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "bintang sesuai aturan 8 per kelompok",
-      "panduan": "Tampilkan susunan pola bintang (8 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola bintang (8 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-15 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan bintang sesuai aturan pola (8 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -1255,7 +1647,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola bintang dengan 8 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola bintang dengan 8 per kelompok (4 kelompok, 32 posisi): posisi ke-15 kosong.",
+          "pola": {
+            "objek": "bintang",
+            "unit": 8,
+            "n_grup": 4,
+            "posisi_kosong": [
+              15
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -1265,7 +1665,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "46fa80fd757ea322fcf67aca645bda205681a84eed57139f4e5f26ea0b47e511"
+        "source_hash": "caeb12480756fc5cb424edb6684be99d1e7317703b81db92215276497499c3ff"
       }
     },
     {
@@ -1274,10 +1674,18 @@
       "no": 6,
       "objek": "hati",
       "unit": 7,
-      "teks": "Susunan pola hati dengan 7 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "hati",
+        "unit": 7,
+        "n_grup": 4,
+        "posisi_kosong": [
+          4
+        ]
+      },
+      "teks": "Susunan pola hati dengan 7 per kelompok (4 kelompok, 28 posisi): posisi ke-4 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "hati sesuai aturan 7 per kelompok",
-      "panduan": "Tampilkan susunan pola hati (7 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola hati (7 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-4 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan hati sesuai aturan pola (7 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -1306,7 +1714,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola hati dengan 7 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola hati dengan 7 per kelompok (4 kelompok, 28 posisi): posisi ke-4 kosong.",
+          "pola": {
+            "objek": "hati",
+            "unit": 7,
+            "n_grup": 4,
+            "posisi_kosong": [
+              4
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -1316,7 +1732,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "26445eb94a7e9d67f15c7d6916e37e2258c4d02a73c336dfd2e8c709910702e0"
+        "source_hash": "88f507242140fc5c35470ec9f24bae6bfe0ba3c7afa5f0db760e2ba237775d84"
       }
     },
     {
@@ -1325,10 +1741,18 @@
       "no": 7,
       "objek": "hati",
       "unit": 8,
-      "teks": "Susunan pola hati dengan 8 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "hati",
+        "unit": 8,
+        "n_grup": 4,
+        "posisi_kosong": [
+          14
+        ]
+      },
+      "teks": "Susunan pola hati dengan 8 per kelompok (4 kelompok, 32 posisi): posisi ke-14 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "hati sesuai aturan 8 per kelompok",
-      "panduan": "Tampilkan susunan pola hati (8 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola hati (8 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-14 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan hati sesuai aturan pola (8 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -1357,7 +1781,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola hati dengan 8 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola hati dengan 8 per kelompok (4 kelompok, 32 posisi): posisi ke-14 kosong.",
+          "pola": {
+            "objek": "hati",
+            "unit": 8,
+            "n_grup": 4,
+            "posisi_kosong": [
+              14
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -1367,7 +1799,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "0379db2a51ee8ffd06532c4b8f043a205eba09c3b7b7b586d59f913841849217"
+        "source_hash": "bfe496ce5500c5141bad2df036635e1b91a998321124f1a7139b6389860ff63b"
       }
     },
     {
@@ -1376,10 +1808,18 @@
       "no": 8,
       "objek": "bintang",
       "unit": 7,
-      "teks": "Susunan pola bintang dengan 7 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "bintang",
+        "unit": 7,
+        "n_grup": 4,
+        "posisi_kosong": [
+          12
+        ]
+      },
+      "teks": "Susunan pola bintang dengan 7 per kelompok (4 kelompok, 28 posisi): posisi ke-12 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "bintang sesuai aturan 7 per kelompok",
-      "panduan": "Tampilkan susunan pola bintang (7 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola bintang (7 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-12 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan bintang sesuai aturan pola (7 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -1408,7 +1848,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola bintang dengan 7 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola bintang dengan 7 per kelompok (4 kelompok, 28 posisi): posisi ke-12 kosong.",
+          "pola": {
+            "objek": "bintang",
+            "unit": 7,
+            "n_grup": 4,
+            "posisi_kosong": [
+              12
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -1418,7 +1866,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "e3155c98411a767b4780accba9d3979554f697a36829f51019f1d220af1fbe4e"
+        "source_hash": "21b65286ab42ffeb8103731dd88fc717b79bbe02979bc2d7212ecb459d66d0d4"
       }
     },
     {
@@ -1427,10 +1875,18 @@
       "no": 9,
       "objek": "hati",
       "unit": 9,
-      "teks": "Susunan pola hati dengan 9 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "hati",
+        "unit": 9,
+        "n_grup": 4,
+        "posisi_kosong": [
+          20
+        ]
+      },
+      "teks": "Susunan pola hati dengan 9 per kelompok (4 kelompok, 36 posisi): posisi ke-20 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "hati sesuai aturan 9 per kelompok",
-      "panduan": "Tampilkan susunan pola hati (9 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola hati (9 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-20 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan hati sesuai aturan pola (9 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -1459,7 +1915,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola hati dengan 9 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola hati dengan 9 per kelompok (4 kelompok, 36 posisi): posisi ke-20 kosong.",
+          "pola": {
+            "objek": "hati",
+            "unit": 9,
+            "n_grup": 4,
+            "posisi_kosong": [
+              20
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -1469,7 +1933,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "ebcded34c56d391eec53172e94912464a3ed039c263635342af70cd28ba66be0"
+        "source_hash": "1f46524ba053cba9801a5d82b9e4a026c2d4d7b81671eb98f6b517661d7925a0"
       }
     },
     {
@@ -1478,10 +1942,18 @@
       "no": 10,
       "objek": "lingkaran",
       "unit": 7,
-      "teks": "Susunan pola lingkaran dengan 7 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "lingkaran",
+        "unit": 7,
+        "n_grup": 4,
+        "posisi_kosong": [
+          4
+        ]
+      },
+      "teks": "Susunan pola lingkaran dengan 7 per kelompok (4 kelompok, 28 posisi): posisi ke-4 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "lingkaran sesuai aturan 7 per kelompok",
-      "panduan": "Tampilkan susunan pola lingkaran (7 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola lingkaran (7 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-4 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan lingkaran sesuai aturan pola (7 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -1510,7 +1982,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola lingkaran dengan 7 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola lingkaran dengan 7 per kelompok (4 kelompok, 28 posisi): posisi ke-4 kosong.",
+          "pola": {
+            "objek": "lingkaran",
+            "unit": 7,
+            "n_grup": 4,
+            "posisi_kosong": [
+              4
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -1520,7 +2000,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "c760434f4512e7e67277f9d8fad9e17d3233e398fe1eef3e9572367ce9338688"
+        "source_hash": "d00cae38a6f7866cd3412235a20214d38e0da7f333413aa3fc453a3f64c2f598"
       }
     },
     {
@@ -1529,10 +2009,18 @@
       "no": 1,
       "objek": "lingkaran",
       "unit": 10,
-      "teks": "Susunan pola lingkaran dengan 10 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "lingkaran",
+        "unit": 10,
+        "n_grup": 4,
+        "posisi_kosong": [
+          28
+        ]
+      },
+      "teks": "Susunan pola lingkaran dengan 10 per kelompok (4 kelompok, 40 posisi): posisi ke-28 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "lingkaran sesuai aturan 10 per kelompok",
-      "panduan": "Tampilkan susunan pola lingkaran (10 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola lingkaran (10 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-28 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan lingkaran sesuai aturan pola (10 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -1560,7 +2048,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola lingkaran dengan 10 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola lingkaran dengan 10 per kelompok (4 kelompok, 40 posisi): posisi ke-28 kosong.",
+          "pola": {
+            "objek": "lingkaran",
+            "unit": 10,
+            "n_grup": 4,
+            "posisi_kosong": [
+              28
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -1570,7 +2066,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "7fd7e5ecdb8636a54c0f140b6a44e9f25be10a437317dcb87cc65b2cc3465868"
+        "source_hash": "aed661ef1bf83c764d5d02f59859fe243b812631050f259e1995a6d13af0ad26"
       }
     },
     {
@@ -1579,10 +2075,18 @@
       "no": 2,
       "objek": "persegi",
       "unit": 11,
-      "teks": "Susunan pola persegi dengan 11 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "persegi",
+        "unit": 11,
+        "n_grup": 4,
+        "posisi_kosong": [
+          10
+        ]
+      },
+      "teks": "Susunan pola persegi dengan 11 per kelompok (4 kelompok, 44 posisi): posisi ke-10 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "persegi sesuai aturan 11 per kelompok",
-      "panduan": "Tampilkan susunan pola persegi (11 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola persegi (11 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-10 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan persegi sesuai aturan pola (11 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -1610,7 +2114,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola persegi dengan 11 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola persegi dengan 11 per kelompok (4 kelompok, 44 posisi): posisi ke-10 kosong.",
+          "pola": {
+            "objek": "persegi",
+            "unit": 11,
+            "n_grup": 4,
+            "posisi_kosong": [
+              10
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -1620,7 +2132,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "82452cb0092199491017aaf291b5387d1c0655910a4ba471fcc18c362cd40573"
+        "source_hash": "316f79af0cbfc871d2951fe19e0fc2478329c25129fb918224b360289367cd7a"
       }
     },
     {
@@ -1629,10 +2141,18 @@
       "no": 3,
       "objek": "hati",
       "unit": 12,
-      "teks": "Susunan pola hati dengan 12 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "hati",
+        "unit": 12,
+        "n_grup": 4,
+        "posisi_kosong": [
+          39
+        ]
+      },
+      "teks": "Susunan pola hati dengan 12 per kelompok (4 kelompok, 48 posisi): posisi ke-39 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "hati sesuai aturan 12 per kelompok",
-      "panduan": "Tampilkan susunan pola hati (12 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola hati (12 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-39 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan hati sesuai aturan pola (12 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -1660,7 +2180,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola hati dengan 12 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola hati dengan 12 per kelompok (4 kelompok, 48 posisi): posisi ke-39 kosong.",
+          "pola": {
+            "objek": "hati",
+            "unit": 12,
+            "n_grup": 4,
+            "posisi_kosong": [
+              39
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -1670,7 +2198,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "469639a9b6332e7f6ba6c792a1b26fa1754a9e9facc0307ff339e28174de654d"
+        "source_hash": "6c0b53716891b49e26e07870e73bae3e56020c2ccc33cb3d6c6e469fb1dc35a8"
       }
     },
     {
@@ -1679,10 +2207,18 @@
       "no": 4,
       "objek": "segitiga",
       "unit": 10,
-      "teks": "Susunan pola segitiga dengan 10 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "segitiga",
+        "unit": 10,
+        "n_grup": 4,
+        "posisi_kosong": [
+          2
+        ]
+      },
+      "teks": "Susunan pola segitiga dengan 10 per kelompok (4 kelompok, 40 posisi): posisi ke-2 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "segitiga sesuai aturan 10 per kelompok",
-      "panduan": "Tampilkan susunan pola segitiga (10 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola segitiga (10 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-2 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan segitiga sesuai aturan pola (10 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -1710,7 +2246,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola segitiga dengan 10 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola segitiga dengan 10 per kelompok (4 kelompok, 40 posisi): posisi ke-2 kosong.",
+          "pola": {
+            "objek": "segitiga",
+            "unit": 10,
+            "n_grup": 4,
+            "posisi_kosong": [
+              2
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -1720,7 +2264,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "acea7ab56a028f2f1845f4239bc13bb7cb71cbc3641f9cb5fce7a6b06f82f7b9"
+        "source_hash": "dd4ec63619af8d6af7e12191d739922a3526fb529cfe46b2124112ba1d50b312"
       }
     },
     {
@@ -1729,10 +2273,18 @@
       "no": 5,
       "objek": "hati",
       "unit": 10,
-      "teks": "Susunan pola hati dengan 10 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "hati",
+        "unit": 10,
+        "n_grup": 4,
+        "posisi_kosong": [
+          34
+        ]
+      },
+      "teks": "Susunan pola hati dengan 10 per kelompok (4 kelompok, 40 posisi): posisi ke-34 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "hati sesuai aturan 10 per kelompok",
-      "panduan": "Tampilkan susunan pola hati (10 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola hati (10 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-34 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan hati sesuai aturan pola (10 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -1760,7 +2312,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola hati dengan 10 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola hati dengan 10 per kelompok (4 kelompok, 40 posisi): posisi ke-34 kosong.",
+          "pola": {
+            "objek": "hati",
+            "unit": 10,
+            "n_grup": 4,
+            "posisi_kosong": [
+              34
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -1770,7 +2330,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "c656a012c9b65bfab8dd6dcdf5804a98e6e6804d70cd09e5f36a6a4139875f6b"
+        "source_hash": "029bdc540068b1cdca4c5f093e9bc7a585ba6f09802e227fc80a0041c3982306"
       }
     },
     {
@@ -1779,10 +2339,18 @@
       "no": 6,
       "objek": "segitiga",
       "unit": 12,
-      "teks": "Susunan pola segitiga dengan 12 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "segitiga",
+        "unit": 12,
+        "n_grup": 4,
+        "posisi_kosong": [
+          37
+        ]
+      },
+      "teks": "Susunan pola segitiga dengan 12 per kelompok (4 kelompok, 48 posisi): posisi ke-37 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "segitiga sesuai aturan 12 per kelompok",
-      "panduan": "Tampilkan susunan pola segitiga (12 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola segitiga (12 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-37 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan segitiga sesuai aturan pola (12 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -1810,7 +2378,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola segitiga dengan 12 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola segitiga dengan 12 per kelompok (4 kelompok, 48 posisi): posisi ke-37 kosong.",
+          "pola": {
+            "objek": "segitiga",
+            "unit": 12,
+            "n_grup": 4,
+            "posisi_kosong": [
+              37
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -1820,7 +2396,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "7a9a9e2a23af47c2d141ca64c80d8c89a168aacd24dd7ce50624e6db0f08bf36"
+        "source_hash": "855093c92e48ba78d4748482f17be74e7ba3196667cdeee182130113687c45d6"
       }
     },
     {
@@ -1829,10 +2405,18 @@
       "no": 7,
       "objek": "persegi",
       "unit": 12,
-      "teks": "Susunan pola persegi dengan 12 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "persegi",
+        "unit": 12,
+        "n_grup": 4,
+        "posisi_kosong": [
+          21
+        ]
+      },
+      "teks": "Susunan pola persegi dengan 12 per kelompok (4 kelompok, 48 posisi): posisi ke-21 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "persegi sesuai aturan 12 per kelompok",
-      "panduan": "Tampilkan susunan pola persegi (12 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola persegi (12 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-21 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan persegi sesuai aturan pola (12 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -1860,7 +2444,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola persegi dengan 12 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola persegi dengan 12 per kelompok (4 kelompok, 48 posisi): posisi ke-21 kosong.",
+          "pola": {
+            "objek": "persegi",
+            "unit": 12,
+            "n_grup": 4,
+            "posisi_kosong": [
+              21
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -1870,7 +2462,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "eedd79fbc61fb48de1923141686759e420892c2a37a1b1324581981e487c6b1c"
+        "source_hash": "0ac2ba176cd66251f8deec266b4f4f5f50b4bf2ea7d527f4d1e0ee6c1eecf954"
       }
     },
     {
@@ -1879,10 +2471,18 @@
       "no": 8,
       "objek": "bintang",
       "unit": 11,
-      "teks": "Susunan pola bintang dengan 11 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "bintang",
+        "unit": 11,
+        "n_grup": 4,
+        "posisi_kosong": [
+          41
+        ]
+      },
+      "teks": "Susunan pola bintang dengan 11 per kelompok (4 kelompok, 44 posisi): posisi ke-41 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "bintang sesuai aturan 11 per kelompok",
-      "panduan": "Tampilkan susunan pola bintang (11 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola bintang (11 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-41 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan bintang sesuai aturan pola (11 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -1910,7 +2510,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola bintang dengan 11 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola bintang dengan 11 per kelompok (4 kelompok, 44 posisi): posisi ke-41 kosong.",
+          "pola": {
+            "objek": "bintang",
+            "unit": 11,
+            "n_grup": 4,
+            "posisi_kosong": [
+              41
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -1920,7 +2528,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "b0b8921280de28627777bb4e7e41097331ae89069fbf01bb3cf57f224aff42be"
+        "source_hash": "a0522be9e95a013c0da24a0d3df762b9b38b98a219c22a55c6d7ba14774935bf"
       }
     },
     {
@@ -1929,10 +2537,18 @@
       "no": 9,
       "objek": "lingkaran",
       "unit": 11,
-      "teks": "Susunan pola lingkaran dengan 11 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "lingkaran",
+        "unit": 11,
+        "n_grup": 4,
+        "posisi_kosong": [
+          19
+        ]
+      },
+      "teks": "Susunan pola lingkaran dengan 11 per kelompok (4 kelompok, 44 posisi): posisi ke-19 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "lingkaran sesuai aturan 11 per kelompok",
-      "panduan": "Tampilkan susunan pola lingkaran (11 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola lingkaran (11 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-19 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan lingkaran sesuai aturan pola (11 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -1960,7 +2576,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola lingkaran dengan 11 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola lingkaran dengan 11 per kelompok (4 kelompok, 44 posisi): posisi ke-19 kosong.",
+          "pola": {
+            "objek": "lingkaran",
+            "unit": 11,
+            "n_grup": 4,
+            "posisi_kosong": [
+              19
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -1970,7 +2594,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "902ffdcd54de1dbb506c38563ce612a55ffeda097f8703dedab5d2e4e97600c8"
+        "source_hash": "89ebde3f30e88d4b7596138275fc394c072c0908a58b2919c415a371101a999e"
       }
     },
     {
@@ -1979,10 +2603,18 @@
       "no": 10,
       "objek": "persegi",
       "unit": 10,
-      "teks": "Susunan pola persegi dengan 10 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong.",
+      "pola": {
+        "objek": "persegi",
+        "unit": 10,
+        "n_grup": 4,
+        "posisi_kosong": [
+          6
+        ]
+      },
+      "teks": "Susunan pola persegi dengan 10 per kelompok (4 kelompok, 40 posisi): posisi ke-6 kosong.",
       "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "persegi sesuai aturan 10 per kelompok",
-      "panduan": "Tampilkan susunan pola persegi (10 per kelompok) dengan 1–2 posisi kosong. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan susunan pola persegi (10 per kelompok) dalam 4 kelompok. Kosongkan tepat posisi ke-6 dari kiri. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak melengkapi posisi kosong dengan persegi sesuai aturan pola (10 per kelompok).",
         "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan.",
@@ -2010,7 +2642,15 @@
         "template": "b_patterns_add_sub_100",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Susunan pola persegi dengan 10 per kelompok — beberapa posisi kosong. Lengkapi posisi yang kosong."
+          "teks": "Susunan pola persegi dengan 10 per kelompok (4 kelompok, 40 posisi): posisi ke-6 kosong.",
+          "pola": {
+            "objek": "persegi",
+            "unit": 10,
+            "n_grup": 4,
+            "posisi_kosong": [
+              6
+            ]
+          }
         },
         "deskripsi_gambar": "Gambar stimulus untuk soal b_patterns_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
         "rasio": "4:3",
@@ -2020,7 +2660,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "2c77127e000618351dffb0c9be4514d679a01602586a4648080eea249a46da90"
+        "source_hash": "d1aa2ebd665f5d2fe14d858fefb333cfcc69bc002397d05d054389c0d0d757a5"
       }
     }
   ]
