@@ -54,7 +54,7 @@ Ditetapkan 2026-12-05 setelah evaluasi field didaktis. Setiap butir di bawah lah
 
 ### Jangan merusak data yang sudah ada
 
-1. **Jangan menjalankan `patch_teks_soal.py` sebelum bug `soal_type`-nya diperbaiki.** Skrip itu membaca `soal.get('soal_type','')`, tetapi tidak ada soal yang menyimpan field tersebut; menjalankannya akan menimpa **2.860 field terisi dengan `None`**.
+1. **Tambalan data dijalankan dua langkah.** `python soal_generator/patch_teks_soal.py` tanpa argumen hanya melaporkan; menulis menuntut `--tulis` yang disengaja. Default gagal-aman itu menggantikan perilaku lama yang langsung menulis, dan menjadi penting sejak perintahnya tidak lagi memunculkan dialog izin. Sesudah menulis, jalankan `python soal_generator/audit_tambalan.py` — ia gagal bila ada field terlarang tersentuh atau `dist/` melenceng.
 2. **Jangan menjalankan `generate_all.py --force`** untuk memperbaiki field teks. Regenerasi menghapus **1.730 `ilustrasi_svg`** yang sudah disetujui. Perbaikan field teks memakai `patch_teks_soal.py` yang mengunci field visual.
 3. **Jangan menyunting `dist/` langsung.** `dist/` adalah artefak turunan dan dihapus `shutil.rmtree` pada setiap build. Sunting `soal/*.json`, lalu jalankan `build_pages.py`.
 4. **Jangan menyentuh** `ilustrasi_svg`, `ilustrasi_svg_source_hash`, `status_visual`, `prompt_gambar`, `prompt_gambar_hash`, `spesifikasi_visual`, `prompt_aset`.
@@ -72,7 +72,7 @@ Ditetapkan 2026-12-05 setelah evaluasi field didaktis. Setiap butir di bawah lah
 
 ### Lapor dengan angka
 
-10. **Progres dilaporkan sebagai selisih terukur**, bukan pernyataan selesai: `python soal_generator/ukur_ceklis.py --banding soal_generator/ukur_ceklis_baseline.json`. Setiap laporan memuat SHA, hasil `periksa.py`, dan — untuk pengisian isi didaktis — `n/59 soal_type`.
+10. **Progres dilaporkan sebagai selisih terukur**, bukan pernyataan selesai: `python soal_generator/ukur_ceklis.py --banding soal_generator/ukur_ceklis_baseline.json`. Setiap laporan memuat SHA, hasil `periksa.py`, hasil `python soal_generator/audit_tambalan.py`, dan — untuk pengisian isi didaktis — `n/441 varian pertanyaan`. (Satuan itu **bukan** `n/59 soal_type`: satu `soal_type` memuat 6–12 varian tugas yang menuntut panduan berbeda, sementara varian yang sama berulang antar tipe.)
 11. **Penurunan angka yang sudah diperkirakan dinyatakan sebagai penurunan, bukan disembunyikan.** Contoh: A2 (≤90 kata) kini 100% hanya karena panduan masih tipis; ia akan turun ketika empat slot dimasukkan.
 
 ### Lingkup

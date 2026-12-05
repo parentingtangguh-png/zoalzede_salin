@@ -16,8 +16,8 @@ diambil dari config, dan kedua fungsi mengangkat galat alih-alih
 mengembalikan `None`.
 
 Usage:
-  python soal_generator/patch_teks_soal.py          -- tambal
-  python soal_generator/patch_teks_soal.py --periksa -- hanya laporkan, tanpa tulis
+  python soal_generator/patch_teks_soal.py          -- laporkan saja (default)
+  python soal_generator/patch_teks_soal.py --tulis  -- tambal berkasnya
 """
 import json
 import pathlib
@@ -142,7 +142,11 @@ def _segarkan_source_hash(soal, ind_id):
 
 
 def main():
-    hanya_periksa = '--periksa' in sys.argv[1:]
+    # Default gagal-aman: tanpa argumen skrip ini hanya melaporkan. Menulis
+    # 6.920 soal menuntut `--tulis` yang disengaja. Sebelumnya kebalikannya,
+    # dan itu default yang salah arah untuk skrip sebesar ini - terlebih sejak
+    # menjalankannya tidak lagi memunculkan dialog izin.
+    hanya_periksa = '--tulis' not in sys.argv[1:]
     peta = muat_soal_type()
     berkas = sorted(SOAL_DIR.glob('*.json'))
 
@@ -166,7 +170,8 @@ def main():
 
     total = sum(n for _, _, n in rencana)
     if hanya_periksa:
-        print(f'Periksa saja: {total} soal akan berubah di {len(rencana)} berkas.')
+        print(f'Laporan saja: {total} soal akan berubah di {len(rencana)} berkas. '
+              f'Tambahkan --tulis untuk menerapkannya.')
         return 0
 
     for p, data, n in rencana:
