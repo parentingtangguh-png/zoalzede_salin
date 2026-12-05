@@ -367,9 +367,21 @@ def periksa_hasil(data, cfg=None):
             # Keselarasan panduan: tidak boleh memuat kunci atau mengubah
             # tuntutan soal; tugas hanya disampaikan dari field pertanyaan.
             panduan = str(s.get('panduan') or '')
-            if re.search(r'\bJawaban(?:\s+benar)?(?:\s*\([^)]*\))?\s*:|✅', panduan, re.I):
+            # Kalimat `Jawaban yang diharapkan: ...` sengaja dikecualikan: sejak
+            # revisi dokumen induk 5 Desember 2026 ia WAJIB menutup panduan.
+            # Yang tetap dilarang adalah bentuk lain seperti "Jawaban benar:".
+            if re.search(r'\bJawaban(?!\s+yang\s+diharapkan)(?:\s+benar)?'
+                         r'(?:\s*\([^)]*\))?\s*:|✅', panduan, re.I):
                 masalah.append(f"{sid}: panduan orang tua memuat kunci/penilaian jawaban")
-            if re.search(r'\bMinta anak\b', panduan, re.I):
+            # Larangan menambah tuntutan tugas tetap berlaku, tetapi tidak di
+            # dalam slot "Menuntun". Slot itu justru ditetapkan dokumen induk
+            # sebagai kalimat atau tindakan konkret untuk mengarahkan anak
+            # menemukan jawaban sendiri, sehingga wajar berbunyi "minta anak ...".
+            # Yang dijaga: arahan semacam itu tidak muncul di luar slot tersebut.
+            luar_slot_menuntun = re.sub(
+                r'Menuntun:.*?(?=(?:Jawaban yang diharapkan:)|$)', ' ', panduan,
+                flags=re.S)
+            if re.search(r'\bMinta anak\b', luar_slot_menuntun, re.I):
                 masalah.append(f"{sid}: panduan menambahkan atau mengulang tindakan tugas")
 
             # Keselarasan panduan dengan spesifikasi gambar.

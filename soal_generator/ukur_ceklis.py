@@ -39,6 +39,31 @@ RX_PEMANIS = re.compile(
     r'|apoteker|kriptograf|pengusaha|tukang')
 RX_BUKAN_KRITERIA = re.compile(r'^(Contoh|Jawaban|Kunci)')
 RX_GENERIK = 'menyebutkan informasi yang relevan pada stimulus'
+LABEL_SLOT = ('Yang diminta:', 'Cara memastikan:', 'Menuntun:')
+RX_KUNCI_KALIMAT = re.compile(r'\s*Jawaban yang diharapkan:.*$')
+
+
+def _isi_slot(panduan):
+    """Panduan tanpa kalimat kunci penutup.
+
+    Batas 90 kata mengikat keempat slot saja; panjang kalimat kunci ditentukan
+    jawaban soal, bukan panduannya (TARGET_AKHIR.md butir A2).
+    """
+    return RX_KUNCI_KALIMAT.sub('', str(panduan or '')).strip()
+
+
+def _empat_slot_hadir(panduan):
+    """Benar bila ketiga label slot hadir berurutan dan ada slot miskonsepsi.
+
+    Slot keempat tidak berlabel - ia berupa kalimat antisipasi kekeliruan -
+    jadi yang diperiksa adalah adanya kalimat sesudah slot Menuntun.
+    """
+    isi = _isi_slot(panduan)
+    posisi = [isi.find(l) for l in LABEL_SLOT]
+    if -1 in posisi or posisi != sorted(posisi):
+        return False
+    sisa = isi[posisi[-1]:]
+    return len(re.findall(r'[.!?]', sisa)) >= 2
 
 # Field yang bukan nilai parameter soal: teks panjang, identitas, dan metadata
 # hierarki. Sisanya dianggap nilai milik soal itu sendiri.
@@ -111,7 +136,9 @@ def _butir_menilai_jawaban(butir, kunci, nilai_soal):
 
 # kode -> (judul, tegak?)
 BUTIR = {
-    'A2': ('A2 panduan <= 90 kata', True),
+    'A1': ('A1 empat slot wajib hadir', True),
+    'A2': ('A2 empat slot <= 90 kata', True),
+    'A7': ('A7 panduan terikat angka/konteks soal', True),
     'A3': ('A3 kunci pada penutup panduan', True),
     'A4': ('A4 panduan tanpa boilerplate', True),
     'A5': ('A5 perintah menilai paling banyak sekali', True),
@@ -131,8 +158,6 @@ BUTIR = {
 }
 
 BELUM_TERUKUR = [
-    ('A1', 'empat slot wajib pada panduan'),
-    ('A7', 'panduan terikat angka/konteks soal'),
     ('B3', 'penjelasan_konsep terikat stimulus konkret'),
     ('B4', 'penjelasan_konsep bukan definisi umum'),
     ('C4', 'penerapan_nyata bertiga unsur lengkap'),
@@ -173,7 +198,9 @@ def ukur(soal_dir=SOAL_DIR):
             rub = s.get('rubrik') or []
             orang_tua = s.get('metode_penilaian') == 'Orang tua'
 
-            catat('A2', len(g.split()) <= 90)
+            catat('A1', _empat_slot_hadir(g))
+            catat('A2', len(_isi_slot(g).split()) <= 90)
+            catat('A7', _butir_terikat_soal(g, _nilai_milik_soal(s)))
             m = RX_KUNCI.search(g)
             catat('A3', bool(m))
             catat('A4', BOILERPLATE not in g)

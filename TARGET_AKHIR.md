@@ -140,7 +140,7 @@ Bila pemeriksaan sebuah butir diperbaiki, **garis dasar wajib dihitung ulang** t
 | | Butir | Lolos apabila |
 |---|---|---|
 | A1 | Empat slot wajib hadir | Panduan memuat slot *yang ditanyakan*, *cara orang tua memastikan sendiri*, *kalimat menuntun*, dan *miskonsepsi & cara meluruskannya* |
-| A2 | Batas panjang | Panduan paling banyak **90 kata**, termasuk kalimat kunci |
+| A2 | Batas panjang | Keempat slot paling banyak **90 kata**; kalimat kunci penutup tidak dihitung, karena panjangnya ditentukan oleh jawaban soal |
 | A3 | Kunci jawaban pada penutup | Kalimat terakhir berbentuk `Jawaban yang diharapkan: <kunci>.` dan nilainya cocok dengan field `jawaban` |
 | A4 | Tanpa boilerplate | Panduan tidak memuat frasa yang hanya mengulang isi kartu soal, termasuk *"Sampaikan pertanyaan/tugas yang tercantum pada soal"* |
 | A5 | Perintah menilai tunggal | Instruksi menilai muncul **paling banyak sekali** |

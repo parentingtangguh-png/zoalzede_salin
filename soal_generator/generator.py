@@ -22,6 +22,9 @@ REGISTRY_PATH = GEN_DIR / "registry.json"
 JENIS_SOAL = ['DIA', 'PGT', 'PYN', 'CU']
 
 
+import panduan_slot
+
+
 class SoalTypeTidakTerdaftar(Exception):
     """Diangkat bila `soal_type` pada config tidak punya ruang parameter
     atau pembangun soal yang terdaftar.
@@ -1890,6 +1893,28 @@ def _tambahkan_jawaban_ke_panduan(soal, kategori):
         jawaban_teks = None
     if jawaban_teks:
         soal['panduan'] = (panduan.rstrip() + f' Jawaban yang diharapkan: {jawaban_teks}.').strip()
+
+
+def _kunci_teks(soal):
+    """Kunci jawaban sebagai teks: teks pilihan bila berpilihan, selain itu `jawaban`."""
+    pilihan = soal.get('pilihan')
+    kunci = soal.get('jawaban')
+    if isinstance(pilihan, dict) and kunci in pilihan:
+        return str(pilihan[kunci])
+    return '' if kunci in (None, '') else str(kunci)
+
+
+def terapkan_panduan_berslot(soal):
+    """Ganti panduan dengan susunan empat slot bila variannya sudah terdaftar.
+
+    Varian yang belum terdaftar dibiarkan memakai panduan lamanya, sehingga
+    migrasi 441 varian dapat dicicil tanpa merusak soal lain. Lihat
+    `panduan_slot.py` untuk alasan slot dikunci pada varian pertanyaan.
+    """
+    baru = panduan_slot.susun(soal, _kunci_teks(soal))
+    if baru:
+        soal['panduan'] = baru
+    return soal
 
 
 def terapkan_kategori_dan_penilaian(soal, kategori, metode_dasar, soal_type=None):
@@ -5501,6 +5526,7 @@ def build_soal(ind_id, ind_cfg, jenis, no, combo, global_cfg):
         soal, kategori, ind_cfg['penilaian'], soal_type=st)
     soal = pisahkan_pertanyaan_dari_panduan(soal)
     soal = rapikan_panduan(soal)
+    soal = terapkan_panduan_berslot(soal)
     soal['prompt_gambar'] = build_image_prompt(soal)
     # Gap 1: hash dihitung langsung dari prompt, bukan post-hoc
     soal['prompt_gambar_hash'] = image_prompt_hash(soal)

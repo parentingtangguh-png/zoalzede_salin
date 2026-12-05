@@ -31,6 +31,7 @@ from generator import (  # noqa: E402
     _penjelasan_pgt,
     _penerapan_nyata_pyn,
     _tambahkan_jawaban_ke_panduan,
+    terapkan_panduan_berslot,
 )
 from visual_spec import source_hash  # noqa: E402
 
@@ -99,6 +100,15 @@ def siapkan(path, peta):
                 _tambahkan_jawaban_ke_panduan(soal, kategori)
                 if soal.get('panduan') != panduan_lama:
                     berubah += 1
+
+        # Panduan disusun ulang berbasis empat slot bila varian pertanyaannya
+        # sudah terdaftar. Dilakukan di sini, bukan lewat pembentukan ulang,
+        # supaya 4 indikator yang datanya melenceng dari generator (CLAUDE.md
+        # catatan terbuka T3) tidak menjadi penghalang.
+        panduan_slot_baru = terapkan_panduan_berslot(dict(soal)).get('panduan')
+        if panduan_slot_baru and panduan_slot_baru != soal.get('panduan'):
+            soal['panduan'] = panduan_slot_baru
+            berubah += 1
 
         rubrik = soal.get('rubrik')
         if isinstance(rubrik, list) and rubrik:
