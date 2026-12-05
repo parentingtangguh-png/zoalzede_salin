@@ -2,7 +2,7 @@
 
 ## Konteks proyek (ringkasan untuk sesi baru)
 
-Gunakan `/context` untuk memuat konteks terkini. **Setiap kali pengguna menyatakan pekerjaan akan dilanjutkan di sesi baru, perbarui `.claude/commands/context.md` agar mencerminkan status terbaru.**
+Gunakan `/context_percakapan` untuk memuat konteks terkini. **Setiap kali pengguna menyatakan pekerjaan akan dilanjutkan di sesi baru, perbarui `.claude/commands/context_percakapan.md` agar mencerminkan status terbaru.**
 
 
 
@@ -54,6 +54,7 @@ Untuk setiap `soal_type` baru:
 - Implementasi `soal_type` builders (space_* dan pendaftarannya).
 - Perbaikan config: `jenis_params`, `penilaian`, pool parameter per indikator.
 - Audit dan validasi hasil generator.
+- Audit gambar SVG hasil ChatGPT Work.
 - Jangan membuat SVG pengganti. Jangan push langsung ke `main`.
 
 ### ChatGPT Work
