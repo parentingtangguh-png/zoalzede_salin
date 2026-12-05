@@ -27,10 +27,12 @@ from collections import defaultdict
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from generator import (  # noqa: E402
     TeksDidaktisTidakTerdaftar,
+    _butir_generik,
     _penjelasan_pgt,
     _penerapan_nyata_pyn,
     _tambahkan_jawaban_ke_panduan,
 )
+from visual_spec import source_hash  # noqa: E402
 
 ROOT = pathlib.Path(__file__).parent.parent
 SOAL_DIR = ROOT / 'soal'
@@ -98,9 +100,35 @@ def siapkan(path, peta):
                 if soal.get('panduan') != panduan_lama:
                     berubah += 1
 
+        rubrik = soal.get('rubrik')
+        if isinstance(rubrik, list) and rubrik:
+            sisa = [r for r in rubrik if not _butir_generik(r)]
+            if len(sisa) != len(rubrik):
+                if not sisa:
+                    kurang.add((st, 'rubrik akan kosong tanpa butir generik'))
+                else:
+                    soal['rubrik'] = sisa
+                    berubah += 1
+
         soal.update(svg_backup)
+        _segarkan_source_hash(soal, ind_id)
 
     return data, berubah, kurang
+
+
+def _segarkan_source_hash(soal, ind_id):
+    """Hitung ulang `spesifikasi_visual.source_hash` sesudah field sumber berubah.
+
+    `source_hash` dihitung atas seluruh field soal kecuali field turunan visual,
+    jadi ia ikut basi begitu `panduan`, `rubrik`, `penjelasan_konsep`, atau
+    `penerapan_nyata` ditambal. Membiarkannya basi membuat `periksa.py` menolak
+    soalnya. Hanya kunci ini yang disentuh; isi visual spec tidak diubah,
+    sehingga SVG yang sudah disetujui tetap terikat - ikatan itu memakai
+    `prompt_gambar_hash`, yang tidak termasuk perhitungan ini.
+    """
+    spec = soal.get('spesifikasi_visual')
+    if isinstance(spec, dict) and 'source_hash' in spec:
+        spec['source_hash'] = source_hash(soal, ind_id)
 
 
 def main():

@@ -1866,30 +1866,28 @@ def build_teks_cerita_nonrutin(ind_id, jenis, no, combo, kategori):
 def _tambahkan_jawaban_ke_panduan(soal, kategori):
     """Sisipkan kalimat Jawaban yang diharapkan ke panduan orang tua.
 
-    Kategori II (Otomatis): ambil teks pilihan jawaban benar.
-    Kategori III (Orang tua): ambil nilai kunci dari baris rubrik pertama.
-    Kalimat tidak ditambahkan jika sudah ada atau jawaban tidak tersedia.
+    Kunci diambil dari field `jawaban`; bila soal masih berpilihan, dari teks
+    pilihan yang ditunjuk kunci. Kalimat tidak ditambahkan jika sudah ada atau
+    jawaban tidak tersedia.
+
+    Kategori III dulu menambang kunci dari baris rubrik pertama dengan regex
+    `kunci[:\\s]+(.+?)[.]?$`. Itu menjadikan prosa rubrik sebagai pengangkut
+    data, padahal `jawaban` sudah menyimpannya: kunci diubah ke prosa lalu
+    ditambang kembali. Perjalanan bolak-balik itu yang membuat baris seperti
+    "Contoh barisan yang benar: 3, 5, 7, 9, 11" bisa nyelip ke daftar kriteria
+    dan terbaca sebagai kunci. Penambangan itu dicabut.
     """
     panduan = soal.get('panduan', '') or ''
     if 'Jawaban yang diharapkan:' in panduan:
         return
-    jawaban_teks = None
-    if kategori == 'II':
-        pilihan = soal.get('pilihan')
-        kunci = soal.get('jawaban')
-        if isinstance(pilihan, dict) and kunci in pilihan:
-            jawaban_teks = str(pilihan[kunci])
-        elif not isinstance(pilihan, dict) and kunci:
-            jawaban_teks = str(kunci)
-    elif kategori == 'III':
-        import re as _re
-        rubrik = soal.get('rubrik') or []
-        if rubrik:
-            m = _re.search(r'kunci[:\s]+(.+?)[.]?\s*$', str(rubrik[0]), _re.IGNORECASE)
-            if m:
-                jawaban_teks = m.group(1).strip()
-            else:
-                jawaban_teks = str(soal.get('jawaban', '')) or None
+    pilihan = soal.get('pilihan')
+    kunci = soal.get('jawaban')
+    if isinstance(pilihan, dict) and kunci in pilihan:
+        jawaban_teks = str(pilihan[kunci])
+    elif kunci not in (None, ''):
+        jawaban_teks = str(kunci)
+    else:
+        jawaban_teks = None
     if jawaban_teks:
         soal['panduan'] = (panduan.rstrip() + f' Jawaban yang diharapkan: {jawaban_teks}.').strip()
 
@@ -1924,9 +1922,7 @@ def terapkan_kategori_dan_penilaian(soal, kategori, metode_dasar, soal_type=None
                         "yang dapat diubah menjadi respons terbuka")
             soal['jawaban'] = jawaban_acuan
             soal['rubrik'] = [
-                f"Anak menghasilkan jawaban yang sesuai dengan kunci: {jawaban_acuan}.",
-                "Anak menyebutkan informasi yang relevan pada stimulus dan "
-                "menghubungkannya dengan jawaban yang diberikan."
+                f"Anak menghasilkan jawaban yang sesuai dengan kunci: {jawaban_acuan}."
             ]
             soal['metode_penilaian'] = 'Orang tua'
 
@@ -1940,23 +1936,17 @@ def terapkan_kategori_dan_penilaian(soal, kategori, metode_dasar, soal_type=None
                 f"{q} Sampaikan jawabanmu dengan kata-katamu sendiri, lalu "
                 "sebutkan informasi pada stimulus yang menjadi dasar jawabanmu."
             )
-        rubrik = soal.get('rubrik')
-        if not isinstance(rubrik, list):
-            rubrik = []
-            soal['rubrik'] = rubrik
-        sudah_ada_kriteria_bukti = any(
-            'menyebutkan informasi yang relevan pada stimulus' in str(r).lower()
-            and 'menghubungkannya dengan jawaban' in str(r).lower()
-            for r in rubrik
-        )
-        if (minta_alasan and not sudah_ada_kriteria_bukti and not any(
-                any(k in str(r).lower() for k in
-                    ('alasan', 'langkah', 'menjelaskan'))
-                for r in rubrik)):
-            rubrik.append(
-                "Anak menyebutkan informasi yang relevan pada stimulus dan "
-                "menghubungkannya dengan jawaban yang diberikan."
-            )
+        if not isinstance(soal.get('rubrik'), list):
+            soal['rubrik'] = []
+        # Tuntutan agar anak menyebutkan dasar jawabannya DULU ditempelkan di
+        # sini sebagai butir rubrik tambahan. Penempelan itu dicabut atas
+        # keputusan pengguna 5 Desember 2026. Alasannya: satu butir yang tidak
+        # terpenuhi membuat soal dinilai belum benar, sehingga butir itu
+        # diam-diam menaikkan standar — anak yang jawabannya benar tetapi tidak
+        # menjelaskan dasarnya dinilai belum benar. Butir itu juga berbunyi sama
+        # kata demi kata pada 5.950 dari 13.420 butir, sehingga tidak menilai
+        # bukti kemampuan soal yang bersangkutan dan kini dilarang dokumen induk
+        # (TARGET_AKHIR.md butir D4).
         panduan = soal.get('panduan', '').strip()
         if minta_alasan:
             instruksi_respons = (
