@@ -1,0 +1,1977 @@
+{
+  "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+  "metode_penilaian": "Bervariasi",
+  "total_soal": 40,
+  "soal": [
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-01",
+      "jenis": "DIA",
+      "no": 1,
+      "operasi": "penj",
+      "teks": "12 + 17 = 17 + 12",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar?",
+      "pilihan": {
+        "a": "Benar",
+        "b": "Salah",
+        "c": "Tidak dapat ditentukan"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan: 12 + 17 = 17 + 12. Tanya apakah ini penerapan sifat komutatif yang benar. Sifat komutatif penjumlahan: urutan suku/faktor dapat ditukar tanpa mengubah hasil. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-01",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "12 + 17 = 17 + 12"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e8d93a811717b08c9167ca63d979c746108d55149de6d127c5479ca22d15d48e"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-02",
+      "jenis": "DIA",
+      "no": 2,
+      "operasi": "kali",
+      "teks": "17 × 2 = 18 × 4",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar?",
+      "pilihan": {
+        "a": "Benar",
+        "b": "Salah",
+        "c": "Tidak dapat ditentukan"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan: 17 × 2 = 18 × 4. Tanya apakah ini penerapan sifat komutatif yang benar. Penukaran ini mengubah bilangan (17 dan 2 menjadi 18 dan 4), bukan hanya urutannya. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-02",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "17 × 2 = 18 × 4"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6fbac2684304f1f3594f685bf86dff42caeaa19fdd15b126611a93133fc51052"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-03",
+      "jenis": "DIA",
+      "no": 3,
+      "operasi": "penj",
+      "teks": "17 + 2 = 18 + 4",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar?",
+      "pilihan": {
+        "a": "Salah",
+        "b": "Benar",
+        "c": "Tidak dapat ditentukan"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan: 17 + 2 = 18 + 4. Tanya apakah ini penerapan sifat komutatif yang benar. Penukaran ini mengubah bilangan (17 dan 2 menjadi 18 dan 4), bukan hanya urutannya. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-03",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "17 + 2 = 18 + 4"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c505d95cb344ef53ea80e5a9ed4d8cad4288dd94d8c228f7c300e186f821201e"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-04",
+      "jenis": "DIA",
+      "no": 4,
+      "operasi": "penj",
+      "teks": "7 + 12 = 8 + 11",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar?",
+      "pilihan": {
+        "a": "Benar",
+        "b": "Salah",
+        "c": "Tidak dapat ditentukan"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan: 7 + 12 = 8 + 11. Tanya apakah ini penerapan sifat komutatif yang benar. Penukaran ini mengubah bilangan (7 dan 12 menjadi 8 dan 11), bukan hanya urutannya. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-04",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "7 + 12 = 8 + 11"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e1ededd6dc9583f9dac229d33ac934f6ecd4b6d8e7bbc06cc41c28315c5e8068"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-05",
+      "jenis": "DIA",
+      "no": 5,
+      "operasi": "kali",
+      "teks": "7 × 2 = 8 × 4",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar?",
+      "pilihan": {
+        "a": "Benar",
+        "b": "Salah",
+        "c": "Tidak dapat ditentukan"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan: 7 × 2 = 8 × 4. Tanya apakah ini penerapan sifat komutatif yang benar. Penukaran ini mengubah bilangan (7 dan 2 menjadi 8 dan 4), bukan hanya urutannya. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-05",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "7 × 2 = 8 × 4"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e77d74eeaf791d5044c19bd9b830fc2ee3dcb56175a1f76221bb67ddc49702f4"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-06",
+      "jenis": "DIA",
+      "no": 6,
+      "operasi": "penj",
+      "teks": "12 + 7 = 13 + 6",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar?",
+      "pilihan": {
+        "a": "Benar",
+        "b": "Salah",
+        "c": "Tidak dapat ditentukan"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan: 12 + 7 = 13 + 6. Tanya apakah ini penerapan sifat komutatif yang benar. Penukaran ini mengubah bilangan (12 dan 7 menjadi 13 dan 6), bukan hanya urutannya. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-06",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "12 + 7 = 13 + 6"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6255fdbfcb91c0b43692f48c61b3c0e35bddabb9cd62ae32883ad0095e5a5436"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-07",
+      "jenis": "DIA",
+      "no": 7,
+      "operasi": "penj",
+      "teks": "17 + 12 = 12 + 17",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar?",
+      "pilihan": {
+        "a": "Salah",
+        "b": "Benar",
+        "c": "Tidak dapat ditentukan"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan: 17 + 12 = 12 + 17. Tanya apakah ini penerapan sifat komutatif yang benar. Sifat komutatif penjumlahan: urutan suku/faktor dapat ditukar tanpa mengubah hasil. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-07",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "17 + 12 = 12 + 17"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3f866722ab214a3a9497ddb9f0465b4247443604f54323fe72f3d83fe5837f08"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-08",
+      "jenis": "DIA",
+      "no": 8,
+      "operasi": "penj",
+      "teks": "7 + 2 = 2 + 7",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar?",
+      "pilihan": {
+        "a": "Benar",
+        "b": "Salah",
+        "c": "Tidak dapat ditentukan"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan: 7 + 2 = 2 + 7. Tanya apakah ini penerapan sifat komutatif yang benar. Sifat komutatif penjumlahan: urutan suku/faktor dapat ditukar tanpa mengubah hasil. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-08",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "7 + 2 = 2 + 7"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "766ede7bb7bad5be1563a318b530acf4d238e6926efccbec95c149f51d39ced9"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-09",
+      "jenis": "DIA",
+      "no": 9,
+      "operasi": "kali",
+      "teks": "2 × 12 = 12 × 2",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar?",
+      "pilihan": {
+        "a": "Salah",
+        "b": "Benar",
+        "c": "Tidak dapat ditentukan"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan: 2 × 12 = 12 × 2. Tanya apakah ini penerapan sifat komutatif yang benar. Sifat komutatif perkalian: urutan suku/faktor dapat ditukar tanpa mengubah hasil. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-09",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "2 × 12 = 12 × 2"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "be624e33e58f08300dade80426ba7df5a94570f39a996fd33ab61efe34227d0f"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-10",
+      "jenis": "DIA",
+      "no": 10,
+      "operasi": "penj",
+      "teks": "2 + 17 = 3 + 16",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar?",
+      "pilihan": {
+        "a": "Salah",
+        "b": "Benar",
+        "c": "Tidak dapat ditentukan"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan: 2 + 17 = 3 + 16. Tanya apakah ini penerapan sifat komutatif yang benar. Penukaran ini mengubah bilangan (2 dan 17 menjadi 3 dan 16), bukan hanya urutannya. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-10",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "2 + 17 = 3 + 16"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "356ef327ba4d2f79276b3955a8b2eb2c5af4a167170a72e096127bd51129ef51"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-01",
+      "jenis": "PGT",
+      "no": 1,
+      "operasi": "kali",
+      "teks": "16 × 44 = 17 × 43",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar?",
+      "pilihan": {
+        "a": "Salah",
+        "b": "Benar",
+        "c": "Tidak dapat ditentukan"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan: 16 × 44 = 17 × 43. Tanya apakah ini penerapan sifat komutatif yang benar. Penukaran ini mengubah bilangan (16 dan 44 menjadi 17 dan 43), bukan hanya urutannya. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-01",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "16 × 44 = 17 × 43"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "64a292e25b54ad35cb186eb199b1d13712f7ec41206c62491a8fa1109bcf3db7"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-02",
+      "jenis": "PGT",
+      "no": 2,
+      "operasi": "kali",
+      "teks": "9 × 44 = 44 × 9",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar?",
+      "pilihan": {
+        "a": "Salah",
+        "b": "Benar",
+        "c": "Tidak dapat ditentukan"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan: 9 × 44 = 44 × 9. Tanya apakah ini penerapan sifat komutatif yang benar. Sifat komutatif perkalian: urutan suku/faktor dapat ditukar tanpa mengubah hasil. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-02",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "9 × 44 = 44 × 9"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4cdf203046ba3303aa22772464f057fbcf123105b6e26884dcf719f94b62b591"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-03",
+      "jenis": "PGT",
+      "no": 3,
+      "operasi": "penj",
+      "teks": "2 + 23 = 23 + 2",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar?",
+      "pilihan": {
+        "a": "Salah",
+        "b": "Benar",
+        "c": "Tidak dapat ditentukan"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan: 2 + 23 = 23 + 2. Tanya apakah ini penerapan sifat komutatif yang benar. Sifat komutatif penjumlahan: urutan suku/faktor dapat ditukar tanpa mengubah hasil. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-03",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "2 + 23 = 23 + 2"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "aa215a6e29bff84cacf138efe5f6f80f0cc7e80e71d838abc5dc446283abd126"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-04",
+      "jenis": "PGT",
+      "no": 4,
+      "operasi": "kali",
+      "teks": "37 × 2 = 2 × 37",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar?",
+      "pilihan": {
+        "a": "Salah",
+        "b": "Benar",
+        "c": "Tidak dapat ditentukan"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan: 37 × 2 = 2 × 37. Tanya apakah ini penerapan sifat komutatif yang benar. Sifat komutatif perkalian: urutan suku/faktor dapat ditukar tanpa mengubah hasil. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-04",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "37 × 2 = 2 × 37"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "93ed969e29f0f9faf358dfb7c2d3dfb6193ddee454bca435dcb145e08d6b0557"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-05",
+      "jenis": "PGT",
+      "no": 5,
+      "operasi": "penj",
+      "teks": "9 + 37 = 37 + 9",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar?",
+      "pilihan": {
+        "a": "Salah",
+        "b": "Benar",
+        "c": "Tidak dapat ditentukan"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan: 9 + 37 = 37 + 9. Tanya apakah ini penerapan sifat komutatif yang benar. Sifat komutatif penjumlahan: urutan suku/faktor dapat ditukar tanpa mengubah hasil. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-05",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "9 + 37 = 37 + 9"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "08e22339cc6febc685845bde8e8ec04fa1486cb47d1eeb46eea86ee6c8ff6086"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-06",
+      "jenis": "PGT",
+      "no": 6,
+      "operasi": "kali",
+      "teks": "2 × 9 = 3 × 8",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar?",
+      "pilihan": {
+        "a": "Benar",
+        "b": "Salah",
+        "c": "Tidak dapat ditentukan"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan: 2 × 9 = 3 × 8. Tanya apakah ini penerapan sifat komutatif yang benar. Penukaran ini mengubah bilangan (2 dan 9 menjadi 3 dan 8), bukan hanya urutannya. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-06",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "2 × 9 = 3 × 8"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6ab9de055f639da20a5aafccd6aca817399a2283790686107da074d6f8b08f19"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-07",
+      "jenis": "PGT",
+      "no": 7,
+      "operasi": "penj",
+      "teks": "23 + 44 = 24 + 43",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar?",
+      "pilihan": {
+        "a": "Benar",
+        "b": "Salah",
+        "c": "Tidak dapat ditentukan"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan: 23 + 44 = 24 + 43. Tanya apakah ini penerapan sifat komutatif yang benar. Penukaran ini mengubah bilangan (23 dan 44 menjadi 24 dan 43), bukan hanya urutannya. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-07",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "23 + 44 = 24 + 43"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f4d5088965fdf7a5edc071523b94cd0ad49e45186321941ededc556c592f9581"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-08",
+      "jenis": "PGT",
+      "no": 8,
+      "operasi": "kali",
+      "teks": "23 × 37 = 24 × 36",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar?",
+      "pilihan": {
+        "a": "Salah",
+        "b": "Benar",
+        "c": "Tidak dapat ditentukan"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan: 23 × 37 = 24 × 36. Tanya apakah ini penerapan sifat komutatif yang benar. Penukaran ini mengubah bilangan (23 dan 37 menjadi 24 dan 36), bukan hanya urutannya. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-08",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "23 × 37 = 24 × 36"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "07cffadd406d03b4929023a2bf471bf89f1a25cc376e6a63e5ab34890e5ea8e9"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-09",
+      "jenis": "PGT",
+      "no": 9,
+      "operasi": "kali",
+      "teks": "44 × 30 = 45 × 29",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar?",
+      "pilihan": {
+        "a": "Salah",
+        "b": "Benar",
+        "c": "Tidak dapat ditentukan"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan: 44 × 30 = 45 × 29. Tanya apakah ini penerapan sifat komutatif yang benar. Penukaran ini mengubah bilangan (44 dan 30 menjadi 45 dan 29), bukan hanya urutannya. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-09",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "44 × 30 = 45 × 29"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e2857e40c1b06eab1ab26e12699d92e92940101e0cdc9af3dc6fef5764a428a2"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-10",
+      "jenis": "PGT",
+      "no": 10,
+      "operasi": "penj",
+      "teks": "2 + 30 = 30 + 2",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar?",
+      "pilihan": {
+        "a": "Benar",
+        "b": "Salah",
+        "c": "Tidak dapat ditentukan"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan: 2 + 30 = 30 + 2. Tanya apakah ini penerapan sifat komutatif yang benar. Sifat komutatif penjumlahan: urutan suku/faktor dapat ditukar tanpa mengubah hasil. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-10",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "2 + 30 = 30 + 2"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "76a822e0dadfde06695e16211bb54b1c691448bd0a453e4643a87e0f5c4e4d94"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-01",
+      "jenis": "PYN",
+      "no": 1,
+      "operasi": "penj",
+      "teks": "37 + 30 = 38 + 29",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Salah",
+      "panduan": "Tampilkan: 37 + 30 = 38 + 29. Tanya apakah ini penerapan sifat komutatif yang benar. Penukaran ini mengubah bilangan (37 dan 30 menjadi 38 dan 29), bukan hanya urutannya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Salah.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-01",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "37 + 30 = 38 + 29"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a5c7d76165a41b13691e0233878ecc34e4c76c569e817a8666934b5d515a6834"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-02",
+      "jenis": "PYN",
+      "no": 2,
+      "operasi": "penj",
+      "teks": "2 + 44 = 3 + 43",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Salah",
+      "panduan": "Tampilkan: 2 + 44 = 3 + 43. Tanya apakah ini penerapan sifat komutatif yang benar. Penukaran ini mengubah bilangan (2 dan 44 menjadi 3 dan 43), bukan hanya urutannya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Salah.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-02",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "2 + 44 = 3 + 43"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "096444d20ef2f8d9473b28e733b9ac5d1bd473a69f0e665068f0751c5359b79b"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-03",
+      "jenis": "PYN",
+      "no": 3,
+      "operasi": "penj",
+      "teks": "44 + 23 = 23 + 44",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Benar",
+      "panduan": "Tampilkan: 44 + 23 = 23 + 44. Tanya apakah ini penerapan sifat komutatif yang benar. Sifat komutatif penjumlahan: urutan suku/faktor dapat ditukar tanpa mengubah hasil. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Benar.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-03",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "44 + 23 = 23 + 44"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4bd88c5fa8031b483ef709ef66af006dd082569b0c471692c1e18499989a84d0"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-04",
+      "jenis": "PYN",
+      "no": 4,
+      "operasi": "penj",
+      "teks": "37 + 16 = 38 + 15",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Salah",
+      "panduan": "Tampilkan: 37 + 16 = 38 + 15. Tanya apakah ini penerapan sifat komutatif yang benar. Penukaran ini mengubah bilangan (37 dan 16 menjadi 38 dan 15), bukan hanya urutannya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Salah.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-04",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "37 + 16 = 38 + 15"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "610ade2343e33b3df43d6fc5af59c596f9a887689a59d28e185f391a1c6906f5"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-05",
+      "jenis": "PYN",
+      "no": 5,
+      "operasi": "kali",
+      "teks": "23 × 30 = 30 × 23",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Benar",
+      "panduan": "Tampilkan: 23 × 30 = 30 × 23. Tanya apakah ini penerapan sifat komutatif yang benar. Sifat komutatif perkalian: urutan suku/faktor dapat ditukar tanpa mengubah hasil. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Benar.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-05",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "23 × 30 = 30 × 23"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "78746a6cd9ba8ec162740c9602ae060d2fadc7271b17470ed203eb320bc98994"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-06",
+      "jenis": "PYN",
+      "no": 6,
+      "operasi": "penj",
+      "teks": "9 + 23 = 23 + 9",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Benar",
+      "panduan": "Tampilkan: 9 + 23 = 23 + 9. Tanya apakah ini penerapan sifat komutatif yang benar. Sifat komutatif penjumlahan: urutan suku/faktor dapat ditukar tanpa mengubah hasil. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Benar.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-06",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "9 + 23 = 23 + 9"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "fcae365241ce66b3a36b87b65fb3bf4d1e5ab4d89666a038bea0968eb1bc5bed"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-07",
+      "jenis": "PYN",
+      "no": 7,
+      "operasi": "kali",
+      "teks": "16 × 9 = 17 × 8",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Salah",
+      "panduan": "Tampilkan: 16 × 9 = 17 × 8. Tanya apakah ini penerapan sifat komutatif yang benar. Penukaran ini mengubah bilangan (16 dan 9 menjadi 17 dan 8), bukan hanya urutannya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Salah.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-07",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "16 × 9 = 17 × 8"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6127e1d651af088ff03e016a3f176e03a3d19ca3e703e4d4d5195c46e26cbc8a"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-08",
+      "jenis": "PYN",
+      "no": 8,
+      "operasi": "kali",
+      "teks": "30 × 16 = 16 × 30",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Benar",
+      "panduan": "Tampilkan: 30 × 16 = 16 × 30. Tanya apakah ini penerapan sifat komutatif yang benar. Sifat komutatif perkalian: urutan suku/faktor dapat ditukar tanpa mengubah hasil. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Benar.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-08",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "30 × 16 = 16 × 30"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1939127b4b210a85e452b819ec71a966deadf1b7476669f68025fbb33b6b2840"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-09",
+      "jenis": "PYN",
+      "no": 9,
+      "operasi": "kali",
+      "teks": "9 × 23 = 10 × 22",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Salah",
+      "panduan": "Tampilkan: 9 × 23 = 10 × 22. Tanya apakah ini penerapan sifat komutatif yang benar. Penukaran ini mengubah bilangan (9 dan 23 menjadi 10 dan 22), bukan hanya urutannya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Salah.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-09",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "9 × 23 = 10 × 22"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d5c900f3465311aa35bfb49b50794ad696b8e6c3f67245b6d7813c375c3e859d"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-10",
+      "jenis": "PYN",
+      "no": 10,
+      "operasi": "penj",
+      "teks": "23 + 2 = 2 + 23",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Benar",
+      "panduan": "Tampilkan: 23 + 2 = 2 + 23. Tanya apakah ini penerapan sifat komutatif yang benar. Sifat komutatif penjumlahan: urutan suku/faktor dapat ditukar tanpa mengubah hasil. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Benar.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-10",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "23 + 2 = 2 + 23"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7191ed14aa502113eb4647227bdff05bc696a1767aa140944a6723f322e3f81b"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-01",
+      "jenis": "CU",
+      "no": 1,
+      "operasi": "penj",
+      "teks": "46 + 90 = 90 + 46",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar?",
+      "pilihan": {
+        "a": "Benar",
+        "b": "Salah",
+        "c": "Tidak dapat ditentukan"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan: 46 + 90 = 90 + 46. Tanya apakah ini penerapan sifat komutatif yang benar. Sifat komutatif penjumlahan: urutan suku/faktor dapat ditukar tanpa mengubah hasil. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-01",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "46 + 90 = 90 + 46"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "73c517cc7b1cb34cf9c1f161abcacbe3ef70a441d5bad8e772244c9cbc1210e8"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-02",
+      "jenis": "CU",
+      "no": 2,
+      "operasi": "kali",
+      "teks": "90 × 35 = 35 × 90",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar?",
+      "pilihan": {
+        "a": "Benar",
+        "b": "Salah",
+        "c": "Tidak dapat ditentukan"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan: 90 × 35 = 35 × 90. Tanya apakah ini penerapan sifat komutatif yang benar. Sifat komutatif perkalian: urutan suku/faktor dapat ditukar tanpa mengubah hasil. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-02",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "90 × 35 = 35 × 90"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4c8b7124a2417bde6b369da10c52b0f0befbdcd9ee6888245b3b61472dcb5bdd"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-03",
+      "jenis": "CU",
+      "no": 3,
+      "operasi": "kali",
+      "teks": "13 × 35 = 35 × 13",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar?",
+      "pilihan": {
+        "a": "Salah",
+        "b": "Benar",
+        "c": "Tidak dapat ditentukan"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan: 13 × 35 = 35 × 13. Tanya apakah ini penerapan sifat komutatif yang benar. Sifat komutatif perkalian: urutan suku/faktor dapat ditukar tanpa mengubah hasil. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-03",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "13 × 35 = 35 × 13"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "572ccc01cefc84c9fb95f7baec64398bf89d9a708992a978bc21f4ad12f8ee7c"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-04",
+      "jenis": "CU",
+      "no": 4,
+      "operasi": "penj",
+      "teks": "35 + 46 = 36 + 45",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar?",
+      "pilihan": {
+        "a": "Salah",
+        "b": "Benar",
+        "c": "Tidak dapat ditentukan"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan: 35 + 46 = 36 + 45. Tanya apakah ini penerapan sifat komutatif yang benar. Penukaran ini mengubah bilangan (35 dan 46 menjadi 36 dan 45), bukan hanya urutannya. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-04",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "35 + 46 = 36 + 45"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ba5177b4372df4cc691b0d574baa63e4fb1d784b0c4c02a5dad5a3e9444a3ba4"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-05",
+      "jenis": "CU",
+      "no": 5,
+      "operasi": "kali",
+      "teks": "2 × 24 = 3 × 23",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar?",
+      "pilihan": {
+        "a": "Benar",
+        "b": "Salah",
+        "c": "Tidak dapat ditentukan"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan: 2 × 24 = 3 × 23. Tanya apakah ini penerapan sifat komutatif yang benar. Penukaran ini mengubah bilangan (2 dan 24 menjadi 3 dan 23), bukan hanya urutannya. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-05",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "2 × 24 = 3 × 23"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7dbf7f30ced403a3f17a20c8b6ee0a5a171efa21b9684e046aa2648c80c85d7f"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-06",
+      "jenis": "CU",
+      "no": 6,
+      "operasi": "kali",
+      "teks": "46 × 79 = 47 × 78",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar?",
+      "pilihan": {
+        "a": "Salah",
+        "b": "Benar",
+        "c": "Tidak dapat ditentukan"
+      },
+      "jawaban": "a",
+      "panduan": "Tampilkan: 46 × 79 = 47 × 78. Tanya apakah ini penerapan sifat komutatif yang benar. Penukaran ini mengubah bilangan (46 dan 79 menjadi 47 dan 78), bukan hanya urutannya. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-06",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "46 × 79 = 47 × 78"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3b06292861f3fcc7b9af9b91cafdfcfcd94ac4dbe43dc8d1c730636f9bd8c554"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-07",
+      "jenis": "CU",
+      "no": 7,
+      "operasi": "kali",
+      "teks": "90 × 24 = 91 × 23",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar?",
+      "pilihan": {
+        "a": "Benar",
+        "b": "Salah",
+        "c": "Tidak dapat ditentukan"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan: 90 × 24 = 91 × 23. Tanya apakah ini penerapan sifat komutatif yang benar. Penukaran ini mengubah bilangan (90 dan 24 menjadi 91 dan 23), bukan hanya urutannya. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-07",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "90 × 24 = 91 × 23"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "50731809a62392d5c8c97a5a6711e0cdfa7c3b215233e9dac1c65b58d7200591"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-08",
+      "jenis": "CU",
+      "no": 8,
+      "operasi": "kali",
+      "teks": "68 × 2 = 69 × 4",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar?",
+      "pilihan": {
+        "a": "Benar",
+        "b": "Salah",
+        "c": "Tidak dapat ditentukan"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan: 68 × 2 = 69 × 4. Tanya apakah ini penerapan sifat komutatif yang benar. Penukaran ini mengubah bilangan (68 dan 2 menjadi 69 dan 4), bukan hanya urutannya. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-08",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "68 × 2 = 69 × 4"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "85518eabc8f5a43b8cfe8d98be6ae33c88c7be66bf4162b0986f4074e7f7fddf"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-09",
+      "jenis": "CU",
+      "no": 9,
+      "operasi": "kali",
+      "teks": "46 × 13 = 13 × 46",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar?",
+      "pilihan": {
+        "a": "Salah",
+        "b": "Benar",
+        "c": "Tidak dapat ditentukan"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan: 46 × 13 = 13 × 46. Tanya apakah ini penerapan sifat komutatif yang benar. Sifat komutatif perkalian: urutan suku/faktor dapat ditukar tanpa mengubah hasil. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-09",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "46 × 13 = 13 × 46"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0aae371b25a68bdcedd068cd4ae16384854f133f1eb1bf2ac3bed616a132202d"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-10",
+      "jenis": "CU",
+      "no": 10,
+      "operasi": "kali",
+      "teks": "2 × 79 = 3 × 78",
+      "pertanyaan": "Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar?",
+      "pilihan": {
+        "a": "Benar",
+        "b": "Salah",
+        "c": "Tidak dapat ditentukan"
+      },
+      "jawaban": "b",
+      "panduan": "Tampilkan: 2 × 79 = 3 × 78. Tanya apakah ini penerapan sifat komutatif yang benar. Penukaran ini mengubah bilangan (2 dan 79 menjadi 3 dan 78), bukan hanya urutannya. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e77def4f4eac8255294cf963e7788c568d58c68903d3c99df563e0c3786c364",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.2",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "tp_rumusan": "Memahami sifat-sifat bilangan dan operasi hitung (komutatif, asosiatif, distributif).",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif penjumlahan atau perkalian untuk mengenali kesetaraan bentuk operasi dan menyederhanakan perhitungan.",
+      "indikator_rumusan": "Diberikan dua kalimat matematika penjumlahan atau perkalian (sebagian merupakan pasangan komutatif yang setara, sebagian tidak), murid menentukan apakah perubahan urutan suku atau faktor antara kedua bentuk tersebut merupakan penerapan sifat komutatif yang benar tanpa mengubah bilangan dan jenis operasinya.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-10",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "2 × 79 = 3 × 78"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_operation_properties; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "bdf43620f3f80b0a0f077470f5fbd6e6fc0980db0918449df1dbded2436ce933"
+      }
+    }
+  ]
+}

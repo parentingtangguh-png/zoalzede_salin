@@ -1,0 +1,1947 @@
+{
+  "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+  "metode_penilaian": "Orang tua",
+  "total_soal": 40,
+  "soal": [
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-01",
+      "jenis": "DIA",
+      "no": 1,
+      "teks": "Label skala (diacak): tidak mungkin, mungkin, kecil kemungkinannya, pasti, besar kemungkinannya",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: tidak mungkin, mungkin, kecil kemungkinannya, pasti, besar kemungkinannya. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-01",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): tidak mungkin, mungkin, kecil kemungkinannya, pasti, besar kemungkinannya"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4b357a661eb8d81fd0f8929036e9876f1c6351cd460889f7b41b59324985be32"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-02",
+      "jenis": "DIA",
+      "no": 2,
+      "teks": "Label skala (diacak): besar kemungkinannya, pasti, tidak mungkin, mungkin, kecil kemungkinannya",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: besar kemungkinannya, pasti, tidak mungkin, mungkin, kecil kemungkinannya. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-02",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): besar kemungkinannya, pasti, tidak mungkin, mungkin, kecil kemungkinannya"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0c94ab6d3e3a1a7b08c36ab9dba5e78ddf628758725f00ab50ae27902b3e8e34"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-03",
+      "jenis": "DIA",
+      "no": 3,
+      "teks": "Label skala (diacak): kecil kemungkinannya, mungkin, besar kemungkinannya, tidak mungkin, pasti",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: kecil kemungkinannya, mungkin, besar kemungkinannya, tidak mungkin, pasti. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-03",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): kecil kemungkinannya, mungkin, besar kemungkinannya, tidak mungkin, pasti"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d7ef34bee4f18d0bb611d4c1c6db9e2b698bfeb43e651a0f888c798f1145374b"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-04",
+      "jenis": "DIA",
+      "no": 4,
+      "teks": "Label skala (diacak): tidak mungkin, pasti, besar kemungkinannya, kecil kemungkinannya, mungkin",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: tidak mungkin, pasti, besar kemungkinannya, kecil kemungkinannya, mungkin. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-04",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): tidak mungkin, pasti, besar kemungkinannya, kecil kemungkinannya, mungkin"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "bfa92ef09bc77484b79489fd4af4d2c785cc380ab4ce768375ca369b14ef7148"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-05",
+      "jenis": "DIA",
+      "no": 5,
+      "teks": "Label skala (diacak): besar kemungkinannya, mungkin, tidak mungkin, pasti, kecil kemungkinannya",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: besar kemungkinannya, mungkin, tidak mungkin, pasti, kecil kemungkinannya. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-05",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): besar kemungkinannya, mungkin, tidak mungkin, pasti, kecil kemungkinannya"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "239d7b29c0ee63609c7a1f11a742508c29bc52d6b855612ef36a78d27f703241"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-06",
+      "jenis": "DIA",
+      "no": 6,
+      "teks": "Label skala (diacak): tidak mungkin, kecil kemungkinannya, mungkin, pasti, besar kemungkinannya",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: tidak mungkin, kecil kemungkinannya, mungkin, pasti, besar kemungkinannya. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-06",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): tidak mungkin, kecil kemungkinannya, mungkin, pasti, besar kemungkinannya"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a293981182d0a6532fc68dd962d0f1e9ab8d47e6020781c1b02720d37454dce4"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-07",
+      "jenis": "DIA",
+      "no": 7,
+      "teks": "Label skala (diacak): pasti, tidak mungkin, mungkin, kecil kemungkinannya, besar kemungkinannya",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: pasti, tidak mungkin, mungkin, kecil kemungkinannya, besar kemungkinannya. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-07",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): pasti, tidak mungkin, mungkin, kecil kemungkinannya, besar kemungkinannya"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "aced23515641ae074b4c6a3eb4b8cde45f34ae10fdac8711022fedead35483d3"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-08",
+      "jenis": "DIA",
+      "no": 8,
+      "teks": "Label skala (diacak): besar kemungkinannya, tidak mungkin, kecil kemungkinannya, pasti, mungkin",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: besar kemungkinannya, tidak mungkin, kecil kemungkinannya, pasti, mungkin. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-08",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): besar kemungkinannya, tidak mungkin, kecil kemungkinannya, pasti, mungkin"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5fd9a610504a3bf06236af47e80c370522116822da5b90f63624c0f508887583"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-09",
+      "jenis": "DIA",
+      "no": 9,
+      "teks": "Label skala (diacak): besar kemungkinannya, mungkin, tidak mungkin, kecil kemungkinannya, pasti",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: besar kemungkinannya, mungkin, tidak mungkin, kecil kemungkinannya, pasti. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-09",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): besar kemungkinannya, mungkin, tidak mungkin, kecil kemungkinannya, pasti"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "02058d5bfe529979502883dc450c9b5ebbe66fd637bcfa1c7f7f21898cca0eb3"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-10",
+      "jenis": "DIA",
+      "no": 10,
+      "teks": "Label skala (diacak): tidak mungkin, pasti, kecil kemungkinannya, mungkin, besar kemungkinannya",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: tidak mungkin, pasti, kecil kemungkinannya, mungkin, besar kemungkinannya. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-10",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): tidak mungkin, pasti, kecil kemungkinannya, mungkin, besar kemungkinannya"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "869321df646115d6b8ed47ceb275911314657c6ae448ac6b6d3550947bbbff0b"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-01",
+      "jenis": "PGT",
+      "no": 1,
+      "teks": "Label skala (diacak): mungkin, tidak mungkin, besar kemungkinannya, pasti, kecil kemungkinannya",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: mungkin, tidak mungkin, besar kemungkinannya, pasti, kecil kemungkinannya. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-01",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): mungkin, tidak mungkin, besar kemungkinannya, pasti, kecil kemungkinannya"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1e2e1aa59045ce92b500240372baabf0d4b208de0358bcfd78f581634318b212"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-02",
+      "jenis": "PGT",
+      "no": 2,
+      "teks": "Label skala (diacak): mungkin, pasti, besar kemungkinannya, kecil kemungkinannya, tidak mungkin",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: mungkin, pasti, besar kemungkinannya, kecil kemungkinannya, tidak mungkin. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-02",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): mungkin, pasti, besar kemungkinannya, kecil kemungkinannya, tidak mungkin"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3a6fc7273fdfeee6e0b0f41d1520835d3b34b61fa9ae7413f888d26f7c903291"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-03",
+      "jenis": "PGT",
+      "no": 3,
+      "teks": "Label skala (diacak): besar kemungkinannya, tidak mungkin, kecil kemungkinannya, mungkin, pasti",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: besar kemungkinannya, tidak mungkin, kecil kemungkinannya, mungkin, pasti. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-03",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): besar kemungkinannya, tidak mungkin, kecil kemungkinannya, mungkin, pasti"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "bac26b02a796ed8a5863bb0e1209b0c6273ec6b89d1724abb2ad78f5c33eae4e"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-04",
+      "jenis": "PGT",
+      "no": 4,
+      "teks": "Label skala (diacak): pasti, tidak mungkin, mungkin, besar kemungkinannya, kecil kemungkinannya",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: pasti, tidak mungkin, mungkin, besar kemungkinannya, kecil kemungkinannya. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-04",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): pasti, tidak mungkin, mungkin, besar kemungkinannya, kecil kemungkinannya"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "89edfb53343a0a69420638481efc229672a1a9852addf2d7ec8ed24b05a81000"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-05",
+      "jenis": "PGT",
+      "no": 5,
+      "teks": "Label skala (diacak): kecil kemungkinannya, besar kemungkinannya, tidak mungkin, pasti, mungkin",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: kecil kemungkinannya, besar kemungkinannya, tidak mungkin, pasti, mungkin. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-05",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): kecil kemungkinannya, besar kemungkinannya, tidak mungkin, pasti, mungkin"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "cbb4b9096d474ec3131aabd1df1542168267fd6655e54909dd43ae01f23f430a"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-06",
+      "jenis": "PGT",
+      "no": 6,
+      "teks": "Label skala (diacak): mungkin, besar kemungkinannya, kecil kemungkinannya, tidak mungkin, pasti",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: mungkin, besar kemungkinannya, kecil kemungkinannya, tidak mungkin, pasti. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-06",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): mungkin, besar kemungkinannya, kecil kemungkinannya, tidak mungkin, pasti"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "30f78a4a32de47f5182da2a6b886ae3d06384a312aeb48b918b89f452f8d145b"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-07",
+      "jenis": "PGT",
+      "no": 7,
+      "teks": "Label skala (diacak): mungkin, besar kemungkinannya, kecil kemungkinannya, pasti, tidak mungkin",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: mungkin, besar kemungkinannya, kecil kemungkinannya, pasti, tidak mungkin. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-07",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): mungkin, besar kemungkinannya, kecil kemungkinannya, pasti, tidak mungkin"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "602ece072a0e2b169ba33b2838cbe1d74c3f0b26e0c3280a4738941d67297a8b"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-08",
+      "jenis": "PGT",
+      "no": 8,
+      "teks": "Label skala (diacak): besar kemungkinannya, kecil kemungkinannya, tidak mungkin, mungkin, pasti",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: besar kemungkinannya, kecil kemungkinannya, tidak mungkin, mungkin, pasti. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-08",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): besar kemungkinannya, kecil kemungkinannya, tidak mungkin, mungkin, pasti"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1b9cb868b60d78cfe0fb9f96db618b9656c283ab221ec75019949ad84d9a0678"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-09",
+      "jenis": "PGT",
+      "no": 9,
+      "teks": "Label skala (diacak): kecil kemungkinannya, tidak mungkin, mungkin, besar kemungkinannya, pasti",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: kecil kemungkinannya, tidak mungkin, mungkin, besar kemungkinannya, pasti. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-09",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): kecil kemungkinannya, tidak mungkin, mungkin, besar kemungkinannya, pasti"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a9e9d103dfc8cc109c31ed90bca14e148b4ec18e38f94fc2ba1960e994051bfd"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-10",
+      "jenis": "PGT",
+      "no": 10,
+      "teks": "Label skala (diacak): tidak mungkin, besar kemungkinannya, mungkin, kecil kemungkinannya, pasti",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: tidak mungkin, besar kemungkinannya, mungkin, kecil kemungkinannya, pasti. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-10",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): tidak mungkin, besar kemungkinannya, mungkin, kecil kemungkinannya, pasti"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9646b655c8118988013b98699d9028be2f130b17e46ce69dc35c1d533f860cc7"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-01",
+      "jenis": "PYN",
+      "no": 1,
+      "teks": "Label skala (diacak): tidak mungkin, mungkin, besar kemungkinannya, pasti, kecil kemungkinannya",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: tidak mungkin, mungkin, besar kemungkinannya, pasti, kecil kemungkinannya. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-01",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): tidak mungkin, mungkin, besar kemungkinannya, pasti, kecil kemungkinannya"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "285782755d8f3e25869cd81de9a4f940cce72447f8f5d685f7004ca59da072b0"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-02",
+      "jenis": "PYN",
+      "no": 2,
+      "teks": "Label skala (diacak): kecil kemungkinannya, tidak mungkin, pasti, mungkin, besar kemungkinannya",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: kecil kemungkinannya, tidak mungkin, pasti, mungkin, besar kemungkinannya. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-02",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): kecil kemungkinannya, tidak mungkin, pasti, mungkin, besar kemungkinannya"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "cea2899f74632cb33bef89bca47882f5ed199ba7af19df4e4ef6117b8412705d"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-03",
+      "jenis": "PYN",
+      "no": 3,
+      "teks": "Label skala (diacak): tidak mungkin, besar kemungkinannya, pasti, mungkin, kecil kemungkinannya",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: tidak mungkin, besar kemungkinannya, pasti, mungkin, kecil kemungkinannya. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-03",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): tidak mungkin, besar kemungkinannya, pasti, mungkin, kecil kemungkinannya"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8a9b4e8683cc17c9538352eae0c3f15c783a327abb42d7bacbd10be2c11932ad"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-04",
+      "jenis": "PYN",
+      "no": 4,
+      "teks": "Label skala (diacak): besar kemungkinannya, mungkin, kecil kemungkinannya, pasti, tidak mungkin",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: besar kemungkinannya, mungkin, kecil kemungkinannya, pasti, tidak mungkin. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-04",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): besar kemungkinannya, mungkin, kecil kemungkinannya, pasti, tidak mungkin"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4299bd8576a0cac4cc0089097f8b80b45719fc742e62c962e96039bf4d4d44bd"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-05",
+      "jenis": "PYN",
+      "no": 5,
+      "teks": "Label skala (diacak): mungkin, tidak mungkin, kecil kemungkinannya, besar kemungkinannya, pasti",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: mungkin, tidak mungkin, kecil kemungkinannya, besar kemungkinannya, pasti. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-05",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): mungkin, tidak mungkin, kecil kemungkinannya, besar kemungkinannya, pasti"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "cea55bcc2ff23d77aaccdae0918c7cb20fec7c7bade04953de12533f7b5837c3"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-06",
+      "jenis": "PYN",
+      "no": 6,
+      "teks": "Label skala (diacak): mungkin, besar kemungkinannya, tidak mungkin, kecil kemungkinannya, pasti",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: mungkin, besar kemungkinannya, tidak mungkin, kecil kemungkinannya, pasti. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-06",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): mungkin, besar kemungkinannya, tidak mungkin, kecil kemungkinannya, pasti"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "efc886b4e66829b50a647eab0a6db7c939b7abb4f3f0506b750ca4c452c1a64b"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-07",
+      "jenis": "PYN",
+      "no": 7,
+      "teks": "Label skala (diacak): kecil kemungkinannya, pasti, tidak mungkin, besar kemungkinannya, mungkin",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: kecil kemungkinannya, pasti, tidak mungkin, besar kemungkinannya, mungkin. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-07",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): kecil kemungkinannya, pasti, tidak mungkin, besar kemungkinannya, mungkin"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "35701dbc608eedee5cf48689a635dd323e9a301bb73646d5e576e9b260f4a253"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-08",
+      "jenis": "PYN",
+      "no": 8,
+      "teks": "Label skala (diacak): mungkin, pasti, kecil kemungkinannya, besar kemungkinannya, tidak mungkin",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: mungkin, pasti, kecil kemungkinannya, besar kemungkinannya, tidak mungkin. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-08",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): mungkin, pasti, kecil kemungkinannya, besar kemungkinannya, tidak mungkin"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "736029909dcc4204565f9094b56e19289e8f3119eaac743c707e633821c3a669"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-09",
+      "jenis": "PYN",
+      "no": 9,
+      "teks": "Label skala (diacak): mungkin, pasti, tidak mungkin, kecil kemungkinannya, besar kemungkinannya",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: mungkin, pasti, tidak mungkin, kecil kemungkinannya, besar kemungkinannya. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-09",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): mungkin, pasti, tidak mungkin, kecil kemungkinannya, besar kemungkinannya"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c256236eee6c4f7f4bb9332d001d293c8c1679a35b31cfd57606b4e76ce42fdd"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-10",
+      "jenis": "PYN",
+      "no": 10,
+      "teks": "Label skala (diacak): besar kemungkinannya, kecil kemungkinannya, tidak mungkin, pasti, mungkin",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: besar kemungkinannya, kecil kemungkinannya, tidak mungkin, pasti, mungkin. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-10",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): besar kemungkinannya, kecil kemungkinannya, tidak mungkin, pasti, mungkin"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4ba67e62c43d2300a8b9cacff42ce0878179c345328f0fcfa6aa5f0c34d44f36"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-01",
+      "jenis": "CU",
+      "no": 1,
+      "teks": "Label skala (diacak): kecil kemungkinannya, tidak mungkin, mungkin, pasti, besar kemungkinannya",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: kecil kemungkinannya, tidak mungkin, mungkin, pasti, besar kemungkinannya. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-01",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): kecil kemungkinannya, tidak mungkin, mungkin, pasti, besar kemungkinannya"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "533ec84752b29c1895d17764f2409230fbeb0f63472b1253fdaf7e17142b5126"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-02",
+      "jenis": "CU",
+      "no": 2,
+      "teks": "Label skala (diacak): mungkin, tidak mungkin, pasti, besar kemungkinannya, kecil kemungkinannya",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: mungkin, tidak mungkin, pasti, besar kemungkinannya, kecil kemungkinannya. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-02",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): mungkin, tidak mungkin, pasti, besar kemungkinannya, kecil kemungkinannya"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "58d867318d158aeaf284ad582c491a76f35876f01fbfd6631c3b775b0f5bbb52"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-03",
+      "jenis": "CU",
+      "no": 3,
+      "teks": "Label skala (diacak): mungkin, kecil kemungkinannya, pasti, besar kemungkinannya, tidak mungkin",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: mungkin, kecil kemungkinannya, pasti, besar kemungkinannya, tidak mungkin. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-03",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): mungkin, kecil kemungkinannya, pasti, besar kemungkinannya, tidak mungkin"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9e005dc19cd71c147cb52be6929a361596a947b4ebc1f5c73a0a2bd2d0f89a64"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-04",
+      "jenis": "CU",
+      "no": 4,
+      "teks": "Label skala (diacak): tidak mungkin, mungkin, pasti, besar kemungkinannya, kecil kemungkinannya",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: tidak mungkin, mungkin, pasti, besar kemungkinannya, kecil kemungkinannya. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-04",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): tidak mungkin, mungkin, pasti, besar kemungkinannya, kecil kemungkinannya"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d3a18613bfd762e81bc8a8446276e414049726a797d4934067fa4c85d25ff526"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-05",
+      "jenis": "CU",
+      "no": 5,
+      "teks": "Label skala (diacak): mungkin, kecil kemungkinannya, tidak mungkin, besar kemungkinannya, pasti",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: mungkin, kecil kemungkinannya, tidak mungkin, besar kemungkinannya, pasti. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-05",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): mungkin, kecil kemungkinannya, tidak mungkin, besar kemungkinannya, pasti"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a6079a9a0a5d4280b9775ee10c8b3ade72513c1cf264469be1a941c8e87c954e"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-06",
+      "jenis": "CU",
+      "no": 6,
+      "teks": "Label skala (diacak): besar kemungkinannya, pasti, kecil kemungkinannya, tidak mungkin, mungkin",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: besar kemungkinannya, pasti, kecil kemungkinannya, tidak mungkin, mungkin. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-06",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): besar kemungkinannya, pasti, kecil kemungkinannya, tidak mungkin, mungkin"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "81e14e928ecbdaafdfddb87ec4e411d02db315e78311dac5b0ef0e0ab31fa984"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-07",
+      "jenis": "CU",
+      "no": 7,
+      "teks": "Label skala (diacak): besar kemungkinannya, kecil kemungkinannya, mungkin, pasti, tidak mungkin",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: besar kemungkinannya, kecil kemungkinannya, mungkin, pasti, tidak mungkin. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-07",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): besar kemungkinannya, kecil kemungkinannya, mungkin, pasti, tidak mungkin"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c16229ae3a6ad26e6bf02a743a4bdcbf8e78d0a7a3363c10796ac572b9d471cf"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-08",
+      "jenis": "CU",
+      "no": 8,
+      "teks": "Label skala (diacak): mungkin, kecil kemungkinannya, pasti, tidak mungkin, besar kemungkinannya",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: mungkin, kecil kemungkinannya, pasti, tidak mungkin, besar kemungkinannya. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-08",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): mungkin, kecil kemungkinannya, pasti, tidak mungkin, besar kemungkinannya"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "af6b9e4aeff84e759de1cb684b775cdbc403c45adb48607689e9ad75c2ce7267"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-09",
+      "jenis": "CU",
+      "no": 9,
+      "teks": "Label skala (diacak): mungkin, pasti, kecil kemungkinannya, tidak mungkin, besar kemungkinannya",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: mungkin, pasti, kecil kemungkinannya, tidak mungkin, besar kemungkinannya. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-09",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): mungkin, pasti, kecil kemungkinannya, tidak mungkin, besar kemungkinannya"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1238c3379abb93fbca44c4dfafe36f7bef03b2ce4d00a8be69a9c24e6d180021"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-10",
+      "jenis": "CU",
+      "no": 10,
+      "teks": "Label skala (diacak): mungkin, besar kemungkinannya, tidak mungkin, pasti, kecil kemungkinannya",
+      "pertanyaan": "Urutkan kelima label tersebut dari yang paling tidak mungkin ke yang pasti terjadi. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti",
+      "panduan": "Tampilkan label diacak: mungkin, besar kemungkinannya, tidak mungkin, pasti, kecil kemungkinannya. Urutan benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti. Nilai sesuai rubrik. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "rubrik": [
+        "Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
+        "Urutan yang benar: tidak mungkin < kecil kemungkinannya < mungkin < besar kemungkinannya < pasti.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f9b6057895ded5bd5d93452ba973fd47bc6a1ae7d2fce542cd6356236b0871a2",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "tp_rumusan": "Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti).",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "km_rumusan": "Murid mampu menggambarkan skala kemungkinan dengan lima tingkat dalam urutan yang benar.",
+      "indikator_rumusan": "Diberikan lima label kemungkinan sebagai kartu visual dalam urutan yang diacak (tanpa struktur skala yang sudah terbentuk), murid membuat sendiri struktur skala visual yang menunjukkan kelima tingkat kemungkinan tersebut dalam urutan yang benar dari paling tidak mungkin ke paling pasti.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-10",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Label skala (diacak): mungkin, besar kemungkinannya, tidak mungkin, pasti, kecil kemungkinannya"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_scale; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b5b4b9ab244b2e2e0301075f996a65bae29fa0ab61bca9107ee3493740188cb0"
+      }
+    }
+  ]
+}

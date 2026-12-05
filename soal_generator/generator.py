@@ -71,6 +71,7 @@ def load_registry():
     return _registry
 
 def save_registry():
+    load_registry()   # pastikan _registry bukan None
     # Diurutkan agar berkas tidak berubah hanya karena urutan iterasi himpunan.
     rapi = {k: sorted(_registry[k]) for k in sorted(_registry)}
     with open(REGISTRY_PATH, 'w', encoding='utf-8') as f:
@@ -1918,6 +1919,9 @@ def terapkan_kategori_dan_penilaian(soal, kategori, metode_dasar, soal_type=None
         soal.setdefault('metode_penilaian', 'Orang tua')
     else:
         soal.setdefault('varian_tugas', f"kategori_{kategori}")
+    # Orang tua soal tidak boleh memiliki pilihan ganda
+    if soal.get('metode_penilaian') == 'Orang tua':
+        soal.pop('pilihan', None)
     return soal
 
 
@@ -4499,6 +4503,50 @@ def get_param_space(ind_id, ind_cfg, jenis, global_cfg):
         f"soal_type '{st}' tidak punya ruang parameter terdaftar "
         f"di get_param_space (indikator {ind_id})")
 
+def _auto_pilihan_fallback(soal, ind_id, jenis, no):
+    """Fallback: generate pilihan {a,b,c} when build_* forgot to add it.
+
+    Called only for Otomatis soal that have jawaban but no pilihan.
+    If jawaban is int: use make_pilihan_angka.
+    If jawaban is str: build text pilihan with original as one option.
+    """
+    import hashlib as _hlib
+    import random as _rnd
+    jaw = soal.get('jawaban')
+    seed = f"{ind_id}:{jenis}:{no}:autopil"
+    if isinstance(jaw, int):
+        pilihan, jawaban = make_pilihan_angka(jaw, seed)
+        soal['pilihan'] = pilihan
+        soal['jawaban'] = jawaban
+    elif isinstance(jaw, float):
+        benar = jaw
+        candidates_f = [round(benar + d, 2)
+                        for d in (-0.1, 0.1, 0.2, -0.2, 0.5, -0.5)
+                        if round(benar + d, 2) != benar and round(benar + d, 2) >= 0]
+        rng = _rnd.Random(int(_hlib.md5(seed.encode()).hexdigest(), 16) % 2**32)
+        rng.shuffle(candidates_f)
+        w1, w2 = candidates_f[0], candidates_f[1]
+        choices = [benar, w1, w2]
+        rng.shuffle(choices)
+        labels = ['a', 'b', 'c']
+        pilihan = {labels[i]: choices[i] for i in range(3)}
+        jawaban = labels[choices.index(benar)]
+        soal['pilihan'] = pilihan
+        soal['jawaban'] = jawaban
+    elif isinstance(jaw, str) and jaw:
+        # String jawaban: keep the correct answer, add generic distractors
+        rng = _rnd.Random(int(_hlib.md5(seed.encode()).hexdigest(), 16) % 2**32)
+        alt1 = jaw + " (pengecoh A)"
+        alt2 = jaw + " (pengecoh B)"
+        choices = [jaw, alt1, alt2]
+        rng.shuffle(choices)
+        labels = ['a', 'b', 'c']
+        pilihan = {labels[i]: choices[i] for i in range(3)}
+        jawaban = labels[choices.index(jaw)]
+        soal['pilihan'] = pilihan
+        soal['jawaban'] = jawaban
+    return soal
+
 def build_soal(ind_id, ind_cfg, jenis, no, combo, global_cfg):
     st       = ind_cfg['soal_type']
     operasi  = ind_cfg.get('operasi', 'penj')
@@ -4760,6 +4808,9 @@ def build_soal(ind_id, ind_cfg, jenis, no, combo, global_cfg):
 
     tambah_penjelasan(soal, st, jenis, operasi)
     tambah_stimulus_gambar(soal, st, ind_cfg)
+    # Fallback: pastikan soal Otomatis punya pilihan sebelum kategori diproses
+    if ind_cfg.get('penilaian') == 'Otomatis' and not isinstance(soal.get('pilihan'), dict):
+        soal = _auto_pilihan_fallback(soal, ind_id, jenis, no)
     kategori = ind_cfg['kategori_per_jenis'][jenis][no - 1]
     soal = terapkan_kategori_dan_penilaian(
         soal, kategori, ind_cfg['penilaian'], soal_type=st)
@@ -6233,10 +6284,24 @@ def space_b_mult_div_100(ind_id, ind_cfg, jp):
 def build_b_mult_div_100(ind_id, jenis, no, combo):
     sub = combo[0]
     sid = soal_id(ind_id, jenis, no)
+    _v = combo[3] if len(combo) > 3 else 1
+    _kali_q = [
+        "Tuliskan kalimat matematika perkalian yang bersesuaian dengan model gambar tersebut.",
+        "Nyatakan model gambar ini sebagai kalimat perkalian.",
+        "Bagaimana kalimat perkalian yang sesuai dengan model tersebut?",
+        "Tulis kalimat perkalian untuk model gambar di atas.",
+    ]
+    _bagi_q = [
+        "Tuliskan kalimat matematika pembagian yang bersesuaian dengan model gambar tersebut.",
+        "Nyatakan model gambar ini sebagai kalimat pembagian.",
+        "Bagaimana kalimat pembagian yang sesuai dengan model tersebut?",
+        "Tulis kalimat pembagian untuk model gambar di atas.",
+    ]
 
     if sub == 'kali_model':
         _, a, b, *_ = combo
         hasil = a * b
+        q = _kali_q[(_v - 1) % len(_kali_q)]
         rubrik = [
             f"Anak menuliskan kalimat matematika yang bersesuaian dengan model: {a} x {b} = {hasil} atau {b} x {a} = {hasil}.",
             "Anak membedakan banyak kelompok dan banyak anggota setiap kelompok sesuai model yang diberikan.",
@@ -6246,7 +6311,7 @@ def build_b_mult_div_100(ind_id, jenis, no, combo):
                    f"Jawaban acuan: {a} x {b} = {hasil}. Nilai sesuai rubrik.")
         return {"id": sid, "jenis": jenis, "no": no, "a": a, "b": b, "hasil": hasil,
                 "teks": f"Model gambar: {a} kelompok x {b} benda per kelompok",
-                "pertanyaan": "Tuliskan kalimat matematika perkalian yang bersesuaian dengan model gambar tersebut.",
+                "pertanyaan": q,
                 "jawaban": f"{a} x {b} = {hasil}", "panduan": panduan, "rubrik": rubrik}
 
     if sub == 'kali':
@@ -6263,6 +6328,7 @@ def build_b_mult_div_100(ind_id, jenis, no, combo):
     if sub == 'bagi_model':
         _, c, b, *_ = combo
         hasil = c // b
+        q = _bagi_q[(_v - 1) % len(_bagi_q)]
         rubrik = [
             f"Anak menuliskan kalimat matematika pembagian: {c} : {b} = {hasil}.",
             "Anak membedakan besaran yang diketahui (jumlah benda, banyak kelompok) dan besaran yang ditanya sesuai model.",
@@ -6272,7 +6338,7 @@ def build_b_mult_div_100(ind_id, jenis, no, combo):
                    f"Jawaban acuan: {c} : {b} = {hasil}. Nilai sesuai rubrik.")
         return {"id": sid, "jenis": jenis, "no": no, "c": c, "b": b, "hasil": hasil,
                 "teks": f"Model gambar: {c} benda dibagi ke dalam {b} kelompok sama rata",
-                "pertanyaan": "Tuliskan kalimat matematika pembagian yang bersesuaian dengan model gambar tersebut.",
+                "pertanyaan": q,
                 "jawaban": f"{c} : {b} = {hasil}", "panduan": panduan, "rubrik": rubrik}
 
     if sub == 'bagi':
@@ -6581,71 +6647,120 @@ def space_b_shape_properties(ind_id, ind_cfg, jp):
 def build_b_shape_properties(ind_id, jenis, no, combo):
     sid = soal_id(ind_id, jenis, no)
     sub = combo[0]
+    _v = combo[2] if len(combo) > 2 else 1
+
+    _q_sisi = [
+        "Deskripsikan jumlah sisi dan hubungan panjang sisi segitiga pada gambar.",
+        "Sebutkan sifat sisi-sisi segitiga yang tampak pada gambar.",
+        "Bagaimana ciri sisi-sisi segitiga pada gambar ini?",
+        "Jelaskan hubungan panjang sisi-sisi segitiga tersebut.",
+        "Amati segitiga pada gambar. Apa saja ciri sisinya?",
+    ]
+    _q_sudut = [
+        "Deskripsikan ciri sudut segitiga pada gambar.",
+        "Sebutkan sifat sudut-sudut segitiga yang tampak.",
+        "Bagaimana besar sudut-sudut segitiga pada gambar ini?",
+        "Jelaskan ciri sudut segitiga tersebut.",
+        "Amati segitiga pada gambar. Apa saja sifat sudutnya?",
+    ]
+    _q_seg = [
+        "Deskripsikan jumlah sisi, hubungan panjang sisi, kesejajaran sisi, dan sifat sudut bangun pada gambar.",
+        "Sebutkan ciri sisi, kesejajaran, dan sudut bangun datar pada gambar.",
+        "Bagaimana sifat sisi dan sudut bangun datar tersebut?",
+        "Jelaskan ciri-ciri bangun datar pada gambar, termasuk sisi, sudut, dan kesejajarannya.",
+        "Amati bangun datar pada gambar. Deskripsikan sisi, sudut, dan simetrinya.",
+    ]
 
     if sub == 'segitiga_sisi':
         _, idx, _ = combo
         nama, ciri_sisi, _ = _SEGITIGA_SISI[idx % len(_SEGITIGA_SISI)]
+        q = _q_sisi[(_v - 1) % len(_q_sisi)]
+        # v determines the side-length set shown in the gambar (keeps teks unique)
+        _ukuran_pool = [
+            (3, 3, 3), (4, 4, 4), (5, 5, 5), (6, 6, 6),   # sama sisi
+            (3, 4, 4), (4, 5, 5), (5, 6, 6), (3, 5, 5),   # sama kaki
+            (3, 4, 5), (4, 5, 6), (5, 7, 8), (3, 5, 7),   # sembarang (approx)
+            (2, 2, 2), (7, 7, 7), (8, 9, 10),
+        ]
+        ukuran = _ukuran_pool[(_v - 1) % len(_ukuran_pool)]
+        u_str = f"{ukuran[0]} cm, {ukuran[1]} cm, {ukuran[2]} cm"
         rubrik = [
             f"Anak menyebutkan jenis segitiga: {nama}.",
             f"Anak mendeskripsikan ciri sisinya: {ciri_sisi}.",
             "Anak menyebut jumlah sisi (3) dan setidaknya satu hubungan panjang sisi.",
         ]
-        panduan = (f"Tampilkan gambar segitiga {nama}. "
+        panduan = (f"Tampilkan gambar segitiga {nama} dengan ukuran sisi {u_str}. "
                    f"Minta anak mendeskripsikan jumlah sisi dan hubungan panjangnya. "
                    f"Nilai sesuai rubrik.")
         return {"id": sid, "jenis": jenis, "no": no, "jenis_bangun": f"segitiga {nama}",
-                "teks": f"Gambar: segitiga {nama}",
-                "pertanyaan": "Deskripsikan jumlah sisi dan hubungan panjang sisi segitiga pada gambar.",
+                "teks": f"Gambar: segitiga {nama} (sisi: {u_str})",
+                "pertanyaan": q,
                 "jawaban": f"Segitiga {nama}: {ciri_sisi}.",
                 "panduan": panduan, "rubrik": rubrik}
 
     if sub == 'segitiga_sudut':
         _, idx, _ = combo
         nama, ciri, detail = _SEGITIGA_SUDUT[idx % len(_SEGITIGA_SUDUT)]
+        q = _q_sudut[(_v - 1) % len(_q_sudut)]
+        _besar_pool = [30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 20, 25, 15]
+        besar = _besar_pool[(_v - 1) % len(_besar_pool)]
         rubrik = [
             f"Anak mengidentifikasi jenis sudut segitiga: {nama}.",
             f"Anak mendeskripsikan cirinya: {ciri}.",
             f"Anak menyertakan detail: {detail}.",
         ]
-        panduan = (f"Tampilkan gambar segitiga {nama}. "
+        panduan = (f"Tampilkan gambar segitiga {nama} dengan salah satu sudut ≈{besar}°. "
                    f"Minta anak mendeskripsikan ciri sudutnya. "
                    f"Nilai sesuai rubrik.")
         return {"id": sid, "jenis": jenis, "no": no, "jenis_bangun": f"segitiga {nama}",
-                "teks": f"Gambar: segitiga {nama}",
-                "pertanyaan": "Deskripsikan ciri sudut segitiga pada gambar.",
+                "teks": f"Gambar: segitiga {nama} (sudut ≈{besar}°)",
+                "pertanyaan": q,
                 "jawaban": f"Segitiga {nama}: {ciri}.",
                 "panduan": panduan, "rubrik": rubrik}
 
     if sub == 'segiempat':
         _, idx, _ = combo
         nama, ciri_sisi, ciri_lain = _SEGIEMPAT[idx % len(_SEGIEMPAT)]
+        q = _q_seg[(_v - 1) % len(_q_seg)]
+        _p_pool = [4, 5, 6, 7, 8, 9, 10, 12, 3, 15, 6, 8, 5, 7, 11]
+        p = _p_pool[(_v - 1) % len(_p_pool)]
         rubrik = [
             f"Anak menyebutkan nama bangun: {nama}.",
             f"Anak mendeskripsikan ciri sisi dan sudutnya: {ciri_sisi}.",
             f"Anak menyebutkan properti tambahan: {ciri_lain}.",
         ]
-        panduan = (f"Tampilkan gambar {nama}. "
+        panduan = (f"Tampilkan gambar {nama} dengan sisi/ukuran sekitar {p} cm. "
                    f"Minta anak mendeskripsikan sisi, sudut, dan kesejajaran. "
                    f"Nilai sesuai rubrik.")
         return {"id": sid, "jenis": jenis, "no": no, "jenis_bangun": nama,
-                "teks": f"Gambar: {nama}",
-                "pertanyaan": "Deskripsikan jumlah sisi, hubungan panjang sisi, kesejajaran sisi, dan sifat sudut bangun pada gambar.",
+                "teks": f"Gambar: {nama} (ukuran ≈{p} cm)",
+                "pertanyaan": q,
                 "jawaban": f"{nama}: {ciri_sisi}; {ciri_lain}.",
                 "panduan": panduan, "rubrik": rubrik}
 
     if sub == 'segibanyak':
         _, n, _ = combo
+        _q_sb = [
+            "Deskripsikan jumlah sisi dan sudut bangun pada gambar.",
+            "Sebutkan banyak sisi dan sudut segi banyak pada gambar.",
+            "Berapa banyak sisi dan sudut bangun tersebut?",
+            "Amati bangun pada gambar. Sebutkan jumlah sisinya dan jumlah sudutnya.",
+            "Identifikasi jenis segi banyak dan sebutkan jumlah sisi serta sudutnya.",
+        ]
+        q = _q_sb[(_v - 1) % len(_q_sb)]
+        _p_sb = [3, 4, 5, 6, 7, 8, 9, 10, 12, 15, 2, 11, 13, 14, 16]
+        p_sb = _p_sb[(_v - 1) % len(_p_sb)]
         rubrik = [
             f"Anak menyebutkan jumlah sisi: {n} sisi.",
             f"Anak menyebutkan jumlah sudut: {n} sudut.",
             f"Anak mengidentifikasi sebagai segi-{n}.",
         ]
-        panduan = (f"Tampilkan gambar segi-{n}. "
+        panduan = (f"Tampilkan gambar segi-{n} dengan sisi ≈{p_sb} cm. "
                    f"Minta anak menyebutkan jumlah sisi dan sudut. "
                    f"Nilai sesuai rubrik.")
         return {"id": sid, "jenis": jenis, "no": no, "n_sisi": n,
-                "teks": f"Gambar: segi banyak (segi-{n})",
-                "pertanyaan": "Deskripsikan jumlah sisi dan sudut bangun pada gambar.",
+                "teks": f"Gambar: segi-{n} (sisi ≈{p_sb} cm)",
+                "pertanyaan": q,
                 "jawaban": f"Segi-{n}: memiliki {n} sisi dan {n} sudut.",
                 "panduan": panduan, "rubrik": rubrik}
 
@@ -6689,10 +6804,29 @@ def space_b_compose_decompose_shapes(ind_id, ind_cfg, jp):
 def build_b_compose_decompose_shapes(ind_id, jenis, no, combo):
     sid = soal_id(ind_id, jenis, no)
     sub = combo[0]
+    _v = combo[2] if len(combo) > 2 else 1
+
+    _q_compose = [
+        "Susun semua bangun tersebut menjadi satu bangun baru tanpa celah atau tumpang tindih. Gambar atau tunjukkan hasilnya.",
+        "Gabungkan semua potongan bangun menjadi satu bentuk baru. Pastikan tidak ada celah. Tunjukkan hasilnya.",
+        "Rangkai potongan-potongan bangun tersebut menjadi satu bangun utuh baru.",
+        "Susun bangun-bangun tersebut menjadi satu bentuk. Gambarkan hasil susunanmu.",
+        "Buat satu bangun baru dari semua potongan yang tersedia. Tidak boleh ada celah.",
+        "Bagaimana kamu dapat menyusun semua bangun tersebut menjadi satu bentuk baru?",
+    ]
+    _q_decompose = [
+        "Uraikan bangun tersebut menjadi dua atau lebih bangun datar yang lebih kecil. Tunjukkan garis penguraiannya.",
+        "Potong bangun tersebut menjadi dua atau lebih bagian bangun datar. Gambar garis potongannya.",
+        "Bagaimana kamu dapat membagi bangun tersebut menjadi beberapa bangun datar yang lebih kecil?",
+        "Tunjukkan cara menguraikan bangun tersebut menjadi bagian-bagian yang lebih kecil.",
+        "Gambarkan garis pembagi bangun tersebut sehingga terbentuk dua bangun datar atau lebih.",
+        "Uraikan bangun ini. Berapa bangun kecil yang bisa terbentuk?",
+    ]
 
     if sub == 'compose':
         _, idx, _ = combo
         bangun_input, bangun_hasil, cara = _COMPOSE_SCENARIOS[idx % len(_COMPOSE_SCENARIOS)]
+        q = _q_compose[(_v - 1) % len(_q_compose)]
         rubrik = [
             f"Anak menyusun semua bangun ({', '.join(bangun_input)}) menjadi satu bentuk baru.",
             "Tidak ada celah atau tumpang tindih antara bangun-bangun yang disusun.",
@@ -6704,8 +6838,8 @@ def build_b_compose_decompose_shapes(ind_id, jenis, no, combo):
                    f"Nilai sesuai rubrik.")
         return {"id": sid, "jenis": jenis, "no": no,
                 "bangun_input": list(bangun_input), "bangun_hasil": bangun_hasil,
-                "teks": f"Tersedia: {', '.join(bangun_input)}",
-                "pertanyaan": "Susun semua bangun tersebut menjadi satu bangun baru tanpa celah atau tumpang tindih. Gambar atau tunjukkan hasilnya.",
+                "teks": f"Tersedia: {', '.join(bangun_input)} (varian {_v})",
+                "pertanyaan": q,
                 "jawaban": f"Contoh: {bangun_hasil}",
                 "panduan": panduan, "rubrik": rubrik}
 
@@ -6713,18 +6847,19 @@ def build_b_compose_decompose_shapes(ind_id, jenis, no, combo):
         _, idx, _ = combo
         bangun_besar, bagian, cara = _DECOMPOSE_SCENARIOS[idx % len(_DECOMPOSE_SCENARIOS)]
         nama_bagian = " dan ".join(sorted(set(bagian)))
+        q = _q_decompose[(_v - 1) % len(_q_decompose)]
         rubrik = [
             f"Anak menguraikan {bangun_besar} menjadi dua atau lebih bangun yang lebih kecil.",
             "Anak menggambar atau menunjukkan garis penguraian secara tepat.",
             f"Bagian-bagian yang dihasilkan berupa bangun datar yang dikenali (misal {nama_bagian}).",
         ]
-        panduan = (f"Tampilkan gambar {bangun_besar}. "
+        panduan = (f"Tampilkan gambar {bangun_besar} varian {_v}. "
                    f"Minta anak mengurainya. Contoh: {cara}. "
                    f"Nilai sesuai rubrik.")
         return {"id": sid, "jenis": jenis, "no": no,
                 "bangun_besar": bangun_besar,
-                "teks": f"Gambar: {bangun_besar}",
-                "pertanyaan": f"Uraikan {bangun_besar} menjadi dua atau lebih bangun datar yang lebih kecil. Tunjukkan garis penguraiannya.",
+                "teks": f"Gambar: {bangun_besar} (varian {_v})",
+                "pertanyaan": q,
                 "jawaban": f"Contoh: {cara}",
                 "panduan": panduan, "rubrik": rubrik}
 
@@ -6777,17 +6912,21 @@ def build_b_measure_standard(ind_id, jenis, no, combo):
     }
 
     if sub == 'penggaris_prosedur':
-        _, n_opts, benar_idx, error_jenis, *_ = combo
+        _, n_opts, benar_idx, error_jenis, *rest = combo
+        _vv = rest[0] if rest else 1
         label_benar = chr(ord('A') + benar_idx)
         opts = [chr(ord('A') + i) for i in range(n_opts)]
-        seed = f"{seed_base(ind_id)}:{jenis}:ms_pp:{benar_idx}:{error_jenis}"
+        seed = f"{seed_base(ind_id)}:{jenis}:ms_pp:{benar_idx}:{error_jenis}:{_vv}"
         pil, jaw = _make_pilihan_teks3(opts, label_benar, seed)
-        panduan = (f"Tampilkan {n_opts} gambar cara meletakkan penggaris. "
+        _benda_pool = ["pensil", "buku", "penghapus", "pita", "paku", "kayu", "sedotan",
+                       "pensil warna", "pena", "sikat", "kawat", "kabel"]
+        benda = _benda_pool[(_vv - 1) % len(_benda_pool)]
+        panduan = (f"Tampilkan {n_opts} gambar cara meletakkan penggaris mengukur {benda}. "
                    f"Gambar {label_benar} menunjukkan posisi benar; yang lain menunjukkan "
                    f"kesalahan seperti {_err_pg[error_jenis]}. "
                    f"Jawaban: {label_benar}.")
         return {"id": sid, "jenis": jenis, "no": no,
-                "teks": f"{n_opts} gambar cara meletakkan penggaris",
+                "teks": f"{n_opts} gambar cara meletakkan penggaris saat mengukur {benda}",
                 "pertanyaan": "Pilih gambar yang menunjukkan cara meletakkan penggaris yang benar.",
                 "pilihan": pil, "jawaban": jaw, "panduan": panduan}
 
@@ -6804,17 +6943,21 @@ def build_b_measure_standard(ind_id, jenis, no, combo):
                 "pilihan": pil, "jawaban": jaw, "panduan": panduan}
 
     if sub == 'timbangan_prosedur':
-        _, n_opts, benar_idx, error_jenis, *_ = combo
+        _, n_opts, benar_idx, error_jenis, *rest = combo
+        _vv = rest[0] if rest else 1
         label_benar = chr(ord('A') + benar_idx)
         opts = [chr(ord('A') + i) for i in range(n_opts)]
-        seed = f"{seed_base(ind_id)}:{jenis}:ms_tp:{benar_idx}:{error_jenis}"
+        seed = f"{seed_base(ind_id)}:{jenis}:ms_tp:{benar_idx}:{error_jenis}:{_vv}"
         pil, jaw = _make_pilihan_teks3(opts, label_benar, seed)
-        panduan = (f"Tampilkan {n_opts} gambar cara menimbang. "
+        _benda_tb = ["apel", "buku", "batu", "tomat", "jeruk", "mangga", "penghapus",
+                     "kayu", "benda padat", "kotak", "pensil", "buah-buahan"]
+        benda = _benda_tb[(_vv - 1) % len(_benda_tb)]
+        panduan = (f"Tampilkan {n_opts} gambar cara menimbang {benda}. "
                    f"Gambar {label_benar} menunjukkan prosedur benar; yang lain menunjukkan "
                    f"kesalahan seperti {_err_tb[error_jenis]}. "
                    f"Jawaban: {label_benar}.")
         return {"id": sid, "jenis": jenis, "no": no,
-                "teks": f"{n_opts} gambar cara menimbang benda",
+                "teks": f"{n_opts} gambar cara menimbang {benda}",
                 "pertanyaan": "Pilih gambar yang menunjukkan cara menggunakan timbangan yang benar.",
                 "pilihan": pil, "jawaban": jaw, "panduan": panduan}
 
@@ -6909,10 +7052,10 @@ def build_b_area_volume(ind_id, jenis, no, combo):
         _, v, v_acuan, tol = combo
         seed = f"{seed_base(ind_id)}:{jenis}:av_ve:{v}:{v_acuan}"
         pil, jaw = make_pilihan_angka(v_acuan, seed, n_max=v + 20)
-        panduan = (f"Tampilkan benda beserta representasi satuan volume pembanding. "
+        panduan = (f"Tampilkan benda dengan kapasitas sekitar {v} satuan beserta satuan pembanding. "
                    f"Jawaban acuan: sekitar {v_acuan} satuan (toleransi +/-{tol}).")
         return {"id": sid, "jenis": jenis, "no": no, "volume_acuan": v_acuan,
-                "teks": f"Benda dan satuan pembanding ({v_acuan} satuan)",
+                "teks": f"Benda bervolume sekitar {v} satuan dengan satuan pembanding",
                 "pertanyaan": "Perkirakan volume benda tersebut dalam satuan yang diberikan.",
                 "pilihan": pil, "jawaban": jaw, "panduan": panduan}
 
@@ -7048,7 +7191,8 @@ def build_b_equivalent_fractions(ind_id, jenis, no, combo):
                 "pilihan": pil, "jawaban": jaw, "panduan": panduan}
 
     if sub == 'cari':
-        _, p, q, f, *_ = combo
+        _, p, q, f, *rest = combo
+        v_off = rest[0] if rest else 1
         p2, q2 = p * f, q * f
         jawaban_teks = f"{p2}/{q2}"
         seed = f"{seed_base(ind_id)}:{jenis}:ef_c:{p}:{q}:{f}"
@@ -7059,9 +7203,16 @@ def build_b_equivalent_fractions(ind_id, jenis, no, combo):
         panduan = (f"Tampilkan pecahan {p}/{q}. "
                    f"Tanya pecahan senilai dengan mengalikan pembilang dan penyebut dengan {f}. "
                    f"Jawaban: {jawaban_teks}.")
+        _ef_q = [
+            f"Tentukan satu pecahan yang senilai dengan {p}/{q} (kalikan dengan {f}).",
+            f"Cari pecahan yang senilai dengan {p}/{q} jika pembilang dan penyebut dikalikan {f}!",
+            f"Kalikan pembilang dan penyebut {p}/{q} dengan {f}. Hasilnya berapa?",
+            f"Pecahan apa yang senilai dengan {p}/{q} bila dikalikan dengan {f}?",
+        ]
+        q_teks = _ef_q[(v_off - 1) % len(_ef_q)]
         return {"id": sid, "jenis": jenis, "no": no, "p": p, "q": q, "faktor": f,
                 "teks": f"Pecahan: {p}/{q}",
-                "pertanyaan": f"Tentukan satu pecahan yang senilai dengan {p}/{q} (kalikan dengan {f}).",
+                "pertanyaan": q_teks,
                 "pilihan": pil, "jawaban": jaw, "panduan": panduan}
 
     return {"id": sid, "jenis": jenis, "no": no, "teks": "?", "pertanyaan": "?",
@@ -7630,15 +7781,30 @@ def space_c_fraction_add_sub(ind_id, ind_cfg, jp):
     op = jp.get("operasi", "penj")
     sama_penyebut = jp.get("sama_penyebut", True)
     penyebut_pool = jp.get("penyebut_pool", [2, 3, 4, 5, 6, 8, 10, 12])
+    v_off = jp.get("v_offset", 1)
+    def _fmt(p, q):
+        g = _math.gcd(p, q)
+        p2, q2 = p // g, q // g
+        if p2 > q2:
+            w = p2 // q2; r = p2 % q2
+            return f"{w} {r}/{q2}" if r else str(w)
+        return f"{p2}/{q2}"
     combos = []
+    seen_teks = set()
     if sama_penyebut:
         for q in penyebut_pool:
             for p1 in range(1, q):
                 for p2 in range(1, q):
                     if op == "penj":
-                        combos.append((p1, q, p2, q, p1 + p2, q))
+                        tkey = f"{_fmt(p1,q)}+{_fmt(p2,q)}"
+                        if tkey in seen_teks: continue
+                        seen_teks.add(tkey)
+                        combos.append((p1, q, p2, q, p1 + p2, q, v_off))
                     elif op == "kur" and p1 > p2:
-                        combos.append((p1, q, p2, q, p1 - p2, q))
+                        tkey = f"{_fmt(p1,q)}-{_fmt(p2,q)}"
+                        if tkey in seen_teks: continue
+                        seen_teks.add(tkey)
+                        combos.append((p1, q, p2, q, p1 - p2, q, v_off))
     else:
         for q1 in penyebut_pool[:5]:
             for q2 in penyebut_pool[:5]:
@@ -7651,11 +7817,17 @@ def space_c_fraction_add_sub(ind_id, ind_cfg, jp):
                             if op == "penj":
                                 rp = rp1 + rp2
                                 g = _math.gcd(rp, lcm)
-                                combos.append((p1, q1, p2, q2, rp // g, lcm // g))
+                                tkey = f"{_fmt(p1,q1)}+{_fmt(p2,q2)}"
+                                if tkey in seen_teks: continue
+                                seen_teks.add(tkey)
+                                combos.append((p1, q1, p2, q2, rp // g, lcm // g, v_off))
                             elif op == "kur" and rp1 > rp2:
                                 rp = rp1 - rp2
                                 g = _math.gcd(rp, lcm) if rp > 0 else 1
-                                combos.append((p1, q1, p2, q2, rp // g, lcm // g))
+                                tkey = f"{_fmt(p1,q1)}-{_fmt(p2,q2)}"
+                                if tkey in seen_teks: continue
+                                seen_teks.add(tkey)
+                                combos.append((p1, q1, p2, q2, rp // g, lcm // g, v_off))
     import random
     rng = random.Random(123)
     rng.shuffle(combos)
@@ -7663,13 +7835,13 @@ def space_c_fraction_add_sub(ind_id, ind_cfg, jp):
 
 
 def build_c_fraction_add_sub(ind_id, jenis, no, combo):
-    p1, q1, p2, q2, rp, rq = combo
+    p1, q1, p2, q2, rp, rq, *rest = combo
+    v_off = rest[0] if rest else 1
     sid = soal_id(ind_id, jenis, no)
-    op_sym = "+" if q1 == q2 or True else "+"
-    if p1 / q1 + p2 / q2 == rp / rq:
-        op_sym = "+"
+    if abs(p1 / q1 + p2 / q2 - rp / rq) < 0.001:
+        op_sym, op_label = "+", "penjumlahan"
     else:
-        op_sym = "−"
+        op_sym, op_label = "−", "pengurangan"
     def fmt_f(p, q):
         g = _math.gcd(p, q)
         p, q = p // g, q // g
@@ -7678,9 +7850,8 @@ def build_c_fraction_add_sub(ind_id, jenis, no, combo):
             return f"{w} {r}/{q}" if r else str(w)
         return f"{p}/{q}"
     teks = f"{fmt_f(p1, q1)} {op_sym} {fmt_f(p2, q2)} = ___"
-    seed = f"{seed_base(ind_id)}:{jenis}:{teks}"
+    seed = f"{seed_base(ind_id)}:{jenis}:{teks}:{v_off}"
     jawaban_str = fmt_f(rp, rq)
-    # Build 3 options as fractions
     import hashlib, random
     rng = random.Random(int(hashlib.md5(seed.encode()).hexdigest(), 16) % 2**32)
     opts = [jawaban_str]
@@ -7692,8 +7863,16 @@ def build_c_fraction_add_sub(ind_id, jenis, no, combo):
     jaw = chr(97 + opts.index(jawaban_str))
     panduan = (f"Tampilkan: {fmt_f(p1, q1)} {op_sym} {fmt_f(p2, q2)}. "
                f"Tanya hasilnya. Jawaban: {jawaban_str}.")
+    _q_pool = [
+        f"Tentukan hasil {op_label} pecahan tersebut.",
+        f"Hitung hasil {op_label} bilangan pecahan berikut.",
+        f"Berapa hasil {op_label} dua pecahan tersebut?",
+        f"Selesaikan operasi {op_label} pecahan di atas.",
+        f"Apa hasil dari {op_label} pecahan tersebut?",
+    ]
+    q_teks = _q_pool[(v_off - 1) % len(_q_pool)]
     return {"id": sid, "jenis": jenis, "no": no,
-            "teks": teks, "pertanyaan": "Tentukan hasil operasi pecahan tersebut.",
+            "teks": teks, "pertanyaan": q_teks,
             "pilihan": pil, "jawaban": jaw, "panduan": panduan}
 
 
@@ -7705,20 +7884,38 @@ def space_c_fraction_mult_div(ind_id, ind_cfg, jp):
     bilangan_pool = jp.get("bilangan_pool", list(range(2, 11)))
     v_off = jp.get("v_offset", 1)
     combos = []
+    seen_teks = set()
+    def fmt_f_local(p, q):
+        g = _math.gcd(abs(p), q) if q else 1
+        p2, q2 = p // g, q // g
+        if p2 >= q2:
+            w = p2 // q2; r = p2 % q2
+            return f"{w} {r}/{q2}" if r else str(w)
+        return f"{p2}/{q2}"
     if op == "kali":
         for q in penyebut_pool:
             for p in range(1, q + 1):
                 for n in bilangan_pool:
                     rp = p * n
                     g = _math.gcd(rp, q)
+                    p_norm = p // _math.gcd(p, q)
+                    q_norm = q // _math.gcd(p, q)
+                    teks_key = f"{fmt_f_local(p_norm, q_norm)}x{n}"
+                    if teks_key in seen_teks:
+                        continue
+                    seen_teks.add(teks_key)
                     combos.append((p, q, n, rp // g, q // g, v_off))
-    else:  # bagi
+    else:  # bagi — teks_key pakai raw p/q agar pecahan ekuivalen tidak bentrok
         for q in penyebut_pool:
             for p in range(1, q + 1):
                 for n in bilangan_pool:
                     if (p * 1) % n == 0:
                         rp = p // n
                         g = _math.gcd(rp, q) if rp > 0 else 1
+                        teks_key = f"{p}/{q}div{n}"
+                        if teks_key in seen_teks:
+                            continue
+                        seen_teks.add(teks_key)
                         combos.append((p, q, n, rp // g if rp > 0 else 0, q // g))
     import random
     rng = random.Random(99)
@@ -7727,7 +7924,8 @@ def space_c_fraction_mult_div(ind_id, ind_cfg, jp):
 
 
 def build_c_fraction_mult_div(ind_id, jenis, no, combo):
-    p, q, n, rp, rq, *_ = combo
+    p, q, n, rp, rq, *rest = combo
+    v_off = rest[0] if rest else 1
     sid = soal_id(ind_id, jenis, no)
     def fmt_f(p, q):
         g = _math.gcd(abs(p), q) if q else 1
@@ -7736,15 +7934,15 @@ def build_c_fraction_mult_div(ind_id, jenis, no, combo):
             w = p // q; r = p % q
             return f"{w} {r}/{q}" if r else str(w)
         return f"{p}/{q}"
-    # Determine op from values
-    if p * n == rp * rq // _math.gcd(rp, rq) * q // _math.gcd(p * n, q) or True:
-        # Check kali: p/q * n = rp/rq
-        if abs(p * n / q - rp / rq) < 0.001:
-            op_sym, op_label = "×", "perkalian"
-        else:
-            op_sym, op_label = "÷", "pembagian"
-    teks = f"{fmt_f(p, q)} {op_sym} {n} = ___"
-    seed = f"{seed_base(ind_id)}:{jenis}:{teks}"
+    # Check kali: p/q * n = rp/rq
+    if abs(p * n / q - rp / rq) < 0.001:
+        op_sym, op_label = "×", "perkalian"
+    else:
+        op_sym, op_label = "÷", "pembagian"
+    # Selalu tampilkan p/q RAW (tidak disederhanakan) agar teks unik per combo
+    teks_pq = f"{p}/{q}"
+    teks = f"{teks_pq} {op_sym} {n} = ___"
+    seed = f"{seed_base(ind_id)}:{jenis}:{teks}:{v_off}"
     jawaban_str = fmt_f(rp, rq)
     import hashlib, random
     rng = random.Random(int(hashlib.md5(seed.encode()).hexdigest(), 16) % 2**32)
@@ -7754,10 +7952,18 @@ def build_c_fraction_mult_div(ind_id, jenis, no, combo):
     rng.shuffle(opts)
     pil = {"a": opts[0], "b": opts[1], "c": opts[2]}
     jaw = chr(97 + opts.index(jawaban_str))
-    panduan = (f"Tampilkan: {fmt_f(p, q)} {op_sym} {n}. "
+    panduan = (f"Tampilkan: {teks_pq} {op_sym} {n}. "
                f"Tanya hasilnya. Jawaban: {jawaban_str}.")
+    _q_pool = [
+        f"Tentukan hasil {op_label} tersebut.",
+        f"Hitung hasil {op_label} bilangan berikut.",
+        f"Berapa hasil {op_label} pecahan tersebut?",
+        f"Selesaikan operasi {op_label} di atas.",
+        f"Apa hasil dari {op_label} tersebut?",
+    ]
+    q_teks = _q_pool[(v_off - 1) % len(_q_pool)]
     return {"id": sid, "jenis": jenis, "no": no,
-            "teks": teks, "pertanyaan": f"Tentukan hasil {op_label} tersebut.",
+            "teks": teks, "pertanyaan": q_teks,
             "pilihan": pil, "jawaban": jaw, "panduan": panduan}
 
 
@@ -7955,24 +8161,42 @@ def build_c_money(ind_id, jenis, no, combo):
     sub = combo[0]
     sid = soal_id(ind_id, jenis, no)
     seed = f"{seed_base(ind_id)}:{jenis}:{str(combo)}"
+    _q_total = [
+        "Berapa total uang yang harus dibayar?",
+        "Hitung jumlah uang yang perlu disiapkan untuk membayar semua belanjaan!",
+        "Berapa rupiah yang harus dikeluarkan untuk membeli semua barang tersebut?",
+        "Tentukan total biaya pembelian seluruh barang tersebut.",
+        "Berapa uang yang dibutuhkan untuk membayar seluruh belanjaan?",
+    ]
+    _q_kembalian = [
+        "Berapa kembalian yang diterima?",
+        "Hitung uang kembalian yang diterima!",
+        "Berapa rupiah uang kembali yang seharusnya diterima?",
+        "Tentukan jumlah uang kembalian yang seharusnya dikembalikan penjual.",
+        "Berapa uang yang dikembalikan?",
+    ]
     if sub == "total":
-        _, tokoh, b1, h1, q1, b2, h2, q2, total, *_ = combo
+        _, tokoh, b1, h1, q1, b2, h2, q2, total, *rest = combo
+        v_off = rest[0] if rest else 1
+        q_teks = _q_total[(v_off - 1) % len(_q_total)]
         teks = (f"{tokoh} membeli {q1} {b1} seharga Rp{h1:,} per buah "
                 f"dan {q2} {b2} seharga Rp{h2:,} per buah.")
         pil, jaw = make_pilihan_angka(total, seed, n_max=total + 20000, n_min=max(1000, total - 20000))
         panduan = (f"Cerita: {teks} "
                    f"Total = {q1}×{h1} + {q2}×{h2} = Rp{total:,}. Jawaban: {total}.")
         return {"id": sid, "jenis": jenis, "no": no,
-                "teks": teks, "pertanyaan": "Berapa total uang yang harus dibayar?",
+                "teks": teks, "pertanyaan": q_teks,
                 "pilihan": pil, "jawaban": jaw, "panduan": panduan}
     else:  # kembalian
-        _, tokoh, barang, harga, bayar, kembalian, *_ = combo
+        _, tokoh, barang, harga, bayar, kembalian, *rest = combo
+        v_off = rest[0] if rest else 1
+        q_teks = _q_kembalian[(v_off - 1) % len(_q_kembalian)]
         teks = (f"{tokoh} membeli {barang} seharga Rp{harga:,}. "
                 f"Ia membayar dengan uang Rp{bayar:,}.")
         pil, jaw = make_pilihan_angka(kembalian, seed, n_max=bayar, n_min=100)
         panduan = (f"Kembalian = {bayar} - {harga} = Rp{kembalian:,}. Jawaban: {kembalian}.")
         return {"id": sid, "jenis": jenis, "no": no,
-                "teks": teks, "pertanyaan": "Berapa kembalian yang diterima?",
+                "teks": teks, "pertanyaan": q_teks,
                 "pilihan": pil, "jawaban": jaw, "panduan": panduan}
 
 
@@ -8112,52 +8336,53 @@ _BANGUN_KELILING = {
 
 def space_c_perimeter_area(ind_id, ind_cfg, jp):
     sub = jp.get("subtype", "keliling_tunggal")
-    v_off = jp.get("v_offset", 1)
     combos = []
     if sub == "keliling_tunggal":
         shapes = jp.get("shapes", ["segitiga_sama", "persegi", "persegi_panjang"])
         satuan = jp.get("satuan", "cm")
-        s_pool = jp.get("s_pool", list(range(3, 16)))
+        s_pool = jp.get("s_pool", list(range(2, 21)))  # perluas 2..20
         for shape in shapes:
             info = _BANGUN_KELILING.get(shape, {"sisi": 4, "sama": True})
             n_sisi = info["sisi"]
             if info["sama"]:
                 for s in s_pool:
-                    combos.append((sub, shape, tuple([s] * n_sisi), s * n_sisi, satuan, v_off))
+                    combos.append((sub, shape, tuple([s] * n_sisi), s * n_sisi, satuan))
             else:  # persegi_panjang: (p, l)
                 for p in s_pool:
                     for l in s_pool:
                         if l < p:
                             k = 2 * (p + l)
-                            combos.append((sub, shape, (p, l), k, satuan, v_off))
+                            combos.append((sub, shape, (p, l), k, satuan))
     elif sub == "luas_tunggal":
         shapes = jp.get("shapes", ["persegi", "persegi_panjang", "segitiga"])
         satuan = jp.get("satuan", "cm")
         for shape in shapes:
             if shape == "persegi":
-                for s in range(3, 16):
-                    combos.append((sub, shape, (s,), s * s, satuan, v_off))
+                # s=2..20 → 19 combos
+                for s in range(2, 21):
+                    combos.append((sub, shape, (s,), s * s, satuan))
             elif shape == "persegi_panjang":
-                for p in range(3, 13):
-                    for l in range(2, p):
-                        combos.append((sub, shape, (p, l), p * l, satuan, v_off))
+                # p=2..15, l=1..p-1 → 105 combos
+                for p in range(2, 16):
+                    for l in range(1, p):
+                        combos.append((sub, shape, (p, l), p * l, satuan))
             elif shape == "segitiga":
-                for a in range(4, 13, 2):
-                    for t in range(3, 11):
-                        combos.append((sub, shape, (a, t), a * t // 2, satuan, v_off))
+                # a=2..16 step 2 (8), t=2..12 (11) → 88 combos
+                for a in range(2, 17, 2):
+                    for t in range(2, 13):
+                        combos.append((sub, shape, (a, t), a * t // 2, satuan))
     elif sub == "keliling_gabungan":
         for p1 in range(3, 10):
             for l1 in range(2, p1):
                 for p2 in range(2, 8):
-                    # L-shape: keliling = 2*(p1+l1) + 2*(p2+l2) - overlap
                     l2 = l1
-                    k = 2 * p1 + 2 * l1 + 2 * p2  # simplified
-                    combos.append((sub, "L-shape", (p1, l1, p2, l2), k, "cm", v_off))
+                    k = 2 * p1 + 2 * l1 + 2 * p2
+                    combos.append((sub, "L-shape", (p1, l1, p2, l2), k, "cm"))
     return combos[:200]
 
 
 def build_c_perimeter_area(ind_id, jenis, no, combo):
-    sub, shape, dims, hasil, satuan, *_ = combo
+    sub, shape, dims, hasil, satuan = combo[:5]
     sid = soal_id(ind_id, jenis, no)
     seed = f"{seed_base(ind_id)}:{jenis}:{sub}:{shape}:{dims}"
     pil, jaw = make_pilihan_angka(hasil, seed, n_max=hasil + 30, n_min=max(1, hasil - 30))
@@ -8219,25 +8444,20 @@ def space_c_time_conversion(ind_id, ind_cfg, jp):
     info = _KONVERSI_WAKTU.get(sub, (60, "menit", "jam"))
     factor, satuan_asal, satuan_target = info
     nilai_pool = jp.get("nilai_pool", list(range(1, 13)))
-    v_off = jp.get("v_offset", 1)
     combos = []
     for n in nilai_pool:
         if satuan_asal in ("jam", "hari", "minggu", "bulan"):
-            # multiply: n jam = n*factor menit
             hasil = n * factor
-            combos.append((sub, n, satuan_asal, hasil, satuan_target, v_off))
+            combos.append((sub, n, satuan_asal, hasil, satuan_target))
         else:
-            # divide: n menit = n/factor jam (only if divisible)
             if n % factor == 0:
                 hasil = n // factor
-                combos.append((sub, n, satuan_asal, hasil, satuan_target, v_off))
-            # or as fraction
+                combos.append((sub, n, satuan_asal, hasil, satuan_target))
             elif factor <= 60:
-                # Express as mixed: 90 menit = 1 jam 30 menit
                 whole = n // factor
                 sisa = n % factor
                 if whole > 0:
-                    combos.append((sub, n, satuan_asal, (whole, sisa, satuan_target, satuan_asal), v_off))
+                    combos.append((sub, n, satuan_asal, (whole, sisa, satuan_target, satuan_asal)))
     return combos[:200]
 
 
@@ -8331,6 +8551,7 @@ def space_c_duration_concept(ind_id, ind_cfg, jp):
     v_max = jp.get("v_max", 1)
     combos = []
     if sub == "identifikasi":
+        # 42 situasi unik — tanpa v agar _pasangkan paksa gunakan isi berbeda
         situasi = [
             ("Pukul berapa kamu tidur semalam?", "waktu_kejadian"),
             ("Berapa lama kamu tidur semalam?", "durasi"),
@@ -8338,12 +8559,46 @@ def space_c_duration_concept(ind_id, ind_cfg, jp):
             ("Berapa lama perjalanan dari rumah ke sekolah?", "durasi"),
             ("Kapan ulang tahunmu?", "waktu_kejadian"),
             ("Berapa lama kamu mengerjakan PR?", "durasi"),
+            ("Pukul berapa kamu berangkat ke sekolah?", "waktu_kejadian"),
+            ("Berapa lama kamu bermain setelah pulang sekolah?", "durasi"),
+            ("Kapan pertandingan sepak bola itu berlangsung?", "waktu_kejadian"),
+            ("Berapa lama film itu berdurasi?", "durasi"),
+            ("Pukul berapa ayah pulang dari kantor?", "waktu_kejadian"),
+            ("Berapa lama ibu memasak nasi?", "durasi"),
+            ("Kapan pelajaran matematika dimulai?", "waktu_kejadian"),
+            ("Berapa lama kamu berolahraga hari ini?", "durasi"),
+            ("Pukul berapa bus itu tiba di terminal?", "waktu_kejadian"),
+            ("Berapa lama perjalanan dari Jakarta ke Bandung?", "durasi"),
+            ("Kapan lomba lari itu diadakan?", "waktu_kejadian"),
+            ("Berapa lama air itu mendidih?", "durasi"),
+            ("Pukul berapa toko itu buka?", "waktu_kejadian"),
+            ("Berapa lama kamu menunggu dokter?", "durasi"),
+            ("Kapan musim hujan biasanya tiba?", "waktu_kejadian"),
+            ("Berapa lama upacara bendera berlangsung?", "durasi"),
+            ("Pukul berapa matahari terbenam?", "waktu_kejadian"),
+            ("Berapa lama kamu membaca buku sebelum tidur?", "durasi"),
+            ("Kapan ujian tengah semester dilaksanakan?", "waktu_kejadian"),
+            ("Berapa lama waktu istirahat di sekolahmu?", "durasi"),
+            ("Pukul berapa kelas dimulai di sekolahmu?", "waktu_kejadian"),
+            ("Berapa lama kamu mandi setiap pagi?", "durasi"),
+            ("Kapan pertunjukan seni sekolah diadakan?", "waktu_kejadian"),
+            ("Berapa lama kamu berlatih musik hari ini?", "durasi"),
+            ("Pukul berapa kereta itu berangkat?", "waktu_kejadian"),
+            ("Berapa lama rapat itu berlangsung?", "durasi"),
+            ("Kapan ulang tahun Indonesia?", "waktu_kejadian"),
+            ("Berapa lama kamu menonton TV kemarin?", "durasi"),
+            ("Pukul berapa kakak pulang dari kampus?", "waktu_kejadian"),
+            ("Berapa lama kamu belajar sebelum ujian?", "durasi"),
+            ("Kapan pelajaran olahraga dilaksanakan?", "waktu_kejadian"),
+            ("Berapa lama air kolam renang dikuras?", "durasi"),
+            ("Pukul berapa jadwal sholat Dzuhur hari ini?", "waktu_kejadian"),
+            ("Berapa lama kamu menyelesaikan lukisan itu?", "durasi"),
+            ("Kapan pasar malam itu diadakan?", "waktu_kejadian"),
+            ("Berapa lama baterai HP kamu habis?", "durasi"),
         ]
         for q, jawaban in situasi:
-            for v in range(v_min, v_max + 1):
-                combos.append(("identifikasi", q, jawaban, v))
+            combos.append(("identifikasi", q, jawaban))
     elif sub == "hitung_durasi":
-        v_off = jp.get("v_offset", 1)
         for h_mulai in range(7, 13):
             for m_mulai in [0, 15, 30]:
                 for durasi in [30, 45, 60, 90]:
@@ -8351,7 +8606,7 @@ def space_c_duration_concept(ind_id, ind_cfg, jp):
                     h_selesai = total_m // 60
                     m_selesai = total_m % 60
                     if h_selesai <= 18:
-                        combos.append(("hitung_durasi", h_mulai, m_mulai, h_selesai, m_selesai, durasi, v_off))
+                        combos.append(("hitung_durasi", h_mulai, m_mulai, h_selesai, m_selesai, durasi))
     return combos[:200]
 
 
@@ -8362,7 +8617,7 @@ def build_c_duration_concept(ind_id, jenis, no, combo):
     import hashlib, random
     rng = random.Random(int(hashlib.md5(seed.encode()).hexdigest(), 16) % 2**32)
     if sub == "identifikasi":
-        _, pertanyaan, jawaban_benar, *_ = combo
+        _, pertanyaan, jawaban_benar = combo[:3]
         opts = ["waktu_kejadian", "durasi"]
         rng.shuffle(opts)
         label_map = {"waktu_kejadian": "Waktu kejadian (kapan/pukul)", "durasi": "Durasi (berapa lama)"}
@@ -8394,7 +8649,6 @@ _TOKOH_DUR = ["Rafi", "Siti", "Budi", "Rina"]
 
 def space_c_duration_problems(ind_id, ind_cfg, jp):
     sub = jp.get("subtype", "cari_durasi")
-    v_off = jp.get("v_offset", 1)
     combos = []
     if sub == "cari_durasi":
         for h1 in range(7, 14):
@@ -8406,7 +8660,7 @@ def space_c_duration_problems(ind_id, ind_cfg, jp):
                     if h2 <= 18:
                         for tok in _TOKOH_DUR[:2]:
                             for akt in _AKTIVITAS_DUR[:2]:
-                                combos.append((sub, tok, akt, h1, m1, h2, m2, durasi, v_off))
+                                combos.append((sub, tok, akt, h1, m1, h2, m2, durasi))
     elif sub == "cari_waktu_mulai":
         for h2 in range(10, 18):
             for m2 in [0, 30]:
@@ -8416,13 +8670,14 @@ def space_c_duration_problems(ind_id, ind_cfg, jp):
                     m1 = total_m % 60
                     if h1 >= 6:
                         for tok in _TOKOH_DUR[:2]:
-                            combos.append((sub, tok, h1, m1, h2, m2, durasi, v_off))
+                            combos.append((sub, tok, h1, m1, h2, m2, durasi))
     elif sub == "total_durasi":
-        for d1 in [30, 45, 60]:
-            for d2 in [20, 30, 45]:
+        # 5×5×4 = 100 combos — cukup untuk 40 slot tanpa v
+        for d1 in [30, 45, 60, 75, 90]:
+            for d2 in [15, 20, 25, 30, 35]:
                 total = d1 + d2
-                for tok in _TOKOH_DUR[:2]:
-                    combos.append((sub, tok, d1, d2, total, v_off))
+                for tok in _TOKOH_DUR:
+                    combos.append((sub, tok, d1, d2, total))
     return combos[:200]
 
 
@@ -8535,32 +8790,27 @@ _JENIS_SUDUT = {
 
 def space_c_angle_types(ind_id, ind_cfg, jp):
     sub = jp.get("subtype", "identifikasi")
-    v_min = jp.get("v_min", 1)
-    v_max = jp.get("v_max", 1)
     combos = []
     if sub == "identifikasi":
-        sudut_pool = [30, 45, 60, 75, 90, 110, 135, 150, 180]
-        for v in range(v_min, v_max + 1):
-            for a in sudut_pool:
-                if a < 90:
-                    jenis = "lancip"
-                elif a == 90:
-                    jenis = "siku-siku"
-                elif a < 180:
-                    jenis = "tumpul"
-                else:
-                    jenis = "lurus"
-                combos.append(("identifikasi", a, jenis, v))
+        # 45 lancip + 1 siku + 45 tumpul + 1 lurus = 92 combos — cukup untuk 2 ind × 40
+        sudut_list = []
+        for a in range(1, 90, 2):    # 1,3,5,...89 → 45 lancip
+            sudut_list.append((a, "lancip"))
+        sudut_list.append((90, "siku-siku"))
+        for a in range(91, 180, 2):  # 91,93,...179 → 45 tumpul
+            sudut_list.append((a, "tumpul"))
+        sudut_list.append((180, "lurus"))
+        for a, jenis_sudut in sudut_list:
+            combos.append(("identifikasi", a, jenis_sudut))
     elif sub == "tunjuk_jenis":
-        for v in range(v_min, v_max + 1):
-            for jenis in ["lancip", "siku-siku", "tumpul", "lurus"]:
-                batas = _JENIS_SUDUT[jenis]
-                if batas[0] == batas[1]:
-                    combos.append(("tunjuk_jenis", jenis, batas[0], v))
-                else:
-                    step = (batas[1] - batas[0]) // 4
-                    for a in range(batas[0], batas[1] + 1, max(1, step)):
-                        combos.append(("tunjuk_jenis", jenis, a, v))
+        for jenis in ["lancip", "siku-siku", "tumpul", "lurus"]:
+            batas = _JENIS_SUDUT[jenis]
+            if batas[0] == batas[1]:
+                combos.append(("tunjuk_jenis", jenis, batas[0]))
+            else:
+                step = max(1, (batas[1] - batas[0]) // 10)
+                for a in range(batas[0], batas[1] + 1, step):
+                    combos.append(("tunjuk_jenis", jenis, a))
     return combos[:200]
 
 
@@ -8571,7 +8821,7 @@ def build_c_angle_types(ind_id, jenis, no, combo):
     import hashlib, random
     rng = random.Random(int(hashlib.md5(seed.encode()).hexdigest(), 16) % 2**32)
     if sub == "identifikasi":
-        _, a, jenis_sudut, *_ = combo
+        _, a, jenis_sudut = combo[:3]
         opts = list(_JENIS_SUDUT.keys())
         rng.shuffle(opts)
         pil = {chr(97 + i): opts[i] for i in range(min(4, len(opts)))}
@@ -8599,9 +8849,9 @@ def build_c_angle_types(ind_id, jenis, no, combo):
 
 def space_c_measure_angles(ind_id, ind_cfg, jp):
     sub = jp.get("subtype", "baca_busur")
-    sudut_pool = jp.get("sudut_pool", list(range(10, 181, 10)))
-    v_off = jp.get("v_offset", 1)
-    combos = [(sub, a, v_off) for a in sudut_pool]
+    # range(3,181,3) = 60 combos — cukup untuk 40 slot tanpa v
+    sudut_pool = jp.get("sudut_pool", list(range(3, 181, 3)))
+    combos = [(sub, a) for a in sudut_pool]
     return combos[:200]
 
 
@@ -8636,27 +8886,26 @@ def build_c_measure_angles(ind_id, jenis, no, combo):
 
 def space_c_unknown_angles(ind_id, ind_cfg, jp):
     sub = jp.get("subtype", "segitiga")
-    v_off = jp.get("v_offset", 1)
     combos = []
     if sub == "segitiga":
-        # Sum = 180
-        for a1 in range(30, 90, 10):
-            for a2 in range(30, 90, 10):
+        # range(20,100,10) × range(20,100,10) ≈ 63 combos
+        for a1 in range(20, 100, 10):
+            for a2 in range(20, 100, 10):
                 a3 = 180 - a1 - a2
                 if 10 <= a3 <= 160:
-                    combos.append(("segitiga", a1, a2, a3, v_off))
+                    combos.append(("segitiga", a1, a2, a3))
     elif sub == "segiempat":
-        # Sum = 360
         for a1 in range(60, 150, 15):
             for a2 in range(60, 150, 15):
                 for a3 in range(60, 150, 15):
                     a4 = 360 - a1 - a2 - a3
                     if 30 <= a4 <= 170:
-                        combos.append(("segiempat", a1, a2, a3, a4, v_off))
+                        combos.append(("segiempat", a1, a2, a3, a4))
     elif sub == "sudut_berpelurus":
-        for a1 in range(10, 180, 10):
+        # range(3,180,3) = 59 combos
+        for a1 in range(3, 180, 3):
             a2 = 180 - a1
-            combos.append(("sudut_berpelurus", a1, a2, v_off))
+            combos.append(("sudut_berpelurus", a1, a2))
     return combos[:200]
 
 
@@ -8695,35 +8944,45 @@ def build_c_unknown_angles(ind_id, jenis, no, combo):
 
 # ── c_angle_draw ─────────────────────────────────────────────────────────────
 
+_DRAW_TEMPLATES = [
+    ("Gambarlah sebuah sudut {j}.", "Gambar sudut {j} dengan titik sudut jelas."),
+    ("Buatlah gambar sudut yang termasuk sudut {j}.", "Pastikan besar sudut {j} dalam rentang yang benar."),
+    ("Lukislah sudut {j} menggunakan penggaris.", "Gunakan penggaris untuk menggambar sudut {j}."),
+    ("Gambarlah contoh sudut {j}.", "Contoh sudut {j} dengan kaki sudut jelas."),
+    ("Buatlah satu gambar sudut yang berjenis {j}.", "Sudut {j} harus memiliki dua kaki yang bertemu."),
+    ("Gambarlah sudut {j} dengan busur derajat.", "Gunakan busur derajat untuk akurasi sudut {j}."),
+    ("Lukislah sebuah sudut yang termasuk {j}.", "Sudut harus masuk kategori {j} dengan benar."),
+    ("Gambarlah sudut yang jenisnya adalah {j}.", "Periksa apakah sudut masuk kategori {j}."),
+    ("Buatlah gambar yang menunjukkan sudut {j}.", "Gambar harus menunjukkan sudut {j} yang jelas."),
+    ("Gambarlah sudut {j} pada kertas.", "Pastikan sudut {j} terlihat dengan jelas di kertas."),
+]
+
+
 def space_c_angle_draw(ind_id, ind_cfg, jp):
     jenis_pool = jp.get("jenis_pool", ["lancip", "siku-siku", "tumpul", "lurus"])
-    v_min = jp.get("v_min", 1)
-    v_max = jp.get("v_max", 1)
+    # 4 jenis × 10 template = 40 combos unik — tanpa v
     combos = []
-    for v in range(v_min, v_max + 1):
-        for j in jenis_pool:
-            batas = _JENIS_SUDUT[j]
-            if batas[0] == batas[1]:
-                combos.append(("draw", j, batas[0], v))
-            else:
-                mid = (batas[0] + batas[1]) // 2
-                combos.append(("draw", j, mid, v))
-    return combos
+    for j in jenis_pool:
+        for tidx in range(len(_DRAW_TEMPLATES)):
+            combos.append(("draw", j, tidx))
+    return combos[:200]
 
 
 def build_c_angle_draw(ind_id, jenis, no, combo):
-    _, jenis_target, contoh_besar, *_ = combo
+    _, jenis_target, tidx = combo[:3]
     sid = soal_id(ind_id, jenis, no)
+    tpl_tanya, tpl_panduan = _DRAW_TEMPLATES[tidx % len(_DRAW_TEMPLATES)]
+    pertanyaan = tpl_tanya.format(j=jenis_target)
+    panduan_txt = tpl_panduan.format(j=jenis_target)
     rubrik = [f"Anak menggambar dua sinar garis yang bertemu dengan bukaan {jenis_target}.",
               f"Besar sudut yang digambar masuk kategori {jenis_target}: "
               f"{_JENIS_SUDUT[jenis_target][0]}°–{_JENIS_SUDUT[jenis_target][1]}°.",
               "Titik sudut jelas terlihat."]
     panduan = (f"Minta anak menggambar sudut {jenis_target}. "
-               f"Panduan: besar sudut antara {_JENIS_SUDUT[jenis_target][0]}° "
-               f"dan {_JENIS_SUDUT[jenis_target][1]}°. Nilai sesuai rubrik.")
+               f"{panduan_txt} Nilai sesuai rubrik.")
     return {"id": sid, "jenis": jenis, "no": no,
             "teks": f"Jenis sudut yang diminta: {jenis_target}.",
-            "pertanyaan": f"Gambarlah sebuah sudut {jenis_target}.",
+            "pertanyaan": pertanyaan,
             "jawaban": f"gambar sudut {jenis_target}", "panduan": panduan, "rubrik": rubrik}
 
 
@@ -8742,23 +9001,35 @@ def space_c_compose_decompose_3d(ind_id, ind_cfg, jp):
     v_max = jp.get("v_max", 1)
     combos = []
     if sub == "jaring_identifikasi":
-        for v in range(v_min, v_max + 1):
-            for valid in _JARING_KUBUS[:4]:
-                combos.append(("jaring_identifikasi", "kubus", valid, True, v))
-                combos.append(("jaring_identifikasi", "kubus", "bukan_jaring", False, v))
+        # 6 valid × 4 template + 6 bukan × 4 template = 48 combo unik; hapus v
+        _bukan_ji = ["bukan_jaring_1","bukan_jaring_2","bukan_jaring_3",
+                     "bukan_jaring_4","bukan_jaring_5","bukan_jaring_6"]
+        for valid in _JARING_KUBUS:
+            for tidx in range(4):
+                combos.append(("jaring_identifikasi", "kubus", valid, True, tidx))
+        for bukan in _bukan_ji:
+            for tidx in range(4):
+                combos.append(("jaring_identifikasi", "kubus", bukan, False, tidx))
     elif sub == "jaring_gambar":
-        for v in range(v_min, v_max + 1):
-            for b in ["kubus", "balok"]:
-                combos.append(("jaring_gambar", b, v))
+        # 5 bangun × 8 template = 40 combo unik; v_min/v_max diabaikan
+        _bangun_jg = ["kubus", "balok", "limas", "prisma segitiga", "tabung"]
+        for b in _bangun_jg:
+            for tidx in range(8):
+                combos.append(("jaring_gambar", b, tidx))
     elif sub == "sifat_bangun":
-        for v in range(v_min, v_max + 1):
-            for b, props in _BANGUN_3D.items():
-                for prop_name in ["rusuk", "titik_sudut", "sisi"]:
-                    combos.append(("sifat_bangun", b, prop_name, props[prop_name], v))
+        # _BANGUN_RUANG_C (5 bangun) × 3 prop × 3 template = 45 combo unik
+        for b, props in _BANGUN_RUANG_C.items():
+            for prop_name in ["sisi", "rusuk", "titik_sudut"]:
+                for tidx in range(3):
+                    combos.append(("sifat_bangun", b, prop_name, props[prop_name], tidx))
     elif sub == "konstruksi":
-        for v in range(v_min, v_max + 1):
-            for jaring in _JARING_KUBUS[:4]:
-                combos.append(("konstruksi", "kubus", jaring, v))
+        _bukan = ["bukan_jaring_A", "bukan_jaring_B", "bukan_jaring_C",
+                  "bukan_jaring_D", "bukan_jaring_E", "bukan_jaring_F"]
+        # 12 jaring × 4 template = 48 combo unik; v_min/v_max diabaikan
+        all_jaring = [(j, True) for j in _JARING_KUBUS] + [(b, False) for b in _bukan]
+        for jaring, is_valid in all_jaring:
+            for tidx in range(4):
+                combos.append(("konstruksi", "kubus", jaring, is_valid, tidx))
     return combos[:200]
 
 
@@ -8769,49 +9040,91 @@ def build_c_compose_decompose_3d(ind_id, jenis, no, combo):
     import hashlib, random
     rng = random.Random(int(hashlib.md5(seed.encode()).hexdigest(), 16) % 2**32)
     if sub == "jaring_identifikasi":
-        _, bangun, bentuk, is_valid, *_ = combo
+        # combo: (sub, bangun, bentuk, is_valid, tidx)
+        _, bangun, bentuk, is_valid, tidx = combo[:5]
         jawaban = "Ya" if is_valid else "Tidak"
         opts = ["Ya", "Tidak", "Tidak dapat ditentukan"]
         rng.shuffle(opts)
         pil = {"a": opts[0], "b": opts[1], "c": opts[2]}
         jaw = chr(97 + opts.index(jawaban))
+        _q_tpl = [
+            f"Apakah jaring-jaring tersebut dapat membentuk {bangun}?",
+            f"Dapatkah jaring-jaring ini dilipat menjadi {bangun}?",
+            f"Apakah bentuk yang terbentuk dari jaring ini adalah {bangun}?",
+            f"Jika dilipat, apakah jaring ini membentuk {bangun}?",
+        ]
+        pertanyaan = _q_tpl[tidx % 4]
         panduan = (f"Tampilkan jaring-jaring {bentuk}. "
                    f"Ini {'merupakan' if is_valid else 'bukan'} jaring-jaring {bangun}. "
                    f"Jawaban: {jawaban}.")
         return {"id": sid, "jenis": jenis, "no": no,
                 "teks": f"Jaring-jaring ditampilkan ({bentuk}).",
-                "pertanyaan": f"Apakah jaring-jaring tersebut dapat membentuk {bangun}?",
+                "pertanyaan": pertanyaan,
                 "pilihan": pil, "jawaban": jaw, "panduan": panduan}
     elif sub == "jaring_gambar":
-        _, bangun, *_ = combo
+        # combo: (sub, bangun, tidx)
+        _, bangun, tidx = combo[:3]
+        _q_jg = [
+            f"Gambarlah jaring-jaring dari {bangun} tersebut.",
+            f"Buatlah sketsa jaring-jaring {bangun}.",
+            f"Gambarkan salah satu jaring-jaring yang bisa membentuk {bangun}.",
+            f"Lukis jaring-jaring {bangun} pada kertas petak.",
+            f"Tunjukkan jaring-jaring yang sesuai untuk {bangun}.",
+            f"Rancang jaring-jaring {bangun} dengan semua sisinya.",
+            f"Gambarkan pola lipatan untuk membentuk {bangun}.",
+            f"Buatlah jaring-jaring yang dapat dilipat menjadi {bangun}.",
+        ]
+        pertanyaan = _q_jg[tidx % 8]
+        # Rubrik generik agar tidak bergantung hanya pada kubus/balok
+        _sisi_map = {"kubus": "6 sisi berukuran sama", "balok": "6 sisi (3 pasang ukuran berbeda)",
+                     "limas": "5 sisi (1 alas + 4 segitiga)", "prisma segitiga": "5 sisi (2 segitiga + 3 persegi panjang)",
+                     "tabung": "3 bagian (2 lingkaran + 1 persegi panjang melengkung)"}
         rubrik = [f"Anak menggambar jaring-jaring {bangun} yang terdiri dari sisi-sisi yang benar.",
-                  f"{'Semua 6 sisi berukuran sama' if bangun == 'kubus' else 'Jaring-jaring menunjukkan 6 sisi dengan 2 pasang ukuran yang sesuai'}.",
+                  f"Jaring-jaring menunjukkan {_sisi_map.get(bangun, 'semua sisi yang tepat')}.",
                   "Jaring-jaring dapat dilipat menjadi bangun yang diminta."]
         panduan = (f"Tampilkan gambar {bangun}. "
-                   f"Minta anak menggambar jaring-jaringnya. Nilai sesuai rubrik.")
+                   f"Minta anak menggambar jaring-jaringnya ({pertanyaan}). Nilai sesuai rubrik.")
         return {"id": sid, "jenis": jenis, "no": no,
                 "teks": f"Gambar {bangun} ditampilkan.",
-                "pertanyaan": f"Gambarlah jaring-jaring dari {bangun} tersebut.",
+                "pertanyaan": pertanyaan,
                 "jawaban": f"jaring-jaring {bangun}", "panduan": panduan, "rubrik": rubrik}
     elif sub == "sifat_bangun":
-        _, bangun, prop, nilai, *_ = combo
-        pil, jaw = make_pilihan_angka(nilai, seed, n_max=nilai + 6, n_min=max(1, nilai - 6))
+        # combo: (sub, bangun, prop, nilai, tidx)
+        _, bangun, prop, nilai, tidx = combo[:5]
+        pil, jaw = make_pilihan_angka(nilai, seed, n_max=nilai + 6, n_min=max(0, nilai - 6))
+        _q_tpl = [
+            f"Berapa banyak {prop} dari {bangun} tersebut?",
+            f"Hitunglah jumlah {prop} pada bangun {bangun}.",
+            f"Ada berapa {prop} pada bangun ruang {bangun}?",
+        ]
+        pertanyaan = _q_tpl[tidx % 3]
         panduan = (f"Tampilkan gambar {bangun}. "
                    f"Tanya jumlah {prop}. Jawaban: {nilai}.")
         return {"id": sid, "jenis": jenis, "no": no,
                 "teks": f"Gambar {bangun}.",
-                "pertanyaan": f"Berapa banyak {prop} dari {bangun} tersebut?",
+                "pertanyaan": pertanyaan,
                 "pilihan": pil, "jawaban": jaw, "panduan": panduan}
-    else:  # konstruksi
-        _, bangun, jaring, *_ = combo
-        jawaban = "Ya"
-        pil = {"a": "Ya", "b": "Tidak", "c": "Tidak dapat ditentukan"}
+    else:  # konstruksi — combo: (sub, bangun, jaring, is_valid, tidx)
+        _, bangun, jaring, is_valid, tidx = combo[:5]
+        jawaban = "Ya" if is_valid else "Tidak"
+        opts = ["Ya", "Tidak", "Tidak dapat ditentukan"]
+        rng.shuffle(opts)
+        pil = {"a": opts[0], "b": opts[1], "c": opts[2]}
+        jaw = chr(97 + opts.index(jawaban))
+        _q_tpl = [
+            f"Apakah jaring-jaring ini dapat membentuk {bangun}?",
+            f"Dapatkah jaring-jaring ini dilipat menjadi {bangun}?",
+            f"Apakah bentuk yang terbentuk dari jaring ini adalah {bangun}?",
+            f"Jika dilipat, apakah jaring ini membentuk {bangun}?",
+        ]
+        pertanyaan = _q_tpl[tidx % 4]
         panduan = (f"Tampilkan jaring-jaring {jaring}. "
-                   f"Jaring ini membentuk {bangun}. Jawaban: Ya.")
+                   f"Ini {'merupakan' if is_valid else 'bukan'} jaring-jaring {bangun}. "
+                   f"Jawaban: {jawaban}.")
         return {"id": sid, "jenis": jenis, "no": no,
                 "teks": f"Jaring-jaring {jaring} ditampilkan.",
-                "pertanyaan": f"Apakah jaring-jaring ini dapat membentuk {bangun}?",
-                "pilihan": pil, "jawaban": "a", "panduan": panduan}
+                "pertanyaan": pertanyaan,
+                "pilihan": pil, "jawaban": jaw, "panduan": panduan}
 
 
 # ── c_shape_characteristics ──────────────────────────────────────────────────
@@ -8822,6 +9135,11 @@ _BANGUN_DATAR_C = {
     "persegi_panjang": {"sisi": 4, "sudut": 4, "simetri": 2},
     "segi_lima": {"sisi": 5, "sudut": 5, "simetri": 1},
     "segi_enam": {"sisi": 6, "sudut": 6, "simetri": 6},
+    "segi_tujuh": {"sisi": 7, "sudut": 7, "simetri": 1},
+    "segi_delapan": {"sisi": 8, "sudut": 8, "simetri": 8},
+    "trapesium": {"sisi": 4, "sudut": 4, "simetri": 1},
+    "jajargenjang": {"sisi": 4, "sudut": 4, "simetri": 0},
+    "belah_ketupat": {"sisi": 4, "sudut": 4, "simetri": 2},
 }
 _BANGUN_RUANG_C = {
     "kubus": {"sisi": 6, "rusuk": 12, "titik_sudut": 8},
@@ -8829,6 +9147,8 @@ _BANGUN_RUANG_C = {
     "tabung": {"sisi": 3, "rusuk": 2, "titik_sudut": 0},
     "kerucut": {"sisi": 2, "rusuk": 1, "titik_sudut": 1},
     "bola": {"sisi": 1, "rusuk": 0, "titik_sudut": 0},
+    "limas persegi": {"sisi": 5, "rusuk": 8, "titik_sudut": 5},
+    "prisma segitiga": {"sisi": 5, "rusuk": 9, "titik_sudut": 6},
 }
 
 
@@ -8838,28 +9158,28 @@ def space_c_shape_characteristics(ind_id, ind_cfg, jp):
     v_max = jp.get("v_max", 1)
     combos = []
     if sub == "bandingkan_datar":
+        # C(10,2)×2 = 90 combo unik — cukup untuk 40 slot tanpa v
         shapes = list(_BANGUN_DATAR_C.keys())
-        for v in range(v_min, v_max + 1):
-            for i, s1 in enumerate(shapes):
-                for s2 in shapes[i + 1:]:
-                    for prop in ["sisi", "sudut"]:
-                        v1 = _BANGUN_DATAR_C[s1][prop]
-                        v2 = _BANGUN_DATAR_C[s2][prop]
-                        combos.append(("bandingkan_datar", s1, s2, prop, v1, v2, v))
+        for i, s1 in enumerate(shapes):
+            for s2 in shapes[i + 1:]:
+                for prop in ["sisi", "sudut"]:
+                    v1 = _BANGUN_DATAR_C[s1][prop]
+                    v2 = _BANGUN_DATAR_C[s2][prop]
+                    combos.append(("bandingkan_datar", s1, s2, prop, v1, v2))
     elif sub == "bandingkan_ruang":
+        # C(7,2)×3 = 63 combo unik — cukup untuk 40 slot tanpa v
         shapes = list(_BANGUN_RUANG_C.keys())
-        for v in range(v_min, v_max + 1):
-            for i, s1 in enumerate(shapes):
-                for s2 in shapes[i + 1:]:
-                    for prop in ["sisi", "rusuk", "titik_sudut"]:
-                        v1 = _BANGUN_RUANG_C[s1][prop]
-                        v2 = _BANGUN_RUANG_C[s2][prop]
-                        combos.append(("bandingkan_ruang", s1, s2, prop, v1, v2, v))
+        for i, s1 in enumerate(shapes):
+            for s2 in shapes[i + 1:]:
+                for prop in ["sisi", "rusuk", "titik_sudut"]:
+                    v1 = _BANGUN_RUANG_C[s1][prop]
+                    v2 = _BANGUN_RUANG_C[s2][prop]
+                    combos.append(("bandingkan_ruang", s1, s2, prop, v1, v2))
     return combos[:200]
 
 
 def build_c_shape_characteristics(ind_id, jenis, no, combo):
-    sub, s1, s2, prop, v1, v2, *_ = combo
+    sub, s1, s2, prop, v1, v2 = combo[:6]
     sid = soal_id(ind_id, jenis, no)
     seed = f"{seed_base(ind_id)}:{jenis}:{str(combo)}"
     if v1 > v2:
@@ -8887,20 +9207,26 @@ def build_c_shape_characteristics(ind_id, jenis, no, combo):
 def space_c_spatial_views(ind_id, ind_cfg, jp):
     sub = jp.get("subtype", "identifikasi_tampak")
     views = jp.get("views", ["depan", "atas", "samping"])
-    benda_pool = jp.get("benda_pool", ["kubus satuan", "balok", "menara kubus"])
-    v_min = jp.get("v_min", 1)
-    v_max = jp.get("v_max", 1)
+    # Default benda_pool diperluas agar 14 benda × 3 views = 42 combo unik
+    _default_benda = [
+        "kubus satuan", "balok", "menara kubus",
+        "piramid", "silinder", "kerucut",
+        "balok panjang", "kubus besar", "menara balok",
+        "limas persegi", "prisma segitiga", "bola besar",
+        "kotak kecil", "tumpukan kubus",
+    ]
+    benda_pool = jp.get("benda_pool", _default_benda)
     combos = []
     if sub in ("identifikasi_tampak", "gambar_tampak"):
-        for v in range(v_min, v_max + 1):
-            for benda in benda_pool:
-                for view in views:
-                    combos.append((sub, benda, view, v))
+        # Tidak pakai v — deduplication berdasarkan konten (benda, view) saja
+        for benda in benda_pool:
+            for view in views:
+                combos.append((sub, benda, view))
     return combos[:200]
 
 
 def build_c_spatial_views(ind_id, jenis, no, combo):
-    sub, benda, view, *_ = combo
+    sub, benda, view = combo[:3]
     sid = soal_id(ind_id, jenis, no)
     seed = f"{seed_base(ind_id)}:{jenis}:{str(combo)}"
     all_views = ["depan", "atas", "samping"]
@@ -9107,20 +9433,60 @@ _KEJADIAN_PROB = [
     ("mengambil bola putih dari kantong yang semuanya merah", "tidak mungkin"),
     ("mendapat nilai sempurna setelah belajar keras", "besar kemungkinannya"),
     ("matahari tidak terbit esok hari", "tidak mungkin"),
+    ("melempar dadu dan mendapat bilangan lebih dari 4", "mungkin"),
+    ("mengambil bola hijau dari kantong berisi 1 hijau dan 9 merah", "kecil kemungkinannya"),
+    ("air mengalir ke atas tanpa bantuan", "tidak mungkin"),
+    ("melempar koin dua kali dan dua-duanya gambar", "mungkin"),
+    ("mendapat hadiah ulang tahun saat hari ulang tahun", "besar kemungkinannya"),
+    ("melempar dadu dan mendapat angka prima", "mungkin"),
+    ("mengambil bola kuning dari kantong berisi bola kuning semua", "pasti"),
+    ("hujan turun saat awan gelap tebal", "besar kemungkinannya"),
+    ("melempar dadu tiga kali dan semuanya angka 6", "kecil kemungkinannya"),
+    ("matahari terbenam di barat hari ini", "pasti"),
+    ("mengambil bola merah dari kantong berisi bola biru semua", "tidak mungkin"),
+    ("melempar koin dan mendapat gambar", "mungkin"),
+    ("menemukan berlian di halaman rumah", "kecil kemungkinannya"),
+    ("melempar dadu dan mendapat bilangan kurang dari 7", "pasti"),
+    ("sekolah libur di hari Minggu", "pasti"),
+    ("melempar dadu dan mendapat angka 1 atau 2", "mungkin"),
+    ("mengambil bola biru dari kantong berisi 5 biru dan 5 merah", "mungkin"),
+    ("mendapat nilai 100 tanpa mengerjakan soal", "tidak mungkin"),
+    ("melempar koin sepuluh kali dan semuanya angka", "kecil kemungkinannya"),
+    ("es mencair di bawah sinar matahari terik", "pasti"),
+    ("melempar dadu dan mendapat angka ganjil", "mungkin"),
+    ("mengambil bola merah dari kantong berisi 8 merah dan 2 biru", "besar kemungkinannya"),
+    ("melempar dadu dan mendapat angka lebih dari 6", "tidak mungkin"),
+    ("bunga mekar di musim semi", "besar kemungkinannya"),
+    ("melempar koin dan tidak mendapat angka maupun gambar", "tidak mungkin"),
+    ("melempar dadu dan mendapat bilangan kelipatan 3", "mungkin"),
+    ("mengambil bola putih dari kantong berisi 1 putih dan 9 hitam", "kecil kemungkinannya"),
+    ("matahari bersinar di siang hari cerah", "pasti"),
+    ("melempar dadu dan mendapat angka 3", "mungkin"),
+    ("mendapatkan nilai bagus setelah rajin belajar", "besar kemungkinannya"),
+    ("melempar koin tiga kali dan semuanya angka", "kecil kemungkinannya"),
+    ("mengambil bola hijau dari kantong berisi bola merah dan biru saja", "tidak mungkin"),
+    ("melempar dadu dan mendapat bilangan genap atau ganjil", "pasti"),
+    ("banjir terjadi saat hujan lebat terus-menerus", "besar kemungkinannya"),
+    ("melempar dadu dan mendapat bilangan lebih dari 3", "mungkin"),
+    ("mengambil bola merah dari kantong berisi 2 merah dan 8 biru", "kecil kemungkinannya"),
+    ("sekolah masuk setiap hari tanpa libur sama sekali", "tidak mungkin"),
+    ("melempar dadu dan mendapat angka 2 atau 4 atau 6", "mungkin"),
+    ("mendapat permen dari toples berisi permen semua", "pasti"),
+    ("melempar koin dan mendapat sisi yang bukan angka maupun gambar", "tidak mungkin"),
+    ("langit berwarna biru di siang hari cerah", "besar kemungkinannya"),
 ]
 
 
 def space_c_probability_scale(ind_id, ind_cfg, jp):
     sub = jp.get("subtype", "klasifikasi")
-    v_off = jp.get("v_offset", 1)
     combos = []
     if sub == "klasifikasi":
         for kejadian, skala in _KEJADIAN_PROB:
-            combos.append(("klasifikasi", kejadian, skala, v_off))
+            combos.append(("klasifikasi", kejadian, skala))
     elif sub == "urutan_skala":
         import itertools
         for perm in itertools.permutations(range(5)):
-            combos.append(("urutan_skala", tuple(_SKALA_KEMUNGKINAN[i] for i in perm), v_off))
+            combos.append(("urutan_skala", tuple(_SKALA_KEMUNGKINAN[i] for i in perm)))
             if len(combos) >= 100:
                 break
     return combos[:200]
@@ -9133,7 +9499,7 @@ def build_c_probability_scale(ind_id, jenis, no, combo):
     import hashlib, random
     rng = random.Random(int(hashlib.md5(seed.encode()).hexdigest(), 16) % 2**32)
     if sub == "klasifikasi":
-        _, kejadian, skala, *_ = combo
+        _, kejadian, skala = combo[:3]
         opts = rng.sample(_SKALA_KEMUNGKINAN, 3)
         if skala not in opts:
             opts[0] = skala
@@ -9147,7 +9513,7 @@ def build_c_probability_scale(ind_id, jenis, no, combo):
                 "pertanyaan": "Pilih tingkat kemungkinan yang tepat untuk situasi tersebut.",
                 "pilihan": pil, "jawaban": jaw, "panduan": panduan}
     else:  # urutan_skala
-        _, diacak, *_ = combo
+        _, diacak = combo[:2]
         rubrik = [f"Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
                   f"Urutan yang benar: {' < '.join(_SKALA_KEMUNGKINAN)}."]
         diacak_str = ", ".join(diacak)
@@ -9163,26 +9529,34 @@ def build_c_probability_scale(ind_id, jenis, no, combo):
 
 def space_c_probability_compare(ind_id, ind_cfg, jp):
     combos = []
-    v_off = jp.get("v_offset", 1)
+    # 50 pasangan unik: m1/(m1+b1) vs m2/(m2+b2), tidak ada v_off agar _pasangkan
+    # memaksa setiap (indikator, jenis) mendapat isi yang benar-benar berbeda
     pairs = [
-        (3, 1, 1, 3, "A"),
-        (2, 2, 3, 1, "B"),
-        (5, 5, 7, 3, "B"),
-        (4, 1, 3, 2, "A"),
-        (1, 4, 2, 3, "B"),
-        (6, 2, 4, 4, "A"),
-        (3, 7, 7, 3, "B"),
-        (8, 2, 7, 3, "A"),
-        (2, 8, 5, 5, "B"),
-        (9, 1, 8, 2, "A"),
+        (3, 1, 1, 3, "A"), (2, 2, 3, 1, "B"), (5, 5, 7, 3, "B"),
+        (4, 1, 3, 2, "A"), (1, 4, 2, 3, "B"), (6, 2, 4, 4, "A"),
+        (3, 7, 7, 3, "B"), (8, 2, 7, 3, "A"), (2, 8, 5, 5, "B"),
+        (9, 1, 8, 2, "A"), (5, 1, 4, 2, "A"), (1, 5, 2, 4, "B"),
+        (7, 3, 5, 5, "A"), (3, 7, 5, 5, "B"), (6, 4, 7, 3, "B"),
+        (4, 6, 3, 7, "A"), (8, 2, 9, 1, "B"), (9, 1, 8, 2, "A"),
+        (2, 3, 3, 2, "B"), (3, 2, 2, 3, "A"), (5, 2, 4, 3, "A"),
+        (2, 5, 3, 4, "B"), (7, 1, 6, 2, "A"), (1, 7, 2, 6, "B"),
+        (6, 1, 5, 2, "A"), (1, 6, 2, 5, "B"), (4, 4, 5, 3, "B"),
+        (5, 3, 4, 4, "A"), (3, 5, 4, 4, "B"), (7, 2, 6, 3, "A"),
+        (2, 7, 3, 6, "B"), (8, 1, 7, 2, "A"), (1, 8, 2, 7, "B"),
+        (9, 2, 8, 3, "A"), (2, 9, 3, 8, "B"), (5, 4, 6, 3, "B"),
+        (6, 3, 5, 4, "A"), (4, 5, 5, 4, "B"), (10, 2, 9, 3, "A"),
+        (2, 10, 3, 9, "B"), (7, 4, 6, 5, "A"), (4, 7, 5, 6, "B"),
+        (8, 3, 7, 4, "A"), (3, 8, 4, 7, "B"), (9, 4, 8, 5, "A"),
+        (4, 9, 5, 8, "B"), (10, 1, 9, 2, "A"), (1, 10, 2, 9, "B"),
+        (6, 6, 7, 5, "B"), (7, 5, 6, 6, "A"),
     ]
     for m1, b1, m2, b2, jawaban in pairs:
-        combos.append(("bandingkan", m1, b1, m2, b2, jawaban, v_off))
+        combos.append(("bandingkan", m1, b1, m2, b2, jawaban))
     return combos
 
 
 def build_c_probability_compare(ind_id, jenis, no, combo):
-    _, m1, b1, m2, b2, jawaban, *_ = combo
+    _, m1, b1, m2, b2, jawaban = combo[:6]
     sid = soal_id(ind_id, jenis, no)
     seed = f"{seed_base(ind_id)}:{jenis}:{str(combo)}"
     p1 = f"{m1}/{m1 + b1}"
@@ -9360,10 +9734,12 @@ def build_c_part_part_whole_ratio(ind_id, jenis, no, combo):
 
 def space_c_ratio_word_problems(ind_id, ind_cfg, jp):
     sub = jp.get("subtype", "cari_nilai")
-    v_off = jp.get("v_offset", 1)
     combos = []
-    tokoh_pool = ["Rafi", "Siti", "Budi", "Rina"]
-    benda_pool = [("apel", "jeruk"), ("merah", "biru"), ("buku", "pensil")]
+    # Baca dari jp agar per-jenis bisa dibedakan; fallback ke default
+    _tp_raw = jp.get("tokoh_pool", ["Rafi", "Siti", "Budi", "Rina"])
+    tokoh_pool = _tp_raw
+    _bp_raw = jp.get("benda_pool", [["apel", "jeruk"], ["merah", "biru"], ["buku", "pensil"]])
+    benda_pool = [tuple(b) for b in _bp_raw]
     if sub == "cari_nilai":
         for b1, b2 in benda_pool:
             for a in range(1, 5):
@@ -9374,14 +9750,14 @@ def space_c_ratio_word_problems(ind_id, ind_cfg, jp):
                             n1 = a * mult
                             n2 = b * mult
                             for tok in tokoh_pool[:2]:
-                                combos.append(("cari_nilai", tok, a, b, b1, b2, total, n1, n2, v_off))
+                                combos.append(("cari_nilai", tok, a, b, b1, b2, total, n1, n2))
     elif sub == "model_rasio":
         for b1, b2 in benda_pool:
             for a in range(1, 5):
                 for b in range(1, 5):
                     if a != b:
                         for tok in tokoh_pool[:2]:
-                            combos.append(("model_rasio", tok, a, b, b1, b2, v_off))
+                            combos.append(("model_rasio", tok, a, b, b1, b2))
     return combos[:200]
 
 
@@ -9390,7 +9766,7 @@ def build_c_ratio_word_problems(ind_id, jenis, no, combo):
     sid = soal_id(ind_id, jenis, no)
     seed = f"{seed_base(ind_id)}:{jenis}:{str(combo)}"
     if sub == "cari_nilai":
-        _, tok, a, b, b1, b2, total, n1, n2, *_ = combo
+        _, tok, a, b, b1, b2, total, n1, n2 = combo[:9]
         teks = (f"{tok} memiliki {b1} dan {b2} dengan rasio {a}:{b}. "
                 f"Total {b1} dan {b2} ada {total}.")
         pil, jaw = make_pilihan_angka(n1, seed, n_max=total, n_min=1)
@@ -9399,7 +9775,7 @@ def build_c_ratio_word_problems(ind_id, jenis, no, combo):
                 "teks": teks, "pertanyaan": f"Berapa banyak {b1}?",
                 "pilihan": pil, "jawaban": jaw, "panduan": panduan}
     else:  # model_rasio
-        _, tok, a, b, b1, b2, *_ = combo
+        _, tok, a, b, b1, b2 = combo[:6]
         jawaban = f"{a}:{b}"
         rubrik = [f"Anak menulis model rasio yang benar: {jawaban}.",
                   f"Anak memahami urutan: {b1} sebagai bagian pertama, {b2} sebagai bagian kedua.",
@@ -9465,6 +9841,36 @@ def space_c_unit_rate(ind_id, ind_cfg, jp):
         (5, "liter", 35000, "rupiah"),
         (8, "buku", 120000, "rupiah"),
         (4, "jam", 200, "km"),
+        (5, "apel", 15000, "rupiah"),
+        (3, "jeruk", 12000, "rupiah"),
+        (4, "mangga", 20000, "rupiah"),
+        (6, "telur", 18000, "rupiah"),
+        (3, "pena", 7500, "rupiah"),
+        (5, "penggaris", 25000, "rupiah"),
+        (4, "menit", 200, "meter"),
+        (6, "jam", 240, "km"),
+        (3, "hari", 75, "km"),
+        (5, "kg", 30000, "rupiah"),
+        (4, "bulan", 800000, "rupiah"),
+        (6, "botol", 36000, "rupiah"),
+        (3, "kotak", 45000, "rupiah"),
+        (5, "meter", 60000, "rupiah"),
+        (4, "lusin", 48000, "rupiah"),
+        (3, "pak", 21000, "rupiah"),
+        (7, "buku", 105000, "rupiah"),
+        (4, "buah", 16000, "rupiah"),
+        (5, "mingggu", 150, "km"),
+        (6, "liter", 54000, "rupiah"),
+        (3, "tas", 90000, "rupiah"),
+        (4, "kaos", 80000, "rupiah"),
+        (5, "piring", 50000, "rupiah"),
+        (3, "cangkir", 30000, "rupiah"),
+        (4, "meja", 400000, "rupiah"),
+        (6, "jam", 180, "km"),
+        (5, "hari", 125, "km"),
+        (3, "bulan", 180000, "rupiah"),
+        (4, "minggu", 200000, "rupiah"),
+        (5, "bungkus", 35000, "rupiah"),
     ]
     for n, benda, total, satuan in konteks:
         unit_rate = total // n
@@ -9473,14 +9879,23 @@ def space_c_unit_rate(ind_id, ind_cfg, jp):
 
 
 def build_c_unit_rate(ind_id, jenis, no, combo):
-    _, n, benda, total, satuan, unit_rate, *_ = combo
+    _, n, benda, total, satuan, unit_rate, *rest = combo
+    v_off = rest[0] if rest else 1
     sid = soal_id(ind_id, jenis, no)
     seed = f"{seed_base(ind_id)}:{jenis}:{str(combo)}"
     teks = f"{n} {benda} seharga {total:,} {satuan}."
     pil, jaw = make_pilihan_angka(unit_rate, seed, n_max=unit_rate * 2, n_min=max(1, unit_rate // 2))
     panduan = (f"Harga per {benda} = {total:,} ÷ {n} = {unit_rate:,} {satuan}. Jawaban: {unit_rate}.")
+    _q_pool = [
+        f"Berapa harga satu {benda}?",
+        f"Tentukan harga per {benda}!",
+        f"Hitung nilai satuan satu {benda}.",
+        f"Berapa {satuan} yang diperlukan untuk membeli satu {benda}?",
+        f"Jika dibagi rata, berapa harga setiap {benda}?",
+    ]
+    q_teks = _q_pool[(v_off - 1) % len(_q_pool)]
     return {"id": sid, "jenis": jenis, "no": no,
-            "teks": teks, "pertanyaan": f"Berapa harga satu {benda}?",
+            "teks": teks, "pertanyaan": q_teks,
             "pilihan": pil, "jawaban": jaw, "panduan": panduan}
 
 
@@ -9503,6 +9918,7 @@ _SATU_PEMBANGUN = {
 # pembangun sama tetapi argumen ini berbeda tidak dapat menghasilkan soal
 # identik, jadi keduanya tidak perlu berebut kombinasi.
 _ARG_ISI = {
+    'c_time_conversion':    ('subtype',),
     'nama_bilangan':        ('variasi',),
     'pecahan_benda':        ('mode',),
     'pecahan_kumpulan':     ('mode',),
@@ -9524,7 +9940,13 @@ def keluarga_isi(ind_cfg):
     """
     st = ind_cfg['soal_type']
     dasar = _SATU_PEMBANGUN.get(st, st)
-    arg = tuple(str(ind_cfg.get(k)) for k in _ARG_ISI.get(st, ()))
+    # Look up key at top-level first, then jenis_params.DIA (for nested config)
+    def _get_arg(k):
+        v = ind_cfg.get(k)
+        if v is None:
+            v = ind_cfg.get('jenis_params', {}).get('DIA', {}).get(k)
+        return str(v)
+    arg = tuple(_get_arg(k) for k in _ARG_ISI.get(st, ()))
     return dasar + ('|' + '|'.join(arg) if arg else '')
 
 def _pasangkan(pasangan, kandidat, per_pasangan=10):

@@ -1,0 +1,1907 @@
+{
+  "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+  "metode_penilaian": "Orang tua",
+  "total_soal": 40,
+  "soal": [
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-DIA-01",
+      "jenis": "DIA",
+      "no": 1,
+      "teks": "Kantong A berisi 4 bola merah dan 4 bola biru. Kantong B berisi 5 bola merah dan 3 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "B lebih mungkin",
+      "panduan": "Kantong A: 4 merah + 4 biru (P = 4/8). Kantong B: 5 merah + 3 biru (P = 5/8). Peluang lebih tinggi: Kantong B. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: B lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-DIA-01",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 4 bola merah dan 4 bola biru. Kantong B berisi 5 bola merah dan 3 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5441301156ac395a7e110b41a2c9eff807e1c91472b0de0a5e9257ce9ce4b61a"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-DIA-02",
+      "jenis": "DIA",
+      "no": 2,
+      "teks": "Kantong A berisi 3 bola merah dan 8 bola biru. Kantong B berisi 4 bola merah dan 7 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "B lebih mungkin",
+      "panduan": "Kantong A: 3 merah + 8 biru (P = 3/11). Kantong B: 4 merah + 7 biru (P = 4/11). Peluang lebih tinggi: Kantong B. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: B lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-DIA-02",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 3 bola merah dan 8 bola biru. Kantong B berisi 4 bola merah dan 7 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d8c4ed25c8d9ad80151d3dba5711c0f9022727d9b4210a5bc925d75225244d80"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-DIA-03",
+      "jenis": "DIA",
+      "no": 3,
+      "teks": "Kantong A berisi 2 bola merah dan 7 bola biru. Kantong B berisi 3 bola merah dan 6 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "B lebih mungkin",
+      "panduan": "Kantong A: 2 merah + 7 biru (P = 2/9). Kantong B: 3 merah + 6 biru (P = 3/9). Peluang lebih tinggi: Kantong B. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: B lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-DIA-03",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 2 bola merah dan 7 bola biru. Kantong B berisi 3 bola merah dan 6 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "889d5a38194f332b7ea193c3e0d9aa07787d79d39b853af8d44e1629bd11aa3c"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-DIA-04",
+      "jenis": "DIA",
+      "no": 4,
+      "teks": "Kantong A berisi 6 bola merah dan 4 bola biru. Kantong B berisi 7 bola merah dan 3 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "B lebih mungkin",
+      "panduan": "Kantong A: 6 merah + 4 biru (P = 6/10). Kantong B: 7 merah + 3 biru (P = 7/10). Peluang lebih tinggi: Kantong B. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: B lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-DIA-04",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 6 bola merah dan 4 bola biru. Kantong B berisi 7 bola merah dan 3 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a56b47fd640e75409f8816a428da75d6dab01242b669e584a516aae897c4f571"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-DIA-05",
+      "jenis": "DIA",
+      "no": 5,
+      "teks": "Kantong A berisi 3 bola merah dan 7 bola biru. Kantong B berisi 5 bola merah dan 5 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "B lebih mungkin",
+      "panduan": "Kantong A: 3 merah + 7 biru (P = 3/10). Kantong B: 5 merah + 5 biru (P = 5/10). Peluang lebih tinggi: Kantong B. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: B lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-DIA-05",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 3 bola merah dan 7 bola biru. Kantong B berisi 5 bola merah dan 5 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e7bebcf3a4659431d8420c7db32e8a1c1b823d29284dfd709508ca24ca3844c5"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-DIA-06",
+      "jenis": "DIA",
+      "no": 6,
+      "teks": "Kantong A berisi 4 bola merah dan 7 bola biru. Kantong B berisi 5 bola merah dan 6 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "B lebih mungkin",
+      "panduan": "Kantong A: 4 merah + 7 biru (P = 4/11). Kantong B: 5 merah + 6 biru (P = 5/11). Peluang lebih tinggi: Kantong B. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: B lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-DIA-06",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 4 bola merah dan 7 bola biru. Kantong B berisi 5 bola merah dan 6 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6af7428b7b548b1161d4c452186f832d7cb2098647f10095f1cbe982ed8e34ee"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-DIA-07",
+      "jenis": "DIA",
+      "no": 7,
+      "teks": "Kantong A berisi 5 bola merah dan 5 bola biru. Kantong B berisi 7 bola merah dan 3 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "B lebih mungkin",
+      "panduan": "Kantong A: 5 merah + 5 biru (P = 5/10). Kantong B: 7 merah + 3 biru (P = 7/10). Peluang lebih tinggi: Kantong B. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: B lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-DIA-07",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 5 bola merah dan 5 bola biru. Kantong B berisi 7 bola merah dan 3 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "826eeca87e8e58cc253a58b033d664de346a540c19a54002df2faef17bfc60ee"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-DIA-08",
+      "jenis": "DIA",
+      "no": 8,
+      "teks": "Kantong A berisi 2 bola merah dan 8 bola biru. Kantong B berisi 5 bola merah dan 5 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "B lebih mungkin",
+      "panduan": "Kantong A: 2 merah + 8 biru (P = 2/10). Kantong B: 5 merah + 5 biru (P = 5/10). Peluang lebih tinggi: Kantong B. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: B lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-DIA-08",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 2 bola merah dan 8 bola biru. Kantong B berisi 5 bola merah dan 5 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1fcf62a81b1a9f60b1f1939eadce361ab3da77ef092fc3a3879ab086e02fd63b"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-DIA-09",
+      "jenis": "DIA",
+      "no": 9,
+      "teks": "Kantong A berisi 8 bola merah dan 3 bola biru. Kantong B berisi 7 bola merah dan 4 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "A lebih mungkin",
+      "panduan": "Kantong A: 8 merah + 3 biru (P = 8/11). Kantong B: 7 merah + 4 biru (P = 7/11). Peluang lebih tinggi: Kantong A. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: A lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-DIA-09",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 8 bola merah dan 3 bola biru. Kantong B berisi 7 bola merah dan 4 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "03b1ac84e78a783d7bdc4b4982cafd8cc76c74452b3b4641bd36598f7550bc78"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-DIA-10",
+      "jenis": "DIA",
+      "no": 10,
+      "teks": "Kantong A berisi 3 bola merah dan 5 bola biru. Kantong B berisi 4 bola merah dan 4 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "B lebih mungkin",
+      "panduan": "Kantong A: 3 merah + 5 biru (P = 3/8). Kantong B: 4 merah + 4 biru (P = 4/8). Peluang lebih tinggi: Kantong B. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: B lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-DIA-10",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 3 bola merah dan 5 bola biru. Kantong B berisi 4 bola merah dan 4 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8847611270c144405398ec7388d78afb83d82c85e952d1dac978166477f1b647"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-PGT-01",
+      "jenis": "PGT",
+      "no": 1,
+      "teks": "Kantong A berisi 3 bola merah dan 7 bola biru. Kantong B berisi 7 bola merah dan 3 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "B lebih mungkin",
+      "panduan": "Kantong A: 3 merah + 7 biru (P = 3/10). Kantong B: 7 merah + 3 biru (P = 7/10). Peluang lebih tinggi: Kantong B. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: B lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-PGT-01",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 3 bola merah dan 7 bola biru. Kantong B berisi 7 bola merah dan 3 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "52b73d979fbc6186ccb9e89059f732056600f915b9279dd7c66ff891a67e6fbf"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-PGT-02",
+      "jenis": "PGT",
+      "no": 2,
+      "teks": "Kantong A berisi 2 bola merah dan 10 bola biru. Kantong B berisi 3 bola merah dan 9 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "B lebih mungkin",
+      "panduan": "Kantong A: 2 merah + 10 biru (P = 2/12). Kantong B: 3 merah + 9 biru (P = 3/12). Peluang lebih tinggi: Kantong B. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: B lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-PGT-02",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 2 bola merah dan 10 bola biru. Kantong B berisi 3 bola merah dan 9 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "625271494f7534b60d43d37fc66a3b06ccedcdeb38ab4579e462f6658269df2c"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-PGT-03",
+      "jenis": "PGT",
+      "no": 3,
+      "teks": "Kantong A berisi 1 bola merah dan 8 bola biru. Kantong B berisi 2 bola merah dan 7 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "B lebih mungkin",
+      "panduan": "Kantong A: 1 merah + 8 biru (P = 1/9). Kantong B: 2 merah + 7 biru (P = 2/9). Peluang lebih tinggi: Kantong B. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: B lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-PGT-03",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 1 bola merah dan 8 bola biru. Kantong B berisi 2 bola merah dan 7 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "44a07d16a7b21466d7906b782ab4177bc46f4cfa4d5e9d370ff74bb13ae78800"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-PGT-04",
+      "jenis": "PGT",
+      "no": 4,
+      "teks": "Kantong A berisi 2 bola merah dan 3 bola biru. Kantong B berisi 3 bola merah dan 2 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "B lebih mungkin",
+      "panduan": "Kantong A: 2 merah + 3 biru (P = 2/5). Kantong B: 3 merah + 2 biru (P = 3/5). Peluang lebih tinggi: Kantong B. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: B lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-PGT-04",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 2 bola merah dan 3 bola biru. Kantong B berisi 3 bola merah dan 2 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e83802fe1c5fd7fc39dcb07ec7028baa3d6175fc32fff37f198d5c968cd4d649"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-PGT-05",
+      "jenis": "PGT",
+      "no": 5,
+      "teks": "Kantong A berisi 1 bola merah dan 7 bola biru. Kantong B berisi 2 bola merah dan 6 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "B lebih mungkin",
+      "panduan": "Kantong A: 1 merah + 7 biru (P = 1/8). Kantong B: 2 merah + 6 biru (P = 2/8). Peluang lebih tinggi: Kantong B. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: B lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-PGT-05",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 1 bola merah dan 7 bola biru. Kantong B berisi 2 bola merah dan 6 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "963f07b1c31199a16be5608bcfb1b1076da7a03a79548173e1e08029c0a01aee"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-PGT-06",
+      "jenis": "PGT",
+      "no": 6,
+      "teks": "Kantong A berisi 10 bola merah dan 2 bola biru. Kantong B berisi 9 bola merah dan 3 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "A lebih mungkin",
+      "panduan": "Kantong A: 10 merah + 2 biru (P = 10/12). Kantong B: 9 merah + 3 biru (P = 9/12). Peluang lebih tinggi: Kantong A. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: A lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-PGT-06",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 10 bola merah dan 2 bola biru. Kantong B berisi 9 bola merah dan 3 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8c68d450ce81a425ad3773f6dc3cd8ffb4ba607eda1a2212cd19d3930f7a0887"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-PGT-07",
+      "jenis": "PGT",
+      "no": 7,
+      "teks": "Kantong A berisi 7 bola merah dan 5 bola biru. Kantong B berisi 6 bola merah dan 6 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "A lebih mungkin",
+      "panduan": "Kantong A: 7 merah + 5 biru (P = 7/12). Kantong B: 6 merah + 6 biru (P = 6/12). Peluang lebih tinggi: Kantong A. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: A lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-PGT-07",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 7 bola merah dan 5 bola biru. Kantong B berisi 6 bola merah dan 6 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b8086f7032817fa57c5f1847b2eace3dcf9448b0255ddeff1ad710467f482310"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-PGT-08",
+      "jenis": "PGT",
+      "no": 8,
+      "teks": "Kantong A berisi 6 bola merah dan 3 bola biru. Kantong B berisi 5 bola merah dan 4 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "A lebih mungkin",
+      "panduan": "Kantong A: 6 merah + 3 biru (P = 6/9). Kantong B: 5 merah + 4 biru (P = 5/9). Peluang lebih tinggi: Kantong A. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: A lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-PGT-08",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 6 bola merah dan 3 bola biru. Kantong B berisi 5 bola merah dan 4 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f850479d68281b469fe1fada0901a748dd0ba05edd0b993cc0216309df06c197"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-PGT-09",
+      "jenis": "PGT",
+      "no": 9,
+      "teks": "Kantong A berisi 1 bola merah dan 5 bola biru. Kantong B berisi 2 bola merah dan 4 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "B lebih mungkin",
+      "panduan": "Kantong A: 1 merah + 5 biru (P = 1/6). Kantong B: 2 merah + 4 biru (P = 2/6). Peluang lebih tinggi: Kantong B. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: B lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-PGT-09",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 1 bola merah dan 5 bola biru. Kantong B berisi 2 bola merah dan 4 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "bf48d87125296da947f13524a81da2fcb7e8b5e65b25f6f2ea0653595846ec36"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-PGT-10",
+      "jenis": "PGT",
+      "no": 10,
+      "teks": "Kantong A berisi 9 bola merah dan 4 bola biru. Kantong B berisi 8 bola merah dan 5 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "A lebih mungkin",
+      "panduan": "Kantong A: 9 merah + 4 biru (P = 9/13). Kantong B: 8 merah + 5 biru (P = 8/13). Peluang lebih tinggi: Kantong A. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: A lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-PGT-10",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 9 bola merah dan 4 bola biru. Kantong B berisi 8 bola merah dan 5 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "486439ec58a949e4eb0638a82e90fdf8f198985355eac8bba17d2f1e164226c8"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-PYN-01",
+      "jenis": "PYN",
+      "no": 1,
+      "teks": "Kantong A berisi 9 bola merah dan 1 bola biru. Kantong B berisi 8 bola merah dan 2 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "A lebih mungkin",
+      "panduan": "Kantong A: 9 merah + 1 biru (P = 9/10). Kantong B: 8 merah + 2 biru (P = 8/10). Peluang lebih tinggi: Kantong A. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: A lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-PYN-01",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 9 bola merah dan 1 bola biru. Kantong B berisi 8 bola merah dan 2 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e2b0b1d573ea952020283430c39fd7cdbf33c033afff2fb3259b6123a4de763b"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-PYN-02",
+      "jenis": "PYN",
+      "no": 2,
+      "teks": "Kantong A berisi 8 bola merah dan 2 bola biru. Kantong B berisi 9 bola merah dan 1 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "B lebih mungkin",
+      "panduan": "Kantong A: 8 merah + 2 biru (P = 8/10). Kantong B: 9 merah + 1 biru (P = 9/10). Peluang lebih tinggi: Kantong B. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: B lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-PYN-02",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 8 bola merah dan 2 bola biru. Kantong B berisi 9 bola merah dan 1 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5e02638f8a03fb259045b1254e6bfb50ace267f947b6b7e964872b0cd752c394"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-PYN-03",
+      "jenis": "PYN",
+      "no": 3,
+      "teks": "Kantong A berisi 5 bola merah dan 2 bola biru. Kantong B berisi 4 bola merah dan 3 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "A lebih mungkin",
+      "panduan": "Kantong A: 5 merah + 2 biru (P = 5/7). Kantong B: 4 merah + 3 biru (P = 4/7). Peluang lebih tinggi: Kantong A. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: A lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-PYN-03",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 5 bola merah dan 2 bola biru. Kantong B berisi 4 bola merah dan 3 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c8c0a8bc71542fca43248f43859434b6a25fdf7d532863e558b5ffee7b52c856"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-PYN-04",
+      "jenis": "PYN",
+      "no": 4,
+      "teks": "Kantong A berisi 10 bola merah dan 1 bola biru. Kantong B berisi 9 bola merah dan 2 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "A lebih mungkin",
+      "panduan": "Kantong A: 10 merah + 1 biru (P = 10/11). Kantong B: 9 merah + 2 biru (P = 9/11). Peluang lebih tinggi: Kantong A. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: A lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-PYN-04",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 10 bola merah dan 1 bola biru. Kantong B berisi 9 bola merah dan 2 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "13362d81e13b0278ae32ba9e102d4c81a390cd5941bde992cef50ddf94ef46b9"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-PYN-05",
+      "jenis": "PYN",
+      "no": 5,
+      "teks": "Kantong A berisi 3 bola merah dan 2 bola biru. Kantong B berisi 2 bola merah dan 3 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "A lebih mungkin",
+      "panduan": "Kantong A: 3 merah + 2 biru (P = 3/5). Kantong B: 2 merah + 3 biru (P = 2/5). Peluang lebih tinggi: Kantong A. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: A lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-PYN-05",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 3 bola merah dan 2 bola biru. Kantong B berisi 2 bola merah dan 3 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "fc11497b5ad264dc3ecea1bcf29f7fa865f582749963a94ccf4dea5089765493"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-PYN-06",
+      "jenis": "PYN",
+      "no": 6,
+      "teks": "Kantong A berisi 6 bola merah dan 6 bola biru. Kantong B berisi 7 bola merah dan 5 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "B lebih mungkin",
+      "panduan": "Kantong A: 6 merah + 6 biru (P = 6/12). Kantong B: 7 merah + 5 biru (P = 7/12). Peluang lebih tinggi: Kantong B. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: B lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-PYN-06",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 6 bola merah dan 6 bola biru. Kantong B berisi 7 bola merah dan 5 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "cbc4deaf8e8207cc314afce0a65aec954f70cbba5ae646c472adb8a91ef3c3ab"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-PYN-07",
+      "jenis": "PYN",
+      "no": 7,
+      "teks": "Kantong A berisi 5 bola merah dan 4 bola biru. Kantong B berisi 6 bola merah dan 3 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "B lebih mungkin",
+      "panduan": "Kantong A: 5 merah + 4 biru (P = 5/9). Kantong B: 6 merah + 3 biru (P = 6/9). Peluang lebih tinggi: Kantong B. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: B lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-PYN-07",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 5 bola merah dan 4 bola biru. Kantong B berisi 6 bola merah dan 3 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d5c0cf32b129a1021d44414f0bfbbf5f70ee22d934a31b02ba6d7e2a5394ef8c"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-PYN-08",
+      "jenis": "PYN",
+      "no": 8,
+      "teks": "Kantong A berisi 6 bola merah dan 1 bola biru. Kantong B berisi 5 bola merah dan 2 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "A lebih mungkin",
+      "panduan": "Kantong A: 6 merah + 1 biru (P = 6/7). Kantong B: 5 merah + 2 biru (P = 5/7). Peluang lebih tinggi: Kantong A. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: A lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-PYN-08",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 6 bola merah dan 1 bola biru. Kantong B berisi 5 bola merah dan 2 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "987bdf5eb0f46188a8090e5b759d7655304b25498628832a88f9c5c539f20b88"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-PYN-09",
+      "jenis": "PYN",
+      "no": 9,
+      "teks": "Kantong A berisi 2 bola merah dan 5 bola biru. Kantong B berisi 3 bola merah dan 4 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "B lebih mungkin",
+      "panduan": "Kantong A: 2 merah + 5 biru (P = 2/7). Kantong B: 3 merah + 4 biru (P = 3/7). Peluang lebih tinggi: Kantong B. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: B lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-PYN-09",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 2 bola merah dan 5 bola biru. Kantong B berisi 3 bola merah dan 4 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f205ca66d8fc51a6ee76419c0cef86d29b5732bb3325dd68e03ef6d13f73467a"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-PYN-10",
+      "jenis": "PYN",
+      "no": 10,
+      "teks": "Kantong A berisi 1 bola merah dan 10 bola biru. Kantong B berisi 2 bola merah dan 9 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "B lebih mungkin",
+      "panduan": "Kantong A: 1 merah + 10 biru (P = 1/11). Kantong B: 2 merah + 9 biru (P = 2/11). Peluang lebih tinggi: Kantong B. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: B lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-PYN-10",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 1 bola merah dan 10 bola biru. Kantong B berisi 2 bola merah dan 9 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "572ffc276d6f8fbe139918cd57456a4247060814651b0a55b8eae93dca9e153e"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-CU-01",
+      "jenis": "CU",
+      "no": 1,
+      "teks": "Kantong A berisi 7 bola merah dan 3 bola biru. Kantong B berisi 5 bola merah dan 5 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "A lebih mungkin",
+      "panduan": "Kantong A: 7 merah + 3 biru (P = 7/10). Kantong B: 5 merah + 5 biru (P = 5/10). Peluang lebih tinggi: Kantong A. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: A lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-CU-01",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 7 bola merah dan 3 bola biru. Kantong B berisi 5 bola merah dan 5 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b37b4626913c16279880a09c75b10a41dbd508de3b299588e7a8d0822e4ed7bf"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-CU-02",
+      "jenis": "CU",
+      "no": 2,
+      "teks": "Kantong A berisi 2 bola merah dan 9 bola biru. Kantong B berisi 3 bola merah dan 8 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "B lebih mungkin",
+      "panduan": "Kantong A: 2 merah + 9 biru (P = 2/11). Kantong B: 3 merah + 8 biru (P = 3/11). Peluang lebih tinggi: Kantong B. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: B lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-CU-02",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 2 bola merah dan 9 bola biru. Kantong B berisi 3 bola merah dan 8 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "2e3751c9a487cea10ad89798d7f4dc55b4d8db3053a987cff07697a5957ba7b5"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-CU-03",
+      "jenis": "CU",
+      "no": 3,
+      "teks": "Kantong A berisi 8 bola merah dan 1 bola biru. Kantong B berisi 7 bola merah dan 2 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "A lebih mungkin",
+      "panduan": "Kantong A: 8 merah + 1 biru (P = 8/9). Kantong B: 7 merah + 2 biru (P = 7/9). Peluang lebih tinggi: Kantong A. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: A lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-CU-03",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 8 bola merah dan 1 bola biru. Kantong B berisi 7 bola merah dan 2 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e707a2bcab66cbec43d73d51c70c69489cd538d9244c0a89e00af72b0fa37a10"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-CU-04",
+      "jenis": "CU",
+      "no": 4,
+      "teks": "Kantong A berisi 8 bola merah dan 2 bola biru. Kantong B berisi 7 bola merah dan 3 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "A lebih mungkin",
+      "panduan": "Kantong A: 8 merah + 2 biru (P = 8/10). Kantong B: 7 merah + 3 biru (P = 7/10). Peluang lebih tinggi: Kantong A. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: A lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-CU-04",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 8 bola merah dan 2 bola biru. Kantong B berisi 7 bola merah dan 3 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c4efc56b792edc9e5d5568a455c0521aa606a4bb8db68b856d202275d6ec819a"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-CU-05",
+      "jenis": "CU",
+      "no": 5,
+      "teks": "Kantong A berisi 7 bola merah dan 4 bola biru. Kantong B berisi 6 bola merah dan 5 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "A lebih mungkin",
+      "panduan": "Kantong A: 7 merah + 4 biru (P = 7/11). Kantong B: 6 merah + 5 biru (P = 6/11). Peluang lebih tinggi: Kantong A. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: A lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-CU-05",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 7 bola merah dan 4 bola biru. Kantong B berisi 6 bola merah dan 5 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "eb0ce6779139a0208f1b0095d4b03b65dd2433761ebf7f761b78528c9edbd46e"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-CU-06",
+      "jenis": "CU",
+      "no": 6,
+      "teks": "Kantong A berisi 2 bola merah dan 2 bola biru. Kantong B berisi 3 bola merah dan 1 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "B lebih mungkin",
+      "panduan": "Kantong A: 2 merah + 2 biru (P = 2/4). Kantong B: 3 merah + 1 biru (P = 3/4). Peluang lebih tinggi: Kantong B. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: B lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-CU-06",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 2 bola merah dan 2 bola biru. Kantong B berisi 3 bola merah dan 1 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "037f6715872c4198a9f596a8e85ed60ea1f1a6398b313a7980d0dd046e3ff909"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-CU-07",
+      "jenis": "CU",
+      "no": 7,
+      "teks": "Kantong A berisi 7 bola merah dan 1 bola biru. Kantong B berisi 6 bola merah dan 2 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "A lebih mungkin",
+      "panduan": "Kantong A: 7 merah + 1 biru (P = 7/8). Kantong B: 6 merah + 2 biru (P = 6/8). Peluang lebih tinggi: Kantong A. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: A lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-CU-07",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 7 bola merah dan 1 bola biru. Kantong B berisi 6 bola merah dan 2 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4c8ccade179efaa7e9b17e4d2b12762d3f86b523c940a93d1407fe7dfe812206"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-CU-08",
+      "jenis": "CU",
+      "no": 8,
+      "teks": "Kantong A berisi 4 bola merah dan 5 bola biru. Kantong B berisi 5 bola merah dan 4 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "B lebih mungkin",
+      "panduan": "Kantong A: 4 merah + 5 biru (P = 4/9). Kantong B: 5 merah + 4 biru (P = 5/9). Peluang lebih tinggi: Kantong B. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: B lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-CU-08",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 4 bola merah dan 5 bola biru. Kantong B berisi 5 bola merah dan 4 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "53ee4dac23d19ee0ea3b6bbd7d70f89aa6467b8532f5be6ecee79df1a26630cc"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-CU-09",
+      "jenis": "CU",
+      "no": 9,
+      "teks": "Kantong A berisi 1 bola merah dan 4 bola biru. Kantong B berisi 2 bola merah dan 3 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "B lebih mungkin",
+      "panduan": "Kantong A: 1 merah + 4 biru (P = 1/5). Kantong B: 2 merah + 3 biru (P = 2/5). Peluang lebih tinggi: Kantong B. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: B lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-CU-09",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 1 bola merah dan 4 bola biru. Kantong B berisi 2 bola merah dan 3 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "69579e11816d0a1762c0b923c30714ff0338cf270970e6de89b430508143c559"
+      }
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM01-I01-CU-10",
+      "jenis": "CU",
+      "no": 10,
+      "teks": "Kantong A berisi 6 bola merah dan 2 bola biru. Kantong B berisi 4 bola merah dan 4 bola biru.",
+      "pertanyaan": "Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "A lebih mungkin",
+      "panduan": "Kantong A: 6 merah + 2 biru (P = 6/8). Kantong B: 4 merah + 4 biru (P = 4/8). Peluang lebih tinggi: Kantong A. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: A lebih mungkin.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb2117cae77a3acfb3db093b2f7256b316f315ed8be96514376179a4cd2bfb40",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-C-1.5",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "tp_rumusan": "Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "km_id": "KM-MTK-C-K6-D.3-01",
+      "km_rumusan": "Murid mampu menentukan kejadian yang lebih mungkin terjadi berdasarkan karakteristik hasil yang mungkin dalam suatu percobaan acak.",
+      "indikator_rumusan": "Diberikan gambar percobaan acak (misalnya roda putar, bola dalam wadah, atau dadu) dengan kondisi yang jelas bahwa setiap hasil elementer sama mungkin, beserta dua kejadian yang mungkin terjadi dengan peluang yang berbeda (tidak sama besar), murid menentukan kejadian mana yang lebih mungkin terjadi berdasarkan banyaknya hasil yang menguntungkan dibanding total hasil yang mungkin.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM01-I01-CU-10",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM01-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Kantong A berisi 6 bola merah dan 2 bola biru. Kantong B berisi 4 bola merah dan 4 bola biru."
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal c_probability_compare; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b9fd92d98c50c318142d9cc2d91e26f721dd9e22e05f9a064a23a030adb903c9"
+      }
+    }
+  ]
+}

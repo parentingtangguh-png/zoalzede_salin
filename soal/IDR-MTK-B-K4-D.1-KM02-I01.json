@@ -1,0 +1,2387 @@
+{
+  "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+  "metode_penilaian": "Orang tua",
+  "total_soal": 40,
+  "soal": [
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-01",
+      "jenis": "DIA",
+      "no": 1,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        6,
+        6,
+        4,
+        2
+      ],
+      "teks": "Data: Senin: 6; Selasa: 6; Rabu: 4; Kamis: 2",
+      "pertanyaan": "Selasa ___ Rabu (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lebih banyak dari",
+      "panduan": "Tampilkan data: Senin: 6; Selasa: 6; Rabu: 4; Kamis: 2. Tanya perbandingan Selasa dan Rabu. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lebih banyak dari.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-01",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 6; Selasa: 6; Rabu: 4; Kamis: 2"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6c60e5e81a13b8fe629c04b9cac6703c4b0fb06f7086804c49b742d9b1c7767e"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-02",
+      "jenis": "DIA",
+      "no": 2,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        4,
+        7,
+        5,
+        5
+      ],
+      "teks": "Data: Senin: 4; Selasa: 7; Rabu: 5; Kamis: 5",
+      "pertanyaan": "Senin ___ Rabu (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lebih sedikit dari",
+      "panduan": "Tampilkan data: Senin: 4; Selasa: 7; Rabu: 5; Kamis: 5. Tanya perbandingan Senin dan Rabu. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lebih sedikit dari.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-02",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 4; Selasa: 7; Rabu: 5; Kamis: 5"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "44b52b2ff4541ed1f884eeba8dfed8b3bf2d30250e9b361478c6dec48a554b10"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-03",
+      "jenis": "DIA",
+      "no": 3,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        7,
+        6,
+        4,
+        4
+      ],
+      "teks": "Data: Senin: 7; Selasa: 6; Rabu: 4; Kamis: 4",
+      "pertanyaan": "Selasa ___ Kamis (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lebih banyak dari",
+      "panduan": "Tampilkan data: Senin: 7; Selasa: 6; Rabu: 4; Kamis: 4. Tanya perbandingan Selasa dan Kamis. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lebih banyak dari.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-03",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 7; Selasa: 6; Rabu: 4; Kamis: 4"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3ac2a6cf5936e07d7e9cdf0dd5cf01c049ee19bebc41afa975809c4784413635"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-04",
+      "jenis": "DIA",
+      "no": 4,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        7,
+        4,
+        5,
+        3
+      ],
+      "teks": "Data: Senin: 7; Selasa: 4; Rabu: 5; Kamis: 3",
+      "pertanyaan": "Rabu ___ Kamis (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lebih banyak dari",
+      "panduan": "Tampilkan data: Senin: 7; Selasa: 4; Rabu: 5; Kamis: 3. Tanya perbandingan Rabu dan Kamis. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lebih banyak dari.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-04",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 7; Selasa: 4; Rabu: 5; Kamis: 3"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e4f9e8914246eb42ff67cf59e2955ca9d4f85e7478fbd7398c57fcef750210eb"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-05",
+      "jenis": "DIA",
+      "no": 5,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        3,
+        8,
+        2,
+        8
+      ],
+      "teks": "Data: Senin: 3; Selasa: 8; Rabu: 2; Kamis: 8",
+      "pertanyaan": "Senin ___ Rabu (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lebih banyak dari",
+      "panduan": "Tampilkan data: Senin: 3; Selasa: 8; Rabu: 2; Kamis: 8. Tanya perbandingan Senin dan Rabu. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lebih banyak dari.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-05",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 3; Selasa: 8; Rabu: 2; Kamis: 8"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "dd8c4207c17ed0255bae03a5573779c998268f16534937c3877b458dad70e928"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-06",
+      "jenis": "DIA",
+      "no": 6,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        3,
+        6,
+        6,
+        8
+      ],
+      "teks": "Data: Senin: 3; Selasa: 6; Rabu: 6; Kamis: 8",
+      "pertanyaan": "Selasa ___ Rabu (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "sama banyak dengan",
+      "panduan": "Tampilkan data: Senin: 3; Selasa: 6; Rabu: 6; Kamis: 8. Tanya perbandingan Selasa dan Rabu. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: sama banyak dengan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-06",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 3; Selasa: 6; Rabu: 6; Kamis: 8"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "da2a12500e388bcd0d9211262f86f4ffdb66f06cbf1446aaf9df5434c5910ac4"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-07",
+      "jenis": "DIA",
+      "no": 7,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        2,
+        4,
+        6,
+        6
+      ],
+      "teks": "Data: Senin: 2; Selasa: 4; Rabu: 6; Kamis: 6",
+      "pertanyaan": "Senin ___ Selasa (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lebih sedikit dari",
+      "panduan": "Tampilkan data: Senin: 2; Selasa: 4; Rabu: 6; Kamis: 6. Tanya perbandingan Senin dan Selasa. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lebih sedikit dari.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-07",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 2; Selasa: 4; Rabu: 6; Kamis: 6"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "83c37079717b777d6369b2567e7a1d41d6b136239887f0e95a4703d311999a7d"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-08",
+      "jenis": "DIA",
+      "no": 8,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        8,
+        5,
+        7,
+        6
+      ],
+      "teks": "Data: Senin: 8; Selasa: 5; Rabu: 7; Kamis: 6",
+      "pertanyaan": "Selasa ___ Kamis (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lebih sedikit dari",
+      "panduan": "Tampilkan data: Senin: 8; Selasa: 5; Rabu: 7; Kamis: 6. Tanya perbandingan Selasa dan Kamis. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lebih sedikit dari.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-08",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 8; Selasa: 5; Rabu: 7; Kamis: 6"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "92ea88ea1cc5ca0b5872f4a71fbdc1ef8571c41e48b936f34768a16081d6e22e"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-09",
+      "jenis": "DIA",
+      "no": 9,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        2,
+        6,
+        2,
+        3
+      ],
+      "teks": "Data: Senin: 2; Selasa: 6; Rabu: 2; Kamis: 3",
+      "pertanyaan": "Selasa ___ Rabu (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lebih banyak dari",
+      "panduan": "Tampilkan data: Senin: 2; Selasa: 6; Rabu: 2; Kamis: 3. Tanya perbandingan Selasa dan Rabu. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lebih banyak dari.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-09",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 2; Selasa: 6; Rabu: 2; Kamis: 3"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1a2c5814c4ddb259e80c8200c18719936d12ea3c2211f9bf3aef773dea9a8279"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-10",
+      "jenis": "DIA",
+      "no": 10,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        8,
+        8,
+        2,
+        7
+      ],
+      "teks": "Data: Senin: 8; Selasa: 8; Rabu: 2; Kamis: 7",
+      "pertanyaan": "Senin ___ Rabu (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lebih banyak dari",
+      "panduan": "Tampilkan data: Senin: 8; Selasa: 8; Rabu: 2; Kamis: 7. Tanya perbandingan Senin dan Rabu. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lebih banyak dari.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-10",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 8; Selasa: 8; Rabu: 2; Kamis: 7"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "104c1e114e4312d0e84c8d7c51d94be73cf1e3a679f5acb08abf21ea7f2b0d9f"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-01",
+      "jenis": "PGT",
+      "no": 1,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        7,
+        6,
+        6,
+        2
+      ],
+      "teks": "Data: Senin: 7; Selasa: 6; Rabu: 6; Kamis: 2",
+      "pertanyaan": "Senin ___ Kamis (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lebih banyak dari",
+      "panduan": "Tampilkan data: Senin: 7; Selasa: 6; Rabu: 6; Kamis: 2. Tanya perbandingan Senin dan Kamis. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lebih banyak dari.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-01",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 7; Selasa: 6; Rabu: 6; Kamis: 2"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4d11189c2880480ee1b4423db65e78d7278897b22675e88b78d226156a26d45e"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-02",
+      "jenis": "PGT",
+      "no": 2,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        7,
+        2,
+        3,
+        4
+      ],
+      "teks": "Data: Senin: 7; Selasa: 2; Rabu: 3; Kamis: 4",
+      "pertanyaan": "Rabu ___ Kamis (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lebih sedikit dari",
+      "panduan": "Tampilkan data: Senin: 7; Selasa: 2; Rabu: 3; Kamis: 4. Tanya perbandingan Rabu dan Kamis. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lebih sedikit dari.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-02",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 7; Selasa: 2; Rabu: 3; Kamis: 4"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e6b3c2ed5a4e55b3f4c72a4a0c07a492de05651c9e5d767b2eeaaa542e7c3c70"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-03",
+      "jenis": "PGT",
+      "no": 3,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        8,
+        6,
+        2,
+        4
+      ],
+      "teks": "Data: Senin: 8; Selasa: 6; Rabu: 2; Kamis: 4",
+      "pertanyaan": "Senin ___ Kamis (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lebih banyak dari",
+      "panduan": "Tampilkan data: Senin: 8; Selasa: 6; Rabu: 2; Kamis: 4. Tanya perbandingan Senin dan Kamis. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lebih banyak dari.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-03",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 8; Selasa: 6; Rabu: 2; Kamis: 4"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "fe5c507847705142b8a5767e06f3fe6b897bef3c2b144c6602fab3a795616ba1"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-04",
+      "jenis": "PGT",
+      "no": 4,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        3,
+        3,
+        7,
+        3
+      ],
+      "teks": "Data: Senin: 3; Selasa: 3; Rabu: 7; Kamis: 3",
+      "pertanyaan": "Senin ___ Selasa (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "sama banyak dengan",
+      "panduan": "Tampilkan data: Senin: 3; Selasa: 3; Rabu: 7; Kamis: 3. Tanya perbandingan Senin dan Selasa. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: sama banyak dengan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-04",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 3; Selasa: 3; Rabu: 7; Kamis: 3"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b473068fa3f336e55a3fbda5396ae9e563e9b80de543e30ae3154d03a15272b7"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-05",
+      "jenis": "PGT",
+      "no": 5,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        7,
+        7,
+        8,
+        8
+      ],
+      "teks": "Data: Senin: 7; Selasa: 7; Rabu: 8; Kamis: 8",
+      "pertanyaan": "Selasa ___ Kamis (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lebih sedikit dari",
+      "panduan": "Tampilkan data: Senin: 7; Selasa: 7; Rabu: 8; Kamis: 8. Tanya perbandingan Selasa dan Kamis. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lebih sedikit dari.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-05",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 7; Selasa: 7; Rabu: 8; Kamis: 8"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5d35ab1ba4cefb291ffdb0c65d55f0d6ac398cc3b107867088d98e8299b9e963"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-06",
+      "jenis": "PGT",
+      "no": 6,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        4,
+        5,
+        5,
+        8
+      ],
+      "teks": "Data: Senin: 4; Selasa: 5; Rabu: 5; Kamis: 8",
+      "pertanyaan": "Selasa ___ Rabu (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "sama banyak dengan",
+      "panduan": "Tampilkan data: Senin: 4; Selasa: 5; Rabu: 5; Kamis: 8. Tanya perbandingan Selasa dan Rabu. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: sama banyak dengan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-06",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 4; Selasa: 5; Rabu: 5; Kamis: 8"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7f1d648483f03da2ecfa70cb45485f269c10cbcf066007cfbf72bd1933588528"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-07",
+      "jenis": "PGT",
+      "no": 7,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        7,
+        7,
+        6,
+        7
+      ],
+      "teks": "Data: Senin: 7; Selasa: 7; Rabu: 6; Kamis: 7",
+      "pertanyaan": "Selasa ___ Kamis (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "sama banyak dengan",
+      "panduan": "Tampilkan data: Senin: 7; Selasa: 7; Rabu: 6; Kamis: 7. Tanya perbandingan Selasa dan Kamis. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: sama banyak dengan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-07",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 7; Selasa: 7; Rabu: 6; Kamis: 7"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "37701601b79c980dfcbda1b640105d2ae7c1924f58a6c4fdbb92310d7447cbae"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-08",
+      "jenis": "PGT",
+      "no": 8,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        5,
+        2,
+        7,
+        5
+      ],
+      "teks": "Data: Senin: 5; Selasa: 2; Rabu: 7; Kamis: 5",
+      "pertanyaan": "Selasa ___ Rabu (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lebih sedikit dari",
+      "panduan": "Tampilkan data: Senin: 5; Selasa: 2; Rabu: 7; Kamis: 5. Tanya perbandingan Selasa dan Rabu. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lebih sedikit dari.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-08",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 5; Selasa: 2; Rabu: 7; Kamis: 5"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8dc46d3d7359efeb0064b3aaec9e4605dc6f4e8f848f0a3699a61544bb7edaa9"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-09",
+      "jenis": "PGT",
+      "no": 9,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        3,
+        7,
+        6,
+        8
+      ],
+      "teks": "Data: Senin: 3; Selasa: 7; Rabu: 6; Kamis: 8",
+      "pertanyaan": "Senin ___ Kamis (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lebih sedikit dari",
+      "panduan": "Tampilkan data: Senin: 3; Selasa: 7; Rabu: 6; Kamis: 8. Tanya perbandingan Senin dan Kamis. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lebih sedikit dari.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-09",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 3; Selasa: 7; Rabu: 6; Kamis: 8"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "58283819628132543b95dee2d7bd5d0d82abbdcba8d1b46d75a5b33c413c0bc0"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-10",
+      "jenis": "PGT",
+      "no": 10,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        6,
+        7,
+        6,
+        7
+      ],
+      "teks": "Data: Senin: 6; Selasa: 7; Rabu: 6; Kamis: 7",
+      "pertanyaan": "Selasa ___ Rabu (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lebih banyak dari",
+      "panduan": "Tampilkan data: Senin: 6; Selasa: 7; Rabu: 6; Kamis: 7. Tanya perbandingan Selasa dan Rabu. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lebih banyak dari.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-10",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 6; Selasa: 7; Rabu: 6; Kamis: 7"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "dda42c7f0f371e40893ef3e6a7d25fe4200408220ded13d6e8c0b753427dfc25"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-01",
+      "jenis": "PYN",
+      "no": 1,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        2,
+        7,
+        3,
+        7
+      ],
+      "teks": "Data: Senin: 2; Selasa: 7; Rabu: 3; Kamis: 7",
+      "pertanyaan": "Selasa ___ Kamis (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "sama banyak dengan",
+      "panduan": "Tampilkan data: Senin: 2; Selasa: 7; Rabu: 3; Kamis: 7. Tanya perbandingan Selasa dan Kamis. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: sama banyak dengan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-01",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 2; Selasa: 7; Rabu: 3; Kamis: 7"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8cee1f2b2e5558ee5e70f7d99fc3f0898c5080b8e5cb10904eb1880fca1db34c"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-02",
+      "jenis": "PYN",
+      "no": 2,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        5,
+        6,
+        5,
+        5
+      ],
+      "teks": "Data: Senin: 5; Selasa: 6; Rabu: 5; Kamis: 5",
+      "pertanyaan": "Senin ___ Rabu (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "sama banyak dengan",
+      "panduan": "Tampilkan data: Senin: 5; Selasa: 6; Rabu: 5; Kamis: 5. Tanya perbandingan Senin dan Rabu. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: sama banyak dengan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-02",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 5; Selasa: 6; Rabu: 5; Kamis: 5"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d6c67938a09dcc7e667891836b627bce9bf040703edf705c11803a6198ec19fa"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-03",
+      "jenis": "PYN",
+      "no": 3,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        5,
+        8,
+        8,
+        3
+      ],
+      "teks": "Data: Senin: 5; Selasa: 8; Rabu: 8; Kamis: 3",
+      "pertanyaan": "Senin ___ Kamis (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lebih banyak dari",
+      "panduan": "Tampilkan data: Senin: 5; Selasa: 8; Rabu: 8; Kamis: 3. Tanya perbandingan Senin dan Kamis. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lebih banyak dari.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-03",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 5; Selasa: 8; Rabu: 8; Kamis: 3"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6d0e62dc4ced8ba4ca41f6d99514acc28b22310ee991a11f967c30a2b75e2171"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-04",
+      "jenis": "PYN",
+      "no": 4,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        7,
+        4,
+        6,
+        3
+      ],
+      "teks": "Data: Senin: 7; Selasa: 4; Rabu: 6; Kamis: 3",
+      "pertanyaan": "Rabu ___ Kamis (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lebih banyak dari",
+      "panduan": "Tampilkan data: Senin: 7; Selasa: 4; Rabu: 6; Kamis: 3. Tanya perbandingan Rabu dan Kamis. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lebih banyak dari.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-04",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 7; Selasa: 4; Rabu: 6; Kamis: 3"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c3937bd27ca451982aed795c232836f896a3bf6428f802028a087d46092a832c"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-05",
+      "jenis": "PYN",
+      "no": 5,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        3,
+        7,
+        3,
+        4
+      ],
+      "teks": "Data: Senin: 3; Selasa: 7; Rabu: 3; Kamis: 4",
+      "pertanyaan": "Rabu ___ Kamis (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lebih sedikit dari",
+      "panduan": "Tampilkan data: Senin: 3; Selasa: 7; Rabu: 3; Kamis: 4. Tanya perbandingan Rabu dan Kamis. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lebih sedikit dari.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-05",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 3; Selasa: 7; Rabu: 3; Kamis: 4"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c7ba3744a6e29c7d030ca3648dc36115cd6a610395d78165b502c0b15bba8eda"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-06",
+      "jenis": "PYN",
+      "no": 6,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        5,
+        8,
+        5,
+        3
+      ],
+      "teks": "Data: Senin: 5; Selasa: 8; Rabu: 5; Kamis: 3",
+      "pertanyaan": "Senin ___ Rabu (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "sama banyak dengan",
+      "panduan": "Tampilkan data: Senin: 5; Selasa: 8; Rabu: 5; Kamis: 3. Tanya perbandingan Senin dan Rabu. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: sama banyak dengan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-06",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 5; Selasa: 8; Rabu: 5; Kamis: 3"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6f6099fda2e920a42d8eaecb349c2870a0b40da7696cd0a3fa61e0e43138c7af"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-07",
+      "jenis": "PYN",
+      "no": 7,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        7,
+        4,
+        5,
+        6
+      ],
+      "teks": "Data: Senin: 7; Selasa: 4; Rabu: 5; Kamis: 6",
+      "pertanyaan": "Senin ___ Rabu (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lebih banyak dari",
+      "panduan": "Tampilkan data: Senin: 7; Selasa: 4; Rabu: 5; Kamis: 6. Tanya perbandingan Senin dan Rabu. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lebih banyak dari.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-07",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 7; Selasa: 4; Rabu: 5; Kamis: 6"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4fd7dafaa9f74fb84ca30f9b5d847ab3b014de167e24fd0186061ccce39b207f"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-08",
+      "jenis": "PYN",
+      "no": 8,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        6,
+        4,
+        4,
+        2
+      ],
+      "teks": "Data: Senin: 6; Selasa: 4; Rabu: 4; Kamis: 2",
+      "pertanyaan": "Senin ___ Rabu (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lebih banyak dari",
+      "panduan": "Tampilkan data: Senin: 6; Selasa: 4; Rabu: 4; Kamis: 2. Tanya perbandingan Senin dan Rabu. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lebih banyak dari.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-08",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 6; Selasa: 4; Rabu: 4; Kamis: 2"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0acd614f099f0bf287d4c6532a139c858071a2ca9e193e3e8b803ee31848dcc1"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-09",
+      "jenis": "PYN",
+      "no": 9,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        8,
+        8,
+        3,
+        6
+      ],
+      "teks": "Data: Senin: 8; Selasa: 8; Rabu: 3; Kamis: 6",
+      "pertanyaan": "Rabu ___ Kamis (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lebih sedikit dari",
+      "panduan": "Tampilkan data: Senin: 8; Selasa: 8; Rabu: 3; Kamis: 6. Tanya perbandingan Rabu dan Kamis. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lebih sedikit dari.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-09",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 8; Selasa: 8; Rabu: 3; Kamis: 6"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1ae2c944811eef8022fd8d1188658da3a915a1132be4884f773dd52426a8b73b"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-10",
+      "jenis": "PYN",
+      "no": 10,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        4,
+        6,
+        2,
+        5
+      ],
+      "teks": "Data: Senin: 4; Selasa: 6; Rabu: 2; Kamis: 5",
+      "pertanyaan": "Senin ___ Rabu (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lebih banyak dari",
+      "panduan": "Tampilkan data: Senin: 4; Selasa: 6; Rabu: 2; Kamis: 5. Tanya perbandingan Senin dan Rabu. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lebih banyak dari.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-10",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 4; Selasa: 6; Rabu: 2; Kamis: 5"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8b0aa4a7a18c133e3ef56d11b9454022cd72a1f82e7ec72d0dc6dd7e6d01a2e7"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-01",
+      "jenis": "CU",
+      "no": 1,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        7,
+        4,
+        4,
+        7
+      ],
+      "teks": "Data: Senin: 7; Selasa: 4; Rabu: 4; Kamis: 7",
+      "pertanyaan": "Senin ___ Rabu (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lebih banyak dari",
+      "panduan": "Tampilkan data: Senin: 7; Selasa: 4; Rabu: 4; Kamis: 7. Tanya perbandingan Senin dan Rabu. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lebih banyak dari.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-01",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 7; Selasa: 4; Rabu: 4; Kamis: 7"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6858a74edfd7ce00eabba9cd02db6707a7ffd240d8e49ddf072459dcdab44dbb"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-02",
+      "jenis": "CU",
+      "no": 2,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        8,
+        5,
+        6,
+        3
+      ],
+      "teks": "Data: Senin: 8; Selasa: 5; Rabu: 6; Kamis: 3",
+      "pertanyaan": "Senin ___ Kamis (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lebih banyak dari",
+      "panduan": "Tampilkan data: Senin: 8; Selasa: 5; Rabu: 6; Kamis: 3. Tanya perbandingan Senin dan Kamis. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lebih banyak dari.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-02",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 8; Selasa: 5; Rabu: 6; Kamis: 3"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "98edb5e7f83c0458fbeebf3e9914edc16fe425d72bf88e8566dcca6448613c17"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-03",
+      "jenis": "CU",
+      "no": 3,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        2,
+        7,
+        4,
+        2
+      ],
+      "teks": "Data: Senin: 2; Selasa: 7; Rabu: 4; Kamis: 2",
+      "pertanyaan": "Senin ___ Selasa (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lebih sedikit dari",
+      "panduan": "Tampilkan data: Senin: 2; Selasa: 7; Rabu: 4; Kamis: 2. Tanya perbandingan Senin dan Selasa. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lebih sedikit dari.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-03",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 2; Selasa: 7; Rabu: 4; Kamis: 2"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f9d96321aaab146621989cb5f8c35977173ea9ebeec82837ec6f632ebaed4e9d"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-04",
+      "jenis": "CU",
+      "no": 4,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        3,
+        7,
+        4,
+        6
+      ],
+      "teks": "Data: Senin: 3; Selasa: 7; Rabu: 4; Kamis: 6",
+      "pertanyaan": "Selasa ___ Rabu (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lebih banyak dari",
+      "panduan": "Tampilkan data: Senin: 3; Selasa: 7; Rabu: 4; Kamis: 6. Tanya perbandingan Selasa dan Rabu. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lebih banyak dari.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-04",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 3; Selasa: 7; Rabu: 4; Kamis: 6"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1b430fb517dfc3cec97adaa2a272e020ea25fd843f89e0357688c368a61eab78"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-05",
+      "jenis": "CU",
+      "no": 5,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        6,
+        8,
+        3,
+        2
+      ],
+      "teks": "Data: Senin: 6; Selasa: 8; Rabu: 3; Kamis: 2",
+      "pertanyaan": "Selasa ___ Rabu (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lebih banyak dari",
+      "panduan": "Tampilkan data: Senin: 6; Selasa: 8; Rabu: 3; Kamis: 2. Tanya perbandingan Selasa dan Rabu. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lebih banyak dari.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-05",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 6; Selasa: 8; Rabu: 3; Kamis: 2"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "bf547bb60e052c8cc13955ceb26605aa83ac8f7bd20fb2fcff6397061b0ba550"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-06",
+      "jenis": "CU",
+      "no": 6,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        3,
+        4,
+        3,
+        4
+      ],
+      "teks": "Data: Senin: 3; Selasa: 4; Rabu: 3; Kamis: 4",
+      "pertanyaan": "Selasa ___ Rabu (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lebih banyak dari",
+      "panduan": "Tampilkan data: Senin: 3; Selasa: 4; Rabu: 3; Kamis: 4. Tanya perbandingan Selasa dan Rabu. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lebih banyak dari.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-06",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 3; Selasa: 4; Rabu: 3; Kamis: 4"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9d497f91b2e1c2604c85a286f27c82b908e870bbb1064baf3b4c2f0603d3e640"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-07",
+      "jenis": "CU",
+      "no": 7,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        3,
+        4,
+        3,
+        8
+      ],
+      "teks": "Data: Senin: 3; Selasa: 4; Rabu: 3; Kamis: 8",
+      "pertanyaan": "Selasa ___ Kamis (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lebih sedikit dari",
+      "panduan": "Tampilkan data: Senin: 3; Selasa: 4; Rabu: 3; Kamis: 8. Tanya perbandingan Selasa dan Kamis. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lebih sedikit dari.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-07",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 3; Selasa: 4; Rabu: 3; Kamis: 8"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "08664d3e60bf580b4185e8dc2025194b075fc62fec7370a1882c23d25fec09ca"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-08",
+      "jenis": "CU",
+      "no": 8,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        3,
+        7,
+        5,
+        4
+      ],
+      "teks": "Data: Senin: 3; Selasa: 7; Rabu: 5; Kamis: 4",
+      "pertanyaan": "Rabu ___ Kamis (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lebih banyak dari",
+      "panduan": "Tampilkan data: Senin: 3; Selasa: 7; Rabu: 5; Kamis: 4. Tanya perbandingan Rabu dan Kamis. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lebih banyak dari.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-08",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 3; Selasa: 7; Rabu: 5; Kamis: 4"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7627cf00f7b2da53a40bdf5f74eef964858c97d39c960b5ad2d4c408f543bc8f"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-09",
+      "jenis": "CU",
+      "no": 9,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        8,
+        3,
+        3,
+        7
+      ],
+      "teks": "Data: Senin: 8; Selasa: 3; Rabu: 3; Kamis: 7",
+      "pertanyaan": "Senin ___ Kamis (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lebih banyak dari",
+      "panduan": "Tampilkan data: Senin: 8; Selasa: 3; Rabu: 3; Kamis: 7. Tanya perbandingan Senin dan Kamis. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lebih banyak dari.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-09",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 8; Selasa: 3; Rabu: 3; Kamis: 7"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "df1396e52d51ac3d7cd292ef913a3579318a50e27e015326e82f75dbd0bdbd65"
+      }
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-10",
+      "jenis": "CU",
+      "no": 10,
+      "kategori": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis"
+      ],
+      "jumlah": [
+        8,
+        6,
+        3,
+        8
+      ],
+      "teks": "Data: Senin: 8; Selasa: 6; Rabu: 3; Kamis: 8",
+      "pertanyaan": "Senin ___ Selasa (berdasarkan jumlah data). Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lebih banyak dari",
+      "panduan": "Tampilkan data: Senin: 8; Selasa: 6; Rabu: 3; Kamis: 8. Tanya perbandingan Senin dan Selasa. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lebih banyak dari.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "911185284c84d43d7c787e3011275e6da37b3e833461ee314a4b95af19432f60",
+      "prompt_aset": [],
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
+      "cp_id": "CP-MTK-B-1.5",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "tp_rumusan": "Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "km_rumusan": "Murid mampu membandingkan banyaknya data antar kategori pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "indikator_rumusan": "Diberikan diagram gambar, piktogram, diagram batang berskala satu satuan, atau tabel, murid membandingkan banyaknya data antar dua kategori secara langsung (lebih banyak, lebih sedikit, atau sama banyak, tanpa menghitung selisih), termasuk menentukan kategori dengan nilai tertinggi atau terendah.",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-10",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Gambar",
+        "data": {
+          "teks": "Data: Senin: 8; Selasa: 6; Rabu: 3; Kamis: 8"
+        },
+        "deskripsi_gambar": "Gambar stimulus untuk soal b_data_analyze; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "fee81d6ba9b318813be96f24c974e2f89ac16583a902807f54e3f35a6c33a367"
+      }
+    }
+  ]
+}
