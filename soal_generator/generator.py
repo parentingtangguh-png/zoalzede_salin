@@ -2000,8 +2000,41 @@ def terapkan_kategori_dan_penilaian(soal, kategori, metode_dasar, soal_type=None
                 f"Soal {soal.get('id')}: jawaban masih berupa label {kunci!r} "
                 f"tetapi pilihannya tidak tersedia untuk diterjemahkan. "
                 f"Jawaban sebenarnya tidak akan ada di bank soal.")
+        _pastikan_rubrik_menilai_jawaban(soal)
     _tambahkan_jawaban_ke_panduan(soal, kategori)
     return soal
+
+
+def _pastikan_rubrik_menilai_jawaban(soal):
+    """Sisipkan kriteria kunci bila rubrik tidak menilai jawaban sama sekali.
+
+    Kriteria kunci dulu hanya dibentuk di dalam cabang `metode_dasar ==
+    'Otomatis'`. Pada indikator yang metode dasarnya sudah 'Orang tua' dan
+    buildernya tidak menyusun rubrik sendiri, rubrik berisi butir generik saja —
+    sehingga penilaian tidak pernah memeriksa benar atau salahnya jawaban.
+
+    Penyisipan sengaja dibuat sempit: hanya bila rubrik kosong atau seluruh
+    butirnya generik. Rubrik yang sudah menilai jawaban secara substantif tidak
+    disentuh, walau tidak memuat nilai `jawaban` kata demi kata — misalnya
+    "Anak menghasilkan barisan baru ... dengan aturan yang sama (3 segitiga)".
+    Menambahkan kriteria kunci pada rubrik seperti itu hanya akan menduplikasi
+    tuntutan yang sama, dan setiap butir tambahan menaikkan standar kelulusan.
+    """
+    rubrik = soal.get('rubrik')
+    if not isinstance(rubrik, list):
+        rubrik = []
+        soal['rubrik'] = rubrik
+    jawaban = soal.get('jawaban')
+    if jawaban in (None, ''):
+        return
+    if any(not _butir_generik(r) for r in rubrik):
+        return
+    rubrik.insert(0, f"Anak menghasilkan jawaban yang sesuai dengan kunci: {jawaban}.")
+
+
+def _butir_generik(butir):
+    """Benar bila butir rubrik tidak menilai bukti kemampuan soal itu sendiri."""
+    return 'menyebutkan informasi yang relevan pada stimulus' in str(butir).lower()
 
 
 def pisahkan_pertanyaan_dari_panduan(soal):
