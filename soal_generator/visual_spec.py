@@ -77,6 +77,22 @@ def build_visual_spec(indicator_id, soal_type, item):
     if allowed is None:
         raise ValueError(f"Belum ada aturan field visual untuk soal_type '{soal_type}'")
     source = {key: item[key] for key in allowed if key in item}
+    if soal_type == 'c_multiplicative_patterns':
+        import re
+        teks = str(item.get('teks', ''))
+        m = re.fullmatch(
+            r'Buat barisan bilangan: mulai dari (\d+), aturan: dikali (\d+)\.',
+            teks)
+        if m:
+            awal, faktor = map(int, m.groups())
+            source = {
+                'pola_bilangan': {
+                    'jumlah_suku': 5,
+                    'angka_awal': awal,
+                    'operasi': 'perkalian',
+                    'faktor': faktor,
+                },
+            }
     return {
         'id': item['id'],
         'indikator_id': indicator_id,

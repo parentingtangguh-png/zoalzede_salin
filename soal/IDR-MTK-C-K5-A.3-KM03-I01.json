@@ -16,12 +16,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 5, aturan: dikali 3.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 5; empat kotak berikutnya kosong. Kartu aturan menampilkan ×3. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 5, aturan: dikali 3.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "5a7a3760df18f19aa129d256291cc5f8cb1f0b489259653d6b702c68eb9c5305",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 5; empat kotak berikutnya kosong. Kartu aturan menampilkan ×3. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6aff807fafc2453d7ef5e64f348b81323acf103901afef2e0c97a02bbf64656b",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -37,9 +37,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 5, aturan: dikali 3."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 5,
+            "operasi": "perkalian",
+            "faktor": 3
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 5, aturan: dikali 3.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 5; empat kotak berikutnya kosong. Kartu aturan menampilkan ×3. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -47,7 +52,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "e9452c5c60e8ca53778523a1bc6eaf31483eca3b147208cd58d0abe8ac51cca4"
+        "source_hash": "c69e2979a8e8a21f0707793ab1fa985dc086efdb7945f534068f52d9ff770cfb"
       }
     },
     {
@@ -63,12 +68,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 2, aturan: dikali 2.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 2; empat kotak berikutnya kosong. Kartu aturan menampilkan ×2. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 2, aturan: dikali 2.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ca01a118b1152ae408e62db4381283b88d9ceecf06dcf4af7ef0242322ad5d9e",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 2; empat kotak berikutnya kosong. Kartu aturan menampilkan ×2. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d1e5b661276d1e4812c2cec80c451170c9b0a7e042410984906f8673f9ab3683",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -84,9 +89,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 2, aturan: dikali 2."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 2,
+            "operasi": "perkalian",
+            "faktor": 2
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 2, aturan: dikali 2.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 2; empat kotak berikutnya kosong. Kartu aturan menampilkan ×2. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -94,7 +104,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "2de1f5e8d73911123e47282859785ecb6c690795039443954f625f2abb10a50f"
+        "source_hash": "573e9bc2c7cd3d85e6092cb9f805e6e009832ef3739594910e5745c0c7f154ed"
       }
     },
     {
@@ -110,12 +120,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 1, aturan: dikali 2.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 1; empat kotak berikutnya kosong. Kartu aturan menampilkan ×2. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 1, aturan: dikali 2.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "cf0411adb96b73e27f3693d9a84c225163007fe4860011561f7082f604b1e22b",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 1; empat kotak berikutnya kosong. Kartu aturan menampilkan ×2. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f291e565413c5fdbba4ea3fcdb04645094990fee58e957f2d251afd8a3b0c1fb",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -131,9 +141,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 1, aturan: dikali 2."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 1,
+            "operasi": "perkalian",
+            "faktor": 2
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 1, aturan: dikali 2.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 1; empat kotak berikutnya kosong. Kartu aturan menampilkan ×2. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -141,7 +156,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "32a857aaeaf10244956989bb81c34b85e3b0c37e7dc0c29c24334b3289ebf62b"
+        "source_hash": "f79bfd76e009aa34cc5284fb1fd1e022698157b59234fa371671431f2873fd1d"
       }
     },
     {
@@ -157,12 +172,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 4, aturan: dikali 3.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 4; empat kotak berikutnya kosong. Kartu aturan menampilkan ×3. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 4, aturan: dikali 3.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "c205aa258f53c1b86ec1baef93b388a038c9b7febbee6abcd787c64fb6b487cb",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 4; empat kotak berikutnya kosong. Kartu aturan menampilkan ×3. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b47fc75a4f5bdf83050d70483e9ef63a2e09a5d1a609cc47d96ca16b92ad38d5",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -178,9 +193,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 4, aturan: dikali 3."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 4,
+            "operasi": "perkalian",
+            "faktor": 3
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 4, aturan: dikali 3.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 4; empat kotak berikutnya kosong. Kartu aturan menampilkan ×3. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -188,7 +208,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "b23c8d7845cc91b6ff46ca25359241ab257b9f25da4ea3c50d2267def2ffcfbd"
+        "source_hash": "fd8482b6e0e4e1f83d4018c919de38c9bce2b7171ae7f0533388def5f33a64bd"
       }
     },
     {
@@ -204,12 +224,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 2, aturan: dikali 3.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 2; empat kotak berikutnya kosong. Kartu aturan menampilkan ×3. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 2, aturan: dikali 3.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "775f4b390c419feb4df59b10b9cf13743590cc855bb8b9a69434cc953584d83b",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 2; empat kotak berikutnya kosong. Kartu aturan menampilkan ×3. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a1840f20c8fa2610e6d53594a9deb47b4cc7dd874d844c502b673dcda3d87cd3",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -225,9 +245,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 2, aturan: dikali 3."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 2,
+            "operasi": "perkalian",
+            "faktor": 3
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 2, aturan: dikali 3.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 2; empat kotak berikutnya kosong. Kartu aturan menampilkan ×3. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -235,7 +260,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "7282b72148fda68da665611bed47b62fcd1fe78c11d8b7b5552055f9a330763d"
+        "source_hash": "ac5142aa0f90bd1144fb87524fce8225d2dc45cb6671a38ea9007965a04d0bab"
       }
     },
     {
@@ -251,12 +276,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 3, aturan: dikali 2.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 3; empat kotak berikutnya kosong. Kartu aturan menampilkan ×2. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 3, aturan: dikali 2.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "4b7ac025d47d77e08c2ab434450df4763326aafbe685ac6992ba8b0edab7cfab",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 3; empat kotak berikutnya kosong. Kartu aturan menampilkan ×2. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "470a8c689a20da7a170b5ab2da233dc6e966a62ed4796fdc8e683b778d710fd0",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -272,9 +297,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 3, aturan: dikali 2."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 3,
+            "operasi": "perkalian",
+            "faktor": 2
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 3, aturan: dikali 2.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 3; empat kotak berikutnya kosong. Kartu aturan menampilkan ×2. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -282,7 +312,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "bfa1a7b6d620a91c08935120b1214fa140753c45339a7a1547ef2c7f075b0c5d"
+        "source_hash": "386b922c5522dd3a42759511cd3ffb27315efd89119137766e5c1b523fa08a68"
       }
     },
     {
@@ -298,12 +328,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 1, aturan: dikali 3.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 1; empat kotak berikutnya kosong. Kartu aturan menampilkan ×3. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 1, aturan: dikali 3.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "21ba65ff3550488dd7cd18d070a61b639ec6e1f5d6e0f9fb33306efcd54fc531",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 1; empat kotak berikutnya kosong. Kartu aturan menampilkan ×3. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0fc9ca6ee0d84c088fd3afaa661546379be463e29fe67d28618c6ab9ba677f70",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -319,9 +349,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 1, aturan: dikali 3."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 1,
+            "operasi": "perkalian",
+            "faktor": 3
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 1, aturan: dikali 3.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 1; empat kotak berikutnya kosong. Kartu aturan menampilkan ×3. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -329,7 +364,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "5d1807e59a1d80a1ea938e4c38f666d478c82d015684d73e95694594c596f08e"
+        "source_hash": "ef0bf404b2eb1fbeea1c2b4fc33193a7158c6e3d6d2da761ac267f7243f7fa25"
       }
     },
     {
@@ -345,12 +380,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 4, aturan: dikali 2.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 4; empat kotak berikutnya kosong. Kartu aturan menampilkan ×2. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 4, aturan: dikali 2.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "01e9de63bbecca9e4cb7cadac33db8d590aba652c67154a938ceb333afbc0a35",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 4; empat kotak berikutnya kosong. Kartu aturan menampilkan ×2. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "32d8cdee6328ed618c6229b9ae7d8c905a198fb161ba8e7bbc679fa3706bd589",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -366,9 +401,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 4, aturan: dikali 2."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 4,
+            "operasi": "perkalian",
+            "faktor": 2
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 4, aturan: dikali 2.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 4; empat kotak berikutnya kosong. Kartu aturan menampilkan ×2. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -376,7 +416,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "d56585520eba70df9d7b16ae11735eba8f1a68256411accc5be0d43e5d435d7c"
+        "source_hash": "0b43229e26d53d8b28f0816a24c8b03aeb35bf49a6787203994d3d92003b91af"
       }
     },
     {
@@ -392,12 +432,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 5, aturan: dikali 2.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 5; empat kotak berikutnya kosong. Kartu aturan menampilkan ×2. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 5, aturan: dikali 2.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "7eb390037b44eee1abf02723b28b245af1b8a8c2043e5cecf4451f069d07643a",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 5; empat kotak berikutnya kosong. Kartu aturan menampilkan ×2. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "9613a2f419a01346352981f615cae14fb50544bc5cf63016de7c8f9a7b161626",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -413,9 +453,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 5, aturan: dikali 2."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 5,
+            "operasi": "perkalian",
+            "faktor": 2
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 5, aturan: dikali 2.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 5; empat kotak berikutnya kosong. Kartu aturan menampilkan ×2. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -423,7 +468,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "8c551f0eadb134a3468ae3108b0fb36d69a86c1760ff2246d6a0f405cf6a398b"
+        "source_hash": "35597c0074d76ae538dac51dd0d10aa0dd09fa6a114d3d80f2083661ea081bdb"
       }
     },
     {
@@ -439,12 +484,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 3, aturan: dikali 3.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 3; empat kotak berikutnya kosong. Kartu aturan menampilkan ×3. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 3, aturan: dikali 3.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "2d8559cf5442a44f767379dcf28bb156d765475d7bd9b0b79f13dc8df58ce2b7",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 3; empat kotak berikutnya kosong. Kartu aturan menampilkan ×3. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3096faa509f5eb74a7e0be8ddcb4e452ada96892e85a261b82b9b87fe530b0fe",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -460,9 +505,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 3, aturan: dikali 3."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 3,
+            "operasi": "perkalian",
+            "faktor": 3
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 3, aturan: dikali 3.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 3; empat kotak berikutnya kosong. Kartu aturan menampilkan ×3. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -470,7 +520,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "599edae080078eae3cea9978cd92c3bfd25a8f6822be9c62c381a9eedd4c5385"
+        "source_hash": "9ff84cd14b940db25f8a63d4d5af31039d5d7a04eb530bb1eb6f5c7bda06caac"
       }
     },
     {
@@ -487,12 +537,12 @@
       ],
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 2, aturan: dikali 5.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 2; empat kotak berikutnya kosong. Kartu aturan menampilkan ×5. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 2, aturan: dikali 5.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "27a21681d04c753e8ab8dbfb781f030c1a50ea3cd14b461d88d995f2e2990a24",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 2; empat kotak berikutnya kosong. Kartu aturan menampilkan ×5. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "80342ded0e1c016120e43fb04ca94f045077d4ec7b11ada6d8f92dd790ea276c",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -508,9 +558,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 2, aturan: dikali 5."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 2,
+            "operasi": "perkalian",
+            "faktor": 5
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 2, aturan: dikali 5.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 2; empat kotak berikutnya kosong. Kartu aturan menampilkan ×5. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -518,7 +573,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "0943b32de468311f944f876e15688d55c38fe6333190679939c71aa5c9877e1d"
+        "source_hash": "faa93a8650f4acc57711d1380aee437e258b0cbcb3131e75e61dbe22cac764d0"
       }
     },
     {
@@ -535,12 +590,12 @@
       ],
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 3, aturan: dikali 4.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 3; empat kotak berikutnya kosong. Kartu aturan menampilkan ×4. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 3, aturan: dikali 4.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "2b90266700ff38ce3fc02dc52573efe771fbd23585dc5ef12e4e6fcf0ccf5cf3",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 3; empat kotak berikutnya kosong. Kartu aturan menampilkan ×4. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "029a025b3bfd1ad54d61fe7e0efdf65d221170028f6a340640b9f0d103cf2e51",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -556,9 +611,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 3, aturan: dikali 4."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 3,
+            "operasi": "perkalian",
+            "faktor": 4
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 3, aturan: dikali 4.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 3; empat kotak berikutnya kosong. Kartu aturan menampilkan ×4. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -566,7 +626,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "a906005ed58b5e6cfdfd750cea4daca99856563e3e3adfd5b570c7aec19e0fee"
+        "source_hash": "ba4b26093a4e6dac4f6d3e387af33e71838ef3250e6772fe292188845a12c088"
       }
     },
     {
@@ -583,12 +643,12 @@
       ],
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 4, aturan: dikali 5.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 4; empat kotak berikutnya kosong. Kartu aturan menampilkan ×5. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 4, aturan: dikali 5.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "9da103fca27062b95dc56c95835f5130ed277d436f16cc7dbd09ee4f6791e996",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 4; empat kotak berikutnya kosong. Kartu aturan menampilkan ×5. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c66a70195d4d16e45ceefa6a336d3899f8fb58cf8205da8566af5aa051e42203",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -604,9 +664,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 4, aturan: dikali 5."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 4,
+            "operasi": "perkalian",
+            "faktor": 5
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 4, aturan: dikali 5.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 4; empat kotak berikutnya kosong. Kartu aturan menampilkan ×5. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -614,7 +679,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "1114571d7562dc6b155267299d76cd5b522278a96a2d18adcfe608e82c29a0f4"
+        "source_hash": "7adf99b47dd828824d15d1104078c3e7b439ba2f9f78f77a7772f6bb5386d348"
       }
     },
     {
@@ -631,12 +696,12 @@
       ],
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 4, aturan: dikali 4.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 4; empat kotak berikutnya kosong. Kartu aturan menampilkan ×4. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 4, aturan: dikali 4.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "6c58a63cae87b0c106152319585042a725539e262e71135331482c87bf5d7d33",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 4; empat kotak berikutnya kosong. Kartu aturan menampilkan ×4. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "90e863004703b42d8ac3ac5ecfc7ff8f432a2f97b253bf1a85b78b1a5e5ebe75",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -652,9 +717,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 4, aturan: dikali 4."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 4,
+            "operasi": "perkalian",
+            "faktor": 4
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 4, aturan: dikali 4.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 4; empat kotak berikutnya kosong. Kartu aturan menampilkan ×4. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -662,7 +732,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "ed4569af1ae382949296f1d6e8e2f938998bb29237394ace5fd90ed2e75f2131"
+        "source_hash": "1b0c9001a66ebd64e9aa75a914d8ffde999242ec784b88828a78aafb11809364"
       }
     },
     {
@@ -679,12 +749,12 @@
       ],
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 5, aturan: dikali 4.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 5; empat kotak berikutnya kosong. Kartu aturan menampilkan ×4. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 5, aturan: dikali 4.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "c6f3529b2c243554401e42d15744fa7bc74cd705c1b97697d18e833a3fe8e533",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 5; empat kotak berikutnya kosong. Kartu aturan menampilkan ×4. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "429f744f907261528a58a24ca39cb6adc9106369a02333f099f4d5e34bf92fed",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -700,9 +770,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 5, aturan: dikali 4."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 5,
+            "operasi": "perkalian",
+            "faktor": 4
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 5, aturan: dikali 4.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 5; empat kotak berikutnya kosong. Kartu aturan menampilkan ×4. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -710,7 +785,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "1595227cb2f9d391b4cda1b7e463041e69b5facc6988be90a29669f81fd0c7c4"
+        "source_hash": "1f67155b79611e0e73d66fcd462e063c2f412a71aef4390ba01e7410f55840fd"
       }
     },
     {
@@ -727,12 +802,12 @@
       ],
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 5, aturan: dikali 5.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 5; empat kotak berikutnya kosong. Kartu aturan menampilkan ×5. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 5, aturan: dikali 5.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "991ce5e70bd343e3eb38b15b31c6a7af7ae72a06f13a7018a412a4920b9ff1a2",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 5; empat kotak berikutnya kosong. Kartu aturan menampilkan ×5. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fc29a57d2a1e80e0a735c245e97ea594e5c96f2ab00827c0d3df98731a549a83",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -748,9 +823,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 5, aturan: dikali 5."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 5,
+            "operasi": "perkalian",
+            "faktor": 5
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 5, aturan: dikali 5.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 5; empat kotak berikutnya kosong. Kartu aturan menampilkan ×5. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -758,7 +838,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "866da5b377d2657bd89c752a61fe30710ab7a667a292aef3f63bd32813ad90ad"
+        "source_hash": "79c263bfbf6a3d7ac9638cd636c3a22cc15342bd7158cd8eb16f413210f1dc5f"
       }
     },
     {
@@ -775,12 +855,12 @@
       ],
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 2, aturan: dikali 4.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 2; empat kotak berikutnya kosong. Kartu aturan menampilkan ×4. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 2, aturan: dikali 4.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "f74e4d4687d07c22d667db66f5674f1abd5542c6a660ca5e97232bf1eb339f9f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 2; empat kotak berikutnya kosong. Kartu aturan menampilkan ×4. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "08086cc74db2e61a316c081abb18b3eacbee67d6b483c0dc4b4f1a250a357166",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -796,9 +876,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 2, aturan: dikali 4."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 2,
+            "operasi": "perkalian",
+            "faktor": 4
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 2, aturan: dikali 4.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 2; empat kotak berikutnya kosong. Kartu aturan menampilkan ×4. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -806,7 +891,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "c4853c8e9a2da78fcfd9a8ac93fc42232cabbcc6d3deca9345074a47405bb888"
+        "source_hash": "fc9e43009808f60adecb0bb6870346c287796e7121d3c6c557b87de30495344a"
       }
     },
     {
@@ -823,12 +908,12 @@
       ],
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 3, aturan: dikali 5.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 3; empat kotak berikutnya kosong. Kartu aturan menampilkan ×5. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 3, aturan: dikali 5.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b54e5e2a39fc0f0353e7265f14752e4690446ef33593343c889c881116c58254",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 3; empat kotak berikutnya kosong. Kartu aturan menampilkan ×5. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fca58e689c8cc893bc2605489b46a566f6b4d2da3b19f51b12ba61138b1dd2da",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -844,9 +929,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 3, aturan: dikali 5."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 3,
+            "operasi": "perkalian",
+            "faktor": 5
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 3, aturan: dikali 5.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 3; empat kotak berikutnya kosong. Kartu aturan menampilkan ×5. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -854,7 +944,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "fd8301d6117f66881f403f38ba6edb396f01b86a218daa0502ff379dfcb24523"
+        "source_hash": "e13d7b1d1878ddfa8c81149d4794531f9064a1b7598bf9b2312b90d6f1402d30"
       }
     },
     {
@@ -871,12 +961,12 @@
       ],
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 1, aturan: dikali 5.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 1; empat kotak berikutnya kosong. Kartu aturan menampilkan ×5. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 1, aturan: dikali 5.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "7bbf3e7a542584626268e9b6b41dfd575dcfea40981f3be3c158334aa88887c9",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 1; empat kotak berikutnya kosong. Kartu aturan menampilkan ×5. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "44f144418c2d8fc54a71c47bfbde9f985d5f60c3856ec726b7136f68dec44b57",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -892,9 +982,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 1, aturan: dikali 5."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 1,
+            "operasi": "perkalian",
+            "faktor": 5
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 1, aturan: dikali 5.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 1; empat kotak berikutnya kosong. Kartu aturan menampilkan ×5. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -902,7 +997,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "65dc69cdaa30bd9b2a76351589f6d5242fe9db42ed15d721d4a65c51d7dcda1e"
+        "source_hash": "b5448d30054e13140491fa8063ff12e7faab65dd9e9b4ce5fa7e2a46cfa5f3da"
       }
     },
     {
@@ -919,12 +1014,12 @@
       ],
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 1, aturan: dikali 4.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 1; empat kotak berikutnya kosong. Kartu aturan menampilkan ×4. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 1, aturan: dikali 4.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "1ba8aef56d6d274b01f9ce9c576a42254b0daa5565a4ec9b465334177b131a6b",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 1; empat kotak berikutnya kosong. Kartu aturan menampilkan ×4. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "1d3ee84357b7f1fa4ae02207c79f19cc8c6b03c0c56c32bef377a2d1d633300e",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -940,9 +1035,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 1, aturan: dikali 4."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 1,
+            "operasi": "perkalian",
+            "faktor": 4
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 1, aturan: dikali 4.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 1; empat kotak berikutnya kosong. Kartu aturan menampilkan ×4. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -950,7 +1050,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "db4925051af35fe51fe861fc45e033f30caaef6ae5b2a46536f7f265fd7ec40d"
+        "source_hash": "bb0be9747f3a123c8227b4632ae73416f7a19a30d29ce80a685ba8c5e32b1e19"
       }
     },
     {
@@ -967,12 +1067,12 @@
       ],
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 10, aturan: dikali 3.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 10; empat kotak berikutnya kosong. Kartu aturan menampilkan ×3. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 10, aturan: dikali 3.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "1e25bb5370176fdb9c34a91f88aec00a4ba59c595d0f47f75a17ed5f247ac6d5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 10; empat kotak berikutnya kosong. Kartu aturan menampilkan ×3. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8b9c11a4db5cd7f182e758d6f2badc89a6881136611b8eac0e080f3c680cadf2",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -988,9 +1088,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 10, aturan: dikali 3."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 10,
+            "operasi": "perkalian",
+            "faktor": 3
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 10, aturan: dikali 3.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 10; empat kotak berikutnya kosong. Kartu aturan menampilkan ×3. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -998,7 +1103,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "74cf37b1d44150470c832771270cf35a17979c45298a92c37de7cc6c95719da6"
+        "source_hash": "748547918dcb602e734689ebfe96116b4e0164cfcc0e8fbad1db98faed98b1cd"
       }
     },
     {
@@ -1015,12 +1120,12 @@
       ],
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 8, aturan: dikali 3.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 8; empat kotak berikutnya kosong. Kartu aturan menampilkan ×3. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 8, aturan: dikali 3.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "f2e05de2d63a0750d9900a3439e48bd8d53c4a9b86790bb3aacac2ac88cf3e6d",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 8; empat kotak berikutnya kosong. Kartu aturan menampilkan ×3. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0674b8aa344754e2533ea3913e6cedd904d0f7f799c22d900ff10b7a5f91a483",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1036,9 +1141,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 8, aturan: dikali 3."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 8,
+            "operasi": "perkalian",
+            "faktor": 3
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 8, aturan: dikali 3.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 8; empat kotak berikutnya kosong. Kartu aturan menampilkan ×3. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1046,7 +1156,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "6a0513031f94dab46e1f9e0708f9552f85bb026e321f546e913aa98b1ad8ee65"
+        "source_hash": "d8bb291af8c08b3922ccffb501a889d3c93d67bf543789eb71a43f09fe87f8b6"
       }
     },
     {
@@ -1063,12 +1173,12 @@
       ],
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 9, aturan: dikali 2.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 9; empat kotak berikutnya kosong. Kartu aturan menampilkan ×2. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 9, aturan: dikali 2.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "5c3f3dac73f7254b3c164918dc9a6227b30d1f5ddb3ba565da18f4465cca247f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 9; empat kotak berikutnya kosong. Kartu aturan menampilkan ×2. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0fd32a387c9ec8cdd642e84937b632d0d363656a20052f200c21c02c2f203ad8",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1084,9 +1194,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 9, aturan: dikali 2."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 9,
+            "operasi": "perkalian",
+            "faktor": 2
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 9, aturan: dikali 2.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 9; empat kotak berikutnya kosong. Kartu aturan menampilkan ×2. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1094,7 +1209,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "08551b30edfbe2aa83b46a021d44150f0a8eb74f6b84fa14bfe5241aa28fcbc2"
+        "source_hash": "282e841155b9655626e28b9fbbaec4a889571abf7cdefdb17039eb4d99530edd"
       }
     },
     {
@@ -1111,12 +1226,12 @@
       ],
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 6, aturan: dikali 3.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 6; empat kotak berikutnya kosong. Kartu aturan menampilkan ×3. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 6, aturan: dikali 3.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "e71e08cf8dfc6a25131a554bc1a6c03fccf049030ec0bd098ec56f2d17b955a9",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 6; empat kotak berikutnya kosong. Kartu aturan menampilkan ×3. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "4e72feb91af813e4cc60d94b803ecd728ecec0c13bf39fe23d083646edf5ecc3",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1132,9 +1247,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 6, aturan: dikali 3."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 6,
+            "operasi": "perkalian",
+            "faktor": 3
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 6, aturan: dikali 3.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 6; empat kotak berikutnya kosong. Kartu aturan menampilkan ×3. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1142,7 +1262,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "b37fea1ad3c8e2fd8b2cbcfd6d45168d15894fe4efcc27aeb13b1139af494bc0"
+        "source_hash": "70f6bf53f398e5336e3cd7daa732bbfd5b63151a79899f6164ea0f566d662c83"
       }
     },
     {
@@ -1159,12 +1279,12 @@
       ],
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 7, aturan: dikali 3.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 7; empat kotak berikutnya kosong. Kartu aturan menampilkan ×3. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 7, aturan: dikali 3.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a851cc066028876491520ceb3fb46877d6c7bae8076841cb944d5536c4c4c061",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 7; empat kotak berikutnya kosong. Kartu aturan menampilkan ×3. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d44d6ecbc91382cab43fff334c891a9729ee2dd4b4658c91acb5400e9ff519f1",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1180,9 +1300,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 7, aturan: dikali 3."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 7,
+            "operasi": "perkalian",
+            "faktor": 3
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 7, aturan: dikali 3.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 7; empat kotak berikutnya kosong. Kartu aturan menampilkan ×3. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1190,7 +1315,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "54f9d13aab38e9f0f4e4d0cc2763122f090d146364ae0b8bfa91c987ab3f9146"
+        "source_hash": "66b4a5e85bd2cbe7e00f26d0070e052722a824915bd350fe395124e3d4b8a0bd"
       }
     },
     {
@@ -1207,12 +1332,12 @@
       ],
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 6, aturan: dikali 2.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 6; empat kotak berikutnya kosong. Kartu aturan menampilkan ×2. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 6, aturan: dikali 2.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ea340ef0c37126a0020e7cb92a5cf0f299cf4cfb177a31defd3d1f9c27b413f7",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 6; empat kotak berikutnya kosong. Kartu aturan menampilkan ×2. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e9d2f701533615e023698ba35fc4549914c84ca1127d4a3b051de60a9f78742c",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1228,9 +1353,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 6, aturan: dikali 2."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 6,
+            "operasi": "perkalian",
+            "faktor": 2
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 6, aturan: dikali 2.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 6; empat kotak berikutnya kosong. Kartu aturan menampilkan ×2. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1238,7 +1368,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "6841fbe7a82ebcd4042faaad0bfba9bf4dc264f435c7043667c6c8103a0fd31a"
+        "source_hash": "bf92cf0f5a66845df27127eabd1d143ef0b1411a891a6a92bcb9ecc128ce9762"
       }
     },
     {
@@ -1255,12 +1385,12 @@
       ],
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 8, aturan: dikali 2.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 8; empat kotak berikutnya kosong. Kartu aturan menampilkan ×2. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 8, aturan: dikali 2.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a44cf4f33eacdfcd3297692207db4405242e3131a7bcf2fd39dcc07def0fba36",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 8; empat kotak berikutnya kosong. Kartu aturan menampilkan ×2. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e55e0c1261e0ccf8b425cc5124b47ee3d04bf8053d2d19f66a49f4de85b3c71f",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1276,9 +1406,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 8, aturan: dikali 2."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 8,
+            "operasi": "perkalian",
+            "faktor": 2
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 8, aturan: dikali 2.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 8; empat kotak berikutnya kosong. Kartu aturan menampilkan ×2. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1286,7 +1421,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "70cf4ad8de02f60aa30540c03924f5a0b6f93a8c23af4ac06d5868416952b6a6"
+        "source_hash": "b90103e6177146e1fb2b5ca92060346bd87ddda7c97a974817163f648672faa6"
       }
     },
     {
@@ -1303,12 +1438,12 @@
       ],
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 7, aturan: dikali 2.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 7; empat kotak berikutnya kosong. Kartu aturan menampilkan ×2. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 7, aturan: dikali 2.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "4267a34982a70c55784d3460288b8b7acc1c860e3029165024ddcf316276090d",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 7; empat kotak berikutnya kosong. Kartu aturan menampilkan ×2. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "92d9d2480f7821d2d2f796ea22623d25c834f07059348e2f3aca5a229ab77ecf",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1324,9 +1459,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 7, aturan: dikali 2."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 7,
+            "operasi": "perkalian",
+            "faktor": 2
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 7, aturan: dikali 2.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 7; empat kotak berikutnya kosong. Kartu aturan menampilkan ×2. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1334,7 +1474,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "db124fe357ee16a2a109bd6c4d46f54f027315868ca1d6a72e56bdcf9ca1b33f"
+        "source_hash": "429b7899fbb3d3eae6b00c15d4ccd7c6fd46c21cb5e00ddba3265d2f5c25fef4"
       }
     },
     {
@@ -1351,12 +1491,12 @@
       ],
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 10, aturan: dikali 2.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 10; empat kotak berikutnya kosong. Kartu aturan menampilkan ×2. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 10, aturan: dikali 2.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "206b170ae57b5b052243864b27e4582ff0103df7be6dd25fea5c51c839c602f2",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 10; empat kotak berikutnya kosong. Kartu aturan menampilkan ×2. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f620dbd7003de76887af05f2da6be52fb5f7f8b6514eacb30051be4130febd77",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1372,9 +1512,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 10, aturan: dikali 2."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 10,
+            "operasi": "perkalian",
+            "faktor": 2
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 10, aturan: dikali 2.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 10; empat kotak berikutnya kosong. Kartu aturan menampilkan ×2. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1382,7 +1527,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "59d1974ff2fabbeb4750355b878ba6e9670bd69e84c553a437a95bd9d163be18"
+        "source_hash": "5daaad7ed0149b4d19edd60a1548c5285d5135453493831b28430b10d80abe25"
       }
     },
     {
@@ -1399,12 +1544,12 @@
       ],
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 9, aturan: dikali 3.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 9; empat kotak berikutnya kosong. Kartu aturan menampilkan ×3. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 9, aturan: dikali 3.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "6cdfa8bed3f175f7305fc7be591f33ef96f14a71937101899358eb6b8158beff",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 9; empat kotak berikutnya kosong. Kartu aturan menampilkan ×3. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3f49c4aaf0f493b823ef70878ece7b4e1a77b689fc15347ab4283ca2d755c7c9",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1420,9 +1565,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 9, aturan: dikali 3."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 9,
+            "operasi": "perkalian",
+            "faktor": 3
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 9, aturan: dikali 3.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 9; empat kotak berikutnya kosong. Kartu aturan menampilkan ×3. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1430,7 +1580,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "1db42c6f3a119fe366dc5be73d6dbb0f16b08d7f05f390ab57a102b8ad70082a"
+        "source_hash": "f4cb03b19a30dabcad0b254689c6298a062f9634e4f17a9a4f5759b14cea0a97"
       }
     },
     {
@@ -1446,12 +1596,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 8, aturan: dikali 5.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 8; empat kotak berikutnya kosong. Kartu aturan menampilkan ×5. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 8, aturan: dikali 5.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "dc5bd0fa93b3fa08d61400b729e18d1b12fb7539b09c10355c8b6ba9a70c5c33",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 8; empat kotak berikutnya kosong. Kartu aturan menampilkan ×5. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "773bb9d1c2cec90508566968c8140b0305e2ee0ba7b2accb913346eb36c8e523",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1467,9 +1617,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 8, aturan: dikali 5."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 8,
+            "operasi": "perkalian",
+            "faktor": 5
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 8, aturan: dikali 5.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 8; empat kotak berikutnya kosong. Kartu aturan menampilkan ×5. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1477,7 +1632,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "6224b9b1d3fff5667d3422f8896337ed764c8532d2de532e53a23476ba4c695e"
+        "source_hash": "f27f5a5d32cb5920a807f14a56bc5aa9e4df192c9238e93498180ee82ce1649e"
       }
     },
     {
@@ -1493,12 +1648,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 10, aturan: dikali 5.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 10; empat kotak berikutnya kosong. Kartu aturan menampilkan ×5. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 10, aturan: dikali 5.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "2ce4370a7325ba94ee82210394c95821ed0a16961831c2a1bc57678af5941299",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 10; empat kotak berikutnya kosong. Kartu aturan menampilkan ×5. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "68378edf7f226230de1c4b0daebd9e5a6720b76dc929718f184c2de51fa82250",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1514,9 +1669,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 10, aturan: dikali 5."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 10,
+            "operasi": "perkalian",
+            "faktor": 5
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 10, aturan: dikali 5.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 10; empat kotak berikutnya kosong. Kartu aturan menampilkan ×5. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1524,7 +1684,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "42e4d77f6b0e032b3be2393a69039ea090a4948c711e32ac8051a3896957052e"
+        "source_hash": "681e42db8088c7eadb98b579ec3c6d84d831579744aaad7a41a9d8ffd3c56c2c"
       }
     },
     {
@@ -1540,12 +1700,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 6, aturan: dikali 5.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 6; empat kotak berikutnya kosong. Kartu aturan menampilkan ×5. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 6, aturan: dikali 5.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "81b694027afa98c7713cd81dd45e221d38735f5e6b9a8aecf6373937a532e35d",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 6; empat kotak berikutnya kosong. Kartu aturan menampilkan ×5. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "84da69fedcb68248f440834e3e29086821e435da9b920cc6b2bf695bddec0a7a",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1561,9 +1721,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 6, aturan: dikali 5."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 6,
+            "operasi": "perkalian",
+            "faktor": 5
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 6, aturan: dikali 5.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 6; empat kotak berikutnya kosong. Kartu aturan menampilkan ×5. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1571,7 +1736,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "59855dccb5c3878e64e84bca2817a65b33b72fd428406e88b5409cdb698cff65"
+        "source_hash": "3b92fb72ec51181f32dea0547b353b40d4401d8225ecdc7db4c7a3ce6105dc63"
       }
     },
     {
@@ -1587,12 +1752,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 6, aturan: dikali 4.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 6; empat kotak berikutnya kosong. Kartu aturan menampilkan ×4. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 6, aturan: dikali 4.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "8a8a3ad43872d40938fd16b7a5a29003dd0b29c276493857529c5d02838cc4eb",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 6; empat kotak berikutnya kosong. Kartu aturan menampilkan ×4. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b0acb1b509ec3548ff66622404d7ef5324727c1c83857cf3bb3486a4b4ac8c7f",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1608,9 +1773,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 6, aturan: dikali 4."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 6,
+            "operasi": "perkalian",
+            "faktor": 4
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 6, aturan: dikali 4.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 6; empat kotak berikutnya kosong. Kartu aturan menampilkan ×4. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1618,7 +1788,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "8bd53c291272dbdf1f7fa7a26cae90a269f0c74176f84993c4c7d411bb19dd66"
+        "source_hash": "381325e6a23d8662834e6464f1a5c8e74c067e3332f3caf3cc506f0fdecb252d"
       }
     },
     {
@@ -1634,12 +1804,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 7, aturan: dikali 5.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 7; empat kotak berikutnya kosong. Kartu aturan menampilkan ×5. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 7, aturan: dikali 5.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "27372b392d744ecc892e644d983718d20398fc9b5ca7c9473dc5d60b0765e65d",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 7; empat kotak berikutnya kosong. Kartu aturan menampilkan ×5. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0d6446c817fe994b5429c7bbc56e43a0d14e51aa47610518bbf38f4c873f040d",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1655,9 +1825,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 7, aturan: dikali 5."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 7,
+            "operasi": "perkalian",
+            "faktor": 5
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 7, aturan: dikali 5.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 7; empat kotak berikutnya kosong. Kartu aturan menampilkan ×5. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1665,7 +1840,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "48bd0cdcc2e7fba05b96ce960b9b24ec9b9359882dc55b6be2b076b33c31e340"
+        "source_hash": "3345385677d1e1d0685b74c06616289d85eb32cfcf510d20607acd60fb762762"
       }
     },
     {
@@ -1681,12 +1856,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 8, aturan: dikali 4.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 8; empat kotak berikutnya kosong. Kartu aturan menampilkan ×4. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 8, aturan: dikali 4.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "1a5106228ecfd32a4934b11a83a497a4156f2daee76656fec6281b408f7bb434",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 8; empat kotak berikutnya kosong. Kartu aturan menampilkan ×4. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c2794be1d2f1768f1247b94324d63a9fd7eabaece91d1f0806078ef1a787a494",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1702,9 +1877,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 8, aturan: dikali 4."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 8,
+            "operasi": "perkalian",
+            "faktor": 4
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 8, aturan: dikali 4.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 8; empat kotak berikutnya kosong. Kartu aturan menampilkan ×4. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1712,7 +1892,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "cb39c6d4dd87e5978c11a087d9834cd78937c9b2a7b169691939310ca1dd1c14"
+        "source_hash": "9353599290aab460b8a5812603989157d71ed33e2f5d47354a7507b06ce0972f"
       }
     },
     {
@@ -1728,12 +1908,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 9, aturan: dikali 4.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 9; empat kotak berikutnya kosong. Kartu aturan menampilkan ×4. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 9, aturan: dikali 4.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "a90a023aac9131369d65c443a77dfb8d23cb61bcbbf77144ede9257ad39517b6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 9; empat kotak berikutnya kosong. Kartu aturan menampilkan ×4. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b1f5699579da89cf0b190d2ef1b9af4e88e70989bf50294d640537347d5132ad",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1749,9 +1929,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 9, aturan: dikali 4."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 9,
+            "operasi": "perkalian",
+            "faktor": 4
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 9, aturan: dikali 4.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 9; empat kotak berikutnya kosong. Kartu aturan menampilkan ×4. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1759,7 +1944,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "c5ba2c3046781332603fff78f98265d4467c5c5d54b7dc871b5e1ec64af891ef"
+        "source_hash": "d443ecc11c668a4397c8c7ef5bf6c78ad314b99e816a5a91476a02da89f874ec"
       }
     },
     {
@@ -1775,12 +1960,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 10, aturan: dikali 4.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 10; empat kotak berikutnya kosong. Kartu aturan menampilkan ×4. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 10, aturan: dikali 4.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "2e9897260ff9add61c5501283cd9a3babcfbd68162496d92894b124899ed18ec",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 10; empat kotak berikutnya kosong. Kartu aturan menampilkan ×4. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6fb4453b94c5a2876b8efd32211812bf359921577be131509ac16828b333ca4c",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1796,9 +1981,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 10, aturan: dikali 4."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 10,
+            "operasi": "perkalian",
+            "faktor": 4
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 10, aturan: dikali 4.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 10; empat kotak berikutnya kosong. Kartu aturan menampilkan ×4. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1806,7 +1996,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "d7612c64f34df9d871eb6dd9b56d2ae1837fcc5d53bbe2b71d5382dbd98bf081"
+        "source_hash": "9e3adb5d0421a68a97ebce560cdf5c39cfbabbc86ceed3fcb177a9a9388e3fcf"
       }
     },
     {
@@ -1822,12 +2012,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 9, aturan: dikali 5.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 9; empat kotak berikutnya kosong. Kartu aturan menampilkan ×5. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 9, aturan: dikali 5.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "96fb64881cee07fdde2022d9ee188e07dae4c601de9a7b14326dd1cf1b24c176",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 9; empat kotak berikutnya kosong. Kartu aturan menampilkan ×5. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "ba8ac5329b448001219d1b2a31000339906f6ae2c14ccf77e17c2ef128f6f29a",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1843,9 +2033,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 9, aturan: dikali 5."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 9,
+            "operasi": "perkalian",
+            "faktor": 5
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 9, aturan: dikali 5.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 9; empat kotak berikutnya kosong. Kartu aturan menampilkan ×5. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1853,7 +2048,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "fe94bd025bfe2f6f9179c6fb8c0084965e3ffa4c4af07353be9ec1c8ccd7adfd"
+        "source_hash": "61755284398b17a685cff067e7eab5a60888214b7305bb8ca2ee67015a92a4e1"
       }
     },
     {
@@ -1869,12 +2064,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 7, aturan: dikali 4.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 7; empat kotak berikutnya kosong. Kartu aturan menampilkan ×4. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 7, aturan: dikali 4.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3f03fb2c131a79467f76b3dfdf31ffea56839a96d8844851bee04c304ae56680",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 7; empat kotak berikutnya kosong. Kartu aturan menampilkan ×4. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e80bd2724a3cf4eb7ee273c431990571385fa42aff5188b55c322eaf660c8afc",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.2",
@@ -1890,9 +2085,14 @@
         "template": "c_multiplicative_patterns",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Buat barisan bilangan: mulai dari 7, aturan: dikali 4."
+          "pola_bilangan": {
+            "jumlah_suku": 5,
+            "angka_awal": 7,
+            "operasi": "perkalian",
+            "faktor": 4
+          }
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: Buat barisan bilangan: mulai dari 7, aturan: dikali 4.. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Jalur barisan berisi lima kotak berurutan. Kotak pertama berisi 7; empat kotak berikutnya kosong. Kartu aturan menampilkan ×4. Jangan mengisi suku berikutnya atau menampilkan barisan jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1900,7 +2100,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "c2a2f05d1a716a691ee8b60a3de943fb177e24ce9311429c23564ab94fddf13a"
+        "source_hash": "5a597d5b3971d8aa9d1475865296e3efde5299236cf183aff0939b68b45e787f"
       }
     }
   ]

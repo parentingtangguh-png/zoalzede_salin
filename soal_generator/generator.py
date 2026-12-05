@@ -4312,7 +4312,7 @@ def _deskripsi_gambar(soal, st):
         return (f"Tabel data dua kolom berjudul Kategori dan Jumlah dengan "
                 f"{len(pas)} baris; isi berurutan: {rincian}. Tampilkan hanya data "
                 "tersebut, tanpa hasil pengurutan, perbandingan, atau perhitungan.")
-=    if st == 'b_shape_properties':
+    if st == 'b_shape_properties':
         return (f"Gambar geometris yang akurat untuk bangun pada stimulus: "
                 f"{soal.get('teks', '')}. Tampilkan sisi dan sudut utuh serta jelas; "
                 "jangan menambahkan sifat, nama, atau jawaban yang tidak tercantum.")
@@ -4375,9 +4375,24 @@ def _deskripsi_gambar(soal, st):
             return (f"Gambar satu balok padat dari kubus satuan sesuai ukuran pada "
                     f"stimulus: {teks}. Tampilkan susunan rapat tanpa kubus hilang "
                     "atau menggantung; jangan menulis hasil volumenya.")
+    if st == 'c_multiplicative_patterns':
+        import re
+        teks = str(soal.get('teks', ''))
+        m = re.fullmatch(
+            r'Buat barisan bilangan: mulai dari (\d+), aturan: dikali (\d+)\.',
+            teks)
+        if m:
+            awal, faktor = map(int, m.groups())
+            return (f"Jalur barisan berisi lima kotak berurutan. Kotak pertama "
+                    f"berisi {awal}; empat kotak berikutnya kosong. Kartu aturan "
+                    f"menampilkan ×{faktor}. Jangan mengisi suku berikutnya atau "
+                    "menampilkan barisan jawaban.")
+        return (f"Kartu stimulus menampilkan persis: {teks}. "
+                "Pertahankan semua angka, tanda operasi, urutan, dan garis kosong. "
+                "Jangan mengisi jawaban atau menambahkan langkah penyelesaian.")
     if st in ('c_operation_properties', 'c_unknown_operations',
-              'c_multiplicative_patterns', 'c_pattern_neighbors',
-              'c_fraction_mult_div', 'c_fraction_conversion'):
+              'c_pattern_neighbors', 'c_fraction_mult_div',
+              'c_fraction_conversion'):
         return (f"Kartu stimulus menampilkan persis: {soal.get('teks', '')}. "
                 "Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis "
                 "kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.")
