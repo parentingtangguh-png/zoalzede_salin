@@ -5593,7 +5593,12 @@ def space_b_patterns_add_sub_100(ind_id, ind_cfg, jp):
                             if len(seq) >= 5:
                                 combos.append((sub, op, awal, step, awal_baru, tuple(seq)))
                         else:
+                            # Contoh pengurangan juga harus tetap berada dalam
+                            # bilangan cacah selama lima suku yang ditampilkan.
+                            awal_contoh_kur = awal + step * 4
                             awal_baru_kur = awal_baru + step * 4
+                            if awal_contoh_kur > 100:
+                                continue
                             if awal_baru_kur <= 100:
                                 seq = []
                                 x = awal_baru_kur
@@ -5601,7 +5606,7 @@ def space_b_patterns_add_sub_100(ind_id, ind_cfg, jp):
                                     seq.append(x)
                                     x -= step
                                 if len(seq) >= 5:
-                                    combos.append((sub, op, awal, step, awal_baru_kur, tuple(seq)))
+                                    combos.append((sub, op, awal_contoh_kur, step, awal_baru_kur, tuple(seq)))
         return combos
 
     return [(sub, 2, 1)]  # fallback
