@@ -1,80 +1,144 @@
 """Patch penjelasan_konsep, penerapan_nyata, dan panduan pada soal yang sudah ada.
 
 Tidak menyentuh: ilustrasi_svg, ilustrasi_svg_source_hash, status_visual,
-prompt_gambar, prompt_gambar_hash, atau field lain.
+prompt_gambar, prompt_gambar_hash, spesifikasi_visual, prompt_aset.
+
+Urutan kerja dibuat gagal-dulu-sebelum-menulis, mengikuti `generate_all.py`:
+seluruh teks dihitung di memori lebih dahulu, dan bila ada `soal_type` yang
+belum punya teks terdaftar, tidak satu berkas pun ditulis.
+
+Alasannya historis. Versi sebelumnya membaca `soal.get('soal_type', '')`,
+padahal `soal_type` tidak pernah disimpan pada soal — ia hanya ada di
+`config.json` per indikator. Akibatnya `st` selalu `''`, kedua fungsi penyusun
+teks jatuh ke ujung dan mengembalikan `None`, dan menjalankan skrip ini akan
+menimpa 2.860 field yang sudah terisi dengan `None`. Sekarang `soal_type`
+diambil dari config, dan kedua fungsi mengangkat galat alih-alih
+mengembalikan `None`.
+
+Usage:
+  python soal_generator/patch_teks_soal.py          -- tambal
+  python soal_generator/patch_teks_soal.py --periksa -- hanya laporkan, tanpa tulis
 """
 import json
 import pathlib
 import sys
+from collections import defaultdict
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from generator import (
+from generator import (  # noqa: E402
+    TeksDidaktisTidakTerdaftar,
     _penjelasan_pgt,
     _penerapan_nyata_pyn,
     _tambahkan_jawaban_ke_panduan,
 )
 
-SOAL_DIR = pathlib.Path(__file__).parent.parent / 'soal'
+ROOT = pathlib.Path(__file__).parent.parent
+SOAL_DIR = ROOT / 'soal'
+CONFIG = pathlib.Path(__file__).parent / 'config.json'
+
 SVG_FIELDS = {
     'ilustrasi_svg', 'ilustrasi_svg_source_hash', 'status_visual',
     'prompt_gambar', 'prompt_gambar_hash', 'spesifikasi_visual', 'prompt_aset',
 }
 
 
-def patch_file(path):
+def muat_soal_type():
+    """Peta indikator_id -> soal_type dari config; satu-satunya sumbernya."""
+    cfg = json.loads(CONFIG.read_text(encoding='utf-8'))
+    return {ind: e['soal_type'] for ind, e in cfg['indicators'].items()
+            if e.get('soal_type')}
+
+
+def siapkan(path, peta):
+    """Hitung perubahan di memori.
+
+    Kembalikan (data, jumlah_berubah, kurang) dengan `kurang` berupa himpunan
+    (soal_type, field) yang belum punya teks terdaftar. Tidak menulis apa pun.
+    """
     data = json.loads(path.read_text(encoding='utf-8'))
-    changed = 0
+    ind_id = data.get('indikator_id') or path.stem
+    st = peta.get(ind_id)
+    kurang = set()
+
+    if st is None:
+        kurang.add((f'<indikator {ind_id} tanpa soal_type di config>', '-'))
+        return data, 0, kurang
+
+    berubah = 0
     for soal in data.get('soal', []):
-        st = soal.get('soal_type', '')
         jenis = soal.get('jenis', '')
         operasi = soal.get('operasi', '')
         kategori = soal.get('kategori_kecakapan', '')
-
-        # Simpan SVG fields
         svg_backup = {k: soal[k] for k in SVG_FIELDS if k in soal}
 
-        # Patch penjelasan_konsep (PGT)
         if jenis == 'PGT':
-            teks_baru = _penjelasan_pgt(soal, st, operasi)
-            if soal.get('penjelasan_konsep') != teks_baru:
-                soal['penjelasan_konsep'] = teks_baru
-                changed += 1
+            try:
+                baru = _penjelasan_pgt(soal, st, operasi)
+            except TeksDidaktisTidakTerdaftar:
+                kurang.add((st, 'penjelasan_konsep'))
+            else:
+                if soal.get('penjelasan_konsep') != baru:
+                    soal['penjelasan_konsep'] = baru
+                    berubah += 1
 
-        # Patch penerapan_nyata (PYN)
         if jenis == 'PYN':
-            teks_baru = _penerapan_nyata_pyn(soal, st, operasi)
-            if soal.get('penerapan_nyata') != teks_baru:
-                soal['penerapan_nyata'] = teks_baru
-                changed += 1
+            try:
+                baru = _penerapan_nyata_pyn(soal, st, operasi)
+            except TeksDidaktisTidakTerdaftar:
+                kurang.add((st, 'penerapan_nyata'))
+            else:
+                if soal.get('penerapan_nyata') != baru:
+                    soal['penerapan_nyata'] = baru
+                    berubah += 1
 
-        # Patch panduan (Kategori II dan III)
         if kategori in ('II', 'III'):
             panduan_lama = soal.get('panduan', '')
             if 'Jawaban yang diharapkan:' not in (panduan_lama or ''):
                 _tambahkan_jawaban_ke_panduan(soal, kategori)
                 if soal.get('panduan') != panduan_lama:
-                    changed += 1
+                    berubah += 1
 
-        # Pastikan SVG fields tidak berubah
         soal.update(svg_backup)
 
-    if changed:
-        path.write_text(
-            json.dumps(data, ensure_ascii=False, indent=2), encoding='utf-8'
-        )
-    return changed
+    return data, berubah, kurang
 
 
 def main():
-    files = sorted(SOAL_DIR.glob('*.json'))
-    total = 0
-    for f in files:
-        n = patch_file(f)
-        if n:
-            print(f'  {f.name}: {n} soal diperbarui')
-            total += n
-    print(f'\nTotal: {total} soal diperbarui di {len(files)} file.')
+    hanya_periksa = '--periksa' in sys.argv[1:]
+    peta = muat_soal_type()
+    berkas = sorted(SOAL_DIR.glob('*.json'))
+
+    rencana = []
+    kurang_semua = defaultdict(set)
+    for p in berkas:
+        data, berubah, kurang = siapkan(p, peta)
+        for st, field in kurang:
+            kurang_semua[st].add(field)
+        if berubah:
+            rencana.append((p, data, berubah))
+
+    if kurang_semua:
+        print('GAGAL: ada soal_type tanpa teks didaktis terdaftar. '
+              'Tidak satu berkas pun ditulis.\n')
+        for st in sorted(kurang_semua):
+            print(f'  {st}: {", ".join(sorted(kurang_semua[st]))}')
+        print(f'\n{len(kurang_semua)} soal_type perlu dilengkapi lebih dahulu '
+              f'di generator.py (_penjelasan_pgt / _penerapan_nyata_pyn).')
+        return 1
+
+    total = sum(n for _, _, n in rencana)
+    if hanya_periksa:
+        print(f'Periksa saja: {total} soal akan berubah di {len(rencana)} berkas.')
+        return 0
+
+    for p, data, n in rencana:
+        p.write_text(json.dumps(data, ensure_ascii=False, indent=2),
+                     encoding='utf-8')
+        print(f'  {p.name}: {n} soal diperbarui')
+    print(f'\nTotal: {total} soal diperbarui di {len(rencana)} dari '
+          f'{len(berkas)} berkas.')
+    return 0
 
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())

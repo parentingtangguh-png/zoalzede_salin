@@ -33,6 +33,21 @@ class SoalTypeTidakTerdaftar(Exception):
     pelajaran atau fase lain menuntut kekeliruan konfigurasi tampak seketika.
     """
 
+
+class TeksDidaktisTidakTerdaftar(Exception):
+    """Diangkat bila `soal_type` tidak punya teks `penjelasan_konsep` (PGT)
+    atau `penerapan_nyata` (PYN) yang terdaftar.
+
+    Alasannya sama dengan `SoalTypeTidakTerdaftar`: galat, bukan jalur cadangan
+    yang mengisi. Sebelumnya kedua fungsi penyusun teks punya cadangan generik,
+    tetapi cadangan itu ditulis di dalam blok `if` terakhir sesudah `return`-nya
+    sehingga tak pernah tercapai — fungsi jatuh ke ujung dan mengembalikan
+    `None`. Akibatnya 600 soal tersimpan dengan field didaktis kosong tanpa satu
+    pun peringatan. Cadangan generik itu juga kini dilarang dokumen induk, sebab
+    teks yang berlaku sama bagi semua soal tidak memenuhi syarat keterikatan
+    pada stimulus konkret (lihat TARGET_AKHIR.md butir B3, B4, C3, C4).
+    """
+
 # ── bilangan Indonesia ───────────────────────────────────────────────────────
 _SATUAN = ["nol","satu","dua","tiga","empat","lima","enam","tujuh","delapan",
            "sembilan","sepuluh","sebelas","dua belas","tiga belas","empat belas",
@@ -3795,8 +3810,11 @@ def _penjelasan_pgt(soal, st, operasi):
         return ("Laju satuan menyatakan nilai per satu unit. "
                 "Jika 5 buku seharga Rp25.000, harga per buku = Rp25.000 / 5 = Rp5.000. "
                 "Gunakan laju satuan untuk membandingkan harga atau kecepatan.")
-        return (f"Perhatikan gambar dan petunjuk dengan seksama. "
-            f"Pikirkan langkah-langkahnya sebelum menjawab.")
+    raise TeksDidaktisTidakTerdaftar(
+        f"soal_type {st!r} tidak punya penjelasan_konsep terdaftar. "
+        f"Tambahkan cabangnya di _penjelasan_pgt(); jangan memakai teks generik, "
+        f"sebab penjelasan konsep wajib terikat pada stimulus konkret soal "
+        f"(TARGET_AKHIR.md butir B3, B4).")
 
 
 def _penerapan_nyata_pyn(soal, st, operasi):
@@ -4232,8 +4250,11 @@ def _penerapan_nyata_pyn(soal, st, operasi):
         return ("Laju satuan memudahkan perbandingan: mana lebih hemat, beli 3 pcs seharga Rp9.000 "
                 "atau 5 pcs seharga Rp14.000? Hitung harga per pcs untuk menjawabnya. "
                 "Konsumen cerdas selalu menghitung harga per unit sebelum membeli!")
-        return (f"Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. "
-            f"Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!")
+    raise TeksDidaktisTidakTerdaftar(
+        f"soal_type {st!r} tidak punya penerapan_nyata terdaftar. "
+        f"Tambahkan cabangnya di _penerapan_nyata_pyn(); jangan memakai teks generik, "
+        f"sebab penerapan nyata wajib berupa tugas konkret memakai angka soal "
+        f"(TARGET_AKHIR.md butir C3, C4).")
 
 
 _STIMULUS_TYPE = {
