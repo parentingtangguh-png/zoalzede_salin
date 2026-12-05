@@ -796,7 +796,216 @@ def _slot_volume_kubus(soal):
     }
 
 
+def _slot_perkiraan_volume(soal):
+    return {
+        'ditanyakan': 'perkiraan volume benda dalam satuan pembanding, bukan '
+                      'hitungan yang tepat',
+        'memastikan': 'bayangkan satuan pembanding disusun mengisi benda itu, '
+                      'lalu perkirakan berapa banyak yang muat',
+        'menuntun': 'minta anak menaksir berapa satuan muat pada satu lapis '
+                    'dahulu, baru memperkirakan jumlah lapisnya',
+        'miskonsepsi': 'Perkiraan yang dekat sudah benar; yang dilatih menaksir '
+                       'dengan acuan, bukan menghitung tepat.',
+    }
+
+
+def _slot_sifat_benar_salah(soal, nama, cara, salah):
+    teks = str(soal.get('teks') or '')
+    return {
+        'ditanyakan': f'apakah {teks} benar-benar menerapkan sifat {nama}',
+        'memastikan': cara,
+        'menuntun': 'minta anak menghitung kedua ruas secara terpisah, lalu '
+                    'membandingkan hasilnya',
+        'miskonsepsi': salah,
+    }
+
+
+def _slot_komutatif_uji(soal):
+    return _slot_sifat_benar_salah(
+        soal, 'komutatif',
+        'sifat komutatif hanya menukar urutan bilangan tanpa mengubah apa pun '
+        'yang lain; periksa apakah bilangannya memang sama persis',
+        'Menukar urutan sah pada penjumlahan dan perkalian, tetapi tidak pada '
+        'pengurangan dan pembagian.')
+
+
+def _slot_asosiatif_uji(soal):
+    return _slot_sifat_benar_salah(
+        soal, 'asosiatif',
+        'sifat asosiatif hanya memindahkan tanda kurung; urutan bilangannya '
+        'tetap sama, hanya pengelompokannya berubah',
+        'Bila urutan bilangannya ikut berubah, itu bukan asosiatif melainkan '
+        'komutatif.')
+
+
+def _slot_distributif_uji(soal):
+    return _slot_sifat_benar_salah(
+        soal, 'distributif',
+        'pengali di luar kurung harus dikenakan pada SETIAP suku di dalam '
+        'kurung, lalu hasilnya dijumlahkan',
+        'Mengalikan hanya pada suku pertama adalah kekeliruan paling sering - '
+        'periksa apakah kedua suku sudah dikalikan.')
+
+
+def _slot_komutatif_tulis(soal):
+    teks = str(soal.get('teks') or '')
+    return {
+        'ditanyakan': f'pasangan komutatif dari {teks}, beserta alasan nilainya sama',
+        'memastikan': 'tukar posisi kedua bilangan di ruas kiri; hasilnya tetap '
+                      'sama karena urutan tidak mengubah jumlah atau hasil kali',
+        'menuntun': 'minta anak menghitung kedua bentuk itu sendiri, lalu '
+                    'bertanya "mengapa hasilnya sama?"',
+        'miskonsepsi': 'Alasan "karena rumusnya begitu" belum cukup; anak perlu '
+                       'menunjukkan kedua hasilnya memang sama.',
+    }
+
+
+def _slot_asosiatif_tulis(soal):
+    teks = str(soal.get('teks') or '')
+    return {
+        'ditanyakan': f'pengelompokan baru untuk {teks} yang mempermudah hitungan',
+        'memastikan': 'pindahkan tanda kurung tanpa menukar urutan bilangan, '
+                      'pilih pasangan yang hasilnya bulat atau mudah',
+        'menuntun': 'minta anak mencari dua bilangan yang enak dijumlahkan atau '
+                    'dikalikan lebih dahulu, lalu memberi kurung di situ',
+        'miskonsepsi': 'Urutan bilangan tidak boleh ikut berubah - yang berpindah '
+                       'hanya kurungnya.',
+    }
+
+
+def _slot_distributif_tulis(soal):
+    teks = str(soal.get('teks') or '')
+    return {
+        'ditanyakan': f'langkah ekspansi {teks} ditulis lengkap beserta hasilnya',
+        'memastikan': 'kalikan bilangan di luar kurung dengan tiap suku di dalam '
+                      'kurung, tulis sebagai penjumlahan, baru hitung',
+        'menuntun': 'minta anak menunjuk pengali di luar kurung, lalu menarik '
+                    'garis ke setiap suku yang harus dikalikannya',
+        'miskonsepsi': 'Langkahnya harus terlihat; menulis hasil akhir saja belum '
+                       'memenuhi yang diminta.',
+    }
+
+
+def _barisan_dari_teks(soal):
+    angka = re.findall(r'\d+', str(soal.get('teks') or ''))
+    return [int(x) for x in angka]
+
+
+def _slot_pola_kali_aturan(soal):
+    a = _barisan_dari_teks(soal)
+    petunjuk = ''
+    if len(a) >= 2 and a[1] and a[0] % a[1] == 0:
+        petunjuk = f'; {a[0]} dibagi {a[1]} hasilnya {a[0] // a[1]}'
+    elif len(a) >= 2 and a[0] and a[1] % a[0] == 0:
+        petunjuk = f'; {a[1]} dibagi {a[0]} hasilnya {a[1] // a[0]}'
+    return {
+        'ditanyakan': 'aturan polanya, yaitu dikali atau dibagi berapa',
+        'memastikan': f'bandingkan dua suku berurutan dengan membagi yang besar '
+                      f'oleh yang kecil{petunjuk}',
+        'menuntun': 'minta anak memeriksa apakah tiap suku berikutnya diperoleh '
+                    'dengan mengali atau membagi angka yang sama',
+        'miskonsepsi': 'Pada pola perkalian selisih antarsuku berubah-ubah; yang '
+                       'tetap adalah hasil bagi atau pengalinya.',
+    }
+
+
+def _slot_pola_kali_lanjut(soal, arah='berikutnya'):
+    return {
+        'ditanyakan': f'satu bilangan {arah} pada barisan itu',
+        'memastikan': 'cari pengali atau pembaginya dengan membandingkan dua suku '
+                      f'berurutan, lalu terapkan sekali untuk suku {arah}',
+        'menuntun': 'minta anak memeriksa hasil bagi dua pasang suku agar yakin '
+                    'aturannya sama, baru melanjutkan',
+        'miskonsepsi': 'Menambah selisih yang sama keliru di sini - barisannya '
+                       'tumbuh dengan dikali, bukan ditambah.',
+    }
+
+
+def _slot_pola_kali_sebelum(soal):
+    return _slot_pola_kali_lanjut(soal, arah='sebelumnya')
+
+
+def _slot_pola_kali_buat(soal):
+    return {
+        'ditanyakan': 'menuliskan barisan sesuai aturan yang diberikan',
+        'memastikan': 'mulai dari bilangan awal pada stimulus, terapkan aturannya '
+                      'berulang sampai jumlah suku yang diminta terpenuhi',
+        'menuntun': 'minta anak menuliskan satu suku dahulu, memeriksanya, baru '
+                    'melanjutkan ke suku berikutnya',
+        'miskonsepsi': 'Aturan dikenakan pada suku terakhir yang baru ditulis, '
+                       'bukan selalu pada bilangan awalnya.',
+    }
+
+
+def _slot_biasa_ke_campuran(soal):
+    isi = str(soal.get('teks') or '').split(':', 1)[-1].strip()
+    return {
+        'ditanyakan': f'{isi} ditulis sebagai pecahan campuran',
+        'memastikan': 'bagi pembilang dengan penyebut: hasil baginya bilangan '
+                      'bulat, sisanya menjadi pembilang baru, penyebut tetap',
+        'menuntun': 'minta anak bertanya "berapa kali penyebut muat di pembilang, '
+                    'dan berapa sisanya?"',
+        'miskonsepsi': 'Penyebut tidak berubah sama sekali; yang berubah hanya '
+                       'pembilang dan munculnya bilangan bulat di depan.',
+    }
+
+
+def _slot_campuran_ke_biasa(soal):
+    isi = str(soal.get('teks') or '').split(':', 1)[-1].strip()
+    return {
+        'ditanyakan': f'{isi} ditulis sebagai pecahan biasa',
+        'memastikan': 'kalikan bilangan bulatnya dengan penyebut, tambahkan '
+                      'pembilang, lalu tulis di atas penyebut yang sama',
+        'menuntun': 'minta anak membayangkan tiap bilangan bulat dipotong sebanyak '
+                    'penyebutnya, lalu menghitung seluruh potongannya',
+        'miskonsepsi': 'Bilangan bulatnya tidak dijumlahkan langsung ke pembilang '
+                       'tanpa dikalikan penyebut lebih dahulu.',
+    }
+
+
+def _slot_desimal_ke_pecahan(soal):
+    isi = str(soal.get('teks') or '').split(':', 1)[-1].strip()
+    return {
+        'ditanyakan': f'{isi} ditulis sebagai pecahan paling sederhana',
+        'memastikan': 'tulis angka di belakang koma sebagai pembilang dengan '
+                      'penyebut 10, 100, atau 1.000, lalu sederhanakan',
+        'menuntun': 'minta anak menyebut nama tempat angka terakhir di belakang '
+                    'koma - itulah penyebut awalnya',
+        'miskonsepsi': 'Belum sederhana bila pembilang dan penyebut masih punya '
+                       'pembagi bersama selain satu.',
+    }
+
+
+def _slot_pecahan_ke_persen(soal):
+    isi = str(soal.get('teks') or '').split(':', 1)[-1].strip()
+    return {
+        'ditanyakan': f'{isi} dinyatakan dalam persen',
+        'memastikan': 'ubah pecahan menjadi berpenyebut 100; pembilangnya itulah '
+                      'angka persennya',
+        'menuntun': 'minta anak bertanya "kalau seluruhnya dibagi 100 bagian, '
+                    'berapa bagian yang diambil?"',
+        'miskonsepsi': 'Persen selalu berarti per seratus - pembilang apa adanya '
+                       'bukan angka persennya bila penyebutnya bukan 100.',
+    }
+
+
 _SLOT = {
+    'Perkirakan volume benda tersebut dalam satuan yang diberikan.': _slot_perkiraan_volume,
+    'Apakah persamaan di atas merupakan penerapan sifat komutatif yang benar?': _slot_komutatif_uji,
+    'Apakah persamaan di atas merupakan penerapan sifat asosiatif yang benar?': _slot_asosiatif_uji,
+    'Apakah persamaan di atas merupakan penerapan sifat distributif yang benar?': _slot_distributif_uji,
+    'Tuliskan kalimat matematika pasangan komutatif dari persamaan di atas, lalu jelaskan mengapa nilainya sama.': _slot_komutatif_tulis,
+    'Tentukan pengelompokan baru yang menerapkan sifat asosiatif sekaligus mempermudah perhitungan. Jelaskan kesetaraannya.': _slot_asosiatif_tulis,
+    'Tuliskan langkah ekspansi distributif secara eksplisit dan tentukan hasilnya.': _slot_distributif_tulis,
+    'Apa aturan pola bilangan tersebut?': _slot_pola_kali_aturan,
+    'Tentukan bilangan berikutnya dalam barisan tersebut.': _slot_pola_kali_lanjut,
+    'Tentukan bilangan selanjutnya dalam barisan tersebut.': _slot_pola_kali_lanjut,
+    'Tentukan bilangan sebelumnya dalam barisan tersebut.': _slot_pola_kali_sebelum,
+    'Tuliskan barisan N bilangan yang sesuai dengan aturan tersebut.': _slot_pola_kali_buat,
+    'Ubah pecahan biasa N/N menjadi pecahan campuran.': _slot_biasa_ke_campuran,
+    'Ubah pecahan campuran N N/N menjadi pecahan biasa.': _slot_campuran_ke_biasa,
+    'Ubah bilangan desimal tersebut ke bentuk pecahan paling sederhana.': _slot_desimal_ke_pecahan,
+    'Ubah pecahan tersebut ke bentuk persen.': _slot_pecahan_ke_persen,
     'Berapa N hari jika dinyatakan dalam minggu dan hari?': _slot_hari_minggu_sisa,
     'Apa aturan yang mendasari pola tersebut?': _slot_pola_aturan,
     'Lengkapi posisi yang kosong sesuai aturan pola.': _slot_pola_lengkapi,

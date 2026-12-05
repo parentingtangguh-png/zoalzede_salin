@@ -84,7 +84,7 @@ Ditetapkan 2026-12-05 setelah evaluasi field didaktis. Setiap butir di bawah lah
 | # | Temuan | Lingkup |
 |---|---|---|
 | T1 | 4 soal `kelipatan X sampai Y` dengan Y < 2X, sehingga jawabannya hanya bilangan itu sendiri yang sudah tertulis di pertanyaan — anak tidak belajar apa pun tentang kelipatan: `SOA-MTK-B-K3-B.5-KM01-I01-PYN-04`, `-CU-02`, `-CU-08`, `-CU-10` | isi soal |
-| T2 | 250 soal panduannya tidak memuat kalimat `Jawaban yang diharapkan` sama sekali (butir A3 tertahan di 96%) | panduan |
+| T2 | **SELESAI 2026-12-06.** 250 panduan tanpa kalimat kunci kini nol: penyusun berslot selalu menutup dengan `Jawaban yang diharapkan:`. Butir A3 mencapai 100% | panduan |
 | T3 | **Data tersimpan melenceng dari generator** pada 4 indikator — pembentukan ulang menghasilkan isi berbeda, sehingga tambalan berbasis regenerasi tidak aman di sana: `IDR-MTK-C-K5-B.6-KM01-I01` dan `-KM02-I01` (`c_lcm_gcf`, stimulus berbeda); `IDR-MTK-B-K3-B.4-KM01-I01` (`b_mult_div_100`) dan `IDR-MTK-B-K4-D.2-KM02-I01` (`b_data_analyze`) (`deskripsi_gambar` dan `prompt_gambar_hash` berbeda) | integritas data |
 
 | T4 | **SELESAI 2026-12-06.** Arah konversi waktu ditentukan dari nama satuan asal, bukan ukurannya, sehingga `hari_ke_minggu` ikut dikalikan. 120 soal diperbaiki lewat pembentukan ulang. Dua subtype lain yang cacat dengan sebab sama (`menit_ke_detik`, `jam_ke_hari`) ikut benar; keduanya belum dipakai config | isi soal |
