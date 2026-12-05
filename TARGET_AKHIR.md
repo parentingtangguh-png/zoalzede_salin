@@ -126,11 +126,14 @@ Ceklis ini menurunkan ketentuan `panduan`, `penjelasan_konsep`, `penerapan_nyata
 ```
 python soal_generator/ukur_ceklis.py                                  # tabel progres
 python soal_generator/ukur_ceklis.py --banding soal_generator/ukur_ceklis_baseline.json
+python soal_generator/ukur_ceklis.py --soal <folder>                  # ukur data versi lain
 ```
 
-Alat itu **mengukur, tidak menggagalkan** (exit code selalu 0). Butir dibagi **tegak** (pemeriksaannya tepercaya, layak dipindahkan ke `periksa.py`) dan **indikatif** (masih kasar, dapat memberi positif palsu, belum boleh menggagalkan build). `ukur_ceklis_baseline.json` merekam keadaan pada 5 Desember 2026 sebagai titik nol, sehingga progres terbaca sebagai selisih dan dapat diverifikasi ulang oleh siapa pun.
+Alat itu **mengukur, tidak menggagalkan** (exit code selalu 0). Butir dibagi **tegak** (pemeriksaannya tepercaya, layak dipindahkan ke `periksa.py`) dan **indikatif** (masih kasar, dapat memberi positif palsu, belum boleh menggagalkan build). `ukur_ceklis_baseline.json` merekam keadaan bank soal pada SHA `aa2bbc3` — keadaan sebelum evaluasi 5 Desember 2026 — sebagai titik nol, sehingga progres terbaca sebagai selisih dan dapat diverifikasi ulang oleh siapa pun.
 
-**Garis dasar 5 Desember 2026:** 45.972 dari 74.036 butir-soal tegak lolos (**62%**).
+**Garis dasar (SHA `aa2bbc3`):** 46.408 dari 74.036 butir-soal tegak lolos (**63%**).
+
+Bila pemeriksaan sebuah butir diperbaiki, **garis dasar wajib dihitung ulang** terhadap data pada SHA yang sama memakai meter versi baru — itulah guna `--soal`. Tanpa itu, selisih antar-laporan membandingkan dua alat yang berbeda dan tidak bermakna.
 
 ### A. Panduan orang tua — berlaku pada seluruh soal
 

@@ -38,6 +38,76 @@ RX_PEMANIS = re.compile(
     r'!|[Kk]amu (sudah|sedang)|arsitek|koki|dokter|pilot|insinyur|ilmuwan|jurnalis'
     r'|apoteker|kriptograf|pengusaha|tukang')
 RX_BUKAN_KRITERIA = re.compile(r'^(Contoh|Jawaban|Kunci)')
+RX_GENERIK = 'menyebutkan informasi yang relevan pada stimulus'
+
+# Field yang bukan nilai parameter soal: teks panjang, identitas, dan metadata
+# hierarki. Sisanya dianggap nilai milik soal itu sendiri.
+BUKAN_PARAMETER = {
+    'id', 'jenis', 'no', 'teks', 'pertanyaan', 'panduan', 'rubrik',
+    'penjelasan_konsep', 'penerapan_nyata', 'deskripsi_gambar', 'prompt_gambar',
+    'prompt_gambar_hash', 'prompt_aset', 'ilustrasi_svg',
+    'ilustrasi_svg_source_hash', 'status_visual', 'spesifikasi_visual',
+    'stimulus', 'kategori_kecakapan', 'metode_penilaian', 'varian_tugas',
+    'cp_id', 'atp_id', 'tp_id', 'tp_rumusan', 'km_id', 'km_rumusan',
+    'indikator_rumusan', 'pilihan',
+}
+
+
+def _cocok_token(nilai, teks):
+    """Benar bila `nilai` muncul di `teks` sebagai token utuh, bukan substring.
+
+    Pencocokan substring dulu membuat kunci satu karakter seperti 'a' cocok
+    dengan hampir setiap kalimat, sehingga 443 soal terhitung lolos D2 dan E1
+    secara palsu. Batas token menutup celah itu: '1' cocok dengan "kunci: 1."
+    tetapi tidak dengan "10" atau "21".
+    """
+    nilai = str(nilai).strip()
+    if not nilai:
+        return False
+    return re.search(rf'(?<!\w){re.escape(nilai)}(?!\w)', str(teks), re.I) is not None
+
+
+def _nilai_milik_soal(soal):
+    """Himpunan nilai yang berasal dari soal itu sendiri.
+
+    Dipakai menilai keterikatan: butir rubrik yang tidak memuat satu pun nilai
+    milik soalnya tidak menilai bukti kemampuan soal itu.
+    """
+    nilai = set()
+    jawaban = soal.get('jawaban')
+    if jawaban not in (None, ''):
+        nilai.add(str(jawaban).strip())
+    for k, v in soal.items():
+        if k in BUKAN_PARAMETER:
+            continue
+        if isinstance(v, (int, float)) or (isinstance(v, str) and v.strip()):
+            nilai.add(str(v).strip())
+    nilai.update(re.findall(r'\d+', str(soal.get('teks') or '')))
+    return {n for n in nilai if n}
+
+
+def _butir_terikat_soal(butir, nilai_soal):
+    return any(_cocok_token(n, butir) for n in nilai_soal)
+
+
+def _butir_menilai_jawaban(butir, kunci, nilai_soal):
+    """Benar bila butir menyatakan ulang jawaban yang diharapkan.
+
+    Dua bentuk diterima. Pertama, butir menyebut kuncinya sebagai token utuh —
+    "Anak menghasilkan jawaban yang sesuai dengan kunci: 32." Kedua, butir
+    menyatakannya ulang dalam prosa sambil tetap terikat pada nilai milik
+    soalnya — "Anak menghasilkan barisan baru ... dengan aturan yang sama
+    (3 segitiga)." Bentuk kedua memenuhi ketentuan D2 walau tidak memuat nilai
+    `jawaban` kata demi kata, dan menolaknya akan menandai 800 soal yang
+    rubriknya sudah benar.
+
+    Butir generik ditolak pada kedua bentuk: ia tidak menyebut kunci dan tidak
+    memuat satu pun nilai milik soalnya.
+    """
+    butir = str(butir)
+    if RX_GENERIK in butir.lower():
+        return False
+    return _cocok_token(kunci, butir) or _butir_terikat_soal(butir, nilai_soal)
 
 # kode -> (judul, tegak?)
 BUTIR = {
@@ -120,19 +190,36 @@ def ukur(soal_dir=SOAL_DIR):
                 catat('C3', bool(t) and bool(RX_AJAK.search(t)))
                 catat('C5', bool(t) and not RX_PEMANIS.search(t))
 
+            nilai_soal = _nilai_milik_soal(s)
+
             catat('D1', orang_tua == bool(rub))
             if orang_tua and rub:
-                butir1 = str(rub[0]).lower()
-                catat('D2', bool(jwb) and jwb.lower() in butir1)
+                butir1 = str(rub[0])
+                catat('D2', _butir_menilai_jawaban(butir1, jwb, nilai_soal))
                 catat('D3', not any(RX_BUKAN_KRITERIA.match(str(r)) for r in rub))
-                catat('D4', not any(teks_rubrik[str(r).strip()] > 1 for r in rub))
+                # Berulang kata demi kata DAN tidak memuat nilai milik soalnya:
+                # itulah butir generik yang dilarang. Butir yang berulang karena
+                # kebetulan menyebut kunci yang sama - "kunci: 30." pada banyak
+                # soal berjawab 30 - tetap menilai soalnya, jadi tidak dilarang.
+                catat('D4', not any(
+                    teks_rubrik[str(r).strip()] > 1
+                    and not _butir_terikat_soal(r, nilai_soal)
+                    for r in rub))
 
+            # Pada soal Otomatis, `jawaban` sah berupa label a/b/c dan kunci
+            # yang ditulis di panduan adalah TEKS pilihannya. Yang dibandingkan
+            # karena itu teks kunci, bukan labelnya.
+            pilihan = s.get('pilihan')
+            if isinstance(pilihan, dict) and jwb in pilihan:
+                kunci_harap = str(pilihan[jwb]).strip()
+            else:
+                kunci_harap = jwb
             kunci_panduan = m.group(1).strip() if m else ''
-            selaras = bool(kunci_panduan) and bool(jwb) and (
-                jwb.lower() in kunci_panduan.lower()
-                or kunci_panduan.lower() in jwb.lower())
+            selaras = bool(kunci_panduan) and bool(kunci_harap) and (
+                kunci_panduan.lower() == kunci_harap.lower())
             if orang_tua and rub:
-                selaras = selaras and jwb.lower() in str(rub[0]).lower()
+                selaras = selaras and _butir_menilai_jawaban(
+                    rub[0], kunci_harap, nilai_soal)
             catat('E1', selaras)
 
             # E2 masih kasar: angka yang kebetulan sama terhitung sebagai bocor.
@@ -160,7 +247,12 @@ def main():
     def opsi(nama):
         return args[args.index(nama) + 1] if nama in args else None
 
-    skor = ukur()
+    # --soal memungkinkan mengukur data versi lain (mis. hasil `git show` ke
+    # folder sementara) dengan meter versi sekarang. Tanpa itu, garis dasar lama
+    # tidak dapat dihitung ulang ketika pemeriksaannya diperbaiki, dan delta
+    # antar-laporan membandingkan dua alat yang berbeda.
+    dir_soal = opsi('--soal')
+    skor = ukur(pathlib.Path(dir_soal) if dir_soal else SOAL_DIR)
 
     banding = opsi('--banding')
     lama = {}
