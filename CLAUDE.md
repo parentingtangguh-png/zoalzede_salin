@@ -77,7 +77,17 @@ Ditetapkan 2026-12-05 setelah evaluasi field didaktis. Setiap butir di bawah lah
 
 ### Lingkup
 
-12. **Temuan di luar lingkup tidak diperbaiki diam-diam dalam commit yang sama** — dicatat terpisah lalu ditanyakan. Catatan terbuka saat ini: 4 soal `kelipatan X sampai Y` dengan Y < 2X yang jawabannya hanya bilangan itu sendiri (`SOA-MTK-B-K3-B.5-KM01-I01-PYN-04`, `-CU-02`, `-CU-08`, `-CU-10`).
+12. **Temuan di luar lingkup tidak diperbaiki diam-diam dalam commit yang sama** — dicatat terpisah lalu ditanyakan.
+
+### Catatan terbuka (belum dikerjakan)
+
+| # | Temuan | Lingkup |
+|---|---|---|
+| T1 | 4 soal `kelipatan X sampai Y` dengan Y < 2X, sehingga jawabannya hanya bilangan itu sendiri yang sudah tertulis di pertanyaan — anak tidak belajar apa pun tentang kelipatan: `SOA-MTK-B-K3-B.5-KM01-I01-PYN-04`, `-CU-02`, `-CU-08`, `-CU-10` | isi soal |
+| T2 | 250 soal panduannya tidak memuat kalimat `Jawaban yang diharapkan` sama sekali (butir A3 tertahan di 96%) | panduan |
+| T3 | **Data tersimpan melenceng dari generator** pada 4 indikator — pembentukan ulang menghasilkan isi berbeda, sehingga tambalan berbasis regenerasi tidak aman di sana: `IDR-MTK-C-K5-B.6-KM01-I01` dan `-KM02-I01` (`c_lcm_gcf`, stimulus berbeda); `IDR-MTK-B-K3-B.4-KM01-I01` (`b_mult_div_100`) dan `IDR-MTK-B-K4-D.2-KM02-I01` (`b_data_analyze`) (`deskripsi_gambar` dan `prompt_gambar_hash` berbeda) | integritas data |
+
+T3 ditemukan karena penjaga tambalan menolak menulis, bukan karena diperiksa khusus. Selama belum beres, **setiap tambalan yang bersumber dari pembentukan ulang wajib memakai penjaga** yang membandingkan `teks`, `prompt_gambar_hash`, dan isi `spesifikasi_visual` lebih dahulu.
 13. **Satu langkah per commit**, agar setiap langkah dapat ditinjau dan dibatalkan sendiri.
 
 ## Pembagian tanggung jawab
