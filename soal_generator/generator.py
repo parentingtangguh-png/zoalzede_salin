@@ -34,6 +34,19 @@ class SoalTypeTidakTerdaftar(Exception):
     """
 
 
+class KunciTidakTerterjemahkan(Exception):
+    """Diangkat bila kunci jawaban tidak dapat diterjemahkan dari label pilihan
+    menjadi teks sebelum pilihannya dibuang.
+
+    Soal bermetode Orang tua tidak menampilkan pilihan, sehingga label `a`/`b`/`c`
+    tidak lagi menunjuk apa pun. Bila penerjemahan dilewati, jawaban sebenarnya
+    hilang dari bank soal: orang tua diberi tahu "jawabannya b" untuk soal
+    terbuka tanpa pilihan, dan tidak ada tempat lain yang menyimpan jawaban itu.
+    Galat ini menutup celah tersebut agar kegagalan tampak saat pembentukan,
+    bukan menjadi 640 soal yang tak dapat dinilai.
+    """
+
+
 class TeksDidaktisTidakTerdaftar(Exception):
     """Diangkat bila `soal_type` tidak punya teks `penjelasan_konsep` (PGT)
     atau `penerapan_nyata` (PYN) yang terdaftar.
@@ -1965,9 +1978,28 @@ def terapkan_kategori_dan_penilaian(soal, kategori, metode_dasar, soal_type=None
         soal.setdefault('metode_penilaian', 'Orang tua')
     else:
         soal.setdefault('varian_tugas', f"kategori_{kategori}")
-    # Orang tua soal tidak boleh memiliki pilihan ganda
+    # Orang tua soal tidak boleh memiliki pilihan ganda. Kunci wajib
+    # diterjemahkan ke teks SEBELUM pilihannya dibuang: kalau tidak, `jawaban`
+    # tertinggal berupa label a/b/c yang tak lagi menunjuk apa pun, dan jawaban
+    # sebenarnya hilang dari bank soal. Penerjemahan dulu hanya dilakukan pada
+    # cabang `metode_dasar == 'Otomatis'`, sedangkan pembuangan pilihan di sini
+    # berlaku untuk semua soal Orang tua — celah itu membuat 640 soal pada 16
+    # indikator Fase C tersimpan tanpa jawaban yang dapat diketahui siapa pun.
     if soal.get('metode_penilaian') == 'Orang tua':
-        soal.pop('pilihan', None)
+        pilihan = soal.pop('pilihan', None)
+        kunci = soal.get('jawaban')
+        if isinstance(pilihan, dict) and pilihan:
+            if kunci not in pilihan:
+                raise KunciTidakTerterjemahkan(
+                    f"Soal {soal.get('id')}: kunci {kunci!r} tidak ada di antara "
+                    f"pilihan {sorted(pilihan)}, sehingga jawaban tidak dapat "
+                    f"diterjemahkan sebelum pilihan dibuang.")
+            soal['jawaban'] = pilihan[kunci]
+        elif isinstance(kunci, str) and kunci.strip() in ('a', 'b', 'c'):
+            raise KunciTidakTerterjemahkan(
+                f"Soal {soal.get('id')}: jawaban masih berupa label {kunci!r} "
+                f"tetapi pilihannya tidak tersedia untuk diterjemahkan. "
+                f"Jawaban sebenarnya tidak akan ada di bank soal.")
     _tambahkan_jawaban_ke_panduan(soal, kategori)
     return soal
 
