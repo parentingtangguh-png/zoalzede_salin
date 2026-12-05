@@ -1,0 +1,1825 @@
+{
+  "batch": 6,
+  "revisi": 1,
+  "status": "SOURCE_CORRECTION_VALIDATED_READY_FOR_CLAUDE_AUDIT",
+  "baseline_source_sha": "bf9b64c0d8f8acf9b309f44e4c0cccd1a55717b2",
+  "source_sha": "bd751fe86467df1c218fc73d40c25e5583443647",
+  "branch_source": "codex/svg-batch06-source-corrections",
+  "commit_source": "bd751fe86467df1c218fc73d40c25e5583443647",
+  "branch_review": "codex/svg-batch06-source-corrections",
+  "baseline_review_commit": "b9bd296ecef8f68cf708d70fb468995a661910d9",
+  "jumlah_indikator": 4,
+  "jumlah_soal": 160,
+  "jumlah_svg_diharapkan": 160,
+  "indikator_lulus_tidak_diubah": [
+    "IDR-MTK-C-K6-D.1-KM04-I01",
+    "IDR-MTK-C-K6-D.2-KM01-I01",
+    "IDR-MTK-C-K6-D.2-KM02-I01",
+    "IDR-MTK-C-K6-D.3-KM01-I01",
+    "IDR-MTK-C-K6-G.1-KM02-I01",
+    "IDR-MTK-C-K6-G.2-KM01-I01",
+    "IDR-MTK-C-K6-G.2-KM02-I01",
+    "IDR-MTK-C-K6-G.3-KM01-I01",
+    "IDR-MTK-C-K6-G.3-KM02-I01",
+    "IDR-MTK-C-K6-G.4-KM01-I01",
+    "IDR-MTK-C-K6-G.4-KM02-I01",
+    "IDR-MTK-C-K6-P.1-KM01-I01",
+    "IDR-MTK-C-K6-P.1-KM02-I01",
+    "IDR-MTK-C-K6-P.2-KM02-I01",
+    "IDR-MTK-C-K6-P.3-KM01-I01",
+    "IDR-MTK-C-K6-P.4-KM01-I01",
+    "IDR-MTK-C-K6-P.5-KM01-I01",
+    "IDR-MTK-C-K6-P.5-KM02-I01",
+    "IDR-MTK-C-K6-P.5-KM03-I01",
+    "IDR-MTK-C-K6-P.6-KM02-I01",
+    "IDR-MTK-C-K6-P.7-KM01-I01",
+    "IDR-MTK-C-K6-P.7-KM01-I02",
+    "IDR-MTK-C-K6-P.7-KM02-I01",
+    "IDR-MTK-C-K6-P.8-KM01-I01",
+    "IDR-MTK-C-K6-P.9-KM01-I01",
+    "IDR-MTK-C-K6-P.9-KM02-I01"
+  ],
+  "pengecualian_batch_induk": [
+    {
+      "indikator_id": "IDR-MTK-C-K6-G.1-KM01-I01",
+      "jumlah_soal_terdampak": 18,
+      "alasan": "Label jaring yang dipakai, termasuk bukan_jaring_F, tidak disertai susunan petak/koordinat geometri kanonis; nama pola saja tidak cukup untuk menggambarnya."
+    },
+    {
+      "indikator_id": "IDR-MTK-C-K6-G.1-KM04-I01",
+      "jumlah_soal_terdampak": 22,
+      "alasan": "Label bukan_jaring_3 dan pola sejenis tidak disertai susunan petak/koordinat geometri kanonis; pilihan visual harus ditebak."
+    },
+    {
+      "indikator_id": "IDR-MTK-C-K6-G.1-KM03-I01",
+      "jumlah_soal_terdampak": 40,
+      "alasan": "Kunci berupa label a/b/c pada soal tanpa field pilihan; kunci tidak dapat dipetakan ke jawaban yang dinilai."
+    },
+    {
+      "indikator_id": "IDR-MTK-C-K6-P.1-KM05-I01",
+      "jumlah_soal_terdampak": 40,
+      "alasan": "Kunci berupa label a/b/c pada soal tanpa field pilihan; kunci tidak dapat dipetakan ke jawaban yang dinilai."
+    },
+    {
+      "indikator_id": "IDR-MTK-C-K6-P.3-KM02-I01",
+      "jumlah_soal_terdampak": 40,
+      "alasan": "Kunci berupa label a/b/c pada soal tanpa field pilihan; kunci tidak dapat dipetakan ke jawaban yang dinilai."
+    },
+    {
+      "indikator_id": "IDR-MTK-C-K6-P.6-KM01-I01",
+      "jumlah_soal_terdampak": 40,
+      "alasan": "Kunci berupa label a/b/c pada soal tanpa field pilihan; kunci tidak dapat dipetakan ke jawaban yang dinilai."
+    },
+    {
+      "indikator_id": "IDR-MTK-C-K6-P.2-KM01-I01",
+      "jumlah_soal_terdampak": 40,
+      "alasan": "Teks stimulus berbentuk pertanyaan personal/durasi, sedangkan tugas meminta klasifikasi; menyalin stimulus melanggar larangan teks tugas, sedangkan menggantinya mengarang konteks."
+    },
+    {
+      "indikator_id": "IDR-MTK-C-K6-P.8-KM02-I01",
+      "jumlah_soal_terdampak": 40,
+      "alasan": "Soal meminta memilih posisi busur derajat, tetapi data tidak menyediakan pilihan/letak posisi pembanding yang dirujuk panduan."
+    },
+    {
+      "indikator_id": "IDR-MTK-C-K6-P.4-KM02-I01",
+      "jumlah_soal_terdampak": 40,
+      "alasan": "Arah konversi pada rumusan/prompt berlawanan dengan satuan dan jawaban yang dihasilkan data soal."
+    },
+    {
+      "indikator_id": "IDR-MTK-C-K6-P.4-KM02-I02",
+      "jumlah_soal_terdampak": 40,
+      "alasan": "Arah konversi pada rumusan/prompt berlawanan dengan satuan dan jawaban yang dihasilkan data soal."
+    },
+    {
+      "indikator_id": "IDR-MTK-C-K6-P.4-KM02-I03",
+      "jumlah_soal_terdampak": 40,
+      "alasan": "Arah konversi pada rumusan/prompt berlawanan dengan satuan dan jawaban yang dihasilkan data soal."
+    }
+  ],
+  "koreksi_sumber": [
+    {
+      "indikator_id": "IDR-MTK-C-K6-P.4-KM03-I01",
+      "perubahan": "Mengganti subtype detik→menit dengan konversi bulan↔tahun dan tahun↔windu; memakai 1 tahun=12 bulan dan 1 windu=8 tahun.",
+      "soal_dibentuk": 40,
+      "hasil_internal": "40/40 unit dan hasil konversi cocok."
+    },
+    {
+      "indikator_id": "IDR-MTK-C-K6-P.9-KM03-I01",
+      "perubahan": "Menyelaraskan rumusan indikator dengan KM dan membentuk sudut belum diketahui pada segi lima berdasarkan jumlah sudut dalam 540°.",
+      "soal_dibentuk": 40,
+      "hasil_internal": "40/40 memiliki lima sisi, empat sudut diketahui, dan kunci hasil 540° dikurangi jumlah sudut yang diketahui."
+    },
+    {
+      "indikator_id": "IDR-MTK-C-K6-P.1-KM03-I01",
+      "perubahan": "Membatasi pool luas tunggal ke segitiga saja.",
+      "soal_dibentuk": 40,
+      "hasil_internal": "40/40 soal segitiga; seluruh kunci sesuai ½×alas×tinggi."
+    },
+    {
+      "indikator_id": "IDR-MTK-C-K6-P.1-KM04-I01",
+      "perubahan": "Membatasi pool luas tunggal ke persegi dan persegi panjang; segitiga dikeluarkan.",
+      "soal_dibentuk": 40,
+      "hasil_internal": "40/40 segiempat; seluruh kunci sesuai sisi² atau panjang×lebar."
+    }
+  ],
+  "file_sumber_diubah": [
+    "soal_generator/config.json",
+    "soal_generator/generator.py",
+    "soal_generator/registry.json",
+    "soal/IDR-MTK-C-K6-P.4-KM03-I01.json",
+    "soal/IDR-MTK-C-K6-P.9-KM03-I01.json",
+    "soal/IDR-MTK-C-K6-P.1-KM03-I01.json",
+    "soal/IDR-MTK-C-K6-P.1-KM04-I01.json"
+  ],
+  "file_svg_diubah": [
+    "soal/IDR-MTK-C-K6-P.4-KM03-I01.json",
+    "soal/IDR-MTK-C-K6-P.9-KM03-I01.json",
+    "soal/IDR-MTK-C-K6-P.1-KM03-I01.json",
+    "soal/IDR-MTK-C-K6-P.1-KM04-I01.json"
+  ],
+  "field_svg_diubah": [
+    "ilustrasi_svg",
+    "ilustrasi_svg_source_hash",
+    "status_visual"
+  ],
+  "validator": {
+    "periksa.py": "LULUS, exit code 0",
+    "pemeriksaan_markup_svg": "160/160 parseable, viewBox benar, tanpa skrip/rujukan eksternal",
+    "hash_prompt": "160/160 cocok",
+    "keunikan": "160/160 ID soal, SVG, dan root SVG unik"
+  },
+  "indikator": [
+    {
+      "indikator_id": "IDR-MTK-C-K6-P.4-KM03-I01",
+      "soal_file": "soal/IDR-MTK-C-K6-P.4-KM03-I01.json",
+      "total_soal": 40,
+      "jumlah_svg_diharapkan": 40,
+      "jenis_counts": {
+        "CU": 10,
+        "DIA": 10,
+        "PGT": 10,
+        "PYN": 10
+      },
+      "audit_semantik": {
+        "status": "LULUS_SUMBER; MENUNGGU_AUDIT_VISUAL_CLAUDE",
+        "soal_diperiksa": 40
+      },
+      "soal": [
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-DIA-01",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "b13f6f09d7629f19f5f78f74363794984cdcf01aa2808bf87a13edcddeee3a9d",
+          "spesifikasi_visual_source_hash": "c2761c19bf04d9356f0c2b3c971e158154287a4fbad0b758b4772dde67d3b4fa",
+          "ilustrasi_svg_source_hash": "b13f6f09d7629f19f5f78f74363794984cdcf01aa2808bf87a13edcddeee3a9d",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-DIA-02",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "d656666a138c2fd2299444aae5b1894f1fb74b7c498db5856283071b8b16c9a0",
+          "spesifikasi_visual_source_hash": "84e89ecfd96e0d5f67e2c4763c267124a7a9bacf4df4109f7ba6503353a579eb",
+          "ilustrasi_svg_source_hash": "d656666a138c2fd2299444aae5b1894f1fb74b7c498db5856283071b8b16c9a0",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-DIA-03",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "b81c1fa9585491e2bef437c18d7337d4ba869ede003ef4a99cb54a5b8ce4f404",
+          "spesifikasi_visual_source_hash": "e5757075a67f4bfff7e8da71f3da34e90e0d09ce2aa52fa150cc41787d2f4cfb",
+          "ilustrasi_svg_source_hash": "b81c1fa9585491e2bef437c18d7337d4ba869ede003ef4a99cb54a5b8ce4f404",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-DIA-04",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "00e0a7f452e02d3be335c579a90b73ca11bb9923fce22703bef667830d741a05",
+          "spesifikasi_visual_source_hash": "63dd7ad3323912dd53dac18bc215b5911fbc67eefcf2de41fe564a4425635e90",
+          "ilustrasi_svg_source_hash": "00e0a7f452e02d3be335c579a90b73ca11bb9923fce22703bef667830d741a05",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-DIA-05",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "1dfda876e04c5c8542ba98c3505b40651e24aafb79f6640cbd81e20de520fbf2",
+          "spesifikasi_visual_source_hash": "ae3241917afdf939e2375ded88f218f5a485e5ed89ac68b960c7e97db6424458",
+          "ilustrasi_svg_source_hash": "1dfda876e04c5c8542ba98c3505b40651e24aafb79f6640cbd81e20de520fbf2",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-DIA-06",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "4ec3308806839fdb38e875be5949921feb29bbc0190c32b73a6086c2bad5d048",
+          "spesifikasi_visual_source_hash": "0e46ae7ea6fc1c059ee0b56cbea5cc62ad1fa0896afca733a8749125ff09d028",
+          "ilustrasi_svg_source_hash": "4ec3308806839fdb38e875be5949921feb29bbc0190c32b73a6086c2bad5d048",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-DIA-07",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "0662c84786bfc776764057995c261238104c5612cbbd00e4996c503f24bb95e1",
+          "spesifikasi_visual_source_hash": "faf3e030cdc43cb86ba48047c820f2e1651d473b4f64780d07237ff43b9c051f",
+          "ilustrasi_svg_source_hash": "0662c84786bfc776764057995c261238104c5612cbbd00e4996c503f24bb95e1",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-DIA-08",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "0bfb0fd9e719dbcc130e6493ba87ded16409d5c138e6802dfd512f5fb1030deb",
+          "spesifikasi_visual_source_hash": "c2fc76003256dbb1fd78f053f1aeadc1ee53b2f66ddd1a0aa4cc0c56b8193afb",
+          "ilustrasi_svg_source_hash": "0bfb0fd9e719dbcc130e6493ba87ded16409d5c138e6802dfd512f5fb1030deb",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-DIA-09",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "0061db7f9f40041b246fd29b6a84409853ef2f5101b2640216276535bc4e58e2",
+          "spesifikasi_visual_source_hash": "38cecd9353a5114569aa1e4ed7471e13dcaa65650bc1ba51218650c162802d8a",
+          "ilustrasi_svg_source_hash": "0061db7f9f40041b246fd29b6a84409853ef2f5101b2640216276535bc4e58e2",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-DIA-10",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "5d2166ba2c51c032f8985f00c253609357f324a709bb0cfa4aa2610740720aec",
+          "spesifikasi_visual_source_hash": "ffcdfc0a817f03ecc5f81bbe0789a28ea6a9ae455ed353bec591bd37be2e7b0f",
+          "ilustrasi_svg_source_hash": "5d2166ba2c51c032f8985f00c253609357f324a709bb0cfa4aa2610740720aec",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-PGT-01",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "1f976f223feac84e5d4060a43f235d7548861ce40cdcc9374976add206297b99",
+          "spesifikasi_visual_source_hash": "e5e81d18b16ebf21ee1ff780c18817bc470aadacd54dc63773c62fc89c151623",
+          "ilustrasi_svg_source_hash": "1f976f223feac84e5d4060a43f235d7548861ce40cdcc9374976add206297b99",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-PGT-02",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "afcf99454f156c1d59d6e448630034b753ba3a1de43f7050c8d9b696d0c1eb4b",
+          "spesifikasi_visual_source_hash": "1f830f8b4515580b0b04bd66add2080d98643b96ea26037edc13ce172f3f5a4b",
+          "ilustrasi_svg_source_hash": "afcf99454f156c1d59d6e448630034b753ba3a1de43f7050c8d9b696d0c1eb4b",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-PGT-03",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "3bf74a3381737fccea47995a3b6bb4f6ef27df8fdef0d057a8fad0e0ac2eb723",
+          "spesifikasi_visual_source_hash": "db25c17e3fd6a0e49e2265720be8285a01d75e3dca5c01ffd97bf8471a857cbb",
+          "ilustrasi_svg_source_hash": "3bf74a3381737fccea47995a3b6bb4f6ef27df8fdef0d057a8fad0e0ac2eb723",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-PGT-04",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "15a66ec8cd6045ec6b44d20a69b930e8e3931516c29d0fe9aafb01cfcc14a4d6",
+          "spesifikasi_visual_source_hash": "b3b05df317965db0aca842afd45550b14bc5257ceb18cc95ec5ecd2df7eb2242",
+          "ilustrasi_svg_source_hash": "15a66ec8cd6045ec6b44d20a69b930e8e3931516c29d0fe9aafb01cfcc14a4d6",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-PGT-05",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "2fc527c1d5572bf30d0a373db76dd6d51f47537584f8fbda2e4145ffd120bf1c",
+          "spesifikasi_visual_source_hash": "4cf28feaadc6ff83fe4212daf1d5740809744481413c7a5fc0f63018ece0ca08",
+          "ilustrasi_svg_source_hash": "2fc527c1d5572bf30d0a373db76dd6d51f47537584f8fbda2e4145ffd120bf1c",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-PGT-06",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "7c0dce72fc23896c4f733f997f4ed18bf6c60dafe443c90a561de41d29f4c703",
+          "spesifikasi_visual_source_hash": "b04fbe338bd2070fe37b8ca65928069ec5b4369185e4ac0b824fbecd1e02b980",
+          "ilustrasi_svg_source_hash": "7c0dce72fc23896c4f733f997f4ed18bf6c60dafe443c90a561de41d29f4c703",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-PGT-07",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "9d2d5dff1ff267c626dd3907d87d10999ee49434e13133ee3084211b332d1b56",
+          "spesifikasi_visual_source_hash": "8ccfa6b9cf33c65f6ce4cd3f2a494787819a766a3d251fd5efa0f9deb3624feb",
+          "ilustrasi_svg_source_hash": "9d2d5dff1ff267c626dd3907d87d10999ee49434e13133ee3084211b332d1b56",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-PGT-08",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "e6e5780ab21545f8231081c3fd32e0b1db19733dee15b011dc865ca590a71350",
+          "spesifikasi_visual_source_hash": "2cae242f5d32fda64147b97fac837e7cfaf5e2dda75a7ecee73554d8c4dbac7f",
+          "ilustrasi_svg_source_hash": "e6e5780ab21545f8231081c3fd32e0b1db19733dee15b011dc865ca590a71350",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-PGT-09",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "c4df59f02642ebb6a6424d7901f7ec5198f062194d733c9ffd452e975832d2b8",
+          "spesifikasi_visual_source_hash": "dc8fde3cdb7da5549c4446756488ed90dc31e3d9a5cd1d99dfc7d7b42f085571",
+          "ilustrasi_svg_source_hash": "c4df59f02642ebb6a6424d7901f7ec5198f062194d733c9ffd452e975832d2b8",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-PGT-10",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "85d4a090299886221b4c4ca6c9feb53e22f234ac6921b66bd4f1453f1dd61c49",
+          "spesifikasi_visual_source_hash": "d4da15cec4cd80f411f3fadbfe24eb130f84155888a3ddb080d339a16711a64d",
+          "ilustrasi_svg_source_hash": "85d4a090299886221b4c4ca6c9feb53e22f234ac6921b66bd4f1453f1dd61c49",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-PYN-01",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "eef6071148c5f779b1174e18f6575ec87c10967eca96ed9955823b6fa9a9d651",
+          "spesifikasi_visual_source_hash": "136dd0b451c27fb13ff685505429d0f306a715cafa76a3b359da40c859d312e4",
+          "ilustrasi_svg_source_hash": "eef6071148c5f779b1174e18f6575ec87c10967eca96ed9955823b6fa9a9d651",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-PYN-02",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "ad49d0362a425f093d0818c3665fa2d4321721efdb44321fec82e5aaf9722e9b",
+          "spesifikasi_visual_source_hash": "130d0a672bda61a4df518899ff45d28c13d5551a9416c9f1f690fac03110ce76",
+          "ilustrasi_svg_source_hash": "ad49d0362a425f093d0818c3665fa2d4321721efdb44321fec82e5aaf9722e9b",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-PYN-03",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "3e24bd9fa14481133e5c35e84d191fcbe77c3f6b86384793b2475c87df0ed537",
+          "spesifikasi_visual_source_hash": "04a48cd1c169c00e7241d3b9eb2977083ee25b2b3de4f643701ac6575abf9f93",
+          "ilustrasi_svg_source_hash": "3e24bd9fa14481133e5c35e84d191fcbe77c3f6b86384793b2475c87df0ed537",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-PYN-04",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "7113e2137eb72e37d68e3d923d1556af3d6ad57b0407ae75668c6b216b3f6d3b",
+          "spesifikasi_visual_source_hash": "f446f7cf1230ef878b24049b2fe2af21f444fb0925c98b472d8acb5048c6f3f8",
+          "ilustrasi_svg_source_hash": "7113e2137eb72e37d68e3d923d1556af3d6ad57b0407ae75668c6b216b3f6d3b",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-PYN-05",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "6d802dcf85c3e65236116b64f78e03769b9c189f0b68c92a75706d8e29e193f1",
+          "spesifikasi_visual_source_hash": "8e5442cebd2d99a295f1c0d99aff76b0425777206eaf6d7b29dd616511ce16f1",
+          "ilustrasi_svg_source_hash": "6d802dcf85c3e65236116b64f78e03769b9c189f0b68c92a75706d8e29e193f1",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-PYN-06",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "950be67118ad13d13bffaf257412d7807b68ca55e868d638ec80593c8f042d3f",
+          "spesifikasi_visual_source_hash": "02835584ab71eb64b72abe5ccfae709d875349ac8d41cd3f4fe1a463c7b085f1",
+          "ilustrasi_svg_source_hash": "950be67118ad13d13bffaf257412d7807b68ca55e868d638ec80593c8f042d3f",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-PYN-07",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "7217ffbc6d72f5eda3e01e9d0df123e95e72d1523f72f61027dde7c344bfe9cc",
+          "spesifikasi_visual_source_hash": "ca31be112ffcf82cb3c688b58a617200d9fa68d9f953791daf8d4a599901ed12",
+          "ilustrasi_svg_source_hash": "7217ffbc6d72f5eda3e01e9d0df123e95e72d1523f72f61027dde7c344bfe9cc",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-PYN-08",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "fd32c1deaa929e129649750cfb466cbfbc74c2c2978b0fa92de8986644870547",
+          "spesifikasi_visual_source_hash": "8aef2a1f85b9139202ba9b99e9a5788933deb2342bb633a6217251c3c58121ab",
+          "ilustrasi_svg_source_hash": "fd32c1deaa929e129649750cfb466cbfbc74c2c2978b0fa92de8986644870547",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-PYN-09",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "ee8daf1a2f25f1e889a188659ccff4fa0b43175b8164ddfbc435afc1f21baff2",
+          "spesifikasi_visual_source_hash": "1604115824b3b7c16744775781940debc9c8eb91f0c28acbcf5e0f960c229f94",
+          "ilustrasi_svg_source_hash": "ee8daf1a2f25f1e889a188659ccff4fa0b43175b8164ddfbc435afc1f21baff2",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-PYN-10",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "a6b95a20eaab06afaa8025aa97537f5d1dead98944e1a2a7cf5e76a99d20ca5a",
+          "spesifikasi_visual_source_hash": "5a00980dc4217d2cb4647be2d8ff33211820013affc119b678212ebe60169215",
+          "ilustrasi_svg_source_hash": "a6b95a20eaab06afaa8025aa97537f5d1dead98944e1a2a7cf5e76a99d20ca5a",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-CU-01",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "60c6c7e371305600de5b8df0001dcd44712f3d9c03eddcd5fe95ece0b6180f78",
+          "spesifikasi_visual_source_hash": "d32813952956c433525429b4277967c11b72d3f18ace21933358f90d8fc7e338",
+          "ilustrasi_svg_source_hash": "60c6c7e371305600de5b8df0001dcd44712f3d9c03eddcd5fe95ece0b6180f78",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-CU-02",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "4708d8a85c7115f0c95de0deded5246252a9acda87e4908261c6b2ff4fac218c",
+          "spesifikasi_visual_source_hash": "95f396df043fc25208dd36f6e6f8165548a4f0216a4b6e505f8307fafe6def5b",
+          "ilustrasi_svg_source_hash": "4708d8a85c7115f0c95de0deded5246252a9acda87e4908261c6b2ff4fac218c",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-CU-03",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "0d8a27386109413d10423fc9916e0d06aa4bfe831e0a6b3440d141f1a4e00347",
+          "spesifikasi_visual_source_hash": "53f2bb879ed689e1d2e04d7c61afd727afffae0453501b0d163d4d69385dfca1",
+          "ilustrasi_svg_source_hash": "0d8a27386109413d10423fc9916e0d06aa4bfe831e0a6b3440d141f1a4e00347",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-CU-04",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "887622574abcba79b02b316678fd7dace97a9eca4d7907839431fc3b8f22472a",
+          "spesifikasi_visual_source_hash": "5ea0077593455d393296afbb02015d397521460ef3ed1ee2bf73661732be1c82",
+          "ilustrasi_svg_source_hash": "887622574abcba79b02b316678fd7dace97a9eca4d7907839431fc3b8f22472a",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-CU-05",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "7bd35c20270d73df898977e12c740ff7738168340e503a45597af5499f4ed07e",
+          "spesifikasi_visual_source_hash": "261ce0696df5e3e7bf6839bc9a6e28d0896703efe25f1096e9a4795686d624c3",
+          "ilustrasi_svg_source_hash": "7bd35c20270d73df898977e12c740ff7738168340e503a45597af5499f4ed07e",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-CU-06",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "7f4b75c0f6d4495ac45095673d654404e0de1d28a1b9f795220b4cdb32c54923",
+          "spesifikasi_visual_source_hash": "7fcf76ec22b959b7d225d444e091869defde08a915616c497ceee586c447d83f",
+          "ilustrasi_svg_source_hash": "7f4b75c0f6d4495ac45095673d654404e0de1d28a1b9f795220b4cdb32c54923",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-CU-07",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "d089adc874289c40aec052711777dd4d7c7c4dcfafd318ebb988f5f10b1d0fd4",
+          "spesifikasi_visual_source_hash": "ff341215c82742a79b6d693c9a4b4aeaee89578e4d6427b08ab5eaaddba04054",
+          "ilustrasi_svg_source_hash": "d089adc874289c40aec052711777dd4d7c7c4dcfafd318ebb988f5f10b1d0fd4",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-CU-08",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "03e749db0cbcd4f5104fa70436af76b19aaf196a0298153eb974fe469f850e26",
+          "spesifikasi_visual_source_hash": "63a958df6575e7944d1439dd9a9987ea8fcb7f798ce843589c9e922903beae2a",
+          "ilustrasi_svg_source_hash": "03e749db0cbcd4f5104fa70436af76b19aaf196a0298153eb974fe469f850e26",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-CU-09",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "6ee6aa4b7542dd12d3a7924b917434145aa256b5cfa65cd570d0a11d4305e755",
+          "spesifikasi_visual_source_hash": "c2d7b9db46d6539bbbe00cca9c58fbed26a84458af951776436228fc7c513c8d",
+          "ilustrasi_svg_source_hash": "6ee6aa4b7542dd12d3a7924b917434145aa256b5cfa65cd570d0a11d4305e755",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.4-KM03-I01-CU-10",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "53785d2f7a52936b1d10904f32f7ed38e6574cad6ff1d72e63f37870292e3504",
+          "spesifikasi_visual_source_hash": "c4f87c4b526fb2e066b09d819a63077c6a6a2b8a1b643789a58a6c7791a28a74",
+          "ilustrasi_svg_source_hash": "53785d2f7a52936b1d10904f32f7ed38e6574cad6ff1d72e63f37870292e3504",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        }
+      ]
+    },
+    {
+      "indikator_id": "IDR-MTK-C-K6-P.9-KM03-I01",
+      "soal_file": "soal/IDR-MTK-C-K6-P.9-KM03-I01.json",
+      "total_soal": 40,
+      "jumlah_svg_diharapkan": 40,
+      "jenis_counts": {
+        "CU": 10,
+        "DIA": 10,
+        "PGT": 10,
+        "PYN": 10
+      },
+      "audit_semantik": {
+        "status": "LULUS_SUMBER; MENUNGGU_AUDIT_VISUAL_CLAUDE",
+        "soal_diperiksa": 40
+      },
+      "soal": [
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-DIA-01",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "8980c0066b57595ad717b0283ea2566cd62be24a8f9aff1eeb1694e979320151",
+          "spesifikasi_visual_source_hash": "bbc0a82a6f6e14591db92cc759ef4ccbbec10e99f2ce59454c41cf5dcb07ff94",
+          "ilustrasi_svg_source_hash": "8980c0066b57595ad717b0283ea2566cd62be24a8f9aff1eeb1694e979320151",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-DIA-02",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "230ec158c8c82af40b16cce647694ab8cd99cc121095400c206392a95997d86a",
+          "spesifikasi_visual_source_hash": "f1cb408b55a14077fdda4eaaa1fbeb52f32c4162174e006c7d448708cbd92092",
+          "ilustrasi_svg_source_hash": "230ec158c8c82af40b16cce647694ab8cd99cc121095400c206392a95997d86a",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-DIA-03",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "1abb9019bb4606f73cd7a99d03b4c9e30ac351e058b216ed434096e0c25b17f5",
+          "spesifikasi_visual_source_hash": "952c09248eed7b84ba4e8d1cdf73ab75a786fa8332c2b4374eedd1aa6e84a222",
+          "ilustrasi_svg_source_hash": "1abb9019bb4606f73cd7a99d03b4c9e30ac351e058b216ed434096e0c25b17f5",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-DIA-04",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "623f90ad8e8ebe7f94c967091f549274d541380bd1d2c3797e6612eb954aa03a",
+          "spesifikasi_visual_source_hash": "5d04dfffcff829e6ed999ac54b781c0a9c1c2a520b653223aaa84db4108e422e",
+          "ilustrasi_svg_source_hash": "623f90ad8e8ebe7f94c967091f549274d541380bd1d2c3797e6612eb954aa03a",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-DIA-05",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "75000e06c7e019bdd64eb24abe371c7dd8c33efb524dcd18cd49acb085203735",
+          "spesifikasi_visual_source_hash": "d0f28f86f35e2ff9da3d186dc531fdddf5bd167fed1cd0dffe774cb5f489ad1e",
+          "ilustrasi_svg_source_hash": "75000e06c7e019bdd64eb24abe371c7dd8c33efb524dcd18cd49acb085203735",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-DIA-06",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "c71c39652b7cebda51ee0574dcff6c815f75d9add2bbc251c6f213865d3e7088",
+          "spesifikasi_visual_source_hash": "94b0158cd604c6f64fe65f75c5b436d234c37bd45c3570d6fa43389c5da338b7",
+          "ilustrasi_svg_source_hash": "c71c39652b7cebda51ee0574dcff6c815f75d9add2bbc251c6f213865d3e7088",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-DIA-07",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "ea131f8c363abea76b97a22342349e78b77ae8896d950e41e5b56b1d718fb46d",
+          "spesifikasi_visual_source_hash": "7a1c4978395b905bda870d52a20c18d8a136e0ff65e1d5848db1362421cd510c",
+          "ilustrasi_svg_source_hash": "ea131f8c363abea76b97a22342349e78b77ae8896d950e41e5b56b1d718fb46d",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-DIA-08",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "a93efa839e6df42d776bab57a7f4290166f64cd46e03b59365757a089fec01ec",
+          "spesifikasi_visual_source_hash": "799e13b3e071711ea56b7e27173e50f08f4d31666d395db743388dfdd1d3ff60",
+          "ilustrasi_svg_source_hash": "a93efa839e6df42d776bab57a7f4290166f64cd46e03b59365757a089fec01ec",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-DIA-09",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "dd5ea203ce8eefa2b8c3cd14611bf08505e6ae922d99dc361c36b3d8699c0134",
+          "spesifikasi_visual_source_hash": "42b908e07831d6a834d085b878db8823a64d8e7f5908d573b9b08ad2fe528772",
+          "ilustrasi_svg_source_hash": "dd5ea203ce8eefa2b8c3cd14611bf08505e6ae922d99dc361c36b3d8699c0134",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-DIA-10",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "c9b36c0084688511b54f19393f3a6238d512c554bbe2022ddac42fb9290e91ce",
+          "spesifikasi_visual_source_hash": "73ab6ae4aa897fef19fa73feaec0795e4029a4480805e44c94947d0349f74ee1",
+          "ilustrasi_svg_source_hash": "c9b36c0084688511b54f19393f3a6238d512c554bbe2022ddac42fb9290e91ce",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-PGT-01",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "119d651c61a668a6dce6484dbd091c351297941b354ac3ea5732a8e60a7337cf",
+          "spesifikasi_visual_source_hash": "3039d0325bc9c09c1b2f6c80871be5109b5e32c9301381cec029643c44649836",
+          "ilustrasi_svg_source_hash": "119d651c61a668a6dce6484dbd091c351297941b354ac3ea5732a8e60a7337cf",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-PGT-02",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "fc68c7008b48e2e753d39568275a6d46406e3f2b1b0f28200aa4ff65c03c01c5",
+          "spesifikasi_visual_source_hash": "7f576f2ac365c395ac5f7f7ea53821a1a2626d1d456c78d8f49c2251b0013dcd",
+          "ilustrasi_svg_source_hash": "fc68c7008b48e2e753d39568275a6d46406e3f2b1b0f28200aa4ff65c03c01c5",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-PGT-03",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "0c1ff77997cd32a7f881edb20c95f7ab50c35dfa13708f2338589decb93c24a5",
+          "spesifikasi_visual_source_hash": "80b020696bdf536c629c5c47e799c7b83ec2209adccc9fc6a54546e23a261a2c",
+          "ilustrasi_svg_source_hash": "0c1ff77997cd32a7f881edb20c95f7ab50c35dfa13708f2338589decb93c24a5",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-PGT-04",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "35a12663778b5851964bb1e9f28bda687c0ef777e833eac8c08852a012966c65",
+          "spesifikasi_visual_source_hash": "1a588a1382e8e041182c5e972f36f526fafd35870aea5b1a6d23036bead10f3d",
+          "ilustrasi_svg_source_hash": "35a12663778b5851964bb1e9f28bda687c0ef777e833eac8c08852a012966c65",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-PGT-05",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "3fb690e049fe93395631ae1b843be9fc12fb6c70ac965d4f5b9a6fe810d49424",
+          "spesifikasi_visual_source_hash": "539c581577344c3d271edbaeb0af913d287c6d6b0e4cedfe255dced3347d8324",
+          "ilustrasi_svg_source_hash": "3fb690e049fe93395631ae1b843be9fc12fb6c70ac965d4f5b9a6fe810d49424",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-PGT-06",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "a1477d737044bb68cc1d69b98241d9707c193b5ace358381ab3b071f0cdaf5d5",
+          "spesifikasi_visual_source_hash": "0977846c7ab1e15d768e6b3fc33bf88b80794db04bf4f8986b7a8e63763a5fe7",
+          "ilustrasi_svg_source_hash": "a1477d737044bb68cc1d69b98241d9707c193b5ace358381ab3b071f0cdaf5d5",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-PGT-07",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "f7977c721d6701d176afbf3b6706feeec42deb6cd1a0d8826b081190c6e4125b",
+          "spesifikasi_visual_source_hash": "80d53b244fd5ede109f5989b631901c6910fd041dffdf2dfca7ee51def3c36ba",
+          "ilustrasi_svg_source_hash": "f7977c721d6701d176afbf3b6706feeec42deb6cd1a0d8826b081190c6e4125b",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-PGT-08",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "d204f354d3fcfd0dcad666d1f6177b5ca70a660e20149083c8812841bf4cbf6a",
+          "spesifikasi_visual_source_hash": "e42a06f01d6477536eb0fcfc8cd04300c88d268a612bb2384efa2208305586b5",
+          "ilustrasi_svg_source_hash": "d204f354d3fcfd0dcad666d1f6177b5ca70a660e20149083c8812841bf4cbf6a",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-PGT-09",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "cfcc6ac5276fdf4f24e90809283318660c94e88145a21737a88ddeb918909946",
+          "spesifikasi_visual_source_hash": "31812d231fe34da0d667e983697be38ff182bf1df0b15ed8a10f38bd5d4417c4",
+          "ilustrasi_svg_source_hash": "cfcc6ac5276fdf4f24e90809283318660c94e88145a21737a88ddeb918909946",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-PGT-10",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "194aed7e9a6a79e2ca5693ef93c06a7f1e7a062d927b903bbde834a6c049b0e8",
+          "spesifikasi_visual_source_hash": "c617073f95e69df3b97c85dfd530cc8c1e1f3f81753f3ba1afef9b08d9722712",
+          "ilustrasi_svg_source_hash": "194aed7e9a6a79e2ca5693ef93c06a7f1e7a062d927b903bbde834a6c049b0e8",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-PYN-01",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "c1c8448a79d4d9107c1269adadc8ed005bfc1a40948048ee82aaf701159f5a66",
+          "spesifikasi_visual_source_hash": "de5d372d7941625eacd3e8b060e1a7d34bec44feb79f2172dccc3daa3569c8e9",
+          "ilustrasi_svg_source_hash": "c1c8448a79d4d9107c1269adadc8ed005bfc1a40948048ee82aaf701159f5a66",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-PYN-02",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "6e10fe673f0dfd38c4075c1136fd1a5c9cfe883ec1fbf8fa6fcf230f7570ec1d",
+          "spesifikasi_visual_source_hash": "ae98642c070c70d47f6927931705d5c75e798f7d729d54b0c55e0edeaa08c986",
+          "ilustrasi_svg_source_hash": "6e10fe673f0dfd38c4075c1136fd1a5c9cfe883ec1fbf8fa6fcf230f7570ec1d",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-PYN-03",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "9d6bd36d9a01d7770b8d33e1485dc213d4c12ab86e392c56ab67fdf95267a270",
+          "spesifikasi_visual_source_hash": "55f90f4ee8fbd7396a6cc0717530492fbd1d4e9b40295f433bca3727d6e2f6ce",
+          "ilustrasi_svg_source_hash": "9d6bd36d9a01d7770b8d33e1485dc213d4c12ab86e392c56ab67fdf95267a270",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-PYN-04",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "0d31f4ae52c46a4e8ab9558c3499c3fd853d6ef59f4fab38e55ae69b0a59fa81",
+          "spesifikasi_visual_source_hash": "0434d8aa792485c7877694b8bb3d7227dc0a8295464f89948bfe2cc0cc2b9a52",
+          "ilustrasi_svg_source_hash": "0d31f4ae52c46a4e8ab9558c3499c3fd853d6ef59f4fab38e55ae69b0a59fa81",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-PYN-05",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "fe8eeec8be3415af0106d4869f3b3ccf9d85c01e6c63e90ff07ce5f44bfd0433",
+          "spesifikasi_visual_source_hash": "6b6702d42fca61361983200a789b3801f1d96b5b693c3c59614c0468a92962aa",
+          "ilustrasi_svg_source_hash": "fe8eeec8be3415af0106d4869f3b3ccf9d85c01e6c63e90ff07ce5f44bfd0433",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-PYN-06",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "f05f4d670ccc477e88d6d86d34b4b51dfbdae7c113868d6f6c92ae651aa75193",
+          "spesifikasi_visual_source_hash": "d6fdc0611b129f8d952dd2b0083fac4be2342b01973c0116b1819b98c73c3620",
+          "ilustrasi_svg_source_hash": "f05f4d670ccc477e88d6d86d34b4b51dfbdae7c113868d6f6c92ae651aa75193",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-PYN-07",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "f21506f5f87660786ffc6fd57a1fd0795691ee244d3ea035a50f0848e379df36",
+          "spesifikasi_visual_source_hash": "af601412390e6b6fc34b146b2ee4f85bd9c1b792ed9e5250c7dadeffb287e52a",
+          "ilustrasi_svg_source_hash": "f21506f5f87660786ffc6fd57a1fd0795691ee244d3ea035a50f0848e379df36",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-PYN-08",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "73ea2ba10147df4f4b8eefb775c9cba2076a825f5f841b12a93856f84e772fee",
+          "spesifikasi_visual_source_hash": "7d7e8f7c171718767cd678e48f001864609d65f8a25b6646f2b9bf1a5aa4124d",
+          "ilustrasi_svg_source_hash": "73ea2ba10147df4f4b8eefb775c9cba2076a825f5f841b12a93856f84e772fee",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-PYN-09",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "4fddeee1f89b54552c8b609f1ca292297a13347d9d7c20faa1fa1291b013135f",
+          "spesifikasi_visual_source_hash": "8fc483699360ca4d8dafd0f92f7a72306ce1675e1968a9ccf91df1f5d257bd61",
+          "ilustrasi_svg_source_hash": "4fddeee1f89b54552c8b609f1ca292297a13347d9d7c20faa1fa1291b013135f",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-PYN-10",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "3332a0c94279a5a1e8bfb75f7b702be78917acdcb7d6fe94681fdab540d2d545",
+          "spesifikasi_visual_source_hash": "cc9c3f150ba872fe36fb8259004c28ef4abb2c6982d3ba9081e4aba9539d96b0",
+          "ilustrasi_svg_source_hash": "3332a0c94279a5a1e8bfb75f7b702be78917acdcb7d6fe94681fdab540d2d545",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-CU-01",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "1cdba264e6b8c27a663e9c84838f5a798ad3ac55e46f585e74c53efca899459b",
+          "spesifikasi_visual_source_hash": "9ddf8c3dc269079e96e226593fff26c854ae2b8d28e3e4bd257b08cceaa87900",
+          "ilustrasi_svg_source_hash": "1cdba264e6b8c27a663e9c84838f5a798ad3ac55e46f585e74c53efca899459b",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-CU-02",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "2374a4a7bc51208ca21140043c0bef429c0dacf38458867d5db54aa2b8e38258",
+          "spesifikasi_visual_source_hash": "deca81950db8881b647a6916df1d7fa0be0f353bad0e6c317d33fc6908490861",
+          "ilustrasi_svg_source_hash": "2374a4a7bc51208ca21140043c0bef429c0dacf38458867d5db54aa2b8e38258",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-CU-03",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "1893b2b435f94009059d57076c525a51a1a8b222d5eacee8828735c14844b339",
+          "spesifikasi_visual_source_hash": "df342d616cc48bcb5c206a6c8309d7e611f0404e7cc89c6030f683ea7fc10162",
+          "ilustrasi_svg_source_hash": "1893b2b435f94009059d57076c525a51a1a8b222d5eacee8828735c14844b339",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-CU-04",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "f3f03542c9f910854a89262dc23013d426ce108d613ee3a042fd3f91a63ab8df",
+          "spesifikasi_visual_source_hash": "3aa1c5f4aed3dc96a05daf9e531ee5972318b98c82739374fc8636dfe535b81a",
+          "ilustrasi_svg_source_hash": "f3f03542c9f910854a89262dc23013d426ce108d613ee3a042fd3f91a63ab8df",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-CU-05",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "8bd7a6876b9426d8facfe3f099c7cfd48a64cd38af78a9c6d82b03a6ef78fc20",
+          "spesifikasi_visual_source_hash": "3059d09aa49d31af517c7ad34fa53e51ff47c83446e292f07690070649b6dca7",
+          "ilustrasi_svg_source_hash": "8bd7a6876b9426d8facfe3f099c7cfd48a64cd38af78a9c6d82b03a6ef78fc20",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-CU-06",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "69376398895c93f3ef07db2e13e27c590a8783653dcb276a18f5f3c1c52b0dab",
+          "spesifikasi_visual_source_hash": "66f0858b891f06350ca53ebb94c2c67c3372df401e85fc6d322f18ef8cba22d3",
+          "ilustrasi_svg_source_hash": "69376398895c93f3ef07db2e13e27c590a8783653dcb276a18f5f3c1c52b0dab",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-CU-07",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "0dcfa06e360a727bb0afc0918248b1226f4c1c0d3d0cc2ec0ec52bc7d05005b1",
+          "spesifikasi_visual_source_hash": "6b023e5fe5f34d705a30a1b591db17c0b344b90be60caefff512255636538cd6",
+          "ilustrasi_svg_source_hash": "0dcfa06e360a727bb0afc0918248b1226f4c1c0d3d0cc2ec0ec52bc7d05005b1",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-CU-08",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "e2fbbb848182c5b30807f29cf2cf75eeb1413596b0429b11eababf13e2bd892d",
+          "spesifikasi_visual_source_hash": "be420d4d512b92dd171906104ce5176f2eb8162850a49b6869ef7bd098aafd06",
+          "ilustrasi_svg_source_hash": "e2fbbb848182c5b30807f29cf2cf75eeb1413596b0429b11eababf13e2bd892d",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-CU-09",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "ef4f27b8fd9b8d553b39eea923c1b4e6ccccfa468764c099ac3fdb1740925491",
+          "spesifikasi_visual_source_hash": "1f94458d5914aae106487a35ce4544bea3e7f334733e413ea3c2ca171d3ef4f0",
+          "ilustrasi_svg_source_hash": "ef4f27b8fd9b8d553b39eea923c1b4e6ccccfa468764c099ac3fdb1740925491",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.9-KM03-I01-CU-10",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "13133acc9ffbeefc4838593f54630adcd9d3b23a4af61b501e1ea217463fa106",
+          "spesifikasi_visual_source_hash": "d9156a0b9d782d5ab8d176baa6a03da940012380ada50fa96f014d28b82e3bc5",
+          "ilustrasi_svg_source_hash": "13133acc9ffbeefc4838593f54630adcd9d3b23a4af61b501e1ea217463fa106",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        }
+      ]
+    },
+    {
+      "indikator_id": "IDR-MTK-C-K6-P.1-KM03-I01",
+      "soal_file": "soal/IDR-MTK-C-K6-P.1-KM03-I01.json",
+      "total_soal": 40,
+      "jumlah_svg_diharapkan": 40,
+      "jenis_counts": {
+        "CU": 10,
+        "DIA": 10,
+        "PGT": 10,
+        "PYN": 10
+      },
+      "audit_semantik": {
+        "status": "LULUS_SUMBER; MENUNGGU_AUDIT_VISUAL_CLAUDE",
+        "soal_diperiksa": 40
+      },
+      "soal": [
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-DIA-01",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "a96b1f6c9a498fd855ec2344f6b8e5a4db4a1ca2df70935d74a30dcaa47a7d85",
+          "spesifikasi_visual_source_hash": "c5ea5121feafcce09e0e92bda9655fe57890af1127795227be1aac284cff421f",
+          "ilustrasi_svg_source_hash": "a96b1f6c9a498fd855ec2344f6b8e5a4db4a1ca2df70935d74a30dcaa47a7d85",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-DIA-02",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "843465bb11e321e72d9e4add1af69acc7374f50c88ddea026c13cfb4e6d02fbd",
+          "spesifikasi_visual_source_hash": "bce62904f33b20a14bea06f591ac4b46388e3365475347b25546e86f06abd2f9",
+          "ilustrasi_svg_source_hash": "843465bb11e321e72d9e4add1af69acc7374f50c88ddea026c13cfb4e6d02fbd",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-DIA-03",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "22c5d2831fe7962ac3adfda91539b99466af61fbfc3323ebf781b317ddf97768",
+          "spesifikasi_visual_source_hash": "05821d2556128e1a8b78ebf2052ffdfdb56a92d4c77e744ac120aeeda275ad77",
+          "ilustrasi_svg_source_hash": "22c5d2831fe7962ac3adfda91539b99466af61fbfc3323ebf781b317ddf97768",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-DIA-04",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "fb4ecae97c7495ea5a9c40e1680b87bb1534d7bceba000d5266d1f39611bd053",
+          "spesifikasi_visual_source_hash": "98b06a757dda9378afd9f3fe2a5bda6353689f845f86ae2aa6986d78946cbbf9",
+          "ilustrasi_svg_source_hash": "fb4ecae97c7495ea5a9c40e1680b87bb1534d7bceba000d5266d1f39611bd053",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-DIA-05",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "bf01f821d138eddee58ff6beec21e7b50839158176b7d7334da2e0ed9c6ed019",
+          "spesifikasi_visual_source_hash": "24d4df3aec39805fadd07ac15a0f9f925c654c9d33ca413c73080a3be72c1e09",
+          "ilustrasi_svg_source_hash": "bf01f821d138eddee58ff6beec21e7b50839158176b7d7334da2e0ed9c6ed019",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-DIA-06",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "982ae8c54b007834841502232f0f026fddadeaa594ea6de17bcc98588446e660",
+          "spesifikasi_visual_source_hash": "ce6110d61ab037a8c1aa30f64e4963a2eaea1d825fa707a7d51f66ea15867efe",
+          "ilustrasi_svg_source_hash": "982ae8c54b007834841502232f0f026fddadeaa594ea6de17bcc98588446e660",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-DIA-07",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "3bda41350d64654d99dd8cf8788fff3c00176cbc49b7c58d0957bd4a9e58b115",
+          "spesifikasi_visual_source_hash": "13e67dd3f0d3295bd676dffcab237bf0f94770c1320cb3176be4acd77a6356c4",
+          "ilustrasi_svg_source_hash": "3bda41350d64654d99dd8cf8788fff3c00176cbc49b7c58d0957bd4a9e58b115",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-DIA-08",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "1acc2aec1fd7fbe7266464d713c830b7913083ec3b80dec9ee126ede5a793c8d",
+          "spesifikasi_visual_source_hash": "3d36d4c9fdab0a4c027cd7039063d967e11926116460569714ce274aed64b317",
+          "ilustrasi_svg_source_hash": "1acc2aec1fd7fbe7266464d713c830b7913083ec3b80dec9ee126ede5a793c8d",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-DIA-09",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "f849ff60a7d61baf6c32611da3a83b69f4eec196f83572c658948b788cee1db7",
+          "spesifikasi_visual_source_hash": "94f1e91605a7503167d4dd899ede8d7dedf0e7e0544c30285aaa91c92a8fc28e",
+          "ilustrasi_svg_source_hash": "f849ff60a7d61baf6c32611da3a83b69f4eec196f83572c658948b788cee1db7",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-DIA-10",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "732563f4ebc20602608f97875c7a6aaeeec0d6f383fdf3fe13208eb881a6e02d",
+          "spesifikasi_visual_source_hash": "31934eb61a4001c1a95152e96b3dc1284676948f296b3ca9669ad6dc34f9f7e3",
+          "ilustrasi_svg_source_hash": "732563f4ebc20602608f97875c7a6aaeeec0d6f383fdf3fe13208eb881a6e02d",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-PGT-01",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "b0323d627a164c96b745bab7f08857b353c5e9c8f5096411c641c8c45cd64759",
+          "spesifikasi_visual_source_hash": "3ff8476a48ebe8ce347988a0ff0d149a364d1f7688447052c92862e591450aeb",
+          "ilustrasi_svg_source_hash": "b0323d627a164c96b745bab7f08857b353c5e9c8f5096411c641c8c45cd64759",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-PGT-02",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "597fccc647982426c3f69ab914333d4d7bd852cbde77bf86bd7b2874768843f8",
+          "spesifikasi_visual_source_hash": "866a1e5e83618936159143d2ec48e07abc1c672a145e3ea6e3ef5c9e86079540",
+          "ilustrasi_svg_source_hash": "597fccc647982426c3f69ab914333d4d7bd852cbde77bf86bd7b2874768843f8",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-PGT-03",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "3732c5003285f898648118f9cfcda44c2f395531422802d3e6fb004d9ef62511",
+          "spesifikasi_visual_source_hash": "5c919f36aee172d058c2aed8c41cfa14f3880c06fb415ea62eb84d967d9e0f39",
+          "ilustrasi_svg_source_hash": "3732c5003285f898648118f9cfcda44c2f395531422802d3e6fb004d9ef62511",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-PGT-04",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "8917d55905d060aec1127cda74ea8bd940acde5e0475fcaeb172be336fd3cc3d",
+          "spesifikasi_visual_source_hash": "729900367216fc7739887a3109179238c3bfc4be5ece0c8f7f25a187a717b5f9",
+          "ilustrasi_svg_source_hash": "8917d55905d060aec1127cda74ea8bd940acde5e0475fcaeb172be336fd3cc3d",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-PGT-05",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "7986384b5adb11542e9c7ca3fab6dafc4d8e3b8bd04341f6fc529806ef3c0005",
+          "spesifikasi_visual_source_hash": "16b8a423b534519fb7fc5a4d5dfbf8dff25c9221a723af80c11e045774b4f8b0",
+          "ilustrasi_svg_source_hash": "7986384b5adb11542e9c7ca3fab6dafc4d8e3b8bd04341f6fc529806ef3c0005",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-PGT-06",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "fe8c92f27eccc19b103a88913c030d5073e9d12af2533806bcf3545be92baa8e",
+          "spesifikasi_visual_source_hash": "f5c27928a9d41fa8a2a3482d7175da300d939c40046c3ce8c1c525027349912e",
+          "ilustrasi_svg_source_hash": "fe8c92f27eccc19b103a88913c030d5073e9d12af2533806bcf3545be92baa8e",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-PGT-07",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "852ae89214e1c6b5af9582fc9f788e9470613565445dcd908baf7a9281c10c78",
+          "spesifikasi_visual_source_hash": "a16d2cc87c6c2c35b0e6584365fc5b6522e193be3c19c361815e4859fa4aee0c",
+          "ilustrasi_svg_source_hash": "852ae89214e1c6b5af9582fc9f788e9470613565445dcd908baf7a9281c10c78",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-PGT-08",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "fcd4acfd670ea4dfb195349b61818c9d4a15da9a11048bdd11d2c0b72171538c",
+          "spesifikasi_visual_source_hash": "4eb1adb3a6e32b7fdab1b2721243663837be5bb148668e946c0c8f19db872bd5",
+          "ilustrasi_svg_source_hash": "fcd4acfd670ea4dfb195349b61818c9d4a15da9a11048bdd11d2c0b72171538c",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-PGT-09",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "06872babcf35dc54856780b2cd3135b82c9868d2a87fd2f0eff601dc2c05fa2b",
+          "spesifikasi_visual_source_hash": "262801220ebc0f1f6273bd78e4fa5bd2cae188db481781ea4b075dbd4eb39968",
+          "ilustrasi_svg_source_hash": "06872babcf35dc54856780b2cd3135b82c9868d2a87fd2f0eff601dc2c05fa2b",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-PGT-10",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "1b1ac039011c84cb599a9d283f3ec95aa50750875f9303625ae062a4d9ede928",
+          "spesifikasi_visual_source_hash": "7d612d41ca2e03bc4d7189c97c0c5176920a0f4f4f233f0c7e85f0e89c14a070",
+          "ilustrasi_svg_source_hash": "1b1ac039011c84cb599a9d283f3ec95aa50750875f9303625ae062a4d9ede928",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-PYN-01",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "c735f5c2c58299e4016db533672f95fc0a90ef52d27beb79b96af060723b41d8",
+          "spesifikasi_visual_source_hash": "3cdc684ba155b0ac834192692de67585b95230b86a87a0b8da9311879dbae0b2",
+          "ilustrasi_svg_source_hash": "c735f5c2c58299e4016db533672f95fc0a90ef52d27beb79b96af060723b41d8",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-PYN-02",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "dc603bb6574cb73d5bbb3991765f34065b6615faed6c48176c06764f823381b3",
+          "spesifikasi_visual_source_hash": "67118d862c62653fe65d441964d8a8d1992c288c6b8dddab696c7d273f1267fd",
+          "ilustrasi_svg_source_hash": "dc603bb6574cb73d5bbb3991765f34065b6615faed6c48176c06764f823381b3",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-PYN-03",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "572ef5d73829fcb54b7cfa70c6a3950bd58f862eb95acf6d1e88f26067d3119f",
+          "spesifikasi_visual_source_hash": "a8241c71192f1a4e6d3f9ab06ee977a7aef1b2021e59fbd032697deea7b14d9f",
+          "ilustrasi_svg_source_hash": "572ef5d73829fcb54b7cfa70c6a3950bd58f862eb95acf6d1e88f26067d3119f",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-PYN-04",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "75e84f1f2fa0939bbc0936bcb0b73e9af1df5deba37882c7cb21943daaf26a52",
+          "spesifikasi_visual_source_hash": "83b2a69f47134d5b4c2e9aba9a240c60dfd4ee596f0c646c49ddabc4f4227c71",
+          "ilustrasi_svg_source_hash": "75e84f1f2fa0939bbc0936bcb0b73e9af1df5deba37882c7cb21943daaf26a52",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-PYN-05",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "1b836e79c2cb0beaaaa2b58a1cfc35416c9d8efdf68a9faf3250d95b9b331454",
+          "spesifikasi_visual_source_hash": "1ea73ce400a74bd7e8f3ff9fd656a98703a01fd4e2a8b16e5b839216c3696841",
+          "ilustrasi_svg_source_hash": "1b836e79c2cb0beaaaa2b58a1cfc35416c9d8efdf68a9faf3250d95b9b331454",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-PYN-06",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "3206a160d7a46592606840862d543dccaac0c2035e329fd7df04bc973348c7a8",
+          "spesifikasi_visual_source_hash": "c87ca5aaf5ca99102550b81db220b74162f40da5f3b32b7ab8bcc39d995636c6",
+          "ilustrasi_svg_source_hash": "3206a160d7a46592606840862d543dccaac0c2035e329fd7df04bc973348c7a8",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-PYN-07",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "47f733bcc593c33252dc1ffb56ee935c4f28b2ce6fd886e19510f6958fdd4bbc",
+          "spesifikasi_visual_source_hash": "81cd0447852dbb3405265e4174285c6fdba210653626e145016deb791b9806ab",
+          "ilustrasi_svg_source_hash": "47f733bcc593c33252dc1ffb56ee935c4f28b2ce6fd886e19510f6958fdd4bbc",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-PYN-08",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "6e7f39241e2b3bf243398077b05fc02779492a89d5028e340120cce97cd7ef2a",
+          "spesifikasi_visual_source_hash": "9eb6696c792df14d9664b089d6d4ebd5c8d7f5b3c7f964fb19ee17fc4d367d23",
+          "ilustrasi_svg_source_hash": "6e7f39241e2b3bf243398077b05fc02779492a89d5028e340120cce97cd7ef2a",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-PYN-09",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "eaefd6a8e256d105cfad4f0024ac497d09deae9e0beecdfa98d1d88de59136d8",
+          "spesifikasi_visual_source_hash": "44e03150960e9c07e21422cb8b17c2447a5ff31e50ecaa3b7ccbe10c17950301",
+          "ilustrasi_svg_source_hash": "eaefd6a8e256d105cfad4f0024ac497d09deae9e0beecdfa98d1d88de59136d8",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-PYN-10",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "287844a6f327bcb5786df83393303cfb4b6b7bee2a633eaabac358510ef70b55",
+          "spesifikasi_visual_source_hash": "c5ef7292bb6d26e233829b45427f18bc3d22ec82dbef62fbef16cd43bc790c06",
+          "ilustrasi_svg_source_hash": "287844a6f327bcb5786df83393303cfb4b6b7bee2a633eaabac358510ef70b55",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-CU-01",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "69f5d6c78bac3671f796e6495afd2bc887cbfdbec59c914e786c5e22c92a6cbc",
+          "spesifikasi_visual_source_hash": "7623f6cc34f793cd491bba3df5b4c999c96932ab952f8d4add5a024a6d5aa31e",
+          "ilustrasi_svg_source_hash": "69f5d6c78bac3671f796e6495afd2bc887cbfdbec59c914e786c5e22c92a6cbc",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-CU-02",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "3e75999942d40c5d2ca15fb4e0b884de6c2e3fbb050afd2d6ba7e6350752be5c",
+          "spesifikasi_visual_source_hash": "802267d96e0b5c4750d6f9f6bbef73f24593b319de4cd071ae0d811c01184e4b",
+          "ilustrasi_svg_source_hash": "3e75999942d40c5d2ca15fb4e0b884de6c2e3fbb050afd2d6ba7e6350752be5c",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-CU-03",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "11704861564429e9754cb916f5bb690f2cadb96eb5432c9f71e40d99297e615d",
+          "spesifikasi_visual_source_hash": "f0b6f9654b1cbe56bcbd8547be6b3ef07246bda0ade12e97e6d141b6fe3f33ae",
+          "ilustrasi_svg_source_hash": "11704861564429e9754cb916f5bb690f2cadb96eb5432c9f71e40d99297e615d",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-CU-04",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "4d7b1a52eff027c5b751348ed86502ffb896902f370a091f8bff7c04f3c9f9e9",
+          "spesifikasi_visual_source_hash": "2fd75f496b6f73792a46b64fd332b3d052123749c5b13cbf0892a8bf11155393",
+          "ilustrasi_svg_source_hash": "4d7b1a52eff027c5b751348ed86502ffb896902f370a091f8bff7c04f3c9f9e9",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-CU-05",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "5d0c8cf52714d9585fad80c3c211912bc02ae89e20780143d2e28f202d3d8863",
+          "spesifikasi_visual_source_hash": "325f5b0dc57f028b7640f23c7905c044c286dec4ba0af47f324e368e6adc3eef",
+          "ilustrasi_svg_source_hash": "5d0c8cf52714d9585fad80c3c211912bc02ae89e20780143d2e28f202d3d8863",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-CU-06",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "8be8e9f7ad7867b033e9e01571656410288e786cbbdec867ae3652bb96421c95",
+          "spesifikasi_visual_source_hash": "36a8ae9502b9e43b3e59a2b313d8b40278b913e32eb080f11d9dc290d2e79693",
+          "ilustrasi_svg_source_hash": "8be8e9f7ad7867b033e9e01571656410288e786cbbdec867ae3652bb96421c95",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-CU-07",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "cdff88c946c00f7f65c980e991bbcdb68742c7df145d1faa7a9a1d3fcd4a33d1",
+          "spesifikasi_visual_source_hash": "e27658bb15ba4668d60fa5cd0a5ae28d088fad94f8caf48506d296abf4fe0935",
+          "ilustrasi_svg_source_hash": "cdff88c946c00f7f65c980e991bbcdb68742c7df145d1faa7a9a1d3fcd4a33d1",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-CU-08",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "1af11f1ff8223ad92abbeedeb353a57e860600268fb99d6df388d14373a726f5",
+          "spesifikasi_visual_source_hash": "fc74d685af228de3069261ac06a2f267f54ef417c59065637bb1fd33e4955663",
+          "ilustrasi_svg_source_hash": "1af11f1ff8223ad92abbeedeb353a57e860600268fb99d6df388d14373a726f5",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-CU-09",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "929a20c278aae5141d185eb8f88f644a38cb8b6df645c3cb92e5ad4d0468442a",
+          "spesifikasi_visual_source_hash": "49bfaab41e8e5bd64d0a7b56f5e023f4d3fddc8ab69703392202affee6e45d63",
+          "ilustrasi_svg_source_hash": "929a20c278aae5141d185eb8f88f644a38cb8b6df645c3cb92e5ad4d0468442a",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM03-I01-CU-10",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "1f0af0e7cacebeba842b0fe918904edd421c1defd3b8672a2dd55c1251e4e170",
+          "spesifikasi_visual_source_hash": "ebcbd957250e5e4a89477cb3a2b6e451dc854b24c777074338d404f47ce39f71",
+          "ilustrasi_svg_source_hash": "1f0af0e7cacebeba842b0fe918904edd421c1defd3b8672a2dd55c1251e4e170",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        }
+      ]
+    },
+    {
+      "indikator_id": "IDR-MTK-C-K6-P.1-KM04-I01",
+      "soal_file": "soal/IDR-MTK-C-K6-P.1-KM04-I01.json",
+      "total_soal": 40,
+      "jumlah_svg_diharapkan": 40,
+      "jenis_counts": {
+        "CU": 10,
+        "DIA": 10,
+        "PGT": 10,
+        "PYN": 10
+      },
+      "audit_semantik": {
+        "status": "LULUS_SUMBER; MENUNGGU_AUDIT_VISUAL_CLAUDE",
+        "soal_diperiksa": 40
+      },
+      "soal": [
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-DIA-01",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "e3187809bdeb3458e267a3f5d494bc0b4ea8a021917e19867cfdd89f003acaca",
+          "spesifikasi_visual_source_hash": "52b7b0ab257056714ef48193f3d2dfbbddc78e3893e9b41fdeb16b9f1ddc7f5a",
+          "ilustrasi_svg_source_hash": "e3187809bdeb3458e267a3f5d494bc0b4ea8a021917e19867cfdd89f003acaca",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-DIA-02",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "268caf6c8b4d88673f891991c0bc56d263cdd721aaed01b20a251b3e5855c645",
+          "spesifikasi_visual_source_hash": "e5ac8e04191ed2529b16113c6ada66bd454b8b7bd68393b439e5345521fa5e40",
+          "ilustrasi_svg_source_hash": "268caf6c8b4d88673f891991c0bc56d263cdd721aaed01b20a251b3e5855c645",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-DIA-03",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "a79d1819a4f25ab92e4d33276ffc2a12e826fe5ded78e63b5930a9cc07ea5243",
+          "spesifikasi_visual_source_hash": "9efd74871e004426a81e28b44dd6b680d750fb6218f02aff1e64b62eeb946ffa",
+          "ilustrasi_svg_source_hash": "a79d1819a4f25ab92e4d33276ffc2a12e826fe5ded78e63b5930a9cc07ea5243",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-DIA-04",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "81e4100d406b6c875250625831dd7633276830e24210c66c3467e7405c89b41d",
+          "spesifikasi_visual_source_hash": "510bcc9a8494d67d0127a48e224f94e1caa5882583bc15f1f66727d45be0d7b3",
+          "ilustrasi_svg_source_hash": "81e4100d406b6c875250625831dd7633276830e24210c66c3467e7405c89b41d",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-DIA-05",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "e6989d7ed28432087ed7eb950161c06712cbedce3bc0e1a468ab4b4627af97b5",
+          "spesifikasi_visual_source_hash": "11d55a9cb75cba0c6fcb25ec1d7723995f325c8bfedc1a2a0fdf11e00956b277",
+          "ilustrasi_svg_source_hash": "e6989d7ed28432087ed7eb950161c06712cbedce3bc0e1a468ab4b4627af97b5",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-DIA-06",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "61734bde4296c42c25940176fee81e1a620395833e365a77a590f4912cdbad05",
+          "spesifikasi_visual_source_hash": "ce0592a56478c0039ffffb3fafef0c38936eb8c5b4305e2b6ef45aa9b664adb3",
+          "ilustrasi_svg_source_hash": "61734bde4296c42c25940176fee81e1a620395833e365a77a590f4912cdbad05",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-DIA-07",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "59a43c4dcbfbe67c58cc54d862ca3f083d119b79bc7bbf6ecd7e53253aefbcc6",
+          "spesifikasi_visual_source_hash": "061d2eb8cd0eede2e7bca64074cc74b0c4860e3efb14f459f8ecd1658b4932eb",
+          "ilustrasi_svg_source_hash": "59a43c4dcbfbe67c58cc54d862ca3f083d119b79bc7bbf6ecd7e53253aefbcc6",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-DIA-08",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "2aac7d489e5ba5479a996543b33283a0b4e8525995c830c0ec9f9afb38ccfb1b",
+          "spesifikasi_visual_source_hash": "c07543c29a30e9b2f2eea89b819131453d9b520e477538845bedb2a5ae29dee6",
+          "ilustrasi_svg_source_hash": "2aac7d489e5ba5479a996543b33283a0b4e8525995c830c0ec9f9afb38ccfb1b",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-DIA-09",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "33b3d5434f4035f5243514c9a751b233de4ad21e39cf050deff4fc6ceef7ae43",
+          "spesifikasi_visual_source_hash": "dab14ab50ef870e008c06a5f328980ec11c527700cff6cfb1a9ca9ccb5308099",
+          "ilustrasi_svg_source_hash": "33b3d5434f4035f5243514c9a751b233de4ad21e39cf050deff4fc6ceef7ae43",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-DIA-10",
+          "jenis": "DIA",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "31b03fb31da74045a411eaa82e83e0920e32e67aaf67ce1cc9aa1042fd42b361",
+          "spesifikasi_visual_source_hash": "5d0117cfbe43ed24ff7b4511055ffeac806ac31eb3204be9ea9096a690020e58",
+          "ilustrasi_svg_source_hash": "31b03fb31da74045a411eaa82e83e0920e32e67aaf67ce1cc9aa1042fd42b361",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-PGT-01",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "15d699f70a47b3b6dd796bafc25118fd9e7b731628ab81bb2ad12cf2aeb49d9c",
+          "spesifikasi_visual_source_hash": "772f272e3d1f1404a83e47f4648288166b7c40f8a9af28c2c2cee91a6f04ccfd",
+          "ilustrasi_svg_source_hash": "15d699f70a47b3b6dd796bafc25118fd9e7b731628ab81bb2ad12cf2aeb49d9c",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-PGT-02",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "3889529a8502cd2aa15f4f4176f9ca181297b79c982dae47fdd3bb3f7ecd540e",
+          "spesifikasi_visual_source_hash": "dab42d2595932c35ac9db982443806afe5ed00b65c4f6d10946fd498056a32a1",
+          "ilustrasi_svg_source_hash": "3889529a8502cd2aa15f4f4176f9ca181297b79c982dae47fdd3bb3f7ecd540e",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-PGT-03",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "53fb9326dfa5639d322179d4af92af962533ddd8d104f2ac8d23d8161fb7a925",
+          "spesifikasi_visual_source_hash": "93af21d350aba983365efc54b4d694b480da81eadcfa78d5fb4371da49c8d835",
+          "ilustrasi_svg_source_hash": "53fb9326dfa5639d322179d4af92af962533ddd8d104f2ac8d23d8161fb7a925",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-PGT-04",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "699dfb9676f862289b14695c2dcbe756adf590dbb84dc3920fb699d754149bad",
+          "spesifikasi_visual_source_hash": "d1736ca87d2ecb00735b99df205a727c4ec010c07804818fef860510770fd698",
+          "ilustrasi_svg_source_hash": "699dfb9676f862289b14695c2dcbe756adf590dbb84dc3920fb699d754149bad",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-PGT-05",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "4887fd9488eeb4c1cc1a38434b53f9ccc524851ba61a7864d1a7ddfa14268f92",
+          "spesifikasi_visual_source_hash": "5db59a2af7d0541bfde69ffe751b80d4e3b6d90ae059e8c90c15fa85048ab6a5",
+          "ilustrasi_svg_source_hash": "4887fd9488eeb4c1cc1a38434b53f9ccc524851ba61a7864d1a7ddfa14268f92",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-PGT-06",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "558b65c2727f635eef8df008fe791520c6c5d5dbd4a1aa84f2fbd03d7338202e",
+          "spesifikasi_visual_source_hash": "5396e32f481f882040f860ba43bdda029a5cdf0c8a53448c27ec9349338084f7",
+          "ilustrasi_svg_source_hash": "558b65c2727f635eef8df008fe791520c6c5d5dbd4a1aa84f2fbd03d7338202e",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-PGT-07",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "287bc567a605cba7c52f6e613f3d07c0cb0271bc0ad118698d463173a930e56d",
+          "spesifikasi_visual_source_hash": "e7ace9d68b85e8b78869eda297e3de674e990141b948d59d31a22eb18837ab62",
+          "ilustrasi_svg_source_hash": "287bc567a605cba7c52f6e613f3d07c0cb0271bc0ad118698d463173a930e56d",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-PGT-08",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "cc505c5693310b02e10a953b65ed69b7b8c6594a04063c1ded9bdaa270b3c9e8",
+          "spesifikasi_visual_source_hash": "6c30b2f0462f5c0e9561069d0c7bbb8cf93601a1935ebf7c3cbafada5839bfa5",
+          "ilustrasi_svg_source_hash": "cc505c5693310b02e10a953b65ed69b7b8c6594a04063c1ded9bdaa270b3c9e8",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-PGT-09",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "f0c8150f68ca6620f42a17b7d388cbf2109a3ba460c42c51281a9e7c1954e3c1",
+          "spesifikasi_visual_source_hash": "b40257c059914eb119e43353f06d94147de4227a06ada199a69222523155c4a4",
+          "ilustrasi_svg_source_hash": "f0c8150f68ca6620f42a17b7d388cbf2109a3ba460c42c51281a9e7c1954e3c1",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-PGT-10",
+          "jenis": "PGT",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "737f6788b7b76e2fb8dc27494b6322056158a619e1b7f23d46c943c75d73ee9d",
+          "spesifikasi_visual_source_hash": "40065b0146e6f85985e88e451f75c8c86d293dff274fff69133e88ea674d46d4",
+          "ilustrasi_svg_source_hash": "737f6788b7b76e2fb8dc27494b6322056158a619e1b7f23d46c943c75d73ee9d",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-PYN-01",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "2042e268b23761541ac49272609151a06f8182afaf4f799c1091ef8d7f4e2b39",
+          "spesifikasi_visual_source_hash": "11b9948dd5fba8876298cbeb42fe563dfd44b4a69e742faaf0e089e95882e0dc",
+          "ilustrasi_svg_source_hash": "2042e268b23761541ac49272609151a06f8182afaf4f799c1091ef8d7f4e2b39",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-PYN-02",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "34d23c45342c7f177f515f684961616ec71b3cae0a25bbf53899d0cae1f5254c",
+          "spesifikasi_visual_source_hash": "d903762dab4f3f7801921295f17e74f7543e2c70cad8be6a4fb8689646a5063e",
+          "ilustrasi_svg_source_hash": "34d23c45342c7f177f515f684961616ec71b3cae0a25bbf53899d0cae1f5254c",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-PYN-03",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "940e00c6d5c4e0d41bb4f1cb885ad9c7435c81b50f1006aa006452fc8f27b411",
+          "spesifikasi_visual_source_hash": "3e6c944b5b14e38a16ba34ed02946c11dbe4d7c8e286b4ba53af898af93d8001",
+          "ilustrasi_svg_source_hash": "940e00c6d5c4e0d41bb4f1cb885ad9c7435c81b50f1006aa006452fc8f27b411",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-PYN-04",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "7aaecb725a07720f99b085cc3bb51292a4572c2bb54960f9021ca39e3770633f",
+          "spesifikasi_visual_source_hash": "94cd460a7613cea4f82d6906230c1d00e9a7c5919a76b17fb5be26d9ccd7ce77",
+          "ilustrasi_svg_source_hash": "7aaecb725a07720f99b085cc3bb51292a4572c2bb54960f9021ca39e3770633f",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-PYN-05",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "8fd9768d30023c3454c50245570ce09368f6985998d712ce824b2416fff13540",
+          "spesifikasi_visual_source_hash": "e49a331cd39b896e54ddbc0eb138bfd224206fae2a140288b56753df36a8c660",
+          "ilustrasi_svg_source_hash": "8fd9768d30023c3454c50245570ce09368f6985998d712ce824b2416fff13540",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-PYN-06",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "842d213c9e4825f34a50146eb118f2eda8b5b0546d7713ff0f93120773646c09",
+          "spesifikasi_visual_source_hash": "6ffbe4d197f4a112dfb535a94e8ee6e58c6ea62ba69fd54c34361a9f7e2bca49",
+          "ilustrasi_svg_source_hash": "842d213c9e4825f34a50146eb118f2eda8b5b0546d7713ff0f93120773646c09",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-PYN-07",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "d06b7b6a9926babe356037af2bedba746cff289206b3dcea7b5d9e3a9eb42452",
+          "spesifikasi_visual_source_hash": "48439dd29a05912981192bd70a116c3f40d985b3acecc47bfa33ffc6a72242d6",
+          "ilustrasi_svg_source_hash": "d06b7b6a9926babe356037af2bedba746cff289206b3dcea7b5d9e3a9eb42452",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-PYN-08",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "5f813152a41b3d97c11c9ac9d5c030e641e4e19d931fbdaf425b0dd5fe4214f4",
+          "spesifikasi_visual_source_hash": "b62e32de6400acad2f477122443b19a8b534f2e70d7cb9658f46665986d61720",
+          "ilustrasi_svg_source_hash": "5f813152a41b3d97c11c9ac9d5c030e641e4e19d931fbdaf425b0dd5fe4214f4",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-PYN-09",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "6666b910199b0b662686dafdd95d7398eb4f08093b67eae17081a24be9ecaee9",
+          "spesifikasi_visual_source_hash": "8588b15d5e0ba34034d79adb36e87494ba30965abd962073bc3114f3f05ad7eb",
+          "ilustrasi_svg_source_hash": "6666b910199b0b662686dafdd95d7398eb4f08093b67eae17081a24be9ecaee9",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-PYN-10",
+          "jenis": "PYN",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "2985bcbb8f41fc6f86640ab0c09b610328e152bf10b71868799e65d80a55f23d",
+          "spesifikasi_visual_source_hash": "fe3ed30ebdc593977c092346819d29df5e549c830fcc6269979983566d2493a5",
+          "ilustrasi_svg_source_hash": "2985bcbb8f41fc6f86640ab0c09b610328e152bf10b71868799e65d80a55f23d",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-CU-01",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "e4d074642c6fdf74fa8c17fd45a1eaddd1241e955b9b4784a71979d9a1277c28",
+          "spesifikasi_visual_source_hash": "a5c272d17d7e9da72ed41de5e220f7f7bab881d34e0be9cd2f511174fa387835",
+          "ilustrasi_svg_source_hash": "e4d074642c6fdf74fa8c17fd45a1eaddd1241e955b9b4784a71979d9a1277c28",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-CU-02",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "2e9f6b59b79523f67940b36d8e96ccd1cf1f68ea4c905f95c1ba7ffec829a973",
+          "spesifikasi_visual_source_hash": "bb3de1808b3dc8c31bf70ce2f22885c3f5736e2194274ccd8267883b83c9b554",
+          "ilustrasi_svg_source_hash": "2e9f6b59b79523f67940b36d8e96ccd1cf1f68ea4c905f95c1ba7ffec829a973",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-CU-03",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "c94497d5630d6e8e51777dd053ef1dbf17d66e4ee243d5ed64cbe35fd2b2d776",
+          "spesifikasi_visual_source_hash": "8a6618b137504d25661dbcb3c48418e1f4d2928307e0048c32c6b876c1b8de9b",
+          "ilustrasi_svg_source_hash": "c94497d5630d6e8e51777dd053ef1dbf17d66e4ee243d5ed64cbe35fd2b2d776",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-CU-04",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "58a8ccd472d1b0e24835f5f4ca67c7a5d80474497ee44323ad56cfd6834d507a",
+          "spesifikasi_visual_source_hash": "f52e0ed7ccee83a9a56851a03dd65171ba653727178edfb0a6e42c18766c875c",
+          "ilustrasi_svg_source_hash": "58a8ccd472d1b0e24835f5f4ca67c7a5d80474497ee44323ad56cfd6834d507a",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-CU-05",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "c16f33b724addd606bb3da0ae3d97eba109e4ae4c2005835cf57b801714d2d03",
+          "spesifikasi_visual_source_hash": "818603aacaa3073eb59a29e20b20af281d38939dace5c0929acbe2c0aebc2b59",
+          "ilustrasi_svg_source_hash": "c16f33b724addd606bb3da0ae3d97eba109e4ae4c2005835cf57b801714d2d03",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-CU-06",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "a01bd4388219e62aba1c03ea82b09ea89ff191b90c971ae933f8ca723ea86cb0",
+          "spesifikasi_visual_source_hash": "bb3355820901ec66ac0fa9ce8e30afdca39060089582de48997aa56eba4ecccf",
+          "ilustrasi_svg_source_hash": "a01bd4388219e62aba1c03ea82b09ea89ff191b90c971ae933f8ca723ea86cb0",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-CU-07",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "8609b9cfba1b6eaf98b1a879f3fba4ac9eef2683f50e66b5e90e82c1512979cb",
+          "spesifikasi_visual_source_hash": "3774c2a9e09b0c2223b66eab43b1457e7ce23783ae670cb8e744ffe59a439f1f",
+          "ilustrasi_svg_source_hash": "8609b9cfba1b6eaf98b1a879f3fba4ac9eef2683f50e66b5e90e82c1512979cb",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-CU-08",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "de4a98534dbb39a0252b41dfe3b06cc516de7f891bc7a5ccbbe267e1da81509e",
+          "spesifikasi_visual_source_hash": "d7cfef817a3a6c493c82afcb017668a9370bd8c530e15c5f83d42fb840ce1148",
+          "ilustrasi_svg_source_hash": "de4a98534dbb39a0252b41dfe3b06cc516de7f891bc7a5ccbbe267e1da81509e",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-CU-09",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "d811aa6f9f76d436e37d72abb9bad7793677725614c6bd68eb37d6b4540ef39b",
+          "spesifikasi_visual_source_hash": "e20152b44e7cbf939dfb8151a8b79243a0a5f27d4fef755da539d010075f85c7",
+          "ilustrasi_svg_source_hash": "d811aa6f9f76d436e37d72abb9bad7793677725614c6bd68eb37d6b4540ef39b",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K6-P.1-KM04-I01-CU-10",
+          "jenis": "CU",
+          "status_visual": "PERLU_DITINJAU",
+          "prompt_gambar_hash": "8a3c5881b3d7b36306c7aaf327843b3eeb6436ad1bc53fc08c8c8e054af5f057",
+          "spesifikasi_visual_source_hash": "ac9a243f13622ab3fd8844180af88b88dd1bb07e3ce46806d6f2501fc0478154",
+          "ilustrasi_svg_source_hash": "8a3c5881b3d7b36306c7aaf327843b3eeb6436ad1bc53fc08c8c8e054af5f057",
+          "svg_ada": true,
+          "jumlah_svg_diharapkan": 1
+        }
+      ]
+    }
+  ]
+}
