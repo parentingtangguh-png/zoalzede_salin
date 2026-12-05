@@ -7,21 +7,21 @@
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-DIA-01",
       "jenis": "DIA",
       "no": 1,
-      "teks": "2/5 × 2 = ___",
-      "pertanyaan": "Apa hasil dari perkalian tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "4/5",
-      "panduan": "Tampilkan: 2/5 × 2. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "2 ÷ 2/5 = ___",
+      "pertanyaan": "Apa hasil dari pembagian tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "5",
+      "panduan": "Tampilkan: 2 ÷ 2/5. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2/5 × 2 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2 ÷ 2/5 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 4/5.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 5.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 2/5 × 2 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "6f63279b5756b81c9cef9c8dda8415452a8cd9bc6bf90f170cb6798f61bf9a8e",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 2 ÷ 2/5 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "916bbb1879731344d9ac13cfa7fa13b7ff2565e5337ab803e4362e73dbb59018",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -37,9 +37,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "2/5 × 2 = ___"
+          "teks": "2 ÷ 2/5 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2/5 × 2 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2 ÷ 2/5 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -47,28 +47,28 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "4ce9d02da05a77dfb377826c6021fc2adecb6be31ae5e6e85db93a5a8abdc5a9"
+        "source_hash": "d1fafc25566d7a57e5fc97c4cf8cfb78c37d650e459ca9922430c07d0a6a6dd0"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-DIA-02",
       "jenis": "DIA",
       "no": 2,
-      "teks": "5/8 × 10 = ___",
-      "pertanyaan": "Apa hasil dari perkalian tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "6 1/4",
-      "panduan": "Tampilkan: 5/8 × 10. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "10 ÷ 5/8 = ___",
+      "pertanyaan": "Apa hasil dari pembagian tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "16",
+      "panduan": "Tampilkan: 10 ÷ 5/8. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 5/8 × 10 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 10 ÷ 5/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 6 1/4.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 16.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 5/8 × 10 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "5e0b6f8f17220b75716e2ddf46be85addc2246438f742b5da420f31508548977",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 10 ÷ 5/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "501c3214f6d40239d294d333abe4b210b756bb567393383dc3e12521af936383",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -84,9 +84,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "5/8 × 10 = ___"
+          "teks": "10 ÷ 5/8 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 5/8 × 10 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 10 ÷ 5/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -94,28 +94,28 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "8f4135da0dc1618da1ed333a42605d6ce395408fa29458396e0ee2fd4a0da858"
+        "source_hash": "436152b0acb93e1021161eec59b5c9fdfd4fec2a448f162cd04b724632c173e4"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-DIA-03",
       "jenis": "DIA",
       "no": 3,
-      "teks": "1/2 × 2 = ___",
-      "pertanyaan": "Apa hasil dari perkalian tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "1",
-      "panduan": "Tampilkan: 1/2 × 2. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "2 ÷ 1/2 = ___",
+      "pertanyaan": "Apa hasil dari pembagian tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "4",
+      "panduan": "Tampilkan: 2 ÷ 1/2. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 1/2 × 2 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2 ÷ 1/2 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 1.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 4.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 1/2 × 2 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "158ab4e8410b52b4f4941b03d15c6bad2c3035865d057605c414a682c19e50f8",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 2 ÷ 1/2 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d42a378efd3c2aa2588978f45f5cb8d8587fe2b2933ca40b569bbac79e882483",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -131,9 +131,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "1/2 × 2 = ___"
+          "teks": "2 ÷ 1/2 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 1/2 × 2 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2 ÷ 1/2 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -141,28 +141,28 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "ea6cfe0ddaeb0909777ea7a121f28a36bbe38ad58160efa8a858406077f45e14"
+        "source_hash": "2d409eb26d76c7f7bb299ba3e58ea1ff925e583a81cb9c0742baa9c6663877f1"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-DIA-04",
       "jenis": "DIA",
       "no": 4,
-      "teks": "1/2 × 3 = ___",
-      "pertanyaan": "Apa hasil dari perkalian tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "1 1/2",
-      "panduan": "Tampilkan: 1/2 × 3. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "3 ÷ 1/2 = ___",
+      "pertanyaan": "Apa hasil dari pembagian tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "6",
+      "panduan": "Tampilkan: 3 ÷ 1/2. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 1/2 × 3 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 3 ÷ 1/2 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 1 1/2.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 6.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 1/2 × 3 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3c6f03f04bdd803539eec00557cbade2d2fffc3cb620860300841dcb4f1d45ae",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 3 ÷ 1/2 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3b4fc5606ede386674b2976bc9e846d80965e75bc8f69e5b9fd685cfb34f3e3f",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -178,9 +178,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "1/2 × 3 = ___"
+          "teks": "3 ÷ 1/2 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 1/2 × 3 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 3 ÷ 1/2 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -188,28 +188,28 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "4bbb4348af4a4fb56765ba4b1ddd31ac80bf76cfab50c09c8e17fdbda12088db"
+        "source_hash": "09d1daa4ff099ebb277edff2fab1341b98f7fe8844ce0abf2c72dd05c5360214"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-DIA-05",
       "jenis": "DIA",
       "no": 5,
-      "teks": "5/8 × 7 = ___",
-      "pertanyaan": "Apa hasil dari perkalian tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "4 3/8",
-      "panduan": "Tampilkan: 5/8 × 7. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "7 ÷ 5/8 = ___",
+      "pertanyaan": "Apa hasil dari pembagian tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "11 1/5",
+      "panduan": "Tampilkan: 7 ÷ 5/8. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 5/8 × 7 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 7 ÷ 5/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 4 3/8.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 11 1/5.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 5/8 × 7 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ddb4802d1a76a6b0911e5aeef2aba7ad74b2eceded00db12f4c5721dcf423f34",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 7 ÷ 5/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0cf50216e8266dc7758ac76e33e6b0cfba8acb46b2fd168db07f987fa3d62c62",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -225,9 +225,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "5/8 × 7 = ___"
+          "teks": "7 ÷ 5/8 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 5/8 × 7 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 7 ÷ 5/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -235,28 +235,28 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "d7f1142eaac433c518c1ca91d06f8404897b1d291be50b4b5424df72ed3f39ee"
+        "source_hash": "03b52e06c2b5bc053f769cca9b1ebc1f47e2d739ca212b8f449ee0ba8b835d29"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-DIA-06",
       "jenis": "DIA",
       "no": 6,
-      "teks": "3/8 × 3 = ___",
-      "pertanyaan": "Apa hasil dari perkalian tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "1 1/8",
-      "panduan": "Tampilkan: 3/8 × 3. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "3 ÷ 3/8 = ___",
+      "pertanyaan": "Apa hasil dari pembagian tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "8",
+      "panduan": "Tampilkan: 3 ÷ 3/8. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 3/8 × 3 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 3 ÷ 3/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 1 1/8.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 8.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 3/8 × 3 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "24d8b7e2b6da6e0821b936dc7de87bccc6366379e77845c6b786467addf3f8cb",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 3 ÷ 3/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "438324a0a9a1babab5f316b01d3cfd520ab8b7fa8ce3ecd6675751a4a82ed9ce",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -272,9 +272,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "3/8 × 3 = ___"
+          "teks": "3 ÷ 3/8 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 3/8 × 3 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 3 ÷ 3/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -282,28 +282,28 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "abc7434c443ef8e5bcbfc8ee85cc8f9a16268f35bc1020c14ebb715e1c0644cf"
+        "source_hash": "53ce05d3f8f3979908a2ca5d24105b3f087b244a61294973711a6dc81eb317ff"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-DIA-07",
       "jenis": "DIA",
       "no": 7,
-      "teks": "4/5 × 2 = ___",
-      "pertanyaan": "Apa hasil dari perkalian tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "1 3/5",
-      "panduan": "Tampilkan: 4/5 × 2. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "2 ÷ 4/5 = ___",
+      "pertanyaan": "Apa hasil dari pembagian tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "2 1/2",
+      "panduan": "Tampilkan: 2 ÷ 4/5. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 4/5 × 2 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2 ÷ 4/5 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 1 3/5.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 2 1/2.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 4/5 × 2 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "34ad20228bce4dc979bdd11df401e86e4776846dd1660f34802f9f1e0a967744",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 2 ÷ 4/5 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "50a2cc2ee2d9f288cd105fe5023e292dd266b9f132a5b49ba9f1a986447ba1d0",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -319,9 +319,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "4/5 × 2 = ___"
+          "teks": "2 ÷ 4/5 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 4/5 × 2 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2 ÷ 4/5 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -329,28 +329,28 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "41c3112c5940049dfc4bc1a2cbf6344c2468d6164239638e00217e0c158da932"
+        "source_hash": "6904cbc246880c527f4b61742d8617ce66c2bf7a6b244a98a5ca2f6de3b5d992"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-DIA-08",
       "jenis": "DIA",
       "no": 8,
-      "teks": "2/5 × 9 = ___",
-      "pertanyaan": "Apa hasil dari perkalian tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "3 3/5",
-      "panduan": "Tampilkan: 2/5 × 9. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "9 ÷ 2/5 = ___",
+      "pertanyaan": "Apa hasil dari pembagian tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "22 1/2",
+      "panduan": "Tampilkan: 9 ÷ 2/5. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2/5 × 9 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 9 ÷ 2/5 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 3 3/5.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 22 1/2.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 2/5 × 9 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "aafab602d0cb66db704033f677f8069d7b5f10b92136ba7fde0d38a92ef1322e",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 9 ÷ 2/5 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "ad622c3b9a5db03db94d83f79f821b2c976925c4000bdb83f1e960caf6b273f2",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -366,9 +366,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "2/5 × 9 = ___"
+          "teks": "9 ÷ 2/5 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2/5 × 9 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 9 ÷ 2/5 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -376,28 +376,28 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "2058f9d501171358539d3c1e43b410ace40a6dadbc843ef2f6fd974d79de3148"
+        "source_hash": "4158076b73f58da8f87edd68f87eb0276a442627e3b3fd4397c0e80101000340"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-DIA-09",
       "jenis": "DIA",
       "no": 9,
-      "teks": "5/8 × 2 = ___",
-      "pertanyaan": "Apa hasil dari perkalian tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "1 1/4",
-      "panduan": "Tampilkan: 5/8 × 2. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "2 ÷ 5/8 = ___",
+      "pertanyaan": "Apa hasil dari pembagian tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "3 1/5",
+      "panduan": "Tampilkan: 2 ÷ 5/8. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 5/8 × 2 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2 ÷ 5/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 1 1/4.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 3 1/5.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 5/8 × 2 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "54499c4e3fe5e19f30f4dd2f251fdea1c57c251919d32fc272a702928649b63d",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 2 ÷ 5/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "04f5af5680464bff7e6c6f3ebf4474db28b9ccd1e46c1fdcafa509868e644ced",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -413,9 +413,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "5/8 × 2 = ___"
+          "teks": "2 ÷ 5/8 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 5/8 × 2 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2 ÷ 5/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -423,28 +423,28 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "470e990709e6e8590240602d8166c93807a9be8cdf0b07ef53eab9d6b25ab3ed"
+        "source_hash": "e27f227b93d979b07efe287554e54996f958a9a3b1b1df7683d7e69e8c47b70a"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-DIA-10",
       "jenis": "DIA",
       "no": 10,
-      "teks": "3/8 × 6 = ___",
-      "pertanyaan": "Apa hasil dari perkalian tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "2 1/4",
-      "panduan": "Tampilkan: 3/8 × 6. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "6 ÷ 3/8 = ___",
+      "pertanyaan": "Apa hasil dari pembagian tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "16",
+      "panduan": "Tampilkan: 6 ÷ 3/8. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 3/8 × 6 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 6 ÷ 3/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 2 1/4.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 16.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 3/8 × 6 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "16af37f9550605ea25c813faa827c79549c6f6eb6507a237d48e9b095782cc80",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 6 ÷ 3/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "adf8f9f30058a1f78b314b90bd61d62be20e6d958d5fc2b9c0a2dbf300b3a657",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -460,9 +460,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "3/8 × 6 = ___"
+          "teks": "6 ÷ 3/8 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 3/8 × 6 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 6 ÷ 3/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -470,29 +470,29 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "0674973806df0ba9a88186b7f62e1c58452b8f39db06794c22a00e80a6791df1"
+        "source_hash": "0bdfb6a9811fa9bc29267c1e62c092d4ebb9a4a122a6159b9085494805fbccc4"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-PGT-01",
       "jenis": "PGT",
       "no": 1,
-      "teks": "3/5 × 6 = ___",
-      "pertanyaan": "Tentukan hasil perkalian tersebut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "3 3/5",
-      "panduan": "Tampilkan: 3/5 × 6. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "6 ÷ 3/5 = ___",
+      "pertanyaan": "Tentukan hasil pembagian tersebut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "10",
+      "panduan": "Tampilkan: 6 ÷ 3/5. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 3/5 × 6 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 6 ÷ 3/5 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 3 3/5.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 10.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 3/5 × 6 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "858e3fd012936219f69f0257cd97555568f31fad0fbd4c98f1133a57d40bf696",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 6 ÷ 3/5 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3c33e17f9374b34d2ee6f507ca9bcc546f546dd352d9017a10a82d0821d43b25",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -508,9 +508,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "3/5 × 6 = ___"
+          "teks": "6 ÷ 3/5 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 3/5 × 6 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 6 ÷ 3/5 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -518,20 +518,20 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "76c89246ae13546a122d03cdb5b003bd4be5446bae8359aa62961773c97c694d"
+        "source_hash": "e7853b737810870ecf0facd17910aca70c3a3657cc9772daf19ae8ac16a5a25e"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-PGT-02",
       "jenis": "PGT",
       "no": 2,
-      "teks": "2/2 × 4 = ___",
-      "pertanyaan": "Tentukan hasil perkalian tersebut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "teks": "4 ÷ 2/2 = ___",
+      "pertanyaan": "Tentukan hasil pembagian tersebut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "4",
-      "panduan": "Tampilkan: 2/2 × 4. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan: 4 ÷ 2/2. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2/2 × 4 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 4 ÷ 2/2 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -539,8 +539,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 2/2 × 4 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "2e404d926223af06cfa73036c02b5a74452f038265813a48784f05596a8ce7b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 4 ÷ 2/2 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "60263ae21ad41bd0f79c2f64a5c5fa4c6f14c14e9034202d39e83aa3006cb597",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -556,9 +556,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "2/2 × 4 = ___"
+          "teks": "4 ÷ 2/2 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2/2 × 4 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 4 ÷ 2/2 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -566,29 +566,29 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "acacf9c1809998e4743ce17ceebc27a84f173a9b2d6acdd5d8f98ba42ff26e89"
+        "source_hash": "dabf71b2ec859ef9f5d1928b3065fdb94d458644ffebfda1866bde0db1a2a69f"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-PGT-03",
       "jenis": "PGT",
       "no": 3,
-      "teks": "3/5 × 3 = ___",
-      "pertanyaan": "Tentukan hasil perkalian tersebut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "1 4/5",
-      "panduan": "Tampilkan: 3/5 × 3. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "3 ÷ 3/5 = ___",
+      "pertanyaan": "Tentukan hasil pembagian tersebut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "5",
+      "panduan": "Tampilkan: 3 ÷ 3/5. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 3/5 × 3 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 3 ÷ 3/5 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 1 4/5.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 5.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 3/5 × 3 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ff1771e9007297daf4038ecdfe91b50b5223213b28e84fd8747030b9278f71ba",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 3 ÷ 3/5 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "5ea3670e72b069bc2bd73d08bf35cf94bba8f6fcf27bbb6c39c81abb5bbd5061",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -604,9 +604,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "3/5 × 3 = ___"
+          "teks": "3 ÷ 3/5 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 3/5 × 3 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 3 ÷ 3/5 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -614,29 +614,29 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "d78f8db838047f73f7f0d6ec1fb1ae197a6f89e1fc7d4b7727beaa028c6cba0e"
+        "source_hash": "066b1956ccab24306a57089b20f46287012305a185c814e66ddf1edea89c0db3"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-PGT-04",
       "jenis": "PGT",
       "no": 4,
-      "teks": "3/5 × 2 = ___",
-      "pertanyaan": "Tentukan hasil perkalian tersebut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "1 1/5",
-      "panduan": "Tampilkan: 3/5 × 2. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "2 ÷ 3/5 = ___",
+      "pertanyaan": "Tentukan hasil pembagian tersebut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "3 1/3",
+      "panduan": "Tampilkan: 2 ÷ 3/5. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 3/5 × 2 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2 ÷ 3/5 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 1 1/5.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 3 1/3.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 3/5 × 2 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "4776c2b29fee3fd4a89c343afb3ac0fabca29aaa258abd2a8b8b1292d9b1acf3",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 2 ÷ 3/5 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "1973d4623358e73b29c54350f8d2acbe3bf0f1398be8cb74173c0a638f5de537",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -652,9 +652,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "3/5 × 2 = ___"
+          "teks": "2 ÷ 3/5 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 3/5 × 2 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2 ÷ 3/5 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -662,29 +662,29 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "27a265bd4fd0df8ce3bf9e8242c7fb605dae7d688139cdd00fc4ed1f422a8d19"
+        "source_hash": "56dee9c586e0e2462b706b897251ee6c5f776c8329553525ebb75edc462558ed"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-PGT-05",
       "jenis": "PGT",
       "no": 5,
-      "teks": "3/8 × 8 = ___",
-      "pertanyaan": "Tentukan hasil perkalian tersebut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "3",
-      "panduan": "Tampilkan: 3/8 × 8. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "8 ÷ 3/8 = ___",
+      "pertanyaan": "Tentukan hasil pembagian tersebut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "21 1/3",
+      "panduan": "Tampilkan: 8 ÷ 3/8. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 3/8 × 8 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 8 ÷ 3/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 3.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 21 1/3.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 3/8 × 8 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "62bd13ace159543ee0adf8069d03b1564b0e14e73007e7eede892fef7b94907f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 8 ÷ 3/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3cd7a489187f2c960b04b25b5f926ac3661a081e42f7232240938f6b93537cc2",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -700,9 +700,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "3/8 × 8 = ___"
+          "teks": "8 ÷ 3/8 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 3/8 × 8 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 8 ÷ 3/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -710,29 +710,29 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "e45c85bd7723063d12aea77ae546530d58ae099e10fc1552408c613d3830ffa6"
+        "source_hash": "fdcf6e9d5a8aa5a09af3befb663ae3f1eae70d8441853ae66ba8773ee1a42b0a"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-PGT-06",
       "jenis": "PGT",
       "no": 6,
-      "teks": "1/3 × 3 = ___",
-      "pertanyaan": "Tentukan hasil perkalian tersebut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "1",
-      "panduan": "Tampilkan: 1/3 × 3. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "3 ÷ 1/3 = ___",
+      "pertanyaan": "Tentukan hasil pembagian tersebut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "9",
+      "panduan": "Tampilkan: 3 ÷ 1/3. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 1/3 × 3 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 3 ÷ 1/3 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 1.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 9.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 1/3 × 3 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "6d5ea755c1a50c73e21f7b732810eded4b5339753488e5ace5f47b9403be5202",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 3 ÷ 1/3 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "db40640894f3bf2498e320b17e0e4706157f85f8db1f9ea9c5367ccf038ca405",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -748,9 +748,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "1/3 × 3 = ___"
+          "teks": "3 ÷ 1/3 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 1/3 × 3 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 3 ÷ 1/3 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -758,29 +758,29 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "921c87ea6b3c5f666e5de61ef25c0276f8e52acbf4e2db32425614a09c7d0875"
+        "source_hash": "393dd416e4be251c69f422358dba52ec93dfb1930dcf113a2585bedbcb81f203"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-PGT-07",
       "jenis": "PGT",
       "no": 7,
-      "teks": "2/5 × 5 = ___",
-      "pertanyaan": "Tentukan hasil perkalian tersebut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "2",
-      "panduan": "Tampilkan: 2/5 × 5. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "5 ÷ 2/5 = ___",
+      "pertanyaan": "Tentukan hasil pembagian tersebut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "12 1/2",
+      "panduan": "Tampilkan: 5 ÷ 2/5. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2/5 × 5 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 5 ÷ 2/5 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 2.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 12 1/2.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 2/5 × 5 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "7d995520531cd4c6902b47cd357565189551778ce1ba233500ece13553282a16",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 5 ÷ 2/5 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a65a7b08ee4a0266c5bb7e6b3ff42440befa9c0cced02bc864972782a25cab0e",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -796,9 +796,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "2/5 × 5 = ___"
+          "teks": "5 ÷ 2/5 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2/5 × 5 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 5 ÷ 2/5 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -806,29 +806,29 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "e0abf5462d6372f77cc2a211f1bca869b7d88016e8dac2641fbacbe966379918"
+        "source_hash": "28615e571a447296f1ae5f68ad56efdc8adbebd8b5fa40a16962cee098b52b72"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-PGT-08",
       "jenis": "PGT",
       "no": 8,
-      "teks": "5/8 × 2 = ___",
-      "pertanyaan": "Tentukan hasil perkalian tersebut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "1 1/4",
-      "panduan": "Tampilkan: 5/8 × 2. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "2 ÷ 5/8 = ___",
+      "pertanyaan": "Tentukan hasil pembagian tersebut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "3 1/5",
+      "panduan": "Tampilkan: 2 ÷ 5/8. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 5/8 × 2 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2 ÷ 5/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 1 1/4.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 3 1/5.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 5/8 × 2 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "54499c4e3fe5e19f30f4dd2f251fdea1c57c251919d32fc272a702928649b63d",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 2 ÷ 5/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "04f5af5680464bff7e6c6f3ebf4474db28b9ccd1e46c1fdcafa509868e644ced",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -844,9 +844,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "5/8 × 2 = ___"
+          "teks": "2 ÷ 5/8 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 5/8 × 2 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2 ÷ 5/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -854,29 +854,29 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "d66707f136aed0040567db1aa606028d8660356e67cc218d57fd8c1fe1900c71"
+        "source_hash": "0a8af395c47d1d4202fd6b6f97497333e0860589dede8b62e252ebb4390f03a2"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-PGT-09",
       "jenis": "PGT",
       "no": 9,
-      "teks": "1/8 × 8 = ___",
-      "pertanyaan": "Tentukan hasil perkalian tersebut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "1",
-      "panduan": "Tampilkan: 1/8 × 8. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "8 ÷ 1/8 = ___",
+      "pertanyaan": "Tentukan hasil pembagian tersebut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "64",
+      "panduan": "Tampilkan: 8 ÷ 1/8. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 1/8 × 8 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 8 ÷ 1/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 1.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 64.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 1/8 × 8 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ec584deb0b34d663f780b0ea9e2497148f9486a52b6bd9d89d05970a8597c9eb",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 8 ÷ 1/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2a4fc4caf71a55cd9d0df53480893e20d7ee2df969807b398b1f2ad2bf2ac7f4",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -892,9 +892,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "1/8 × 8 = ___"
+          "teks": "8 ÷ 1/8 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 1/8 × 8 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 8 ÷ 1/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -902,29 +902,29 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "e77afd7b562fb8fb722a99c32d7a51a71bbe38a894275a53a74006fdbc6ba437"
+        "source_hash": "56fa1d272750ef3bbfc5c327271652b2573b247be1a612a6e4724695edaf1be5"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-PGT-10",
       "jenis": "PGT",
       "no": 10,
-      "teks": "1/3 × 10 = ___",
-      "pertanyaan": "Tentukan hasil perkalian tersebut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "3 1/3",
-      "panduan": "Tampilkan: 1/3 × 10. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "10 ÷ 1/3 = ___",
+      "pertanyaan": "Tentukan hasil pembagian tersebut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "30",
+      "panduan": "Tampilkan: 10 ÷ 1/3. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Perhatikan gambar dan petunjuk dengan seksama. Pikirkan langkah-langkahnya sebelum menjawab.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 1/3 × 10 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 10 ÷ 1/3 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 3 1/3.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 30.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 1/3 × 10 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "2ac308920707257e2f220146c62f91d021ae7b07e5795663704fffdec71ab0f2",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 10 ÷ 1/3 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "38cac983da9232f49ad59ce55d6151c974b7129fd61df29b6a31b1163e92731a",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -940,9 +940,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "1/3 × 10 = ___"
+          "teks": "10 ÷ 1/3 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 1/3 × 10 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 10 ÷ 1/3 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -950,29 +950,29 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "87647dd492a0d0e8430c0bee7d78b6ffd49fef17cfe1a903088638c048911b6c"
+        "source_hash": "d1234e8b1ff34740b00cadcdaf082c2538831a9caf18d3680d887ec4d5c212a3"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-PYN-01",
       "jenis": "PYN",
       "no": 1,
-      "teks": "1/8 × 3 = ___",
-      "pertanyaan": "Hitung hasil perkalian bilangan berikut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "3/8",
-      "panduan": "Tampilkan: 1/8 × 3. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "3 ÷ 1/8 = ___",
+      "pertanyaan": "Hitung hasil pembagian bilangan berikut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "24",
+      "panduan": "Tampilkan: 3 ÷ 1/8. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 1/8 × 3 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 3 ÷ 1/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 3/8.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 24.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 1/8 × 3 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "230467b7221f1fd9700ea7bf7bcdb7cda06e730d86fe18d5d8e399da8d0d33a9",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 3 ÷ 1/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f873aef48da9a3fe9c7cb10852eab5ddda902f5f6c157b860de36e41a1dbb7ec",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -988,9 +988,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "1/8 × 3 = ___"
+          "teks": "3 ÷ 1/8 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 1/8 × 3 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 3 ÷ 1/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -998,29 +998,29 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "9ee40098d37dbabc9874e225e103a45ab0ca58921a6f1a2bf251ebc358f7bfba"
+        "source_hash": "42356a2dc4241cf57264f812cba6dce9ba1e5c30e83caa6aa8c483426204d410"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-PYN-02",
       "jenis": "PYN",
       "no": 2,
-      "teks": "1/4 × 10 = ___",
-      "pertanyaan": "Hitung hasil perkalian bilangan berikut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "2 1/2",
-      "panduan": "Tampilkan: 1/4 × 10. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "10 ÷ 1/4 = ___",
+      "pertanyaan": "Hitung hasil pembagian bilangan berikut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "40",
+      "panduan": "Tampilkan: 10 ÷ 1/4. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 1/4 × 10 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 10 ÷ 1/4 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 2 1/2.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 40.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 1/4 × 10 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "d4b0a88d086c65684be8e0c739db21365ccfd596001b609088d9be1fac897db4",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 10 ÷ 1/4 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "4dba8431c119e79ab2d438a8c2b66955ace6094b5a3537962cff4dc5168ef45f",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1036,9 +1036,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "1/4 × 10 = ___"
+          "teks": "10 ÷ 1/4 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 1/4 × 10 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 10 ÷ 1/4 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1046,29 +1046,29 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "8d21a033637368b835da23c0bea3e08c2bcb691886d3c253efa774bdfe46fc66"
+        "source_hash": "203696dceac9e50ed84a53c0ae711509feffe4d473311f64b74780611a53bf7b"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-PYN-03",
       "jenis": "PYN",
       "no": 3,
-      "teks": "1/5 × 7 = ___",
-      "pertanyaan": "Hitung hasil perkalian bilangan berikut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "1 2/5",
-      "panduan": "Tampilkan: 1/5 × 7. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "7 ÷ 1/5 = ___",
+      "pertanyaan": "Hitung hasil pembagian bilangan berikut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "35",
+      "panduan": "Tampilkan: 7 ÷ 1/5. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 1/5 × 7 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 7 ÷ 1/5 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 1 2/5.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 35.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 1/5 × 7 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "801a9413d95bde4b196fb4c08b6408f41d167fbada1db5800ee4b524fe716c19",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 7 ÷ 1/5 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2b411f2110da47800fbbab04608ba44cdc305bd2ee53771dde3e3e983e0896fd",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1084,9 +1084,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "1/5 × 7 = ___"
+          "teks": "7 ÷ 1/5 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 1/5 × 7 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 7 ÷ 1/5 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1094,29 +1094,29 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "43e46de3f0998432cb575cb6bf04613982b49dbd04208811413b8175ce108c10"
+        "source_hash": "a676dddfd87b4e576a2babd6aee942a3d5caae1dd42ef6ef2b67d32bd423fc39"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-PYN-04",
       "jenis": "PYN",
       "no": 4,
-      "teks": "3/5 × 5 = ___",
-      "pertanyaan": "Hitung hasil perkalian bilangan berikut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "3",
-      "panduan": "Tampilkan: 3/5 × 5. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "5 ÷ 3/5 = ___",
+      "pertanyaan": "Hitung hasil pembagian bilangan berikut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "8 1/3",
+      "panduan": "Tampilkan: 5 ÷ 3/5. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 3/5 × 5 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 5 ÷ 3/5 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 3.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 8 1/3.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 3/5 × 5 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "1301382add417755424509b63f9b6c6cad5e28b9eadd526aa06d649e2f4cab76",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 5 ÷ 3/5 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f255b3e70aa5215d003eaf2ebf0940aab6363cd6ec6e679474cfae191b0d74c0",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1132,9 +1132,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "3/5 × 5 = ___"
+          "teks": "5 ÷ 3/5 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 3/5 × 5 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 5 ÷ 3/5 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1142,29 +1142,29 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "873639b2560c1eef7d368785a9058507e00c1de4abe308816e17fcfc80c6237a"
+        "source_hash": "08922ba14ebd44d847fb722b98881fb2152cf6ec0d3effd976db9713d0187c7c"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-PYN-05",
       "jenis": "PYN",
       "no": 5,
-      "teks": "7/8 × 4 = ___",
-      "pertanyaan": "Hitung hasil perkalian bilangan berikut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "3 1/2",
-      "panduan": "Tampilkan: 7/8 × 4. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "4 ÷ 7/8 = ___",
+      "pertanyaan": "Hitung hasil pembagian bilangan berikut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "4 4/7",
+      "panduan": "Tampilkan: 4 ÷ 7/8. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 7/8 × 4 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 4 ÷ 7/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 3 1/2.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 4 4/7.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 7/8 × 4 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "1027d61cd8a3aab4b4ac31bedf75279ac07e1f39dede70dad73adf8f81a767c1",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 4 ÷ 7/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2ac0eb8994dcb8490151cf35e37224b76b169fea408cd697d9448a7ec283ba26",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1180,9 +1180,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "7/8 × 4 = ___"
+          "teks": "4 ÷ 7/8 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 7/8 × 4 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 4 ÷ 7/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1190,29 +1190,29 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "a8c324795b12f1d732e5fc49e878916dd83f43bdb3c861fdf0ccf23e3c1ff628"
+        "source_hash": "b9cc1db9cf41d1af99ba246b6985960ca329b5892f8e578b329019ea2e2ffb70"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-PYN-06",
       "jenis": "PYN",
       "no": 6,
-      "teks": "3/4 × 8 = ___",
-      "pertanyaan": "Hitung hasil perkalian bilangan berikut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "6",
-      "panduan": "Tampilkan: 3/4 × 8. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "8 ÷ 3/4 = ___",
+      "pertanyaan": "Hitung hasil pembagian bilangan berikut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "10 2/3",
+      "panduan": "Tampilkan: 8 ÷ 3/4. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 3/4 × 8 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 8 ÷ 3/4 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 6.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 10 2/3.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 3/4 × 8 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "86ea6030094180462be60619c808b6c10b2e14d035d5630444da66af2e5eb186",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 8 ÷ 3/4 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f5b98ecf5d83cecb40458e3c853c63966f7923df032ade653473a4b31e160256",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1228,9 +1228,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "3/4 × 8 = ___"
+          "teks": "8 ÷ 3/4 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 3/4 × 8 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 8 ÷ 3/4 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1238,29 +1238,29 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "2fd012d25c8bd0814e221bc1607a76630c35bc83edd842ba28ca3dd1a657581a"
+        "source_hash": "a4924b81abd892a22aa7f8f3a46f9562f1dab033c56bc589b1599441dc083e67"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-PYN-07",
       "jenis": "PYN",
       "no": 7,
-      "teks": "5/8 × 4 = ___",
-      "pertanyaan": "Hitung hasil perkalian bilangan berikut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "2 1/2",
-      "panduan": "Tampilkan: 5/8 × 4. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "4 ÷ 5/8 = ___",
+      "pertanyaan": "Hitung hasil pembagian bilangan berikut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "6 2/5",
+      "panduan": "Tampilkan: 4 ÷ 5/8. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 5/8 × 4 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 4 ÷ 5/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 2 1/2.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 6 2/5.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 5/8 × 4 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "44f9c7bac396e351d86bfbccf8fe61a4d9c506ff359a49a74d2f51f06d6669d5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 4 ÷ 5/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f50d0c4b2048058888ec5a7895349eaeca1bd932aa1daefc6cec37d34083aff6",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1276,9 +1276,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "5/8 × 4 = ___"
+          "teks": "4 ÷ 5/8 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 5/8 × 4 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 4 ÷ 5/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1286,29 +1286,29 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "2c8c85f9bf2afbed2f44e84fca5439fc82cf60124321b178d9a84ab3e98c2778"
+        "source_hash": "df15ba7c52c2553f128b61adb6f988473434be1084c2557e156c73dfcb795784"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-PYN-08",
       "jenis": "PYN",
       "no": 8,
-      "teks": "7/8 × 5 = ___",
-      "pertanyaan": "Hitung hasil perkalian bilangan berikut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "4 3/8",
-      "panduan": "Tampilkan: 7/8 × 5. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "5 ÷ 7/8 = ___",
+      "pertanyaan": "Hitung hasil pembagian bilangan berikut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "5 5/7",
+      "panduan": "Tampilkan: 5 ÷ 7/8. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 7/8 × 5 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 5 ÷ 7/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 4 3/8.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 5 5/7.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 7/8 × 5 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "44c0ab4d782375d599cf7e0428fd585bf06f34722527d17d8140b944af7f7fd2",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 5 ÷ 7/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fc7e1ee5142bdafe3060c2c357162687940cc5b75de3e2bfd1275058ef195cda",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1324,9 +1324,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "7/8 × 5 = ___"
+          "teks": "5 ÷ 7/8 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 7/8 × 5 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 5 ÷ 7/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1334,29 +1334,29 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "381ef2c8f57b0fb44cf97bff2acce52d8764ca16ec1c4e709d9c5d4e4fef368c"
+        "source_hash": "10cdc06710d670b6cc8fba48c190705dfdf9c26dbae40358a7d9f4401d795e7d"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-PYN-09",
       "jenis": "PYN",
       "no": 9,
-      "teks": "1/2 × 4 = ___",
-      "pertanyaan": "Hitung hasil perkalian bilangan berikut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "2",
-      "panduan": "Tampilkan: 1/2 × 4. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "4 ÷ 1/2 = ___",
+      "pertanyaan": "Hitung hasil pembagian bilangan berikut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "8",
+      "panduan": "Tampilkan: 4 ÷ 1/2. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 1/2 × 4 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 4 ÷ 1/2 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 2.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 8.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 1/2 × 4 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "63c24091c5ab9026a720ac44be1efe4bd2289dec68b1f7d40cfc4c28e328b715",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 4 ÷ 1/2 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "60f3f7b7ebcac9f95b00b3eb1ced43913aafdeb5ac2db5f239898ce4a2ce0fbc",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1372,9 +1372,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "1/2 × 4 = ___"
+          "teks": "4 ÷ 1/2 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 1/2 × 4 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 4 ÷ 1/2 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1382,29 +1382,29 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "90bab179e72c3c6ce8414313e91acbe16a5240c3928d61fec3f88179d2af846b"
+        "source_hash": "6260b2522a0578785f2fde69e8e94d1af3d6dd401b54a25f349a0f12c838f49e"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-PYN-10",
       "jenis": "PYN",
       "no": 10,
-      "teks": "4/5 × 10 = ___",
-      "pertanyaan": "Hitung hasil perkalian bilangan berikut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "8",
-      "panduan": "Tampilkan: 4/5 × 10. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "10 ÷ 4/5 = ___",
+      "pertanyaan": "Hitung hasil pembagian bilangan berikut. Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "12 1/2",
+      "panduan": "Tampilkan: 10 ÷ 4/5. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Konsep yang baru kamu pelajari ini digunakan dalam kehidupan sehari-hari. Coba perhatikan di mana kamu bisa menemukan konsep ini di sekitarmu!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 4/5 × 10 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 10 ÷ 4/5 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 8.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 12 1/2.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 4/5 × 10 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "68edbf4b7e64ec0dbd239ffc465d0e0e18c9955cb88ec0919fca6803ffb08015",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 10 ÷ 4/5 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c5a1a49a1954132235149d2c4e6300fa500b0aa544e393049669a3774fdf31a0",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1420,9 +1420,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "4/5 × 10 = ___"
+          "teks": "10 ÷ 4/5 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 4/5 × 10 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 10 ÷ 4/5 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1430,28 +1430,28 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "fce6828b86769a565b3c9f7083534a68618f15c09f90dbafb24b637d8d4b73c6"
+        "source_hash": "8ea002c243fbaf11426cc6e1605c52f0882c67c443b771a4af08becc94d0ed7c"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-CU-01",
       "jenis": "CU",
       "no": 1,
-      "teks": "2/3 × 5 = ___",
-      "pertanyaan": "Berapa hasil perkalian pecahan tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "3 1/3",
-      "panduan": "Tampilkan: 2/3 × 5. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "5 ÷ 2/3 = ___",
+      "pertanyaan": "Berapa hasil pembagian bilangan asli dengan pecahan tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "7 1/2",
+      "panduan": "Tampilkan: 5 ÷ 2/3. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2/3 × 5 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 5 ÷ 2/3 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 3 1/3.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 7 1/2.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 2/3 × 5 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "58b2377b43e762c72c787630ea6ca6517df27005ada6ede1a89d000fae17d4ba",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 5 ÷ 2/3 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c7a2a3353442bf986bc2c7f97ffb8e2cc76a0b14274da7f0b8a2d9ff6c4bb983",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1467,9 +1467,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "2/3 × 5 = ___"
+          "teks": "5 ÷ 2/3 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2/3 × 5 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 5 ÷ 2/3 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1477,28 +1477,28 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "14e2c969e12d8d6081513d65fae8cb2008da5a766048d079f638ef17cd097d11"
+        "source_hash": "dc067e82f9ef6772ebf5e546925a506390633f2acd3cbddfa9569bef58154d8f"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-CU-02",
       "jenis": "CU",
       "no": 2,
-      "teks": "1/3 × 5 = ___",
-      "pertanyaan": "Berapa hasil perkalian pecahan tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "1 2/3",
-      "panduan": "Tampilkan: 1/3 × 5. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "5 ÷ 1/3 = ___",
+      "pertanyaan": "Berapa hasil pembagian bilangan asli dengan pecahan tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "15",
+      "panduan": "Tampilkan: 5 ÷ 1/3. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 1/3 × 5 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 5 ÷ 1/3 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 1 2/3.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 15.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 1/3 × 5 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "d44391f53476153f870e3a8baebd3d4e272818435fa63d1bddc308a4ff675da5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 5 ÷ 1/3 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f3968811751f8d388861a5f3176aa3e3827bdd0e156cc462c2d46e4117e57843",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1514,9 +1514,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "1/3 × 5 = ___"
+          "teks": "5 ÷ 1/3 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 1/3 × 5 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 5 ÷ 1/3 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1524,28 +1524,28 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "5fde7be92d38f1a70453ca4eebf49cbdcf52ba7f265d2981b720843b404bfa69"
+        "source_hash": "2c11522d273acee9780ebc390fd74602324d17a29ebc1576725a67f7e8304424"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-CU-03",
       "jenis": "CU",
       "no": 3,
-      "teks": "2/3 × 2 = ___",
-      "pertanyaan": "Berapa hasil perkalian pecahan tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "1 1/3",
-      "panduan": "Tampilkan: 2/3 × 2. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "2 ÷ 2/3 = ___",
+      "pertanyaan": "Berapa hasil pembagian bilangan asli dengan pecahan tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "3",
+      "panduan": "Tampilkan: 2 ÷ 2/3. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2/3 × 2 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2 ÷ 2/3 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 1 1/3.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 3.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 2/3 × 2 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "99d9797624965ba5d2a0a4e8fdb937e726d0753114d529f40bc360701cbfb0de",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 2 ÷ 2/3 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "acb674586a3649ac2d2e51b408c514dd4b245b76a577b639ad7cb041aac4694c",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1561,9 +1561,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "2/3 × 2 = ___"
+          "teks": "2 ÷ 2/3 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2/3 × 2 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2 ÷ 2/3 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1571,19 +1571,19 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "1052fbe7f5611689a4a6f921fccfa10a6fedd584a95c11fa5a37955e4c07834d"
+        "source_hash": "1b45f6f1deba6476d45fddd94b2673a3508f4ba9c89f4ceb4fa99feef951b76a"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-CU-04",
       "jenis": "CU",
       "no": 4,
-      "teks": "2/2 × 7 = ___",
-      "pertanyaan": "Berapa hasil perkalian pecahan tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "teks": "7 ÷ 2/2 = ___",
+      "pertanyaan": "Berapa hasil pembagian bilangan asli dengan pecahan tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "7",
-      "panduan": "Tampilkan: 2/2 × 7. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan: 7 ÷ 2/2. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2/2 × 7 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 7 ÷ 2/2 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1591,8 +1591,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 2/2 × 7 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "4dafba619574c6e95c4bdf3a8c22b5a84ee81fbfdb50303383b543d4a1e78816",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 7 ÷ 2/2 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "cb2124743c161136f3c74f2494aa624f47760c41b81a9786ce66168771215335",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1608,9 +1608,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "2/2 × 7 = ___"
+          "teks": "7 ÷ 2/2 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2/2 × 7 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 7 ÷ 2/2 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1618,28 +1618,28 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "709b9fa758d5d18a0cd649ed755e20ddd33bd8f634f8480e701ebc69d264cca5"
+        "source_hash": "1a13a2a3580f985a0896513786fdfc85f6426980e70e92e697f6856e96090ec7"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-CU-05",
       "jenis": "CU",
       "no": 5,
-      "teks": "1/8 × 6 = ___",
-      "pertanyaan": "Berapa hasil perkalian pecahan tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "3/4",
-      "panduan": "Tampilkan: 1/8 × 6. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "6 ÷ 1/8 = ___",
+      "pertanyaan": "Berapa hasil pembagian bilangan asli dengan pecahan tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "48",
+      "panduan": "Tampilkan: 6 ÷ 1/8. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 1/8 × 6 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 6 ÷ 1/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 3/4.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 48.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 1/8 × 6 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "fb7a713ab6d7140127391a4bd06673da4d4a0fb4194f5f33a9afeaa466ee2ddb",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 6 ÷ 1/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "217dc787144191e09d3eda7dbf103bc0727eb2f1434be92423ef0eb360303eb1",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1655,9 +1655,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "1/8 × 6 = ___"
+          "teks": "6 ÷ 1/8 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 1/8 × 6 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 6 ÷ 1/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1665,19 +1665,19 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "c6d0a522b0c57f7e9882967c3c04a0d9a31b62a05783af71b3bbfa0c1110d83a"
+        "source_hash": "717dce3d07ec1a4c0caa8886ddb8fb591f8eafed67c5825058a56eca343af85d"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-CU-06",
       "jenis": "CU",
       "no": 6,
-      "teks": "2/2 × 4 = ___",
-      "pertanyaan": "Berapa hasil perkalian pecahan tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "teks": "4 ÷ 2/2 = ___",
+      "pertanyaan": "Berapa hasil pembagian bilangan asli dengan pecahan tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "4",
-      "panduan": "Tampilkan: 2/2 × 4. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan: 4 ÷ 2/2. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2/2 × 4 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 4 ÷ 2/2 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1685,8 +1685,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 2/2 × 4 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "2e404d926223af06cfa73036c02b5a74452f038265813a48784f05596a8ce7b5",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 4 ÷ 2/2 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "60263ae21ad41bd0f79c2f64a5c5fa4c6f14c14e9034202d39e83aa3006cb597",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1702,9 +1702,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "2/2 × 4 = ___"
+          "teks": "4 ÷ 2/2 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2/2 × 4 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 4 ÷ 2/2 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1712,28 +1712,28 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "32761baa4495ad32fb6336a0d32bfaa4236cd43ec7b60a96aa960526b0d0a8ec"
+        "source_hash": "ad759f01e261277f9752d4aaf820aaa1e585a07102b68b4f3780f5b771a7142c"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-CU-07",
       "jenis": "CU",
       "no": 7,
-      "teks": "7/8 × 5 = ___",
-      "pertanyaan": "Berapa hasil perkalian pecahan tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "4 3/8",
-      "panduan": "Tampilkan: 7/8 × 5. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "5 ÷ 7/8 = ___",
+      "pertanyaan": "Berapa hasil pembagian bilangan asli dengan pecahan tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "5 5/7",
+      "panduan": "Tampilkan: 5 ÷ 7/8. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 7/8 × 5 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 5 ÷ 7/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 4 3/8.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 5 5/7.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 7/8 × 5 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "44c0ab4d782375d599cf7e0428fd585bf06f34722527d17d8140b944af7f7fd2",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 5 ÷ 7/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fc7e1ee5142bdafe3060c2c357162687940cc5b75de3e2bfd1275058ef195cda",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1749,9 +1749,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "7/8 × 5 = ___"
+          "teks": "5 ÷ 7/8 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 7/8 × 5 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 5 ÷ 7/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1759,19 +1759,19 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "d117379448022a61e76232021f23927a1a1ceac71e3af9900eeb1aef9b79312e"
+        "source_hash": "f4ca0100f450c8bbe701d1f93aab252783a8cfab1362399da021d530c18f7fc4"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-CU-08",
       "jenis": "CU",
       "no": 8,
-      "teks": "2/2 × 2 = ___",
-      "pertanyaan": "Berapa hasil perkalian pecahan tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "teks": "2 ÷ 2/2 = ___",
+      "pertanyaan": "Berapa hasil pembagian bilangan asli dengan pecahan tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "2",
-      "panduan": "Tampilkan: 2/2 × 2. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan: 2 ÷ 2/2. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2/2 × 2 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2 ÷ 2/2 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1779,8 +1779,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 2/2 × 2 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "4ad1f021bf6eee2f32e98a8a2f133b72a21a8fe7f9423a057dbe19363180bb09",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 2 ÷ 2/2 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "4cf5dfc26f95d006d242df600fd20f84e4ad4f3498d6f295063bd20976c397a3",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1796,9 +1796,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "2/2 × 2 = ___"
+          "teks": "2 ÷ 2/2 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2/2 × 2 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2 ÷ 2/2 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1806,28 +1806,28 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "094b055b3cc0c3d6a91f196f7c8b2808aa73f8caa16d4a63a60d4ef1b7140154"
+        "source_hash": "b5a9010816950a08f0ecd5aac2880b8022f93f3d1c87965de1f5c4c87a91d536"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-CU-09",
       "jenis": "CU",
       "no": 9,
-      "teks": "4/5 × 2 = ___",
-      "pertanyaan": "Berapa hasil perkalian pecahan tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "1 3/5",
-      "panduan": "Tampilkan: 4/5 × 2. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "2 ÷ 4/5 = ___",
+      "pertanyaan": "Berapa hasil pembagian bilangan asli dengan pecahan tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "2 1/2",
+      "panduan": "Tampilkan: 2 ÷ 4/5. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 4/5 × 2 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2 ÷ 4/5 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 1 3/5.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 2 1/2.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 4/5 × 2 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "34ad20228bce4dc979bdd11df401e86e4776846dd1660f34802f9f1e0a967744",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 2 ÷ 4/5 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "50a2cc2ee2d9f288cd105fe5023e292dd266b9f132a5b49ba9f1a986447ba1d0",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1843,9 +1843,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "4/5 × 2 = ___"
+          "teks": "2 ÷ 4/5 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 4/5 × 2 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2 ÷ 4/5 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1853,28 +1853,28 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "b6e9e3e06ceb7d0b5f105d2762badf174e2a746f1867c6018483e6bec4e5fb40"
+        "source_hash": "ff2f6883edd0f0fea2b6af942e658742001bda15222f57368d8efd962263f3c6"
       }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM03-I01-CU-10",
       "jenis": "CU",
       "no": 10,
-      "teks": "5/8 × 2 = ___",
-      "pertanyaan": "Berapa hasil perkalian pecahan tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": "1 1/4",
-      "panduan": "Tampilkan: 5/8 × 2. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "teks": "2 ÷ 5/8 = ___",
+      "pertanyaan": "Berapa hasil pembagian bilangan asli dengan pecahan tersebut? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "3 1/5",
+      "panduan": "Tampilkan: 2 ÷ 5/8. Tanya hasil pembagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 5/8 × 2 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+      "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2 ÷ 5/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 1 1/4.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 3 1/5.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 5/8 × 2 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "54499c4e3fe5e19f30f4dd2f251fdea1c57c251919d32fc272a702928649b63d",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu stimulus menampilkan persis: 2 ÷ 5/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "04f5af5680464bff7e6c6f3ebf4474db28b9ccd1e46c1fdcafa509868e644ced",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
@@ -1890,9 +1890,9 @@
         "template": "c_fraction_mult_div",
         "stimulus": "Gambar",
         "data": {
-          "teks": "5/8 × 2 = ___"
+          "teks": "2 ÷ 5/8 = ___"
         },
-        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 5/8 × 2 = ___. Pertahankan semua angka, tanda operasi, kurung, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
+        "deskripsi_gambar": "Kartu stimulus menampilkan persis: 2 ÷ 5/8 = ___. Pertahankan semua bilangan, tanda operasi, urutan, dan garis kosong. Jangan mengisi jawaban atau menambahkan langkah penyelesaian.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1900,7 +1900,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "276c4ff9e0d711e4df657a3331fc3593bd3634104a1a63a4082f3d05e6a9f592"
+        "source_hash": "f59a23131844ab1f303da8ea67ab08b95f48b962af2d1ce562f25a1553d29f44"
       }
     }
   ]
