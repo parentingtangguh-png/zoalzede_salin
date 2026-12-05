@@ -14,7 +14,7 @@
       "jawaban": "pukul 02.10",
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 02.10. Tanya waktu yang ditunjukkan. 10. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 02.10.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 2 dan jarum panjang menunjuk menit 10; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -22,8 +22,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 2 dan jarum panjang menunjuk menit 10; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b3922665ff8ba348f88e247c0e6ae5e47e7fad2b1f2dabb7ab510a372a8259a8",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -39,9 +39,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 2,
+          "menit": 10
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 2 dan jarum panjang menunjuk menit 10; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -49,7 +51,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "fffe36dba5baed04ba3e7427c3e6241fb073c65a164a11a3f783a19a882b9979"
+        "source_hash": "be91c1208b0a2703db66d7fc0cc1ab26f928e93b8e20f41893fdd6af2244cef1"
       }
     },
     {
@@ -63,7 +65,7 @@
       "jawaban": "pukul 02.25",
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 02.25. Tanya waktu yang ditunjukkan. 25. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 02.25.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 2 dan jarum panjang menunjuk menit 25; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -71,8 +73,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 2 dan jarum panjang menunjuk menit 25; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "68ef08b27c4ab68f863a2973bd5db37423f1c2ac67299670b026c0ebe530e843",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -88,9 +90,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 2,
+          "menit": 25
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 2 dan jarum panjang menunjuk menit 25; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -98,7 +102,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "722853ff6fd8e187be18a36233ff62d9866157c9cda2f380f71d62971b1be0d8"
+        "source_hash": "4ed71843e72328805d99f57eeb25dcecc47c137b20e84fdcdcabdfa13a7ddeaa"
       }
     },
     {
@@ -112,7 +116,7 @@
       "jawaban": "pukul 05.10",
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 05.10. Tanya waktu yang ditunjukkan. 10. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 05.10.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 5 dan jarum panjang menunjuk menit 10; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -120,8 +124,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 5 dan jarum panjang menunjuk menit 10; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "971cc7c795fa885b19135a6e264c5b9069fbb15ffec3af41eb00b390d8647dcf",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -137,9 +141,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 5,
+          "menit": 10
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 5 dan jarum panjang menunjuk menit 10; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -147,7 +153,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "5a40c6e495f203e037ff145e73d0866363120fb2a8f68816a0babbf68032de42"
+        "source_hash": "b6b9f8bb42456953b696b71676a3919322a5d558d5845ed136f1ab8199bbcaf1"
       }
     },
     {
@@ -161,7 +167,7 @@
       "jawaban": "pukul 07.10",
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 07.10. Tanya waktu yang ditunjukkan. 10. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 07.10.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 7 dan jarum panjang menunjuk menit 10; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -169,8 +175,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 7 dan jarum panjang menunjuk menit 10; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "462f474f61de32f93b98ea031d2bd8b671811742a11e9623529e598a07fbbf51",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -186,9 +192,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 7,
+          "menit": 10
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 7 dan jarum panjang menunjuk menit 10; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -196,7 +204,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "c5623cc1a05e148cb890f1696feffcac659c03d1dc4dea0c24b05ce3f9246503"
+        "source_hash": "5cf5057b9a01c7e654bfc0b52ccb0b795c94f641f0f071bef701fce00ce7e4d8"
       }
     },
     {
@@ -210,7 +218,7 @@
       "jawaban": "pukul 08.35",
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 08.35. Tanya waktu yang ditunjukkan. 35. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 08.35.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 8 dan jarum panjang menunjuk menit 35; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -218,8 +226,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 8 dan jarum panjang menunjuk menit 35; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c5954e493b18a3965d5bb11a0fcb1517b4cd07581da9a5f174a219c408bd9f5a",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -235,9 +243,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 8,
+          "menit": 35
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 8 dan jarum panjang menunjuk menit 35; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -245,7 +255,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "cf5f077e2f931cf9fb3f3a3c74614d946d0bfc930781c971e1365079b1fece89"
+        "source_hash": "a163976f151318e1bff3bd6d15ba6537ffc95dfa404d6b67354f411a3f6de53b"
       }
     },
     {
@@ -259,7 +269,7 @@
       "jawaban": "pukul 10.20",
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 10.20. Tanya waktu yang ditunjukkan. 20. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 10.20.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 10 dan jarum panjang menunjuk menit 20; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -267,8 +277,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 10 dan jarum panjang menunjuk menit 20; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "08789ebe4d76a3e6b83a62932b388028d103fff32aaa85d6f3a6a34b28155ecb",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -284,9 +294,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 10,
+          "menit": 20
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 10 dan jarum panjang menunjuk menit 20; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -294,7 +306,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "25a823d70e52dc9646abdec534978b55048a7ead67969c4bf28ba287833e0693"
+        "source_hash": "dc6109ddeea365a3ff25ade8afdd9d735543e200c88615c51e006e11fe7e6ec6"
       }
     },
     {
@@ -308,7 +320,7 @@
       "jawaban": "pukul 05.30",
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 05.30. Tanya waktu yang ditunjukkan. 30. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 05.30.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 5 dan jarum panjang menunjuk menit 30; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -316,8 +328,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 5 dan jarum panjang menunjuk menit 30; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "cd64745d1999d5260116e69bd05eee12a4ceec42f044905da8f8f86bf4770189",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -333,9 +345,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 5,
+          "menit": 30
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 5 dan jarum panjang menunjuk menit 30; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -343,7 +357,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "c1e6853063ea7001c299448112c45e814afc39f5a64f9e27b6f7bcaef83161fb"
+        "source_hash": "ebd5b2bd8d533a7e3e41eda1e2a226805b5f5ddc9bac0985e91f6fda72980990"
       }
     },
     {
@@ -357,7 +371,7 @@
       "jawaban": "pukul 09.45",
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 09.45. Tanya waktu yang ditunjukkan. 45. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 09.45.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 9 dan jarum panjang menunjuk menit 45; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -365,8 +379,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 9 dan jarum panjang menunjuk menit 45; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a332b2b1555680e2e879544401043865e03eb79228be574c3f7dbf0bd26756d6",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -382,9 +396,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 9,
+          "menit": 45
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 9 dan jarum panjang menunjuk menit 45; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -392,7 +408,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "f9d84502130455deccc6e5ff1593785caf77acb7fa6eb8d3d2d476da9945f10b"
+        "source_hash": "9c1a105c73e0d981f202ead36fbcd2654904b1abcde29ba9044ff69d24f0cab1"
       }
     },
     {
@@ -406,7 +422,7 @@
       "jawaban": "pukul 06.30",
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 06.30. Tanya waktu yang ditunjukkan. 30. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 06.30.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 6 dan jarum panjang menunjuk menit 30; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -414,8 +430,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 6 dan jarum panjang menunjuk menit 30; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d77f4a0bf641676ecebec65cecdab6c4b508e4e840da264864a5e889a4bb6dea",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -431,9 +447,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 6,
+          "menit": 30
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 6 dan jarum panjang menunjuk menit 30; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -441,7 +459,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "ef36f89e27fdb0f3d0452a4d5fbbfc25fbc3c611d07eed29ffc5b27af3be6983"
+        "source_hash": "708f8b07e893d33db3cba58d72b14557576a02c8e2369ba7f4fb7a419653aaff"
       }
     },
     {
@@ -455,7 +473,7 @@
       "jawaban": "pukul 05.25",
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 05.25. Tanya waktu yang ditunjukkan. 25. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 05.25.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 5 dan jarum panjang menunjuk menit 25; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -463,8 +481,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 5 dan jarum panjang menunjuk menit 25; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "4d4dc9056dbdb74a55920380ef815a98bb2db004156fb54ac00df04ab4ca2992",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -480,9 +498,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 5,
+          "menit": 25
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 5 dan jarum panjang menunjuk menit 25; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -490,7 +510,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "cfab429662b94b3ba5cbb54a92d081f87dd30b0c86260e54a3db6ff23c08fcc7"
+        "source_hash": "51f36390d8d1e8afe9d0939860626e738b29e49074e402dc5ac738a6a74e7a54"
       }
     },
     {
@@ -505,7 +525,7 @@
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 01.50. Tanya waktu yang ditunjukkan. 50. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 01.50.",
       "penjelasan_konsep": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 1 dan jarum panjang menunjuk menit 50; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -513,8 +533,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 1 dan jarum panjang menunjuk menit 50; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f5677378ae4b109de9c2f3890c0d0821f198a142c9624b748d3ee59e16d153d7",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -530,9 +550,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 1,
+          "menit": 50
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 1 dan jarum panjang menunjuk menit 50; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -540,7 +562,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "93cb2b6117e9aae218bbf54153ffc6af6752a7db8eb8e1e8299f5f3b0af718e9"
+        "source_hash": "88a9c94f92d7ec5a081b940b9f124664e3cfda95cc3b5120267e3de80e13c177"
       }
     },
     {
@@ -555,7 +577,7 @@
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 02.20. Tanya waktu yang ditunjukkan. 20. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 02.20.",
       "penjelasan_konsep": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 2 dan jarum panjang menunjuk menit 20; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -563,8 +585,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 2 dan jarum panjang menunjuk menit 20; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "05ea606ae7afe5d84f7d4a23b9a7ea7d3608a4786f1aec971941e473d04a4218",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -580,9 +602,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 2,
+          "menit": 20
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 2 dan jarum panjang menunjuk menit 20; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -590,7 +614,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "341799505bc77e8218b44dbb5b4288153b39777461cc6db48e0cea59e8a5df9a"
+        "source_hash": "6676981cd9b8892176d60231138b65bfb50058da330357d40464125d45cbb4a5"
       }
     },
     {
@@ -605,7 +629,7 @@
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 12.55. Tanya waktu yang ditunjukkan. 55. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 12.55.",
       "penjelasan_konsep": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 12 dan jarum panjang menunjuk menit 55; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -613,8 +637,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 12 dan jarum panjang menunjuk menit 55; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "5c0b913664beced3a75052c0e20feb91881c7b6e50a972a8538d213cd38d27b3",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -630,9 +654,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 12,
+          "menit": 55
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 12 dan jarum panjang menunjuk menit 55; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -640,7 +666,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "5b8c4976b9f178db069de20be43e0a1a259fe7ea9f2a5e166d204eeef48a61f5"
+        "source_hash": "3b31e1a7bc50e7d37d0d14523cb6c169a8c7c489af10d5525f75cb79566eab36"
       }
     },
     {
@@ -655,7 +681,7 @@
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 11.15. Tanya waktu yang ditunjukkan. 15. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 11.15.",
       "penjelasan_konsep": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 11 dan jarum panjang menunjuk menit 15; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -663,8 +689,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 11 dan jarum panjang menunjuk menit 15; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d935de5589181a9d92e9fd6f1288a35193911c77c7c4765d9a3a4c237334d850",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -680,9 +706,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 11,
+          "menit": 15
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 11 dan jarum panjang menunjuk menit 15; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -690,7 +718,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "21ba0cc36ef6da2fbfa0b495b90035fc48845da627318d14c916eebc474b1d94"
+        "source_hash": "c7b011675301283ae1caae2998db481e7ad421d670b0e9dce489277c856cdc7f"
       }
     },
     {
@@ -705,7 +733,7 @@
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 05.00. Tanya waktu yang ditunjukkan. 00. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 05.00.",
       "penjelasan_konsep": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 5 dan jarum panjang menunjuk menit 0; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -713,8 +741,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 5 dan jarum panjang menunjuk menit 0; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d5fbc3f22f04a63adc5711e815812d0a93e8e33763c2b103966c02e48acf3062",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -730,9 +758,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 5,
+          "menit": 0
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 5 dan jarum panjang menunjuk menit 0; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -740,7 +770,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "00b81fb47ba26d2fff79e4b70a1516289ed7f5c0e9693cf7257ace77332c0119"
+        "source_hash": "00f75ad58e1f699976b8e8548a28df0e4a84968a38d4ebc5728012b9df15eb07"
       }
     },
     {
@@ -755,7 +785,7 @@
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 07.50. Tanya waktu yang ditunjukkan. 50. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 07.50.",
       "penjelasan_konsep": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 7 dan jarum panjang menunjuk menit 50; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -763,8 +793,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 7 dan jarum panjang menunjuk menit 50; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "1c0e023595efb7b24925f7c1d21b6d183812824485a8f786a019da1c2a2fa040",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -780,9 +810,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 7,
+          "menit": 50
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 7 dan jarum panjang menunjuk menit 50; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -790,7 +822,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "6ec19c0e9d16327ede6a193153bb26bd7cc0e66c5a52892111241bd62c5266c5"
+        "source_hash": "ee8ca590982458297f021b7376534889f97f6d3d1e42cc2e3489df73818b98e6"
       }
     },
     {
@@ -805,7 +837,7 @@
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 04.50. Tanya waktu yang ditunjukkan. 50. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 04.50.",
       "penjelasan_konsep": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 4 dan jarum panjang menunjuk menit 50; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -813,8 +845,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 4 dan jarum panjang menunjuk menit 50; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "960fa932b322f54f71eda59e43d740028bec2f33bcacd89f6b007492e4826300",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -830,9 +862,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 4,
+          "menit": 50
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 4 dan jarum panjang menunjuk menit 50; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -840,7 +874,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "fb11f903ffb0fa9dfc2f67c63dd945892f2837c624d47c3fc902b9e74376c02b"
+        "source_hash": "f24f50c671c2f42c0099f86830b69cf2f9a84bd3b638a8b447b34a22acbda056"
       }
     },
     {
@@ -855,7 +889,7 @@
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 01.40. Tanya waktu yang ditunjukkan. 40. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 01.40.",
       "penjelasan_konsep": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 1 dan jarum panjang menunjuk menit 40; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -863,8 +897,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 1 dan jarum panjang menunjuk menit 40; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d0dc4da9912fd4a7c2d0165e04ef9e60613741731dc004be5d330f1a13e109c5",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -880,9 +914,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 1,
+          "menit": 40
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 1 dan jarum panjang menunjuk menit 40; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -890,7 +926,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "c5b76e3b7e7475c073c09852efa9308214caa54844debd616966bf56dc111bbe"
+        "source_hash": "b1b0dfbef8610ba5455a66e558a3dbeb898c9a94896511607912a23c479417b3"
       }
     },
     {
@@ -905,7 +941,7 @@
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 05.40. Tanya waktu yang ditunjukkan. 40. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 05.40.",
       "penjelasan_konsep": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 5 dan jarum panjang menunjuk menit 40; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -913,8 +949,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 5 dan jarum panjang menunjuk menit 40; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0e83655590e75f8b7b0964d71d3e25c1e244abfef6205945dcaa7d4e5353e6d1",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -930,9 +966,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 5,
+          "menit": 40
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 5 dan jarum panjang menunjuk menit 40; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -940,7 +978,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "a609ab5e9530c88ed5fbc8c70739b33bfa9c535920118719c12a35e14155388b"
+        "source_hash": "ff54f559d8ad0b87a79bcb0a78e5efc777f007f1c62634edefb1ba061016a1da"
       }
     },
     {
@@ -955,7 +993,7 @@
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 06.25. Tanya waktu yang ditunjukkan. 25. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 06.25.",
       "penjelasan_konsep": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 6 dan jarum panjang menunjuk menit 25; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -963,8 +1001,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 6 dan jarum panjang menunjuk menit 25; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b5fdf53392a06eb181cbb9514b0373d3ae7c8bc73298586e6c6b5d1d8a06aca4",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -980,9 +1018,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 6,
+          "menit": 25
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 6 dan jarum panjang menunjuk menit 25; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -990,7 +1030,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "46349f8ad41115c10f85f16bc1b5253f681fba2924b7af59fcb8d3da8935943f"
+        "source_hash": "0c693248fe83664ccb263ff4345e805e1a5686b0ea19e6331acac244c5fa5375"
       }
     },
     {
@@ -1005,7 +1045,7 @@
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 08.45. Tanya waktu yang ditunjukkan. 45. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 08.45.",
       "penerapan_nyata": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 8 dan jarum panjang menunjuk menit 45; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1013,8 +1053,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 8 dan jarum panjang menunjuk menit 45; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3c75eac549742d9e1edc3f3eb0892dda8da223f16dac39d85c4c63fbb9cdab68",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -1030,9 +1070,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 8,
+          "menit": 45
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 8 dan jarum panjang menunjuk menit 45; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1040,7 +1082,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "a21977982b0434a8e859993922948b33680fed07d8d0a98ed06a3041dd3387b1"
+        "source_hash": "f17013007f1725f660f6be5fcfeaec4c7c7a8e4e2bccafe5c559950bf9567cec"
       }
     },
     {
@@ -1055,7 +1097,7 @@
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 02.45. Tanya waktu yang ditunjukkan. 45. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 02.45.",
       "penerapan_nyata": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 2 dan jarum panjang menunjuk menit 45; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1063,8 +1105,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 2 dan jarum panjang menunjuk menit 45; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "7371904434403dfd54739073802c049f9ef43a00e55fda43217d10366d93c663",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -1080,9 +1122,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 2,
+          "menit": 45
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 2 dan jarum panjang menunjuk menit 45; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1090,7 +1134,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "ce2012f2f37afc9d3f5516da345a54b843ae1a021d75e6e3f9969f18cdc1cf7b"
+        "source_hash": "1e49dc627836358045a030c86bcaf570fc695977c1e61eccb266f8aadc4b62c4"
       }
     },
     {
@@ -1105,7 +1149,7 @@
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 04.40. Tanya waktu yang ditunjukkan. 40. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 04.40.",
       "penerapan_nyata": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 4 dan jarum panjang menunjuk menit 40; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1113,8 +1157,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 4 dan jarum panjang menunjuk menit 40; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "792f1afafaeb49deaa47dee5cd80f4a1cfbf8d35f6f8534ffdb4e893f3eef146",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -1130,9 +1174,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 4,
+          "menit": 40
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 4 dan jarum panjang menunjuk menit 40; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1140,7 +1186,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "239e73307eb4888f0965864d08d0ed3d087781e9961c07db37b0da7c4e8f7b7b"
+        "source_hash": "5dcce806747a49fc686844f48ddfb5acb7022bb51aa57752f6268ba95a8f9bea"
       }
     },
     {
@@ -1155,7 +1201,7 @@
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 08.20. Tanya waktu yang ditunjukkan. 20. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 08.20.",
       "penerapan_nyata": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 8 dan jarum panjang menunjuk menit 20; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1163,8 +1209,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 8 dan jarum panjang menunjuk menit 20; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8316850c6ecc465e63cc30e81d817e178622c297d2f3ce6be0dc26e2eb7d5966",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -1180,9 +1226,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 8,
+          "menit": 20
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 8 dan jarum panjang menunjuk menit 20; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1190,7 +1238,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "9f8b85bef74a73643e526e9d8815d5da9d238aa933a20dfa43701900ffe8128c"
+        "source_hash": "9c4f5cd98d7f468be32dc7feb48e4ceb3ae1703678b1b6f647d000340de86c22"
       }
     },
     {
@@ -1205,7 +1253,7 @@
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 03.10. Tanya waktu yang ditunjukkan. 10. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 03.10.",
       "penerapan_nyata": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 3 dan jarum panjang menunjuk menit 10; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1213,8 +1261,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 3 dan jarum panjang menunjuk menit 10; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "ac1b1c0f79f313776c8133b661067dcb18c095b20e20bbb293b549b79acfa43b",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -1230,9 +1278,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 3,
+          "menit": 10
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 3 dan jarum panjang menunjuk menit 10; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1240,7 +1290,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "67e1b0d07490d3b05fdfa0124a219ef65715ab1577475ffda1e7282da2fceadd"
+        "source_hash": "ea627e0c0279838430751a695698f7d2f0fef7fac528b2d2042f5f638ee58959"
       }
     },
     {
@@ -1255,7 +1305,7 @@
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 08.40. Tanya waktu yang ditunjukkan. 40. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 08.40.",
       "penerapan_nyata": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 8 dan jarum panjang menunjuk menit 40; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1263,8 +1313,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 8 dan jarum panjang menunjuk menit 40; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "78677d317a3d496ff05288bde4a0762eb1a285bbdb07b981fd082a0e24300b9d",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -1280,9 +1330,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 8,
+          "menit": 40
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 8 dan jarum panjang menunjuk menit 40; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1290,7 +1342,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "92c5d9db2d5485385fc2331e1fcdd3fc01f7a4408e7b4a48749bb0db3038e963"
+        "source_hash": "a74bd5dbd4cb0f7b5b423b0e7ffb4cf309447d8e4c0bc6bf7d6ba34ee624783c"
       }
     },
     {
@@ -1305,7 +1357,7 @@
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 10.15. Tanya waktu yang ditunjukkan. 15. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 10.15.",
       "penerapan_nyata": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 10 dan jarum panjang menunjuk menit 15; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1313,8 +1365,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 10 dan jarum panjang menunjuk menit 15; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "5435e1d9d93873128dcb08e9e515bf296cb01120e574277b33bb5c826f6520ec",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -1330,9 +1382,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 10,
+          "menit": 15
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 10 dan jarum panjang menunjuk menit 15; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1340,7 +1394,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "10028ae7209d8ff9de3f4fa4bb88132d70a39e91eca5699251cd9ebc459962ee"
+        "source_hash": "233c23d6d025e3c9fb79242d3dcd2ae59e8ba05fa4f952322c9825c1316e9ed1"
       }
     },
     {
@@ -1355,7 +1409,7 @@
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 12.35. Tanya waktu yang ditunjukkan. 35. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 12.35.",
       "penerapan_nyata": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 12 dan jarum panjang menunjuk menit 35; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1363,8 +1417,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 12 dan jarum panjang menunjuk menit 35; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c3af1e3e413cc0705d0dcda597709147387e1a0598b46c916d650ac656cdb676",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -1380,9 +1434,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 12,
+          "menit": 35
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 12 dan jarum panjang menunjuk menit 35; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1390,7 +1446,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "a86af71882155eb040da17b1d949eadec83a1b4a6591bee928655ac379146bd2"
+        "source_hash": "def8f2e6a305021210982b0417b69128aa091d505d78932bd5e3fae2862d2bc1"
       }
     },
     {
@@ -1405,7 +1461,7 @@
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 04.05. Tanya waktu yang ditunjukkan. 05. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 04.05.",
       "penerapan_nyata": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 4 dan jarum panjang menunjuk menit 5; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1413,8 +1469,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 4 dan jarum panjang menunjuk menit 5; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "152f61a77cab6f5f5cfbd67aac3df97a9853b26c601271ca676bce93d83dc725",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -1430,9 +1486,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 4,
+          "menit": 5
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 4 dan jarum panjang menunjuk menit 5; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1440,7 +1498,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "9f5c07bbdf4f87138e0728b7feee7d686fdc7e0c60c01c20936c0e364ad271dc"
+        "source_hash": "452abba5578fefd82d24980286b3767aa7ce79496c1e543ac43234f8fb5b5c72"
       }
     },
     {
@@ -1455,7 +1513,7 @@
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 12.15. Tanya waktu yang ditunjukkan. 15. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 12.15.",
       "penerapan_nyata": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 12 dan jarum panjang menunjuk menit 15; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1463,8 +1521,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 12 dan jarum panjang menunjuk menit 15; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "cf8bed4dd6457672b4d682e937997688e8fd751ef3abbfd0547696a94f97ef13",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -1480,9 +1538,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 12,
+          "menit": 15
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 12 dan jarum panjang menunjuk menit 15; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1490,7 +1550,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "0040f3a879cf4957da9e6a06df88b8bd65aa51248913cde1777b0d700cb62748"
+        "source_hash": "23e1b2ed0d922738fa2d46d56d1a4910526eba9adee5acdea02c51f1086657d9"
       }
     },
     {
@@ -1504,7 +1564,7 @@
       "jawaban": "pukul 08.55",
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 08.55. Tanya waktu yang ditunjukkan. 55. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 08.55.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 8 dan jarum panjang menunjuk menit 55; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1512,8 +1572,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 8 dan jarum panjang menunjuk menit 55; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c93998ed37f1eb9a91fefc434cdff86cfba7555c52e219210327f3579b33877d",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -1529,9 +1589,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 8,
+          "menit": 55
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 8 dan jarum panjang menunjuk menit 55; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1539,7 +1601,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "539624a254922b12391ccce5c8197fd8e6c5af44aaefca6e6e883d7d5c0915b8"
+        "source_hash": "9d8ce5f1e855e19c9ee743e7dfd43d99e1f3fe00159ddf1a15172c678bf44fa5"
       }
     },
     {
@@ -1553,7 +1615,7 @@
       "jawaban": "pukul 02.35",
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 02.35. Tanya waktu yang ditunjukkan. 35. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 02.35.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 2 dan jarum panjang menunjuk menit 35; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1561,8 +1623,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 2 dan jarum panjang menunjuk menit 35; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f343b3cc1aca2d6b9552aa636d21f89e93c3294fac984f89f387ddb75ee08fd4",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -1578,9 +1640,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 2,
+          "menit": 35
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 2 dan jarum panjang menunjuk menit 35; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1588,7 +1652,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "9cf5a59ecf7235c58dd82cf02586c1aef946a526f38bd6493c6b4b054990a460"
+        "source_hash": "9393db6e2ec2c59e83cc9ee3d1b018b71cb6b86822152efd30de4c95becd4f6e"
       }
     },
     {
@@ -1602,7 +1666,7 @@
       "jawaban": "pukul 04.20",
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 04.20. Tanya waktu yang ditunjukkan. 20. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 04.20.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 4 dan jarum panjang menunjuk menit 20; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1610,8 +1674,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 4 dan jarum panjang menunjuk menit 20; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "11db148a3b3dcfcad6f767bc436932953552a3d5b001ab819c3916294c4d31e9",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -1627,9 +1691,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 4,
+          "menit": 20
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 4 dan jarum panjang menunjuk menit 20; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1637,7 +1703,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "e25afdd2d0e9db3fdcbef8b817215cd05babcf318225202cc92ae623221a500a"
+        "source_hash": "16c428e695e241703d844e528a05304863f839875245f2a074b9f37bbe0a4e86"
       }
     },
     {
@@ -1651,7 +1717,7 @@
       "jawaban": "pukul 11.35",
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 11.35. Tanya waktu yang ditunjukkan. 35. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 11.35.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 11 dan jarum panjang menunjuk menit 35; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1659,8 +1725,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 11 dan jarum panjang menunjuk menit 35; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6d8d968b6347088671c890b1956800068eff1a9f4bbe88435f3be7e915a8320d",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -1676,9 +1742,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 11,
+          "menit": 35
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 11 dan jarum panjang menunjuk menit 35; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1686,7 +1754,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "6d03ebeaedbd20fdab477687b42f949207afa78dccd89094d489a7aeabee6ba7"
+        "source_hash": "4b81e52e22aaf54b064c9fd115616b8acb72e6c2969f38212254c2832e5e9d6a"
       }
     },
     {
@@ -1700,7 +1768,7 @@
       "jawaban": "pukul 04.55",
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 04.55. Tanya waktu yang ditunjukkan. 55. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 04.55.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 4 dan jarum panjang menunjuk menit 55; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1708,8 +1776,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 4 dan jarum panjang menunjuk menit 55; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "142ab1e7a403c37218f3e0d31c1ac7f8d2bd99e7ec59daa0a62001f3c8b05e89",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -1725,9 +1793,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 4,
+          "menit": 55
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 4 dan jarum panjang menunjuk menit 55; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1735,7 +1805,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "51bb8a9807e73260de5ffc79e87604907c465aa30cb9936009a0eea70539f81f"
+        "source_hash": "6c20b108f505a177191c86558b9a2402113c6f340048ff3dbbf6d28d0273427c"
       }
     },
     {
@@ -1749,7 +1819,7 @@
       "jawaban": "pukul 02.00",
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 02.00. Tanya waktu yang ditunjukkan. 00. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 02.00.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 2 dan jarum panjang menunjuk menit 0; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1757,8 +1827,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 2 dan jarum panjang menunjuk menit 0; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c783aae0cb9288fe5b8a991d82ac7346abb8d1ac34beb395e8856f2ac9eb7f2c",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -1774,9 +1844,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 2,
+          "menit": 0
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 2 dan jarum panjang menunjuk menit 0; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1784,7 +1856,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "af02b5a060a5bd5176595f77fbfe89290a64c108e9d5d03473ac556999bb7193"
+        "source_hash": "4ec7a37bf223633b90dac2bcf2c5976ac6d8847bb33925a6364104f4eec489bd"
       }
     },
     {
@@ -1798,7 +1870,7 @@
       "jawaban": "pukul 06.40",
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 06.40. Tanya waktu yang ditunjukkan. 40. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 06.40.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 6 dan jarum panjang menunjuk menit 40; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1806,8 +1878,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 6 dan jarum panjang menunjuk menit 40; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8a8ee4d5411753efaacd21ce7221b9faa40ad54d2d6dd010477b4bdab0eb05fe",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -1823,9 +1895,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 6,
+          "menit": 40
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 6 dan jarum panjang menunjuk menit 40; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1833,7 +1907,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "e8eebea2e1cc4564b5d361baeca81a336146fbcbf8c87657404a213b0d7f6a0c"
+        "source_hash": "5b2952a2ef084c13f1ead0d448f6bd5f730507a57e07e54acdd7087f110b7d38"
       }
     },
     {
@@ -1847,7 +1921,7 @@
       "jawaban": "pukul 09.20",
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 09.20. Tanya waktu yang ditunjukkan. 20. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 09.20.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 9 dan jarum panjang menunjuk menit 20; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1855,8 +1929,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 9 dan jarum panjang menunjuk menit 20; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "785d850014f1d29992af363f0c0f9a69babce11eea24565b3b98faf90d115be3",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -1872,9 +1946,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 9,
+          "menit": 20
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 9 dan jarum panjang menunjuk menit 20; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1882,7 +1958,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "9c2f9e4ea9e0920febbc0f3c83ffe5fd466f35598ff0c13fd340f8a4f02eea6f"
+        "source_hash": "9b4a80993137b8ca07f8781ff1f8a17ef2bc04996535ab9de6022bc80adb452a"
       }
     },
     {
@@ -1896,7 +1972,7 @@
       "jawaban": "pukul 09.25",
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 09.25. Tanya waktu yang ditunjukkan. 25. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 09.25.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 9 dan jarum panjang menunjuk menit 25; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1904,8 +1980,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 9 dan jarum panjang menunjuk menit 25; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b52b745dfeda68f24c38743f1b96bf9570c10725d51a8b13c334cdeab9406539",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -1921,9 +1997,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 9,
+          "menit": 25
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 9 dan jarum panjang menunjuk menit 25; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1931,7 +2009,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "b5ee65ce3036d9143af14536b171a9481b436c044426599486f26554a2d4fd31"
+        "source_hash": "d371c4ddfcbb9ee83120345e9964886f1de96d08abf139c6b6dec61ccfaea4e0"
       }
     },
     {
@@ -1945,7 +2023,7 @@
       "jawaban": "pukul 03.35",
       "panduan": "Tampilkan jam analog dengan jarum menunjuk pukul 03.35. Tanya waktu yang ditunjukkan. 35. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: pukul 03.35.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 3 dan jarum panjang menunjuk menit 35; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1953,8 +2031,8 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "afa7e12a32c971e41b0bf0104fe8890e03972836d34673398763dca0e272813f",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 3 dan jarum panjang menunjuk menit 35; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "701fc31fc081cec42ebbdd78b198e2f5ba3beabd125ae972d88ef0010589d6f5",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.3",
@@ -1970,9 +2048,11 @@
         "template": "c_clock_reading",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Lihat gambar jam analog."
+          "teks": "Lihat gambar jam analog.",
+          "jam": 3,
+          "menit": 35
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_clock_reading; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam 3 dan jarum panjang menunjuk menit 35; posisikan kedua jarum secara akurat. Jangan menulis waktu dalam angka atau kata.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1980,7 +2060,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "b4cb2725f7c97207f64628f8ec7cd55955889fe111a3c93953584a3e554a18c3"
+        "source_hash": "a2901760eecc59c79f9152650f4d53accc0a777e088a361d68fed8bac7807df2"
       }
     }
   ]

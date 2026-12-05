@@ -4814,6 +4814,184 @@ def _deskripsi_gambar(soal, st):
         return (f"Tabel data dua kolom berjudul Kategori dan Jumlah dengan "
                 f"{len(pas)} baris; isi berurutan: {rincian}. Tampilkan hanya data "
                 "tersebut, tanpa hasil pengurutan, perbandingan, atau perhitungan.")
+    if st == 'c_data_construct':
+        import re
+        teks = str(soal.get('teks', ''))
+        pasangan = re.findall(r'([^:;]+):\s*(\d+)', teks.removeprefix('Data: '))
+        if not pasangan:
+            raise ValueError(f"Data tabel belum dapat dipetakan pada {soal.get('id')}")
+        isi = '; '.join(f"{k.strip()}: {v}" for k, v in pasangan)
+        return (f"Tabel data dua kolom berjudul Kategori dan Jumlah; tampilkan "
+                f"{len(pasangan)} baris persis dalam urutan sumber: {isi}. "
+                "Jangan menampilkan hasil analisis atau jawaban.")
+    if st == 'c_probability_scale':
+        import re
+        teks = str(soal.get('teks', ''))
+        if teks.startswith('Situasi:') and '?' not in teks:
+            return (f"Kartu konteks menampilkan stimulus persis: {teks}. Jangan menambahkan tingkat "
+                    "kemungkinan, hasil kejadian, atau jawaban.")
+        m = re.fullmatch(r'Label skala \(diacak\): (.+)', teks)
+        if not m:
+            raise ValueError(f"Label skala peluang belum dapat dipetakan pada {soal.get('id')}")
+        return (f"Lima kartu terpisah berjajar dengan label persis dalam urutan sumber: {m.group(1)}. "
+                "Pertahankan urutan acak; jangan mengurutkan atau menandai jawaban.")
+    if st == 'c_probability_compare':
+        import re
+        m = re.fullmatch(r'Kantong A berisi (\d+) bola merah dan (\d+) bola biru\. Kantong B berisi (\d+) bola merah dan (\d+) bola biru\.', str(soal.get('teks', '')))
+        if not m:
+            raise ValueError(f"Data perbandingan peluang belum dapat dipetakan pada {soal.get('id')}")
+        ar, ab, br, bb = m.groups()
+        return (f"Gambar dua kantong transparan berdampingan. Kantong A berisi {ar} bola merah dan {ab} bola biru; "
+                f"Kantong B berisi {br} bola merah dan {bb} bola biru. Tampilkan semua bola terpisah; "
+                "jangan membandingkan peluang atau menandai jawaban.")
+    if st == 'c_compose_decompose_3d':
+        import re
+        teks = str(soal.get('teks', '')).casefold()
+        m = re.search(r'(kubus|balok|tabung|prisma segitiga|limas(?: persegi)?|kerucut|bola)', teks)
+        if m:
+            nama = m.group(1)
+            return (f"Gambar satu bangun ruang {nama} secara akurat dalam perspektif, dengan rusuk atau "
+                    "permukaan terlihat jelas. Tampilkan bangun saja; jangan menambahkan jaring-jaring, "
+                    "label jumlah sisi, atau jawaban.")
+        return (f"Tampilkan stimulus bangun ruang persis sesuai sumber: {soal.get('teks', '')}. "
+                "Jangan menambahkan kunci atau kesimpulan.")
+    if st == 'c_shape_characteristics':
+        import re
+        m = re.fullmatch(r'Bandingkan (.+?) dan (.+?)\.', str(soal.get('teks', '')))
+        if not m:
+            raise ValueError(f"Pasangan bangun belum dapat dipetakan pada {soal.get('id')}")
+        s1, s2 = (x.replace('_', ' ') for x in m.groups())
+        return (f"Gambar bangun {s1} di kiri dan bangun {s2} di kanan, masing-masing utuh dan akurat "
+                "dengan label nama bangun. Jangan menuliskan jumlah sisi/titik sudut atau jawaban.")
+    if st == 'c_perimeter_area':
+        teks = str(soal.get('teks', ''))
+        if 'Bangun gabungan berbentuk L:' in teks:
+            return (f"Gambar satu bangun gabungan berbentuk L sesuai dimensi yang diberikan: {teks}. "
+                    "Beri label hanya pada dimensi komponen; jangan menampilkan keliling, luas, atau hasil hitung.")
+        if teks.startswith('Persegi panjang:'):
+            return (f"Gambar persegi panjang sesuai dimensi pada stimulus: {teks}. Beri label panjang dan lebar "
+                    "pada sisi yang sesuai; jangan menampilkan keliling, luas, atau hasil hitung.")
+        if teks.startswith('Persegi:'):
+            return (f"Gambar persegi dengan panjang sisi sesuai stimulus: {teks}. Beri label hanya pada satu sisi; "
+                    "jangan menampilkan keliling atau luas.")
+        if teks.startswith('Segitiga sama sisi:'):
+            return (f"Gambar segitiga sama sisi dengan panjang sisi sesuai stimulus: {teks}. Beri label satu sisi "
+                    "dan tunjukkan tiga sisi sama panjang; jangan menampilkan keliling.")
+        if teks.startswith('Segitiga:'):
+            return (f"Gambar segitiga dengan alas dan tinggi sesuai stimulus: {teks}. Tunjukkan tinggi tegak lurus "
+                    "pada alas dengan tanda siku-siku; jangan menampilkan luas.")
+        raise ValueError(f"Dimensi bangun belum dapat dipetakan pada {soal.get('id')}")
+    if st == 'c_duration_concept':
+        import re
+        m = re.fullmatch(r'Berapa lama kamu (.+?) hari ini\?', str(soal.get('teks', '')))
+        if m:
+            return (f"Ilustrasi sederhana seseorang sedang {m.group(1)}. Jangan menampilkan kalimat tanya, "
+                    "jam, angka, durasi, atau jawaban.")
+        m = re.fullmatch(r'Kegiatan dimulai pukul (\d{2}\.\d{2}) dan selesai pukul (\d{2}\.\d{2})\.', str(soal.get('teks', '')))
+        if m:
+            return (f"Kartu waktu menampilkan waktu mulai {m.group(1)} dan waktu selesai {m.group(2)}. "
+                    "Jangan menampilkan durasi atau hasil pengurangan waktu.")
+        return ("Ilustrasi konteks waktu/kegiatan tanpa menampilkan kalimat tanya, teks tugas, "
+                "jam, angka, durasi, atau jawaban.")
+    if st == 'c_angle_draw':
+        import re
+        teks = str(soal.get('teks', ''))
+        m = re.fullmatch(r'Jenis sudut yang diminta: (.+)\.', teks)
+        if m:
+            return (f"Lembar kerja berisi area gambar kosong dengan satu titik sudut dan satu sinar dasar mendatar; "
+                    f"jenis yang diminta tersimpan sebagai data: {m.group(1)}. Jangan menggambar sinar kedua, "
+                    "menulis nama jenis sudut, atau memberi besar sudut.")
+        raise ValueError(f"Jenis sudut untuk scaffold belum dapat dipetakan pada {soal.get('id')}")
+    if st == 'c_clock_reading':
+        if 'jam' in soal and 'menit' in soal:
+            return (f"Gambar satu jam analog dengan angka jam 1 sampai 12. Jarum pendek menunjuk jam {soal['jam']} "
+                    f"dan jarum panjang menunjuk menit {soal['menit']}; posisikan kedua jarum secara akurat. "
+                    "Jangan menulis waktu dalam angka atau kata.")
+        import re
+        m = re.fullmatch(r'Jam 1: pukul (\d{2})\.(\d{2})\. Jam 2: pukul (\d{2})\.(\d{2})\.', str(soal.get('teks', '')))
+        if m:
+            h1, m1, h2, m2 = m.groups()
+            return (f"Gambar dua jam analog berlabel Jam 1 dan Jam 2; Jam 1 menunjukkan {h1}.{m1} dan "
+                    f"Jam 2 menunjukkan {h2}.{m2}. Posisikan jarum secara akurat tanpa menuliskan selisih waktu.")
+        raise ValueError(f"Data jam analog belum dapat dipetakan pada {soal.get('id')}")
+    if st == 'c_time_conversion':
+        teks = str(soal.get('teks', ''))
+        if '___' not in teks:
+            raise ValueError(f"Letak isian konversi tidak jelas pada {soal.get('id')}")
+        return (f"Kartu konversi menampilkan teks persis: {teks}. Pertahankan setiap garis kosong sebagai "
+                "kotak isian dan jangan mengisinya dengan hasil.")
+    if st == 'c_duration_problems':
+        teks = str(soal.get('teks', ''))
+        if '?' in teks:
+            raise ValueError(f"Stimulus durasi memuat pertanyaan yang belum dipisahkan pada {soal.get('id')}")
+        return (f"Kartu cerita menampilkan informasi waktu/durasi persis: {teks}. Jangan menambahkan "
+                "pertanyaan, garis waktu hasil perhitungan, atau jawaban.")
+    if st == 'c_angle_concept':
+        import re
+        m = re.fullmatch(r'Sudut A = (\d+)°?, Sudut B = (\d+)°?(?: \(panjang kaki berbeda\))?\.', str(soal.get('teks', '')))
+        if not m:
+            raise ValueError(f"Data perbandingan sudut belum dapat dipetakan pada {soal.get('id')}")
+        a_deg, b_deg = map(int, m.groups())
+        return (f"Gambar sudut A sebesar {a_deg}° dan sudut B sebesar {b_deg}° dengan besar geometris akurat; "
+                "untuk stimulus yang menyebut panjang kaki berbeda, buat panjang kaki kedua sudut berbeda. "
+                "Jangan menandai sudut yang lebih besar atau menulis simbol perbandingan.")
+    if st == 'c_angle_types':
+        angle = soal.get('besar_sudut')
+        if angle is None:
+            raise ValueError(f"Besar sudut tidak tersedia pada {soal.get('id')}")
+        return (f"Gambar satu sudut sebesar {angle}° dengan bukaan geometris akurat dan satu busur penanda. "
+                "Jangan menuliskan jenis sudut atau jawaban.")
+    if st == 'c_measure_angles':
+        angle = soal.get('besar_sudut')
+        if angle is None:
+            raise ValueError(f"Besar sudut tidak tersedia pada {soal.get('id')}")
+        return (f"Gambar sudut sebesar {angle}° dengan busur derajat diletakkan benar: pusat busur tepat di "
+                "titik sudut dan garis dasar sejajar dengan salah satu kaki. Tampilkan skala busur tanpa "
+                "label hasil pengukuran.")
+    if st == 'c_unknown_angles':
+        teks = str(soal.get('teks', ''))
+        if 'Segitiga dengan dua sudut diketahui:' in teks:
+            return (f"Gambar segitiga dengan dua sudut yang diketahui sesuai stimulus: {teks}. "
+                    "Beri busur pada kedua sudut diketahui dan sisakan satu penanda sudut kosong; jangan hitung nilainya.")
+        if 'Segiempat dengan tiga sudut:' in teks:
+            return (f"Gambar segiempat dengan tiga sudut yang diketahui sesuai stimulus: {teks}. "
+                    "Beri busur pada ketiga sudut diketahui dan sisakan satu penanda sudut kosong; jangan hitung nilainya.")
+        if 'Dua sudut berpelurus.' in teks:
+            return (f"Gambar dua sudut berpelurus pada satu garis lurus sesuai stimulus: {teks}. "
+                    "Tampilkan satu sudut kosong dan jangan menghitung nilainya.")
+        raise ValueError(f"Stimulus sudut belum dapat dipetakan pada {soal.get('id')}")
+    if st == 'c_spatial_views':
+        data = soal.get('data_visual') or {}
+        objek = data.get('objek')
+        tampak = data.get('tampak')
+        mode = data.get('mode')
+        if not objek or tampak not in ('depan', 'atas', 'samping'):
+            raise ValueError(f"Data objek/tampak belum dapat dipetakan pada {soal.get('id')}")
+        if mode == 'identifikasi_tampak':
+            return (f"Tampilkan satu model 3D {objek} yang utuh, dengan arah depan dan arah pandang samping "
+                    f"ditandai memakai panah tanpa label kata. Di sampingnya tampilkan proyeksi 2D {tampak} "
+                    "dari model yang sama. Jangan menulis nama tampak atau jawaban.")
+        if mode == 'gambar_tampak':
+            return (f"Tampilkan satu model 3D {objek} yang utuh, dengan arah depan dan arah pandang samping "
+                    f"ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari "
+                    f"{tampak}. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.")
+        raise ValueError(f"Mode tampak belum dapat dipetakan pada {soal.get('id')}")
+    if st == 'c_grid_map':
+        data = soal.get('data_visual') or {}
+        kolom, baris = data.get('kolom'), data.get('baris')
+        tempat = data.get('tempat')
+        if not kolom or not isinstance(baris, int) or not tempat:
+            raise ValueError(f"Data koordinat/tempat belum dapat dipetakan pada {soal.get('id')}")
+        mode = data.get('mode')
+        base = ("Peta berpetak 5×5 dengan huruf A–E berurutan sebagai label kolom dan angka 1–5 "
+                "berurutan sebagai label baris. ")
+        if mode == 'cari_tempat':
+            return (base + f"Tempat {tempat} berada pada sel kolom {kolom}, baris {baris}; "
+                    "jangan mencetak koordinat atau nama tempat sebagai teks.")
+        if mode == 'cari_koordinat':
+            return (base + f"Ikon {tempat} berada pada sel kolom {kolom}, baris {baris}; "
+                    "jangan mencetak koordinat sebagai teks.")
+        raise ValueError(f"Mode peta belum dapat dipetakan pada {soal.get('id')}")
     return f"Gambar stimulus untuk soal {st}; lihat dokumen hierarki, Lampiran B, untuk detail."
 
 
@@ -9856,7 +10034,8 @@ def build_c_spatial_views(ind_id, jenis, no, combo):
         return {"id": sid, "jenis": jenis, "no": no,
                 "teks": f"Gambar tampak bangun/benda ({benda}) dari sudut tertentu.",
                 "pertanyaan": "Tampak manakah yang ditunjukkan gambar tersebut?",
-                "pilihan": pil, "jawaban": jaw, "panduan": panduan}
+                "pilihan": pil, "jawaban": jaw, "panduan": panduan,
+                "data_visual": {"mode": sub, "objek": benda, "tampak": view}}
     else:  # gambar_tampak
         rubrik = [f"Anak menggambar tampak {view} dari {benda} dengan benar.",
                   "Bentuk dan proporsi tampak sesuai dengan benda aslinya.",
@@ -9866,7 +10045,8 @@ def build_c_spatial_views(ind_id, jenis, no, combo):
         return {"id": sid, "jenis": jenis, "no": no,
                 "teks": f"Gambar 3D {benda} ditampilkan.",
                 "pertanyaan": f"Gambarlah tampak {view} dari {benda} tersebut.",
-                "jawaban": f"gambar tampak {view}", "panduan": panduan, "rubrik": rubrik}
+                "jawaban": f"gambar tampak {view}", "panduan": panduan, "rubrik": rubrik,
+                "data_visual": {"mode": sub, "objek": benda, "tampak": view}}
 
 
 # ── c_grid_map ───────────────────────────────────────────────────────────────
@@ -9898,28 +10078,35 @@ def build_c_grid_map(ind_id, jenis, no, combo):
     rng = random.Random(int(hashlib.md5(seed.encode()).hexdigest(), 16) % 2**32)
     if sub == "cari_tempat":
         _, koordinat, tempat, label = combo
+        import re
+        match = re.fullmatch(r"\(([A-E]),([1-5])\)", koordinat)
+        if not match:
+            raise ValueError(f"Koordinat peta tidak valid: {koordinat}")
+        kolom, baris = match.group(1), int(match.group(2))
         opts = [tempat, "lapangan", "masjid"]
         rng.shuffle(opts)
         pil = {"a": opts[0], "b": opts[1], "c": opts[2]}
         jaw = chr(97 + opts.index(tempat))
-        panduan = (f"Tampilkan peta berpetak dengan {tempat} di koordinat {koordinat}. "
+        panduan = (f"Tampilkan peta berpetak dengan {tempat} di kolom {kolom} baris {baris}. "
                    f"Jawaban: {tempat}.")
         return {"id": sid, "jenis": jenis, "no": no,
                 "teks": f"Peta berpetak ditampilkan. Koordinat: {koordinat}.",
                 "pertanyaan": f"Tempat apa yang berada di koordinat {koordinat}?",
-                "pilihan": pil, "jawaban": jaw, "panduan": panduan}
+                "pilihan": pil, "jawaban": jaw, "panduan": panduan,
+                "data_visual": {"mode": sub, "kolom": kolom, "baris": baris, "tempat": tempat}}
     else:  # cari_koordinat
         _, tempat, baris, kolom, koordinat = combo
         opts = [koordinat, f"({baris},{kolom + 1})", f"({chr(ord(baris) + 1)},{kolom})"]
         rng.shuffle(opts)
         pil = {"a": opts[0], "b": opts[1], "c": opts[2]}
         jaw = chr(97 + opts.index(koordinat))
-        panduan = (f"Tampilkan peta berpetak dengan {tempat} di baris {baris} kolom {kolom}. "
+        panduan = (f"Tampilkan peta berpetak dengan {tempat} di kolom {baris} baris {kolom}. "
                    f"Koordinat: {koordinat}. Jawaban: {koordinat}.")
         return {"id": sid, "jenis": jenis, "no": no,
                 "teks": f"Peta berpetak dengan {tempat} ditampilkan.",
                 "pertanyaan": f"Apa koordinat dari {tempat} pada peta tersebut?",
-                "pilihan": pil, "jawaban": jaw, "panduan": panduan}
+                "pilihan": pil, "jawaban": jaw, "panduan": panduan,
+                "data_visual": {"mode": sub, "kolom": baris, "baris": kolom, "tempat": tempat}}
 
 
 # ── c_data_analysis ──────────────────────────────────────────────────────────

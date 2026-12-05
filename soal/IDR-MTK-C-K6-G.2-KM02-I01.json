@@ -18,12 +18,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D silinder yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D silinder yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "bd387c94a6cf1d2a62fd6deeda73f17073e301124e52d526a06ff70984c62134",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -39,9 +39,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D silinder ditampilkan."
+          "teks": "Gambar 3D silinder ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "silinder",
+            "tampak": "samping"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D silinder yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -49,7 +54,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "226cb1c60b5ac190a695966450a9bf00a8a4de8d3fcae1515df38012abd75e0b"
+        "source_hash": "dfcffdee9d32dd6b7fa6c5dc0027ea32a3f0970b103d52d852ace3cd4820acf6"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "silinder",
+        "tampak": "samping"
       }
     },
     {
@@ -67,12 +77,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D balok yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D balok yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "623eedd9d0bfb9d2e0babbb8cc38eeaa04aa32ccad0d2dd59b94dfe09cc4e104",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -88,9 +98,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D balok ditampilkan."
+          "teks": "Gambar 3D balok ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "balok",
+            "tampak": "depan"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D balok yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -98,7 +113,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "92e2eb99425591cb36c9762b9dee2b888b8e0b5b0e834b05b68bfde7e534c6e7"
+        "source_hash": "d007fe7b1254fe339188248855d697ad351684109b2ff8ca14042328ed611db8"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "balok",
+        "tampak": "depan"
       }
     },
     {
@@ -116,12 +136,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D piramid yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D piramid yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "889a4bd696692f08661caec4290496e4e7ea16b5732c3984b6b10a5885d1b2bf",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -137,9 +157,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D piramid ditampilkan."
+          "teks": "Gambar 3D piramid ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "piramid",
+            "tampak": "samping"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D piramid yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -147,7 +172,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "d99dcf4c410d018d2acb55531507acdbf2abbf7cf422f44c9ad26b44ad0f633d"
+        "source_hash": "2be0fe6df2cbf07a14496316f871a7ff5029b66e03b3d303209228602979d8c0"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "piramid",
+        "tampak": "samping"
       }
     },
     {
@@ -165,12 +195,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D kerucut yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D kerucut yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e0fe8ef93a708ecfda8a0aaa20ae0383d0b68ac00017d961282c9306c01bd84f",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -186,9 +216,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D kerucut ditampilkan."
+          "teks": "Gambar 3D kerucut ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "kerucut",
+            "tampak": "depan"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D kerucut yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -196,7 +231,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "c3d8af722611833c237297d6a3ffd74dd9accbcab9a7990ff72ed0caed457951"
+        "source_hash": "9cb7cf8160ea35d575a650fe53fa4179f1ff296bdea85226e54deec8633a4631"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "kerucut",
+        "tampak": "depan"
       }
     },
     {
@@ -214,12 +254,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D prisma segitiga yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D prisma segitiga yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "ecedcc0aa524c5fa1c23fa444383e06cbe412dd3e28b92f67793cd9b5207a851",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -235,9 +275,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D prisma segitiga ditampilkan."
+          "teks": "Gambar 3D prisma segitiga ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "prisma segitiga",
+            "tampak": "samping"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D prisma segitiga yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -245,7 +290,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "2a843ec633ca3c9c3c3f61bc12b433c54269a5ceb19bf7c4cd1281e1713ce894"
+        "source_hash": "854427dd0c75cd3be23c5bc0d937c9eca9a235e1ddebec7cff33587c86370c60"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "prisma segitiga",
+        "tampak": "samping"
       }
     },
     {
@@ -263,12 +313,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D menara kubus yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D menara kubus yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6bba3c799518cf81387d41602b6830d1a5c77c7f23f2345fb0427355aff40e9b",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -284,9 +334,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D menara kubus ditampilkan."
+          "teks": "Gambar 3D menara kubus ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "menara kubus",
+            "tampak": "samping"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D menara kubus yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -294,7 +349,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "f13e70406ac18c5bc43a86453796f3d2838af8f51785cd0d2420466589e40ccd"
+        "source_hash": "509ea6158da090a1f43494796a7074e9e07f269b05f2169d618e497b3241a53d"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "menara kubus",
+        "tampak": "samping"
       }
     },
     {
@@ -312,12 +372,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D menara balok yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D menara balok yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "70436e0d1e30aa5dbda760bd819b5d020deccfac73f56d6473a55d93c2c879e0",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -333,9 +393,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D menara balok ditampilkan."
+          "teks": "Gambar 3D menara balok ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "menara balok",
+            "tampak": "depan"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D menara balok yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -343,7 +408,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "567a516f0e315808beb36f649339a2a97189c5f35ba3ccae3ea95abe0ddb5c97"
+        "source_hash": "7253fdfd2de8b2db8fccc31382b5e7a99800f2aa2c7a272828ba8f93794c65db"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "menara balok",
+        "tampak": "depan"
       }
     },
     {
@@ -361,12 +431,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D tumpukan kubus yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D tumpukan kubus yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "9353914f920bc8a135d8ad6a80ce4b0510e7ac54a5067cceb291f77fb1e5e2f1",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -382,9 +452,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D tumpukan kubus ditampilkan."
+          "teks": "Gambar 3D tumpukan kubus ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "tumpukan kubus",
+            "tampak": "samping"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D tumpukan kubus yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -392,7 +467,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "d767f8512903d0c93e57bf483dc8517c545b7d7103e43d83887cfffa74f0e898"
+        "source_hash": "f86e43823de4a95c995af5878a651d10c6e903764c8703d29fc9ec2106789849"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "tumpukan kubus",
+        "tampak": "samping"
       }
     },
     {
@@ -410,12 +490,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D kubus besar yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D kubus besar yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a812a3e33665a755f3e22b9c178dbfa542fa1072efcee777d76e414ce3e93e5d",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -431,9 +511,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D kubus besar ditampilkan."
+          "teks": "Gambar 3D kubus besar ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "kubus besar",
+            "tampak": "depan"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D kubus besar yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -441,7 +526,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "a24db2d204955f3eda0cfa9f4542fa7cf8e6167a367f99b6ab62b5e45f9073e7"
+        "source_hash": "8bc16d1770699d98a7a96d80fad860959e186080d19f5a672632a42d1f542766"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "kubus besar",
+        "tampak": "depan"
       }
     },
     {
@@ -459,12 +549,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D tumpukan kubus yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D tumpukan kubus yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "13f4357a7f9798632b1df12a51f187090868df67bdc8c124c383e9cbb0f8f7b2",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -480,9 +570,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D tumpukan kubus ditampilkan."
+          "teks": "Gambar 3D tumpukan kubus ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "tumpukan kubus",
+            "tampak": "depan"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D tumpukan kubus yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -490,7 +585,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "411d2f714faa0db65f2ec5497eee80f9085f75bdb0730bef4cb512b0ed39145b"
+        "source_hash": "b1e7eca6d49bc12ebdc4702aa72fba442f515e942138ba1455bc1949d69478c0"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "tumpukan kubus",
+        "tampak": "depan"
       }
     },
     {
@@ -509,12 +609,12 @@
       ],
       "penjelasan_konsep": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D limas persegi yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D limas persegi yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "1002719e009f5c751d15d97fb7b441cef8d2848c19f82cb7e95cafba24ef9ac6",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -530,9 +630,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D limas persegi ditampilkan."
+          "teks": "Gambar 3D limas persegi ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "limas persegi",
+            "tampak": "depan"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D limas persegi yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -540,7 +645,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "a1627a0f427e16e0a4a73537f7fbc32e68c9d6b9e8051c1b672ce0f34e6698f1"
+        "source_hash": "32032c598932f7bb41cf8b7e58dcef3889fef7f1545e4d4afc73b1143afcc925"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "limas persegi",
+        "tampak": "depan"
       }
     },
     {
@@ -559,12 +669,12 @@
       ],
       "penjelasan_konsep": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D kotak kecil yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D kotak kecil yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "bfec18ec28004b629e938a11c1fe024c5093e24dc2fdce8d5e47b594c9fddc03",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -580,9 +690,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D kotak kecil ditampilkan."
+          "teks": "Gambar 3D kotak kecil ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "kotak kecil",
+            "tampak": "depan"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D kotak kecil yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -590,7 +705,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "318ef3f4aab12e9a75588176231b7cfae858683eb1aac2f13663b3e4fe41790b"
+        "source_hash": "15bd0bb054008688bc6d47a6c6dd843f98a6f3b4795a7c845a16b60ac4f67bad"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "kotak kecil",
+        "tampak": "depan"
       }
     },
     {
@@ -609,12 +729,12 @@
       ],
       "penjelasan_konsep": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D limas persegi yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D limas persegi yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "4d001a610f9dd45e959bdeb1e9815cc45d6db9c009cb6c7b85d17b30cbe91af9",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -630,9 +750,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D limas persegi ditampilkan."
+          "teks": "Gambar 3D limas persegi ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "limas persegi",
+            "tampak": "samping"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D limas persegi yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -640,7 +765,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "d3548c901ae39d64b4e3b279234d1cf7789d31b15fa2f0abbeba7d9f47bf9f77"
+        "source_hash": "a9aa8155bbc283e3b8f27dc4d1d146da9ce3b8481ba6cecac0769ec7d320a370"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "limas persegi",
+        "tampak": "samping"
       }
     },
     {
@@ -659,12 +789,12 @@
       ],
       "penjelasan_konsep": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D balok yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D balok yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e9d8a2b8c00d0df39c2520dd94e4a8f9eb3ed364fd6a34f4d8e6ae08ed2d0b1f",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -680,9 +810,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D balok ditampilkan."
+          "teks": "Gambar 3D balok ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "balok",
+            "tampak": "atas"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D balok yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -690,7 +825,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "4f9cbf092d20079d8f744126178009bf9dce82f2443fb367ab4560c0f301b17f"
+        "source_hash": "cf26b8b3cc12943918c327529b96513d4547ea4c7c723a2fded2b7cc23a3eed5"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "balok",
+        "tampak": "atas"
       }
     },
     {
@@ -709,12 +849,12 @@
       ],
       "penjelasan_konsep": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D menara balok yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D menara balok yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "20322d3ada98bbd8c7bb72caa1b2649b01ca7fcf6f6974c96add3ce3fb118a14",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -730,9 +870,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D menara balok ditampilkan."
+          "teks": "Gambar 3D menara balok ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "menara balok",
+            "tampak": "atas"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D menara balok yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -740,7 +885,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "252379bb81a7578dd69417e27638837e95170a014042ad01cfd8275eee4cd914"
+        "source_hash": "be1a9c169cfc067bc11e13480df1916475ccd856fcabf425f992087442f0d527"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "menara balok",
+        "tampak": "atas"
       }
     },
     {
@@ -759,12 +909,12 @@
       ],
       "penjelasan_konsep": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D tumpukan kubus yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D tumpukan kubus yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "53fbb4352922ea5b3531f793d05687a3dec86a6fe2157454774f637336889b03",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -780,9 +930,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D tumpukan kubus ditampilkan."
+          "teks": "Gambar 3D tumpukan kubus ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "tumpukan kubus",
+            "tampak": "atas"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D tumpukan kubus yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -790,7 +945,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "7834423474e3d9638d7f9e790028ef5f1d4b8ba8130257e0880c3b1d05c7d05c"
+        "source_hash": "61f23d3d2ed2edcd7063787bb64c44580ac44eb9e1aa1718fbf7f8bd071433ee"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "tumpukan kubus",
+        "tampak": "atas"
       }
     },
     {
@@ -809,12 +969,12 @@
       ],
       "penjelasan_konsep": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D piramid yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D piramid yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "70cf787b437cf69ea72fcfd70d41df68a5a942f8acf4101113219e7e3bf6d68f",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -830,9 +990,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D piramid ditampilkan."
+          "teks": "Gambar 3D piramid ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "piramid",
+            "tampak": "atas"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D piramid yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -840,7 +1005,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "24ef0d2cafe7ed825fe16de079464b47d7a0a7ea6fddf226528bd8a57178e992"
+        "source_hash": "3c199fe6020af228781fbf5e315a67ee979fbb41cdb4a50ea3c493a27beeb89a"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "piramid",
+        "tampak": "atas"
       }
     },
     {
@@ -859,12 +1029,12 @@
       ],
       "penjelasan_konsep": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D kubus besar yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D kubus besar yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d6e31f2e2dda7479c2af3c50edaa2203ce03bb1598e69991b5a32afa14ef0da4",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -880,9 +1050,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D kubus besar ditampilkan."
+          "teks": "Gambar 3D kubus besar ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "kubus besar",
+            "tampak": "atas"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D kubus besar yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -890,7 +1065,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "a71e7a8abcba3ca6fd1628b27fc483495742581db91c2e5ae54f149583b6cffc"
+        "source_hash": "66ea9c39037837bf4407b8b0da88139379fedbc56db10be1f69bb46e2428fe47"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "kubus besar",
+        "tampak": "atas"
       }
     },
     {
@@ -909,12 +1089,12 @@
       ],
       "penjelasan_konsep": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D kerucut yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D kerucut yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "eebda5886ce490569534127f659aecf57ee0fc836e7e43968fff8f2ebabf529c",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -930,9 +1110,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D kerucut ditampilkan."
+          "teks": "Gambar 3D kerucut ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "kerucut",
+            "tampak": "samping"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D kerucut yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -940,7 +1125,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "dd03f16d5834e7910c51d625ff67751f64c3a564c39c2ed014b7e77c24dfe294"
+        "source_hash": "d09016680a810077d89bc8c8b807b8569587af9ff5ccf921bef2e82420cfbb38"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "kerucut",
+        "tampak": "samping"
       }
     },
     {
@@ -959,12 +1149,12 @@
       ],
       "penjelasan_konsep": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D silinder yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D silinder yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "33a4d4fe03bbea4860ec91868f6020f790e93b5d05ac7fbd6cc62b2715aa0853",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -980,9 +1170,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D silinder ditampilkan."
+          "teks": "Gambar 3D silinder ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "silinder",
+            "tampak": "depan"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D silinder yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -990,7 +1185,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "c0fa1bbfb4b4452c8c52bb463389f95ee7cedd8623143124958cccbd574439cc"
+        "source_hash": "7f34b72560485ecf5b243855216d11fd3e4e9772b537b5ceb939c17378a37fb2"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "silinder",
+        "tampak": "depan"
       }
     },
     {
@@ -1009,12 +1209,12 @@
       ],
       "penerapan_nyata": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D bola besar yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D bola besar yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8522a36db244911d588f6de7ab1d1d4c8072c303ad217b81654489f298aa7f17",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -1030,9 +1230,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D bola besar ditampilkan."
+          "teks": "Gambar 3D bola besar ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "bola besar",
+            "tampak": "atas"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D bola besar yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1040,7 +1245,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "f2293f5cb608e6ea5811886699feb638a6e727f933a990148e609efaf092639c"
+        "source_hash": "f002728675728b8961c9c170163bb4e6eb4354cf803f5f748f87a2296cf7446b"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "bola besar",
+        "tampak": "atas"
       }
     },
     {
@@ -1059,12 +1269,12 @@
       ],
       "penerapan_nyata": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D prisma segitiga yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D prisma segitiga yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3911a080142facde16b30e2c6152ae0f6234bca3a5b36c8fc62264bbe70292fd",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -1080,9 +1290,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D prisma segitiga ditampilkan."
+          "teks": "Gambar 3D prisma segitiga ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "prisma segitiga",
+            "tampak": "depan"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D prisma segitiga yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1090,7 +1305,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "3260c899b8bc63ca0dbaa8146374223ac6a2ee0c089da4c8bc71d7a77c5f3ae4"
+        "source_hash": "e994ab1bb5c57fdc3a493616728044f4c89eb1e3368a67ad913e077364a34d25"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "prisma segitiga",
+        "tampak": "depan"
       }
     },
     {
@@ -1109,12 +1329,12 @@
       ],
       "penerapan_nyata": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D kerucut yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D kerucut yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "5524ffc3ba3aa47e8e66f8935664721e7b5df276b385c0f45e56deec67e531a6",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -1130,9 +1350,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D kerucut ditampilkan."
+          "teks": "Gambar 3D kerucut ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "kerucut",
+            "tampak": "atas"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D kerucut yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1140,7 +1365,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "38ebdb95ac095b42936586e41f3cac79c6600b0e9820e3c0a3c486879aab378b"
+        "source_hash": "c72b73c6ecbdd5fc646cbb330c061ba677fa4560f879d52e840af6f2fa566518"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "kerucut",
+        "tampak": "atas"
       }
     },
     {
@@ -1159,12 +1389,12 @@
       ],
       "penerapan_nyata": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D limas persegi yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D limas persegi yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6b429a83bc43954fc9541b49e605d5f5c08f913d441a0c6a7a42eeb21e14dba6",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -1180,9 +1410,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D limas persegi ditampilkan."
+          "teks": "Gambar 3D limas persegi ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "limas persegi",
+            "tampak": "atas"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D limas persegi yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1190,7 +1425,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "4de376150ebd405d25a47c47d547b5c5e608b8c3133178ff451a89c0beb490a0"
+        "source_hash": "0b931e855e4a26850625e29e8456997d2b8a747fee792de7af4f0737cfda0dec"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "limas persegi",
+        "tampak": "atas"
       }
     },
     {
@@ -1209,12 +1449,12 @@
       ],
       "penerapan_nyata": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D kubus satuan yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D kubus satuan yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f4afc90a5f681091b85466e873b594729b665d0ea4e8b165de3604215c4eb138",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -1230,9 +1470,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D kubus satuan ditampilkan."
+          "teks": "Gambar 3D kubus satuan ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "kubus satuan",
+            "tampak": "depan"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D kubus satuan yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1240,7 +1485,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "d7f4779c8b32d91431cc491ae0e7a9c495560e503e7f6b1d6609044c9e718add"
+        "source_hash": "08cd805e98fac2eb625194f3535e303d32fcc185cc768167fd198195f52d0e2b"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "kubus satuan",
+        "tampak": "depan"
       }
     },
     {
@@ -1259,12 +1509,12 @@
       ],
       "penerapan_nyata": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D bola besar yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D bola besar yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e2de04df67a86ef03949b1543f81b02f090ee1c0255588a9316eb1b6942e9d9a",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -1280,9 +1530,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D bola besar ditampilkan."
+          "teks": "Gambar 3D bola besar ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "bola besar",
+            "tampak": "depan"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D bola besar yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1290,7 +1545,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "9738a2e9c8d98fa426675590e7ed9dcb10fc8d30b5f895408be6a665216bb220"
+        "source_hash": "526a4527a126f3021982efcdc2bb41b614b23cebc2a0731a957f51012c1e1009"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "bola besar",
+        "tampak": "depan"
       }
     },
     {
@@ -1309,12 +1569,12 @@
       ],
       "penerapan_nyata": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D menara balok yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D menara balok yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "17ebae0608ceea2bc0379f49241f83f03569f91a0d291858d31977042ff8645e",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -1330,9 +1590,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D menara balok ditampilkan."
+          "teks": "Gambar 3D menara balok ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "menara balok",
+            "tampak": "samping"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D menara balok yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1340,7 +1605,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "a07b76499ac84303d06f42a037f68a724afabae5d7eefaa32d9ea1c9d0d19a7c"
+        "source_hash": "d30a5e2e40498662dbfa4904513cf8cbc14ca5be630dd50f37ca826ec1ca6a45"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "menara balok",
+        "tampak": "samping"
       }
     },
     {
@@ -1359,12 +1629,12 @@
       ],
       "penerapan_nyata": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D bola besar yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D bola besar yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "ca6aaee01c6806a412e30188b9938fc74a4a14fcf0835955247157139c9251b5",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -1380,9 +1650,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D bola besar ditampilkan."
+          "teks": "Gambar 3D bola besar ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "bola besar",
+            "tampak": "samping"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D bola besar yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1390,7 +1665,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "2c74531da6136c7c5539da02ad7fcf9090685030fdd2ac0915d4712b846f260f"
+        "source_hash": "3cdb92604f1de83ed21d2e7634433c4401a182ae318063980987b59938291745"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "bola besar",
+        "tampak": "samping"
       }
     },
     {
@@ -1409,12 +1689,12 @@
       ],
       "penerapan_nyata": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D kubus satuan yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D kubus satuan yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3365b33e8c1930496a0a24e88472acfe95078837c36e5168ee0f8c12b5f7a20f",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -1430,9 +1710,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D kubus satuan ditampilkan."
+          "teks": "Gambar 3D kubus satuan ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "kubus satuan",
+            "tampak": "atas"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D kubus satuan yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1440,7 +1725,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "d0fbac0b85f01255d935b6d7c4a68b9730f8f304aebf3600e92e3f1cb317106d"
+        "source_hash": "ecbe4aa192ae7b8254986471c5d46393efed3e8d0f2421a057ebfd70187bd545"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "kubus satuan",
+        "tampak": "atas"
       }
     },
     {
@@ -1459,12 +1749,12 @@
       ],
       "penerapan_nyata": null,
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D kotak kecil yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D kotak kecil yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b7694e946e948ec2e935a0f08e917d81e440de41ffc14c284de7352045485dd2",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -1480,9 +1770,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D kotak kecil ditampilkan."
+          "teks": "Gambar 3D kotak kecil ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "kotak kecil",
+            "tampak": "samping"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D kotak kecil yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1490,7 +1785,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "1c530d86d5959fc00eae6488941f86c9d70c41f338a20fed6adcbd717f6c717f"
+        "source_hash": "d81cba6071b22dbedc68792c89d2c7717bc6a50bf27fc9b8417dcd526d3fb2c9"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "kotak kecil",
+        "tampak": "samping"
       }
     },
     {
@@ -1508,12 +1808,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D silinder yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D silinder yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "4d98751e1ede2e1e09c70edf76a94bd674a740d3431dbc826422d304b770eb9b",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -1529,9 +1829,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D silinder ditampilkan."
+          "teks": "Gambar 3D silinder ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "silinder",
+            "tampak": "atas"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D silinder yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1539,7 +1844,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "d48df95765338d2b2d9983ad97d1a0f5f73edac92d5bf4651ad3e0e5a5edaaeb"
+        "source_hash": "ad0c3fcfff8c08f77a9e2d2f401fc7661d67672ca130dae93d30fc357fbb8e89"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "silinder",
+        "tampak": "atas"
       }
     },
     {
@@ -1557,12 +1867,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D balok panjang yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D balok panjang yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2781178c70e693ce588c71cfb487b6a955b5d44120de2ab09678223563a341fb",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -1578,9 +1888,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D balok panjang ditampilkan."
+          "teks": "Gambar 3D balok panjang ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "balok panjang",
+            "tampak": "samping"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D balok panjang yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1588,7 +1903,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "e4ee2d96df1b0fdae43bbde3e7d98a64bd30dc77b0a37f211f800a16492dc2de"
+        "source_hash": "14e8d6721d9c330a6655e39de0c6c81eb3ac32c49b72dcbc53df265974d696e1"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "balok panjang",
+        "tampak": "samping"
       }
     },
     {
@@ -1606,12 +1926,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D balok panjang yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D balok panjang yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "19270a3ee87fd8eda9cac1b92311c63bb9e6a348449ad294878fc6a658dfb158",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -1627,9 +1947,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D balok panjang ditampilkan."
+          "teks": "Gambar 3D balok panjang ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "balok panjang",
+            "tampak": "atas"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D balok panjang yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1637,7 +1962,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "3e140e235aabcd80d2ae0705c424ff96b224afabb8eded95f34f4f52e4e71f09"
+        "source_hash": "a8528523db9136698199fd6526f905c7a813b1b7afa3f94d90ec0ec03b5a0cea"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "balok panjang",
+        "tampak": "atas"
       }
     },
     {
@@ -1655,12 +1985,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D menara kubus yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D menara kubus yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "78fa6601d25904aacb746d283d3b0db69315d74df5ec69bf055e16c606b6d8ac",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -1676,9 +2006,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D menara kubus ditampilkan."
+          "teks": "Gambar 3D menara kubus ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "menara kubus",
+            "tampak": "depan"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D menara kubus yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari depan. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1686,7 +2021,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "f0ee12f1346b7d07e6392139efc1cbe102a00703b163c00158adb4985c078b53"
+        "source_hash": "42f20cfe1cafa196b3ab3ad3e060d6a051b3f54827ceee973b73bee5a988b3c6"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "menara kubus",
+        "tampak": "depan"
       }
     },
     {
@@ -1704,12 +2044,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D kubus besar yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D kubus besar yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f674db79968b525bfea0131d71918ae4b22f040887e3cb6c7350efa5d4fb1419",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -1725,9 +2065,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D kubus besar ditampilkan."
+          "teks": "Gambar 3D kubus besar ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "kubus besar",
+            "tampak": "samping"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D kubus besar yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1735,7 +2080,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "e08ffd2809012a2f16aa725e31698116bdc5831eec067770cb5538813770052b"
+        "source_hash": "8315ee5f503ae58a7c50f58f2ce77ffa8d05c02f0477d02661d10de9e4c083fe"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "kubus besar",
+        "tampak": "samping"
       }
     },
     {
@@ -1753,12 +2103,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D menara kubus yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D menara kubus yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "69bd8a4fa8c3645d0c9351c9ddf1da350d2d52e02d5db6b422b590c74b4f56c4",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -1774,9 +2124,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D menara kubus ditampilkan."
+          "teks": "Gambar 3D menara kubus ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "menara kubus",
+            "tampak": "atas"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D menara kubus yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1784,7 +2139,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "4037828948d7102a830c90c7874d3f0c38ddcec66298c6c0e2419bfa2a958d0e"
+        "source_hash": "ad987b2cb787e11af6121b06273a20d8050a3fe1bf2d44fa84af29b7aea0fcaa"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "menara kubus",
+        "tampak": "atas"
       }
     },
     {
@@ -1802,12 +2162,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D prisma segitiga yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D prisma segitiga yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "919953d7eb7355e577317812c96a6666c7421b8e3068f61f441f5e4e27bfebaa",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -1823,9 +2183,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D prisma segitiga ditampilkan."
+          "teks": "Gambar 3D prisma segitiga ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "prisma segitiga",
+            "tampak": "atas"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D prisma segitiga yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1833,7 +2198,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "35dfbb0f0efe941bb7727615b5a1b8ad199b070cff8b7aff7118db8e62f3dc31"
+        "source_hash": "83957f6eccb58cb01ae7f4a31cd0ed267590347333c5887400b4f7ad6505febd"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "prisma segitiga",
+        "tampak": "atas"
       }
     },
     {
@@ -1851,12 +2221,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D kotak kecil yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D kotak kecil yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "97ca62c1b05615a5d881f4df9745d68e82c0b46f3f037b8ddd6976f14c42df5b",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -1872,9 +2242,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D kotak kecil ditampilkan."
+          "teks": "Gambar 3D kotak kecil ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "kotak kecil",
+            "tampak": "atas"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D kotak kecil yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari atas. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1882,7 +2257,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "2d0287036291c5c613367e122196fa7884c77d14a117ba9e2cdd1f524e7bc58c"
+        "source_hash": "eed0804a4e0aa983ca0a68ead8ca2ee9122cccd36a131d72551716a888e3e2cb"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "kotak kecil",
+        "tampak": "atas"
       }
     },
     {
@@ -1900,12 +2280,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D kubus satuan yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D kubus satuan yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0c8b06ee6bc3ac67c1f673389efa027fd79c6c47b1c3745f9441ba1e44b66b15",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -1921,9 +2301,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D kubus satuan ditampilkan."
+          "teks": "Gambar 3D kubus satuan ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "kubus satuan",
+            "tampak": "samping"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D kubus satuan yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1931,7 +2316,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "629f06fa7f2771b373204d9c73f48e6566a2af7bf62b960e2b4a3db14f46f252"
+        "source_hash": "4f1d4bca5e677e220b080248e6f0fc05e11ce93d96123c07130f6ed22203532e"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "kubus satuan",
+        "tampak": "samping"
       }
     },
     {
@@ -1949,12 +2339,12 @@
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Tampilkan satu model 3D balok yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "b547e93c923a0daf4c5bbc8201961e654ab249332dc69f981b2830a139a2dbe6",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tampilkan satu model 3D balok yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "669ecb037e54b0412d76b67e171d85f1e22e677a8cdf19eb5ef071febba0b629",
       "prompt_aset": [],
       "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.4",
@@ -1970,9 +2360,14 @@
         "template": "c_spatial_views",
         "stimulus": "Gambar",
         "data": {
-          "teks": "Gambar 3D balok ditampilkan."
+          "teks": "Gambar 3D balok ditampilkan.",
+          "data_visual": {
+            "mode": "gambar_tampak",
+            "objek": "balok",
+            "tampak": "samping"
+          }
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_spatial_views; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Tampilkan satu model 3D balok yang utuh, dengan arah depan dan arah pandang samping ditandai memakai panah tanpa label kata; panah arah pandang yang diminta mengarah dari samping. Jangan menggambar proyeksi 2D, nama tampak, atau jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1980,7 +2375,12 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "655f336a1523442d2280daf5b6fe22d788d4c84b4db9847147142ff8e6cfe1ca"
+        "source_hash": "744a5290aba245c04f3dc6c0fa7d3b707a232f3a0731bba65e299b6d9039fc6b"
+      },
+      "data_visual": {
+        "mode": "gambar_tampak",
+        "objek": "balok",
+        "tampak": "samping"
       }
     }
   ]
