@@ -4312,6 +4312,100 @@ def _deskripsi_gambar(soal, st):
         return (f"Tabel data dua kolom berjudul Kategori dan Jumlah dengan "
                 f"{len(pas)} baris; isi berurutan: {rincian}. Tampilkan hanya data "
                 "tersebut, tanpa hasil pengurutan, perbandingan, atau perhitungan.")
+    if st == 'c_fraction_conversion':
+        return (f"Kartu matematika menampilkan stimulus persis: {soal.get('teks', '')}. "
+                "Susun pecahan atau bilangan desimal dengan notasi yang terbaca; "
+                "jangan menampilkan bentuk hasil konversi.")
+    if st == 'c_decimal_compare':
+        teks = str(soal.get('teks', ''))
+        if '___' in teks:
+            return (f"Tampilkan dua bilangan desimal persis seperti pada stimulus: {teks}. "
+                    "Biarkan garis kosong di tengah tetap kosong; jangan menambahkan "
+                    "simbol perbandingan atau mengurutkan bilangannya.")
+        return (f"Kartu stimulus menampilkan daftar desimal persis dalam urutan sumber: "
+                f"{teks}. Jangan mengurutkan atau menambahkan simbol perbandingan.")
+    if st == 'c_place_value_1000000':
+        import re
+        teks = str(soal.get('teks', ''))
+        panduan = str(soal.get('panduan', ''))
+        if 'ditandai' in panduan:
+            num = re.search(r'Bilangan:\s*([\d.]+)', teks)
+            target = re.search(r'angka\s+(\d+)\s*\(posisi\s+([^)]+)\)\s+ditandai', panduan, re.I)
+            if not num or not target:
+                raise ValueError(f"Target digit tidak lengkap pada {soal.get('id')}")
+            return (f"Kartu bilangan {num.group(1)}; beri lingkaran pada hanya angka "
+                    f"{target.group(1)} yang berada di posisi {target.group(2)} dari kanan. "
+                    "Jangan menulis nama tempat atau nilai digit sebagai jawaban.")
+        m_pos = re.search(r'Bilangan:\s*([\d.]+)\s*[—-]\s*posisi:\s*([^\n]+)', teks)
+        if m_pos:
+            return (f"Kartu bilangan {m_pos.group(1)}; beri penanda visual pada digit "
+                    f"di posisi {m_pos.group(2)} dari kanan tanpa menampilkan nilai digit.")
+        if '___' in teks:
+            return (f"Kartu stimulus menampilkan persis: {teks}. Pertahankan garis kosong "
+                    "dan jangan mengisinya dengan simbol atau bilangan.")
+        if '(' in teks and '+' in teks:
+            return (f"Tampilkan setiap nilai tempat dari stimulus sebagai kartu terpisah "
+                    f"dengan label tempatnya, dalam urutan dan operasi yang sama: {teks}. "
+                    "Jangan menjumlahkan atau menampilkan bilangan hasil.")
+        if '(' in teks:
+            return (f"Kartu nilai tempat menampilkan persis: {teks}. Jangan menggabungkan "
+                    "atau menambahkan nilai tempat lain.")
+        return (f"Kartu bilangan menampilkan persis: {teks}. Jangan menambahkan uraian "
+                "nilai tempat atau hasil.")
+    if st == 'c_money':
+        return (f"Stimulus belanja menampilkan teks persis: {soal.get('teks', '')}. "
+                "Tambahkan ilustrasi kecil hanya untuk barang yang disebutkan; pertahankan "
+                "jumlah dan harga pada teks, tanpa menghitung atau menampilkan total, "
+                "kembalian, atau sisa uang.")
+    if st == 'c_multiples_factors':
+        teks = str(soal.get('teks', ''))
+        if 'Bilangan uji:' in teks:
+            return (f"Dua kartu angka menampilkan bilangan dan bilangan uji persis seperti "
+                    f"pada stimulus: {teks}. Jangan menampilkan daftar faktor atau kelipatan.")
+        if 'Batas:' in teks:
+            return (f"Dua kartu informasi menampilkan bilangan dan batas persis seperti "
+                    f"pada stimulus: {teks}. Jangan menggambar daftar kelipatan atau hasilnya.")
+        return (f"Satu kartu angka menampilkan bilangan persis seperti pada stimulus: {teks}. "
+                "Jangan menampilkan daftar faktor atau jawaban.")
+    if st == 'c_lcm_gcf':
+        return (f"Kartu stimulus menampilkan bilangan-bilangan persis seperti tertulis: "
+                f"{soal.get('teks', '')}. Jangan menambahkan daftar kelipatan, faktor, KPK, "
+                "atau FPB.")
+    if st == 'c_lcm_gcf_problems':
+        return (f"Panel cerita menampilkan seluruh stimulus secara persis: "
+                f"{soal.get('teks', '')}. Ilustrasikan hanya orang atau benda yang disebut; "
+                "jangan menggambar jadwal pertemuan, pembagian kelompok, atau hasil hitung.")
+    if st == 'c_fraction_compare':
+        teks = str(soal.get('teks', ''))
+        if '___' in teks:
+            return (f"Tampilkan pecahan pada kartu matematika persis seperti stimulus: {teks}. "
+                    "Biarkan garis kosong tetap kosong dan jangan menambahkan tanda perbandingan.")
+        return (f"Tampilkan pecahan pada kartu terpisah dengan urutan sumber yang sama: "
+                f"{teks}. Jangan mengurutkan atau menambahkan simbol hubungan.")
+    if st == 'c_ratio_language':
+        teks = str(soal.get('teks', ''))
+        # Hindari frasa "anak ..." di instruksi ilustrasi; pertahankan kategori dan angka.
+        teks = teks.replace('anak laki', 'laki-laki').replace('anak perempuan', 'perempuan')
+        return (f"Kartu stimulus menampilkan informasi rasio persis seperti sumber: "
+                f"{teks}. Pertahankan urutan kedua kategori dan angkanya; "
+                "jangan mengembangkan rasio menjadi kelompok atau menuliskan maknanya.")
+    if st == 'c_equivalent_ratio_table':
+        return (f"Tabel dua kolom menampilkan pasangan rasio persis sesuai stimulus, "
+                f"termasuk baris kosong: {soal.get('teks', '')}. Pertahankan urutan baris "
+                "dan jangan mengisi sel yang kosong.")
+    if st == 'c_unit_rate':
+        return (f"Kartu cerita menampilkan hubungan jumlah dan harga persis seperti stimulus: "
+                f"{soal.get('teks', '')}. Sisakan ruang kosong untuk nilai per satu satuan; "
+                "jangan menghitung atau mencetak nilai tersebut.")
+    if st == 'c_part_part_whole_ratio':
+        return (f"Tampilkan kelompok benda sesuai jumlah dan kategori pada stimulus: "
+                f"{soal.get('teks', '')}. Pisahkan kategori dengan jelas tetapi jangan "
+                "menuliskan rasio atau jumlah keseluruhan hasil penjumlahan.")
+    if st == 'c_data_analysis':
+        teks = str(soal.get('teks', ''))
+        return (f"Tabel data dua kolom Kategori dan Jumlah menampilkan seluruh nilai "
+                f"persis seperti sumber: {teks}. Pertahankan urutan data dan jangan "
+                "menandai nilai tertinggi atau menampilkan urutan jawaban.")
     return f"Gambar stimulus untuk soal {st}; lihat dokumen hierarki, Lampiran B, untuk detail."
 
 
