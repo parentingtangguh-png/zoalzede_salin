@@ -4953,6 +4953,14 @@ _SALAH_TIMBANGAN = {
 }
 
 
+def _angka_id(n):
+    """Bilangan dengan pemisah ribuan gaya Indonesia; aman untuk nilai kosong."""
+    try:
+        return f"{int(n):,}".replace(',', '.')
+    except (TypeError, ValueError):
+        return str(n)
+
+
 _LARANG_HASIL = "Jangan menuliskan hasil, jawaban, atau penanda benar-salah."
 
 
@@ -5063,6 +5071,87 @@ def _deskripsi_fase_bc(soal, st):
         return (f"Satu kartu bilangan yang memuat persis {label.lower()} {isi}, "
                 f"ditulis besar dan jelas. Tampilkan satu bentuk itu saja, tanpa "
                 f"bentuk setaranya. {_LARANG_HASIL}")
+
+    if st in ('c_four_operations_100000', 'c_fraction_add_sub',
+              'c_fraction_mult_div'):
+        return (f"Satu kalimat matematika besar yang memuat persis tulisan: "
+                f"{teks}, dengan garis bawah digambar sebagai kotak kosong "
+                f"bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah "
+                f"pengerjaan. {_LARANG_HASIL}")
+
+    if st == 'c_multiples_factors':
+        if 'Bilangan uji' in teks:
+            return (f"Dua kartu angka berdampingan dengan label: kartu kiri "
+                    f"bertuliskan {soal.get('n')} sebagai bilangan acuan, kartu "
+                    f"kanan bertuliskan {soal.get('uji')} sebagai bilangan uji. "
+                    f"Jangan menampilkan daftar kelipatan, daftar faktor, atau "
+                    f"hasil pembagian.")
+        if 'Batas' in teks:
+            return (f"Dua kartu angka berdampingan sesuai keterangan: {teks} "
+                    f"Jangan menampilkan daftar kelipatannya.")
+        return (f"Satu kartu angka besar sesuai keterangan: {teks}. Jangan "
+                f"menampilkan daftar faktor atau pasangan pembaginya.")
+
+    if st == 'c_multiplicative_patterns':
+        if teks.startswith('Buat barisan'):
+            return (f"Kartu keterangan aturan yang memuat persis tulisan: "
+                    f"{teks} {_LARANG_HASIL}")
+        deret = teks.split(':', 1)[1].strip() if ':' in teks else teks
+        kosong = '___' in deret
+        rinci = deret.replace('___', '').strip().rstrip(', ')
+        ekor = ", diikuti satu kartu kosong bergaris putus-putus" if kosong else ""
+        return (f"Kartu-kartu angka berjajar mendatar dengan jarak sama, berisi "
+                f"berurutan: {rinci}{ekor}. {_LARANG_HASIL}")
+
+    if st == 'c_compose_decompose_3d':
+        if teks.startswith('Jaring-jaring'):
+            return ("Satu jaring-jaring bangun ruang terbuka digambar datar "
+                    "dengan garis lipat putus-putus dan garis potong tegas. "
+                    "Tampilkan jaring-jaringnya saja, tanpa bangun ruang hasil "
+                    "lipatannya dan tanpa nama bangun.")
+        bangun = teks.replace('Gambar', '').replace('ditampilkan.', '').strip()
+        return (f"Gambar sebuah {bangun} tiga dimensi dalam pandangan miring "
+                f"sehingga rusuk depan terlihat tegas dan rusuk belakang "
+                f"putus-putus. Jangan menuliskan nama bangun, jumlah rusuk, "
+                f"sisi, atau titik sudutnya.")
+
+    if st == 'b_number_sense':
+        if teks.startswith('Kelompok A'):
+            return (f"Dua kelompok benda identik berdampingan berlabel A dan B. "
+                    f"Kelompok A berisi tepat {soal.get('n_acuan')} benda "
+                    f"tersusun rapi sebagai acuan; Kelompok B digambar lebih "
+                    f"rapat sehingga tidak mudah dihitung satu per satu. Jangan "
+                    f"menuliskan jumlah benda Kelompok B.")
+        # Keterangan `teks` memuat elipsis, yang dilarang muncul di
+        # deskripsi_gambar (dokumen induk bagian 1). Nilainya karena itu disusun
+        # dari field, bukan disalin dari teks.
+        low, high = soal.get('low'), soal.get('high')
+        if 'titik ditandai' in teks:
+            skala = re.search(r'skala\s*([\d.]+)', teks)
+            langkah = skala.group(1) if skala else '1'
+            return (f"Garis bilangan mendatar dari {_angka_id(low)} di ujung "
+                    f"kiri sampai {_angka_id(high)} di ujung kanan, bertanda "
+                    f"skala setiap {langkah} dan setiap tanda diberi angkanya. "
+                    f"Satu titik tebal berada tepat pada {_angka_id(soal.get('n'))}. "
+                    f"Jangan menuliskan bilangan di bawah titik itu.")
+        return (f"Garis bilangan mendatar polos dengan hanya kedua ujungnya "
+                f"bernomor: {_angka_id(low)} di kiri dan {_angka_id(high)} di "
+                f"kanan. Bagian di antara kedua ujung kosong, tanpa tanda skala "
+                f"dan tanpa titik. {_LARANG_HASIL}")
+
+    if st == 'c_data_analysis':
+        pas = list(zip(soal.get('kategori') or [], soal.get('jumlah') or []))
+        rincian = '; '.join(f"{k}: {v}" for k, v in pas) or teks
+        return (f"Diagram batang tegak dengan sumbu mendatar berisi kategori dan "
+                f"sumbu tegak berskala seragam, menampilkan {len(pas)} batang "
+                f"berurutan: {rincian}. Beri label nama kategori pada setiap "
+                f"batang. Jangan menuliskan kesimpulan, urutan, atau "
+                f"perbandingan apa pun.")
+
+    if st == 'c_duration_problems':
+        return (f"Kartu cerita disertai gambar jam dinding sederhana, memuat "
+                f"persis tulisan: {teks} Gambarkan jam hanya untuk waktu yang "
+                f"disebutkan pada cerita. {_LARANG_HASIL}")
 
     return None
 

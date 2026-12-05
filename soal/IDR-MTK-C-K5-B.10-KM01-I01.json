@@ -12,17 +12,17 @@
       "jawaban": "4",
       "panduan": "Yang diminta: hasil 2/5 dikali 10. Cara memastikan: kalikan pembilang dengan pembilang dan penyebut dengan penyebut; bilangan bulat dianggap berpenyebut 1. Menuntun: minta anak membaca 2/5 dikali 10 sebagai \"sebanyak 10 kali 2/5\", lalu menyederhanakannya. Perkalian pecahan tidak menuntut penyebut disamakan - aturan itu hanya untuk penjumlahan dan pengurangan. Jawaban yang diharapkan: 4.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 2/5 × 10 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 4."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 2/5 × 10 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "94bbda024f7a8837bfde88b5bb79743c8cad2110f78ca23bb5e9b2faff1c1357",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -38,7 +38,7 @@
         "data": {
           "teks": "2/5 × 10 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 2/5 × 10 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -46,10 +46,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "b28bd19f70c943abc0ac3ac5b3b8a4ca841093a9d104687482ced8705adb314f"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-91aafc89c21759d4\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#9B3F6F\" stroke-width=\"13\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">2/5 × 10 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "5564e7b12f17a2596dcd30d188ac3b2b6efb2a15c915d645a94e49c23d76d631"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-DIA-02",
@@ -60,17 +58,17 @@
       "jawaban": "1 3/5",
       "panduan": "Yang diminta: hasil 4/5 dikali 2. Cara memastikan: kalikan pembilang dengan pembilang dan penyebut dengan penyebut; bilangan bulat dianggap berpenyebut 1. Menuntun: minta anak membaca 4/5 dikali 2 sebagai \"sebanyak 2 kali 4/5\", lalu menyederhanakannya. Perkalian pecahan tidak menuntut penyebut disamakan - aturan itu hanya untuk penjumlahan dan pengurangan. Jawaban yang diharapkan: 1 3/5.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 4/5 × 2 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 1 3/5."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 4/5 × 2 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e5bb4a98bbfec59fa3eb5bf6650a009381ddcfbe81144fb642d6a2a9f9cae62f",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -86,7 +84,7 @@
         "data": {
           "teks": "4/5 × 2 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 4/5 × 2 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -94,10 +92,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "5f53a81ad2683f15de30f686355352c54a2f35aee6aadf3af72ad3da813fd2d0"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-711ab9c111abe08e\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#9B3F62\" stroke-width=\"11\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">4/5 × 2 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "bf0bad10be86fd4abd04e937b4a99ced88555c6f1324a8761b6402462c0e61f5"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-DIA-03",
@@ -108,17 +104,17 @@
       "jawaban": "3/4",
       "panduan": "Yang diminta: hasil 3/8 dikali 2. Cara memastikan: kalikan pembilang dengan pembilang dan penyebut dengan penyebut; bilangan bulat dianggap berpenyebut 1. Menuntun: minta anak membaca 3/8 dikali 2 sebagai \"sebanyak 2 kali 3/8\", lalu menyederhanakannya. Perkalian pecahan tidak menuntut penyebut disamakan - aturan itu hanya untuk penjumlahan dan pengurangan. Jawaban yang diharapkan: 3/4.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 3/8 × 2 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 3/4."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 3/8 × 2 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "bd609546cb76e03bfab21c8d79b0fa0ea4880a6ce7b5d25f6b431520b26dba0a",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -134,7 +130,7 @@
         "data": {
           "teks": "3/8 × 2 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 3/8 × 2 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -142,10 +138,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "666df469eeb37cdb025f1877dd943c1f936629be70f5e7af2b8ff23aa8444b91"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-19010e7096479e10\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#703F9B\" stroke-width=\"9\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">3/8 × 2 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "1354ada1b425b748d0113c04d98f2bb96fcbf71a68a0754ce922eb68a94e8d95"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-DIA-04",
@@ -156,17 +150,17 @@
       "jawaban": "6 1/8",
       "panduan": "Yang diminta: hasil 7/8 dikali 7. Cara memastikan: kalikan pembilang dengan pembilang dan penyebut dengan penyebut; bilangan bulat dianggap berpenyebut 1. Menuntun: minta anak membaca 7/8 dikali 7 sebagai \"sebanyak 7 kali 7/8\", lalu menyederhanakannya. Perkalian pecahan tidak menuntut penyebut disamakan - aturan itu hanya untuk penjumlahan dan pengurangan. Jawaban yang diharapkan: 6 1/8.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 7/8 × 7 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 6 1/8."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 7/8 × 7 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "7bb31d1831e789390655f06a9dcdd0c8840c9d405cc09502e7e2a3cdfc519d02",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -182,7 +176,7 @@
         "data": {
           "teks": "7/8 × 7 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 7/8 × 7 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -190,10 +184,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "da9d4d378af3de16310c788162d8bb257e9b24b82c00949f295ac89048d6c339"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-1af32030c6687ed6\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#3F959B\" stroke-width=\"15\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">7/8 × 7 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "bdc43c8b5a8b75d300b97df2190586faffeaa8021dfd40e5189ca9299d5b3115"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-DIA-05",
@@ -204,17 +196,17 @@
       "jawaban": "5 5/8",
       "panduan": "Yang diminta: hasil 5/8 dikali 9. Cara memastikan: kalikan pembilang dengan pembilang dan penyebut dengan penyebut; bilangan bulat dianggap berpenyebut 1. Menuntun: minta anak membaca 5/8 dikali 9 sebagai \"sebanyak 9 kali 5/8\", lalu menyederhanakannya. Perkalian pecahan tidak menuntut penyebut disamakan - aturan itu hanya untuk penjumlahan dan pengurangan. Jawaban yang diharapkan: 5 5/8.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 5/8 × 9 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 5 5/8."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 5/8 × 9 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "dbb07c38634952e5dee4f4843f324cec70a12ba6011613c981eb6cdaae181e82",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -230,7 +222,7 @@
         "data": {
           "teks": "5/8 × 9 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 5/8 × 9 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -238,10 +230,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "bc7584cf4e300cf4faa6ac6615035125218f1100386dc37dd6e5a257a959627b"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-8354748c899b57a0\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#9B763F\" stroke-width=\"12\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">5/8 × 9 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "ca11a7a305e9f58081d0495c12fa2a932ddbda9352a17f0dcae40e530e51c5bc"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-DIA-06",
@@ -252,17 +242,17 @@
       "jawaban": "1 4/5",
       "panduan": "Yang diminta: hasil 1/5 dikali 9. Cara memastikan: kalikan pembilang dengan pembilang dan penyebut dengan penyebut; bilangan bulat dianggap berpenyebut 1. Menuntun: minta anak membaca 1/5 dikali 9 sebagai \"sebanyak 9 kali 1/5\", lalu menyederhanakannya. Perkalian pecahan tidak menuntut penyebut disamakan - aturan itu hanya untuk penjumlahan dan pengurangan. Jawaban yang diharapkan: 1 4/5.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 1/5 × 9 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 1 4/5."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 1/5 × 9 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8c1fbc2065ca6d67f3ff42bca8659c643017f6f8ea42b7bb6ded9f51d1ab4b92",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -278,7 +268,7 @@
         "data": {
           "teks": "1/5 × 9 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 1/5 × 9 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -286,10 +276,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "576d2020e545bc732255fadbaab9705632b6b183fbe05a6ecf9a7979d57068b4"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-2a86d5975408278f\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#563F9B\" stroke-width=\"15\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">1/5 × 9 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "81efdf49d2932e5f0e4eaf1fca1a10371d6db85dfc9a3e180660c128ac885991"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-DIA-07",
@@ -300,17 +288,17 @@
       "jawaban": "4",
       "panduan": "Yang diminta: hasil 4/5 dikali 5. Cara memastikan: kalikan pembilang dengan pembilang dan penyebut dengan penyebut; bilangan bulat dianggap berpenyebut 1. Menuntun: minta anak membaca 4/5 dikali 5 sebagai \"sebanyak 5 kali 4/5\", lalu menyederhanakannya. Perkalian pecahan tidak menuntut penyebut disamakan - aturan itu hanya untuk penjumlahan dan pengurangan. Jawaban yang diharapkan: 4.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 4/5 × 5 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 4."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 4/5 × 5 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "1c2c1f000cb05fc35ee3872e83af275623211356df37ad78c25f281752039b92",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -326,7 +314,7 @@
         "data": {
           "teks": "4/5 × 5 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 4/5 × 5 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -334,10 +322,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "6d1266a1103e17a06e9b9da9de035b6bc2c2faf6dde68a021780c37c46028914"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-bce0b7c7439725a3\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#3F419B\" stroke-width=\"7\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">4/5 × 5 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "a63a03bb90889c00370068bf379327e0bd5dbf13d78ad1de250daca5abb1dafd"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-DIA-08",
@@ -348,17 +334,17 @@
       "jawaban": "6 1/4",
       "panduan": "Yang diminta: hasil 5/8 dikali 10. Cara memastikan: kalikan pembilang dengan pembilang dan penyebut dengan penyebut; bilangan bulat dianggap berpenyebut 1. Menuntun: minta anak membaca 5/8 dikali 10 sebagai \"sebanyak 10 kali 5/8\", lalu menyederhanakannya. Perkalian pecahan tidak menuntut penyebut disamakan - aturan itu hanya untuk penjumlahan dan pengurangan. Jawaban yang diharapkan: 6 1/4.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 5/8 × 10 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 6 1/4."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 5/8 × 10 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c415a043d46afe3c4c7d470d49c83770a9739581304aeb779b5322fe06d6bcfb",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -374,7 +360,7 @@
         "data": {
           "teks": "5/8 × 10 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 5/8 × 10 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -382,10 +368,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "d1449be019b97a10c4aa4e9747d33a973980500c9e6d49fb7577a35d09b72529"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-65af7f1d1a682274\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#449B3F\" stroke-width=\"13\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">5/8 × 10 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "4c08b9c10779622970719f9578e157d820a3714d15fd4e82626823098cce6908"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-DIA-09",
@@ -396,17 +380,17 @@
       "jawaban": "2 1/4",
       "panduan": "Yang diminta: hasil 1/4 dikali 9. Cara memastikan: kalikan pembilang dengan pembilang dan penyebut dengan penyebut; bilangan bulat dianggap berpenyebut 1. Menuntun: minta anak membaca 1/4 dikali 9 sebagai \"sebanyak 9 kali 1/4\", lalu menyederhanakannya. Perkalian pecahan tidak menuntut penyebut disamakan - aturan itu hanya untuk penjumlahan dan pengurangan. Jawaban yang diharapkan: 2 1/4.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 1/4 × 9 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 2 1/4."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 1/4 × 9 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "58cf4e277df72d03774b1e7de6748f0ca874d0549d31cf277dcab4505a1a58df",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -422,7 +406,7 @@
         "data": {
           "teks": "1/4 × 9 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 1/4 × 9 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -430,10 +414,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "4bdb728176062bd272a5e06db9a4b948b2cfef26447d722191a8cdb3c4160cb4"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-ba2027019ea32b7a\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#3F9B72\" stroke-width=\"12\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">1/4 × 9 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "90c354ce7c2ce0740f63cf027ef3181c65f273a8a9032ae64d885857be6df2c5"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-DIA-10",
@@ -444,17 +426,17 @@
       "jawaban": "6 3/4",
       "panduan": "Yang diminta: hasil 3/4 dikali 9. Cara memastikan: kalikan pembilang dengan pembilang dan penyebut dengan penyebut; bilangan bulat dianggap berpenyebut 1. Menuntun: minta anak membaca 3/4 dikali 9 sebagai \"sebanyak 9 kali 3/4\", lalu menyederhanakannya. Perkalian pecahan tidak menuntut penyebut disamakan - aturan itu hanya untuk penjumlahan dan pengurangan. Jawaban yang diharapkan: 6 3/4.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 3/4 × 9 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 6 3/4."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 3/4 × 9 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a5860830e5d0823f6483c676dd09a114e6d80a67143daf14e96b9d58f4aca883",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -470,7 +452,7 @@
         "data": {
           "teks": "3/4 × 9 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 3/4 × 9 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -478,10 +460,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "c96952283067a2188f4861b5aaddf742642fbee9305ca03e22e7ab5b537b992f"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-c1a72c5b1eafd2ae\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#9B3F84\" stroke-width=\"8\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">3/4 × 9 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "294c9d2bacb04f6ed6c9a74f65e6371b9c0f8397dd18673906c6592e4f5b766b"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-PGT-01",
@@ -493,17 +473,17 @@
       "panduan": "Tampilkan: 1/5 × 9. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: 1 4/5.",
       "penjelasan_konsep": "Mengalikan pecahan: kalikan pembilang dengan pembilang, penyebut dengan penyebut. Membagi pecahan: kalikan dengan kebalikan pembagi (flip and multiply). Sederhanakan hasilnya.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 1/5 × 9 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 1 4/5."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 1/5 × 9 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8c1fbc2065ca6d67f3ff42bca8659c643017f6f8ea42b7bb6ded9f51d1ab4b92",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -519,7 +499,7 @@
         "data": {
           "teks": "1/5 × 9 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 1/5 × 9 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -527,10 +507,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "13678aa427d5d0a3b4454e7846962bfdb71576d3b770ce281007e2ef7785169c"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-c81e6b58e2f9d3d7\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#7D9B3F\" stroke-width=\"10\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">1/5 × 9 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "5ce1977faa085bebecbf74db1f8e250ce3e309572a68cdacb19fdbbf79878bc7"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-PGT-02",
@@ -542,17 +520,17 @@
       "panduan": "Tampilkan: 3/4 × 2. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: 1 1/2.",
       "penjelasan_konsep": "Mengalikan pecahan: kalikan pembilang dengan pembilang, penyebut dengan penyebut. Membagi pecahan: kalikan dengan kebalikan pembagi (flip and multiply). Sederhanakan hasilnya.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 3/4 × 2 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 1 1/2."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 3/4 × 2 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "ec2254bd206c05752466fb837d72776728938e7d9aab0dccb8e40ad0574c2795",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -568,7 +546,7 @@
         "data": {
           "teks": "3/4 × 2 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 3/4 × 2 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -576,10 +554,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "ecfc53bd636aa7ec7e9891c43e3b7602f8a53b11f1a1a736ac440aaf29220156"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-927cb9112ac61acd\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#629B3F\" stroke-width=\"12\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">3/4 × 2 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "d903424c85baaca18e57121b57c061e1df3e34ba1c1478805b4a94cf5c492cda"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-PGT-03",
@@ -591,17 +567,17 @@
       "panduan": "Tampilkan: 1/3 × 8. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: 2 2/3.",
       "penjelasan_konsep": "Mengalikan pecahan: kalikan pembilang dengan pembilang, penyebut dengan penyebut. Membagi pecahan: kalikan dengan kebalikan pembagi (flip and multiply). Sederhanakan hasilnya.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 1/3 × 8 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 2 2/3."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 1/3 × 8 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "38b51a535786e899a23ed7fb94ba44128ffd0a9c67e4fec93db4bb543b13d83e",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -617,7 +593,7 @@
         "data": {
           "teks": "1/3 × 8 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 1/3 × 8 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -625,10 +601,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "5e864444154055aec19afb29831f302a8c15ff452c40ba8c47a7411cdbb12c51"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-1bbf8364eb1b17e6\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#9B833F\" stroke-width=\"13\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">1/3 × 8 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "8c030ae585153f8bdc16929f358c38f7a4c1c13fdf890a56ce2cbaaca9a7606f"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-PGT-04",
@@ -640,17 +614,17 @@
       "panduan": "Tampilkan: 5/8 × 2. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: 1 1/4.",
       "penjelasan_konsep": "Mengalikan pecahan: kalikan pembilang dengan pembilang, penyebut dengan penyebut. Membagi pecahan: kalikan dengan kebalikan pembagi (flip and multiply). Sederhanakan hasilnya.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 5/8 × 2 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 1 1/4."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 5/8 × 2 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2b4ddd628276b959fa6545d746785f1d5c82d2692a9d1b67356325df6995f811",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -666,7 +640,7 @@
         "data": {
           "teks": "5/8 × 2 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 5/8 × 2 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -674,10 +648,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "448e09c96d5e99768dd29891b0dec4f6a286767878e297a282f73b83d89ebfc8"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-2e1be418229c4745\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#7D3F9B\" stroke-width=\"12\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">5/8 × 2 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "a20abe4aa98e6d0772281e432bfe3de029a6210c14fa4b61b9008f2de3cf30fb"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-PGT-05",
@@ -689,17 +661,17 @@
       "panduan": "Tampilkan: 2/5 × 10. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: 4.",
       "penjelasan_konsep": "Mengalikan pecahan: kalikan pembilang dengan pembilang, penyebut dengan penyebut. Membagi pecahan: kalikan dengan kebalikan pembagi (flip and multiply). Sederhanakan hasilnya.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 2/5 × 10 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 4."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 2/5 × 10 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "94bbda024f7a8837bfde88b5bb79743c8cad2110f78ca23bb5e9b2faff1c1357",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -715,7 +687,7 @@
         "data": {
           "teks": "2/5 × 10 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 2/5 × 10 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -723,10 +695,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "cd0a27fa3e45152f3abc032769a685622854153354c99e7a0beb9250b7184e91"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-f5d422d9cc7297aa\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#723F9B\" stroke-width=\"14\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">2/5 × 10 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "5d8fd4f96875d5642df8ac595f5b5a7f5f542656d63fc0c9c86144c91c994219"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-PGT-06",
@@ -738,17 +708,17 @@
       "panduan": "Tampilkan: 3/8 × 8. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: 3.",
       "penjelasan_konsep": "Mengalikan pecahan: kalikan pembilang dengan pembilang, penyebut dengan penyebut. Membagi pecahan: kalikan dengan kebalikan pembagi (flip and multiply). Sederhanakan hasilnya.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 3/8 × 8 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 3."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 3/8 × 8 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c129f625ac86a7ac83005b5a7e958d21244fde708bfe65cbc11386f8d82af582",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -764,7 +734,7 @@
         "data": {
           "teks": "3/8 × 8 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 3/8 × 8 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -772,10 +742,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "c1459f042de20c1fd73cf3e8a49b03f574aec1363b1a8c97cc1d6adfce0b1dae"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-930c5e0047606170\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#9B3F70\" stroke-width=\"12\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">3/8 × 8 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "c382cdcfd4f3562a71ea015d10f9f52cdb2984b1a6187184bf9f1e5cdc5b5a22"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-PGT-07",
@@ -787,17 +755,17 @@
       "panduan": "Tampilkan: 1/2 × 8. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: 4.",
       "penjelasan_konsep": "Mengalikan pecahan: kalikan pembilang dengan pembilang, penyebut dengan penyebut. Membagi pecahan: kalikan dengan kebalikan pembagi (flip and multiply). Sederhanakan hasilnya.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 1/2 × 8 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 4."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 1/2 × 8 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8f4fa9e415e7c254cfc7a544f3525fdbeaec2340f91abc28ea374cba72bb97f2",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -813,7 +781,7 @@
         "data": {
           "teks": "1/2 × 8 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 1/2 × 8 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -821,10 +789,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "74184c46dc0961341b7e38b03014b3aab663eadce030be16451a315f743d0dc6"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-d7178653a55577cc\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#753F9B\" stroke-width=\"13\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">1/2 × 8 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "2ed16cf66e995bb417408c1e8292d375628d859e78a0b93218f4b5a9f382c1f1"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-PGT-08",
@@ -836,17 +802,17 @@
       "panduan": "Tampilkan: 2/2 × 5. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: 5.",
       "penjelasan_konsep": "Mengalikan pecahan: kalikan pembilang dengan pembilang, penyebut dengan penyebut. Membagi pecahan: kalikan dengan kebalikan pembagi (flip and multiply). Sederhanakan hasilnya.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 2/2 × 5 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 5."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 2/2 × 5 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "cc70a8200682837053ffa863bbb3dcbfcf491506c15b72591f685e004242e605",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -862,7 +828,7 @@
         "data": {
           "teks": "2/2 × 5 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 2/2 × 5 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -870,10 +836,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "4058fba90abbef490b188aef36fa8af5060deddbaf1c82c8fdebb2eae5d6969a"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-ae9104a97db7a862\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#3F9B97\" stroke-width=\"8\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">2/2 × 5 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "637873d59e90b82aad2741c2af5752bcdee7e5a155c6d1146664f5c62f470185"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-PGT-09",
@@ -885,17 +849,17 @@
       "panduan": "Tampilkan: 1/6 × 10. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: 1 2/3.",
       "penjelasan_konsep": "Mengalikan pecahan: kalikan pembilang dengan pembilang, penyebut dengan penyebut. Membagi pecahan: kalikan dengan kebalikan pembagi (flip and multiply). Sederhanakan hasilnya.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 1/6 × 10 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 1 2/3."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 1/6 × 10 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "9f5730749da70d60f1c3ba8061ade334ca8920f14239f74dcc6b810d0ac8a10d",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -911,7 +875,7 @@
         "data": {
           "teks": "1/6 × 10 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 1/6 × 10 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -919,10 +883,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "dbfe59643329c07a506d4d7eb043392831c4db9dd3d36d8df00c374fd3b9ea53"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-2b3623a11c8367ec\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#9B3F4A\" stroke-width=\"8\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">1/6 × 10 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "611d2c3fbf164be598d54cfcc9380c129954ed3a51704dfe1cc63202884e9efc"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-PGT-10",
@@ -934,17 +896,17 @@
       "panduan": "Tampilkan: 1/6 × 4. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: 2/3.",
       "penjelasan_konsep": "Mengalikan pecahan: kalikan pembilang dengan pembilang, penyebut dengan penyebut. Membagi pecahan: kalikan dengan kebalikan pembagi (flip and multiply). Sederhanakan hasilnya.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 1/6 × 4 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 2/3."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 1/6 × 4 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2ebf81fd0bb3e90e001b266ae5088fb8b08a0dd67ff7730509e20e86ecb6c1fa",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -960,7 +922,7 @@
         "data": {
           "teks": "1/6 × 4 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 1/6 × 4 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -968,10 +930,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "1440a7dfa212e5803853ae223e5224158518d956ea4a23055c031fb3bd60bd5e"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-ca394a3fc2fceb3f\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#3F4D9B\" stroke-width=\"10\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">1/6 × 4 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "f95ee96f79675408f5135bf5cbdf0e1992a8bb0f65830e7a7b20923f80db8658"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-PYN-01",
@@ -983,17 +943,17 @@
       "panduan": "Tampilkan: 5/8 × 6. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: 3 3/4.",
       "penerapan_nyata": "Mengalikan dan membagi pecahan ada dalam skala resep masak: jika resep untuk 4 orang butuh tiga perempat kg gula, untuk 2 orang butuh setengahnya. Koki profesional melakukan ini setiap hari!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 5/8 × 6 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 3 3/4."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 5/8 × 6 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fffbc8cf6c3a22da2b2a70938599088f22d2d261cd372fb8d5172b3afc3f50da",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -1009,7 +969,7 @@
         "data": {
           "teks": "5/8 × 6 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 5/8 × 6 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1017,10 +977,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "7a2889a07d2d89b8925950866f1ee298fa8c35a649aed870ad12804749c95d27"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-690e6837ab784c00\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#3F9B62\" stroke-width=\"9\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">5/8 × 6 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "2d935b37ae07f672e7f8b400113c4f3e66114d955f9d603a6b3cff68df133d26"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-PYN-02",
@@ -1032,17 +990,17 @@
       "panduan": "Tampilkan: 2/3 × 5. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: 3 1/3.",
       "penerapan_nyata": "Mengalikan dan membagi pecahan ada dalam skala resep masak: jika resep untuk 4 orang butuh tiga perempat kg gula, untuk 2 orang butuh setengahnya. Koki profesional melakukan ini setiap hari!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 2/3 × 5 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 3 1/3."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 2/3 × 5 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b3ff4fcf026158a23149883e69900b5b4e5ce72577ce456cd2405f5b0b6941c8",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -1058,7 +1016,7 @@
         "data": {
           "teks": "2/3 × 5 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 2/3 × 5 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1066,10 +1024,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "721e45611719fc1f4fd5517d700609a8b45b1620a385bf6def9706fc050c38e2"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-78e3a9c40cf5b1f6\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#9B8F3F\" stroke-width=\"11\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">2/3 × 5 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "001bfb8e0b37baff128061d903c9218681d3853e19b8cfa103a4d54b8e7281f1"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-PYN-03",
@@ -1081,17 +1037,17 @@
       "panduan": "Tampilkan: 2/2 × 3. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: 3.",
       "penerapan_nyata": "Mengalikan dan membagi pecahan ada dalam skala resep masak: jika resep untuk 4 orang butuh tiga perempat kg gula, untuk 2 orang butuh setengahnya. Koki profesional melakukan ini setiap hari!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 2/2 × 3 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 3."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 2/2 × 3 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "478e57992679f28d6be117f6ed7b9be3da613bbb554ff21f2ef83e08b167c0d0",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -1107,7 +1063,7 @@
         "data": {
           "teks": "2/2 × 3 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 2/2 × 3 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1115,10 +1071,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "e92029fea7383e1ea01f16e9364240522bd2459bb304dcd524c9bb9715b2c2c5"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-e37ad94eef259e5f\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#553F9B\" stroke-width=\"15\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">2/2 × 3 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "5c993496fe66e539361b85641bc99fc9d1d99d74b7cf1a6ff84e2e6d401b26ea"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-PYN-04",
@@ -1130,17 +1084,17 @@
       "panduan": "Tampilkan: 2/5 × 6. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: 2 2/5.",
       "penerapan_nyata": "Mengalikan dan membagi pecahan ada dalam skala resep masak: jika resep untuk 4 orang butuh tiga perempat kg gula, untuk 2 orang butuh setengahnya. Koki profesional melakukan ini setiap hari!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 2/5 × 6 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 2 2/5."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 2/5 × 6 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "ad77dbffdfc5a3ec6111502a3e54592ea7ca580fe5d4b7f06c2ad4856e691598",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -1156,7 +1110,7 @@
         "data": {
           "teks": "2/5 × 6 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 2/5 × 6 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1164,10 +1118,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "b8adbbaa45a5b00ef2c307fe1e90af871d752c668d9734042f23b468bdb94dcb"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-924be6b6b06d8507\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#3F809B\" stroke-width=\"9\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">2/5 × 6 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "ecee08aa02a9d5680a68b28ce12de613b8a968c7180f39dfe04806f54b98fac2"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-PYN-05",
@@ -1179,17 +1131,17 @@
       "panduan": "Tampilkan: 1/5 × 6. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: 1 1/5.",
       "penerapan_nyata": "Mengalikan dan membagi pecahan ada dalam skala resep masak: jika resep untuk 4 orang butuh tiga perempat kg gula, untuk 2 orang butuh setengahnya. Koki profesional melakukan ini setiap hari!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 1/5 × 6 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 1 1/5."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 1/5 × 6 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b0f13a2d3cfb69efdd2be060690f039ce34a9d850183c763552cd469c51ab164",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -1205,7 +1157,7 @@
         "data": {
           "teks": "1/5 × 6 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 1/5 × 6 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1213,10 +1165,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "81ed7968ff508f045ddac98768590b9cf157f6e6029f9784bebecb4980ae5c96"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-a0be5745de83287b\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#9B3F5C\" stroke-width=\"9\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">1/5 × 6 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "979d67add642b21f29dd8a02cc01ac5792f30ec93ff6ee7427032ea275a64661"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-PYN-06",
@@ -1228,17 +1178,17 @@
       "panduan": "Tampilkan: 3/5 × 8. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: 4 4/5.",
       "penerapan_nyata": "Mengalikan dan membagi pecahan ada dalam skala resep masak: jika resep untuk 4 orang butuh tiga perempat kg gula, untuk 2 orang butuh setengahnya. Koki profesional melakukan ini setiap hari!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 3/5 × 8 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 4 4/5."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 3/5 × 8 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c983650502b7b899cadd7351223a398aef5c5c49d3cbe96c15ecdb57511acffd",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -1254,7 +1204,7 @@
         "data": {
           "teks": "3/5 × 8 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 3/5 × 8 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1262,10 +1212,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "e604348647b94d2c4dbc6f7b412321a5fd5aae38e8424fb773f87b812edde109"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-1425c856db950430\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#3F429B\" stroke-width=\"8\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">3/5 × 8 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "0a4158149f38a18cfe6f8756ad66986b606a8285eaf1b13e10c19abdcd105c8b"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-PYN-07",
@@ -1277,17 +1225,17 @@
       "panduan": "Tampilkan: 3/4 × 5. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: 3 3/4.",
       "penerapan_nyata": "Mengalikan dan membagi pecahan ada dalam skala resep masak: jika resep untuk 4 orang butuh tiga perempat kg gula, untuk 2 orang butuh setengahnya. Koki profesional melakukan ini setiap hari!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 3/4 × 5 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 3 3/4."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 3/4 × 5 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2b3334eef802b916486ac233a5ef02c612638b60332321aeb4b5ecd2da4d76eb",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -1303,7 +1251,7 @@
         "data": {
           "teks": "3/4 × 5 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 3/4 × 5 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1311,10 +1259,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "558ceac2e8d60ec206de80c4a17a6e2eab246857faec60427c59a47376ac3fcc"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-a407ec77897ce0ce\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#3F9B6F\" stroke-width=\"11\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">3/4 × 5 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "d7603bad3d81ec10e4b7144a324c58b24bc2712c041e3179d3057e1012f10b33"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-PYN-08",
@@ -1326,17 +1272,17 @@
       "panduan": "Tampilkan: 3/5 × 5. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: 3.",
       "penerapan_nyata": "Mengalikan dan membagi pecahan ada dalam skala resep masak: jika resep untuk 4 orang butuh tiga perempat kg gula, untuk 2 orang butuh setengahnya. Koki profesional melakukan ini setiap hari!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 3/5 × 5 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 3."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 3/5 × 5 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "556e2182e13286503810ef45e2d4a4d9132b0d65383ac13b1c66ac823d844618",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -1352,7 +1298,7 @@
         "data": {
           "teks": "3/5 × 5 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 3/5 × 5 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1360,10 +1306,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "e8d6227ee2b6fd53f5278f05052142794adef241b994118efbe3cbbfc2b2e7f8"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-19a8bc420aeeb4ea\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#803F9B\" stroke-width=\"7\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">3/5 × 5 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "1f8b17142480a3345229edba178cabb9299f6c07f14dcb14e987f0d7a5dd5191"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-PYN-09",
@@ -1375,17 +1319,17 @@
       "panduan": "Tampilkan: 1/3 × 5. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: 1 2/3.",
       "penerapan_nyata": "Mengalikan dan membagi pecahan ada dalam skala resep masak: jika resep untuk 4 orang butuh tiga perempat kg gula, untuk 2 orang butuh setengahnya. Koki profesional melakukan ini setiap hari!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 1/3 × 5 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 1 2/3."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 1/3 × 5 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6f1754666b24c06a770a0a918ab9998f2c67a7c1375c323741b2a8140864afd3",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -1401,7 +1345,7 @@
         "data": {
           "teks": "1/3 × 5 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 1/3 × 5 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1409,10 +1353,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "ed41870240f9f522c83bf8996d9580de45380cee61e13620ac83b82f8e88e629"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-618430befd93fb3f\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#989B3F\" stroke-width=\"9\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">1/3 × 5 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "400fa6f2ce72c79649f18d3cf4d6cffe9cb6ee50629f2eb7b5d935f8fd5b990b"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-PYN-10",
@@ -1424,17 +1366,17 @@
       "panduan": "Tampilkan: 4/5 × 2. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: 1 3/5.",
       "penerapan_nyata": "Mengalikan dan membagi pecahan ada dalam skala resep masak: jika resep untuk 4 orang butuh tiga perempat kg gula, untuk 2 orang butuh setengahnya. Koki profesional melakukan ini setiap hari!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 4/5 × 2 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 1 3/5."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 4/5 × 2 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e5bb4a98bbfec59fa3eb5bf6650a009381ddcfbe81144fb642d6a2a9f9cae62f",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -1450,7 +1392,7 @@
         "data": {
           "teks": "4/5 × 2 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 4/5 × 2 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1458,10 +1400,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "e505502983bb8a3e8d181e6cb4e087df1bd12ce16181d3766ae8a0e60d558058"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-3355d9527cf326be\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#3F6D9B\" stroke-width=\"9\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">4/5 × 2 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "27f2a2a943cc30b051a2f84d616adac17f0f4b887baa0b311e2ffcfa156c625c"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-CU-01",
@@ -1472,17 +1412,17 @@
       "jawaban": "2",
       "panduan": "Tampilkan: 1/4 × 8. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: 2.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 1/4 × 8 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 2."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 1/4 × 8 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8c0fba2d901be6452003d228df4cddf6625de7c163fc22cb62e1d141defa5e6b",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -1498,7 +1438,7 @@
         "data": {
           "teks": "1/4 × 8 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 1/4 × 8 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1506,10 +1446,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "2ad281e3e04b7c21254f84076c2c94d720653e827e69763fa73524ec845e8d00"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-6bf2dc0e7290b5f6\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#3F429B\" stroke-width=\"8\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">1/4 × 8 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "a3327f2ad89a6305475ece61245287aef2b2e39c6f9556d04b7e34b0962d15c5"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-CU-02",
@@ -1520,17 +1458,17 @@
       "jawaban": "1 1/2",
       "panduan": "Tampilkan: 1/4 × 6. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: 1 1/2.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 1/4 × 6 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 1 1/2."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 1/4 × 6 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "82d5e0894e1dcadb603d1cec22aef243425f7cb710e43a037247583372aab5d4",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -1546,7 +1484,7 @@
         "data": {
           "teks": "1/4 × 6 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 1/4 × 6 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1554,10 +1492,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "fe5215e32653ed779bf8857e5baf0623734a167b8e05a9f3b255310830339396"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-ea825f5f230f1936\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#9B3F41\" stroke-width=\"8\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">1/4 × 6 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "86118c8335241ec13a105d22fac5ecfd56e1a7fddd24b4ed1765526f0e332db1"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-CU-03",
@@ -1568,17 +1504,17 @@
       "jawaban": "1 7/8",
       "panduan": "Tampilkan: 5/8 × 3. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: 1 7/8.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 5/8 × 3 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 1 7/8."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 5/8 × 3 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "bc6916645435b3b7dbc0573e8dad06100587dbde8891dd8a4d4a604c1a2fe387",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -1594,7 +1530,7 @@
         "data": {
           "teks": "5/8 × 3 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 5/8 × 3 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1602,10 +1538,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "a1ea1236514b2e2c2eb9e4e51f168de7e008dfb55eb53d6ebe410232037766ae"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-f46231b31c6b07e4\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#9B3F84\" stroke-width=\"10\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">5/8 × 3 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "796d5853cc61d84716526759f636401c89ec2cf18d50c2bf6cb75cca7b61000e"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-CU-04",
@@ -1616,17 +1550,17 @@
       "jawaban": "2 4/5",
       "panduan": "Tampilkan: 2/5 × 7. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: 2 4/5.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 2/5 × 7 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 2 4/5."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 2/5 × 7 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e6bcca5f21b53515393c05fc728a97654a8e7a258364e89b2a68edef67de3b2d",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -1642,7 +1576,7 @@
         "data": {
           "teks": "2/5 × 7 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 2/5 × 7 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1650,10 +1584,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "85200db8ac3e98fdd21f09521d526a0364615ee2b21fca75ffea596b2054d986"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-d2bb1e46145fcf23\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#989B3F\" stroke-width=\"15\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">2/5 × 7 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "6466cf794db7487046e1127132097ab574c8a055129bb388fe63c349cd0eb689"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-CU-05",
@@ -1664,17 +1596,17 @@
       "jawaban": "4/5",
       "panduan": "Tampilkan: 1/5 × 4. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: 4/5.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 1/5 × 4 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 4/5."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 1/5 × 4 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "344cfe135c8ffb65ca0dadd9b66b93b270bd773ddae01af7a4618dd89abdc98b",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -1690,7 +1622,7 @@
         "data": {
           "teks": "1/5 × 4 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 1/5 × 4 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1698,10 +1630,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "9220b296f268ad2cce2509d6408a81f38a0c4b404b792692076b3af02043581f"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-27511d20cc5784d9\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#9B583F\" stroke-width=\"9\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">1/5 × 4 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "c5f6cb9d69f307fcfa30695a3aa8e12d983e24c9ef82f3e812755a8677d2cafc"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-CU-06",
@@ -1712,17 +1642,17 @@
       "jawaban": "3/5",
       "panduan": "Tampilkan: 1/5 × 3. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: 3/5.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 1/5 × 3 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 3/5."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 1/5 × 3 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "039ce4c5f59b1d42869602dc9a31616afe946284e0f5d8ca2e8b6531ebaf710f",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -1738,7 +1668,7 @@
         "data": {
           "teks": "1/5 × 3 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 1/5 × 3 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1746,10 +1676,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "25898ce6c0a81f3b58bc1164381a3f050e4f8745b3f925b0698f8dc7f45008d8"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-277c0eebf9e832d2\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#9B3F90\" stroke-width=\"7\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">1/5 × 3 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "53acddd84fe3dc771efad67bd1f1ee6db1429414222f1ef752e2d47d6503fdaa"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-CU-07",
@@ -1760,17 +1688,17 @@
       "jawaban": "1 1/4",
       "panduan": "Tampilkan: 1/8 × 10. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: 1 1/4.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 1/8 × 10 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 1 1/4."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 1/8 × 10 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3c218c0a617507a232a616f47e2dcd9ac67546836cbf7e68069568e6f1b998da",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -1786,7 +1714,7 @@
         "data": {
           "teks": "1/8 × 10 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 1/8 × 10 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1794,10 +1722,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "2865bc3a9f9da8f979883a0760bf355a98007541a33ccdfa9b9a458849cb4f65"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-1e65049cc8463c50\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#9B763F\" stroke-width=\"10\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">1/8 × 10 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "274ce19ea19664b90f24266a0b1c9dd9fab5ad18e8423aaf7650164078ec66c2"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-CU-08",
@@ -1808,17 +1734,17 @@
       "jawaban": "5",
       "panduan": "Tampilkan: 2/2 × 5. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: 5.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 2/2 × 5 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 5."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 2/2 × 5 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "cc70a8200682837053ffa863bbb3dcbfcf491506c15b72591f685e004242e605",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -1834,7 +1760,7 @@
         "data": {
           "teks": "2/2 × 5 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 2/2 × 5 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1842,10 +1768,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "40e31e3066ca09f59b5deba0b1498144f929b1e79853b53eed2fe89ebb75c18c"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-1767166759a81d88\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#8A9B3F\" stroke-width=\"12\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">2/2 × 5 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "84f0f1572d173b7a3d4a62490a14e080332463c2e6d3b229eadb040740ad4448"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-CU-09",
@@ -1856,17 +1780,17 @@
       "jawaban": "3 1/3",
       "panduan": "Tampilkan: 1/3 × 10. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: 3 1/3.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 1/3 × 10 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 3 1/3."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 1/3 × 10 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "1ef2e6695f94761d2274c16e833c5c20d4868a1606f3dd2e53fb1728e4d065e8",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -1882,7 +1806,7 @@
         "data": {
           "teks": "1/3 × 10 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 1/3 × 10 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1890,10 +1814,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "63eaeb04efdcb9a4746f6cd56aeeaaa494b0c484fb816bda1d81e98b80856c1e"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-019ab702336285e6\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#3F9B4E\" stroke-width=\"9\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">1/3 × 10 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "1829bd6e8366a2b4094952d5a9decec516459bfe47dd1a8f2bb682c637e38833"
+      }
     },
     {
       "id": "SOA-MTK-C-K5-B.10-KM01-I01-CU-10",
@@ -1904,17 +1826,17 @@
       "jawaban": "4 1/2",
       "panduan": "Tampilkan: 1/2 × 9. Tanya hasilnya. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal. Jawaban yang diharapkan: 4 1/2.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 1/2 × 9 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 4 1/2."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 1/2 × 9 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "115068e490a893b6fa1d8143f2752d823602ef5fd662a2aa575ef57d7dfb3282",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-C-1.1",
       "atp_id": "ATP-MTK-C-K5",
       "tp_id": "TP-MTK-C-K5-B.10",
@@ -1930,7 +1852,7 @@
         "data": {
           "teks": "1/2 × 9 = ___"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal c_fraction_mult_div; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 1/2 × 9 = ___, dengan garis bawah digambar sebagai kotak kosong bergaris putus-putus. Tampilkan soalnya saja, tanpa langkah pengerjaan. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1938,10 +1860,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "c929d075a8601269e89ee44d0f8b3d0f678c163ddbb2fe64f2b729bf4bbb0054"
-      },
-      "ilustrasi_svg": "<svg id=\"svg-82531c34155c9851\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\"><rect width=\"1200\" height=\"900\" fill=\"#F7F8F4\"/><rect x=\"48\" y=\"48\" width=\"1104\" height=\"804\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#9B3F8F\" stroke-width=\"12\"/><text text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"58\" font-weight=\"650\" fill=\"#18343B\"><tspan x=\"600\" y=\"450.0\">1/2 × 9 = ___</tspan></text></svg>",
-      "ilustrasi_svg_source_hash": "3300751d62b830c5dd2574a88444ede350ed12353c2a212ddbecfb5c142dda73"
+        "source_hash": "a40a6e3e9c29a3e3bd459dd295709c79da2443d647e85596fb48943e69297bfc"
+      }
     }
   ]
 }
