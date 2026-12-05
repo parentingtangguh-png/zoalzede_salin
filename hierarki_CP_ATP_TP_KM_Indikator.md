@@ -27,13 +27,28 @@ Setiap soal menggunakan tepat satu metode penilaian:
 
 Metode penilaian ditetapkan pada setiap soal. Untuk Kategori I dan II, soal memakai metode dasar indikator yang dicatat dalam konfigurasi. Soal Kategori III selalu memakai metode Orang tua karena responsnya harus menunjukkan jawaban atau representasi yang disusun murid beserta alasan atau penalarannya. Karena itu, satu indikator dapat memuat kedua metode; berkas indikator merangkum keadaan ini sebagai `Bervariasi`, sedangkan nilai yang berlaku tercatat pada setiap soal.
 
-Setiap soal selalu disertai **panduan orang tua**, yaitu instruksi yang disediakan sistem untuk memberi tahu orang tua cara menyajikan stimulus, menyampaikan pertanyaan/tugas yang tercantum terpisah pada soal, serta mendampingi atau mengamati respons sesuai metode penilaiannya. Panduan orang tua tidak menggantikan, mengulang, atau mengubah isi pertanyaan/tugas dan tidak memuat kunci jawaban; panduan hanya menjelaskan tindakan orang tua. Kriteria penilaian dan kunci jawaban ditempatkan pada atributnya masing-masing. Panduan orang tua adalah atribut soal yang terpisah dari stimulus, pertanyaan, dan metode penilaian.
+Setiap soal selalu disertai **panduan orang tua**, yaitu instruksi yang disediakan sistem untuk memberi tahu orang tua cara menyajikan stimulus, menyampaikan pertanyaan/tugas yang tercantum terpisah pada soal, serta mendampingi atau mengamati respons sesuai metode penilaiannya. Panduan orang tua tidak menggantikan, mengulang, atau mengubah isi pertanyaan/tugas; panduan menjelaskan tindakan orang tua. Panduan orang tua adalah atribut soal yang terpisah dari stimulus, pertanyaan, dan metode penilaian.
+
+**Pembaca panduan orang tua adalah orang tua yang belum tentu memahami materi soal.** Panduan dinyatakan berhasil apabila orang tua yang semula tidak memahami soal menjadi paham dan mampu menuntun anaknya tanpa membacakan jawaban. Panduan yang hanya mengulang apa yang sudah terlihat pada kartu soal — menampilkan stimulus, membacakan pertanyaan — tidak memenuhi definisi ini karena tidak menambahkan informasi apa pun bagi pembacanya. Karena itu panduan orang tua memuat **empat slot wajib** secara berurutan, lalu ditutup kunci jawaban:
+
+1. **Yang ditanyakan** — menyatakan apa yang sebenarnya diminta soal, termasuk pembedaan yang menentukan bila ada (misalnya *nama tempat* berbeda dari *nilai*).
+2. **Cara orang tua memastikan sendiri** — langkah yang dapat ditempuh orang tua untuk sampai pada jawaban dengan yakin, memakai angka atau konteks soal itu sendiri, bukan contoh lain.
+3. **Kalimat menuntun** — kalimat atau tindakan konkret untuk mengarahkan anak menemukan jawaban sendiri, tanpa menyebutkan jawabannya.
+4. **Miskonsepsi khas dan cara meluruskannya** — kekeliruan yang paling mungkin muncul pada soal itu, beserta pertanyaan yang meluruskannya.
+
+Kunci jawaban dicantumkan pada akhir panduan dengan kalimat `Jawaban yang diharapkan: <kunci>.` Pencantuman ini **disengaja**: orang tua memerlukannya untuk menilai respons anak, dan slot 3 menjamin panduan tetap mengarahkan anak menemukan jawaban sendiri alih-alih menerimanya. Kriteria penilaian tetap ditempatkan pada rubrik ceklis, bukan pada panduan.
+
+Seluruh isi panduan orang tua — empat slot beserta kunci — dibatasi **paling banyak 90 kata**. Keempat slot menjaga panduan tetap bermakna; batas kata menjaganya tetap terbaca sekali duduk. Panduan tidak boleh memuat instruksi menilai lebih dari sekali, dan tidak boleh menyuruh orang tua menilai sebelum pertanyaan disampaikan kepada anak.
 
 Setiap soal juga memiliki **stimulus**, yaitu informasi, bahan, representasi, atau konteks yang perlu diperhatikan anak untuk menjawab soal dan menghasilkan bukti kemampuan sesuai indikator. Pertanyaan atau tugas menyatakan tindakan yang harus dilakukan anak terhadap stimulus. Keduanya merupakan komponen berbeda, meskipun dapat ditampilkan pada layar atau halaman yang sama. Pertanyaan tidak mengulang seluruh stimulus, tetapi boleh merujuk kepadanya secara singkat. **Stimulus adalah atribut soal, bukan atribut indikator.** Indikator menentukan label jenis stimulus yang harus digunakan oleh seluruh 40 soal turunannya; stimulus konkret — seperti gambar tertentu, angka tertentu, atau konteks cerita tertentu — melekat pada tiap soal. Dua soal dari indikator yang sama memiliki stimulus konkret yang berbeda meskipun memakai label jenis yang sama.
 
 **Deskripsi gambar** adalah spesifikasi visual untuk satu soal yang menyebutkan secara konkret seluruh isi yang perlu tampak pada gambar stimulus, sehingga pembuat atau perender gambar tidak perlu menebak. Deskripsi menetapkan objek atau bentuk, jumlah atau nilai yang digambarkan, susunan dan hubungan antarobjek, penanda, ruang kosong, serta—bila ada—teks yang harus tampil. Jika gambar berisi beberapa panel atau pilihan, deskripsi menetapkan isi setiap panel/pilihan beserta label dan urutannya. Teks yang dicantumkan harus utuh dan tepat seperti yang akan terlihat; teks tidak boleh dipotong dengan elipsis (`...` atau `…`). Deskripsi hanya memuat isi visual, bukan pertanyaan/tugas untuk murid, langkah panduan orang tua, atau alasan teknis bagi pembuat gambar. Semua isi harus selaras dengan indikator dan pertanyaan, mendukung murid untuk menunjukkan kemampuan yang diuji, serta tidak membocorkan jawaban melalui tulisan, label, atau penanda pada gambar kecuali informasi itu memang merupakan bagian stimulus yang perlu ditafsirkan. Deskripsi gambar adalah spesifikasi pembuatan gambar, bukan stimulus yang dibaca murid; gambar hasilnya yang menjadi stimulus visual. Batas spesifikasi gambar per indikator dan kolom deskripsi konten dijelaskan dalam [Lampiran B — Spesifikasi Gambar Soal](#lampiran-b-spesifikasi-gambar-soal).
 
-Dengan demikian setiap soal memiliki tiga atribut yang saling terpisah: stimulus, metode penilaian, dan panduan orang tua. **Penjelasan konsep** adalah materi belajar untuk membantu anak memahami atau memperdalam kompetensi; penjelasan ini terpisah dari stimulus, pertanyaan atau tugas, dan panduan orang tua. Pada soal PGT, penjelasan konsep disampaikan sebelum anak mengerjakan soal dan disimpan pada field `penjelasan_konsep`. Pada soal PYN, penjelasan yang memperdalam pemahaman disampaikan setelah anak mengerjakan soal dan disimpan pada field `penerapan_nyata`. Soal DIA dan CU tidak memuat field ini.
+Dengan demikian setiap soal memiliki tiga atribut yang saling terpisah: stimulus, metode penilaian, dan panduan orang tua. **Penjelasan konsep** adalah materi belajar untuk membantu anak memahami atau memperdalam kompetensi; penjelasan ini terpisah dari stimulus, pertanyaan atau tugas, dan panduan orang tua. Pada soal PGT, penjelasan konsep disampaikan sebelum anak mengerjakan soal dan disimpan pada field `penjelasan_konsep`. Pada soal PYN, perluasan pemahaman disampaikan setelah anak mengerjakan soal dan disimpan pada field `penerapan_nyata`. Soal DIA dan CU tidak memuat field ini.
+
+**Pembaca `penjelasan_konsep` adalah anak**, dibacakan oleh orang tua. Penjelasan konsep terikat pada soal yang sedang dikerjakan: ia menyebut angka, objek, atau konteks soal itu sendiri, sehingga anak memperoleh jembatan dari konsep ke tugas di hadapannya. Definisi umum yang berlaku bagi seluruh soal dalam satu indikator — rumusan selayaknya entri kamus atau buku teks — tidak memenuhi ketentuan ini. Dua soal berbeda dari indikator yang sama memiliki penjelasan konsep yang berbeda, karena stimulus konkretnya berbeda.
+
+**`penerapan_nyata` memuat satu tugas penerapan yang dapat dikerjakan anak bersama orang tua setelah soal selesai**, bukan keterangan bahwa konsep itu berguna. Tugas tersebut memuat tiga unsur: situasi nyata yang dekat dengan kehidupan anak, tindakan konkret memakai angka soal dan benda yang tersedia di rumah, serta jawaban atau rentang jawaban yang diharapkan agar orang tua dapat memeriksanya. Penyebutan profesi, fakta menarik, atau pujian kepada anak tidak dihitung sebagai penerapan, karena tidak menuntut anak melakukan apa pun. Larangan modalitas pada stimulus (lihat ketentuan modalitas di bawah) tidak berlaku bagi `penerapan_nyata`, sebab ia bukan stimulus dan tidak dinilai; namun tugasnya hanya boleh memakai benda yang lazim ada di rumah.
 
 **Modalitas stimulus hanya ada dua: teks/kalimat dan gambar.** Untuk keperluan pengelompokan, setiap indikator menetapkan satu label jenis stimulus bagi seluruh soal turunannya: **Gambar, Kombinasi, Kalimat matematika, Lambang bilangan, Teks cerita, Data, Diagram,** atau **Tabel**. Label tersebut menjelaskan bentuk penyajian stimulus, bukan modalitas tambahan. Stimulus berlabel **Kombinasi** memadukan teks/kalimat dan gambar. Stimulus tidak boleh mengandalkan suara, gerakan, video, benda fisik, atau modalitas lain di luar teks/kalimat dan gambar. Batas ini mengikat seluruh tingkat hierarki: rumusan TP, KM, maupun indikator tidak boleh menuntut modalitas di luar teks dan gambar, dan panduan orang tua tidak boleh menuntut orang tua menyediakan bahan fisik, memperdengarkan bunyi, atau memperagakan gerakan. Alasan dan konsekuensinya dicatat pada Lampiran C bagian 7.
 
@@ -965,7 +980,9 @@ Bentuk konkret yang termasuk dalam label-label tersebut adalah sebagai berikut.
 | 15 | Tabel nilai tempat | Kolom satuan, puluhan, ratusan, dst. | K3-B.2, K5-B.2 |
 | 16 | Tabel konversi satuan | Pasangan nilai dalam dua satuan berbeda | K6-P.4 |
 | 17 | Infografis gabungan | Kombinasi teks, tabel, dan diagram dalam satu stimulus | K6-D.1, soal analisis data kompleks |
-| 18 | Denah / peta sederhana | Peta jalan atau denah ruangan berskala sederhana | Soal konteks jarak atau lokasi | Indikator tidak memiliki stimulus konkret; stimulus konkret merupakan atribut setiap soal (lihat bagian 1). Metode penilaian ditetapkan untuk setiap soal berdasarkan bukti respons yang diminta, fungsi stimulus dan tugas dalam memunculkan bukti tersebut, serta apakah respons dapat dicocokkan secara objektif dengan kunci a/b/c. Soal Kategori III memakai metode Orang tua; soal Kategori I/II memakai metode dasar indikator.
+| 18 | Denah / peta sederhana | Peta jalan atau denah ruangan berskala sederhana | Soal konteks jarak atau lokasi |
+
+Indikator tidak memiliki stimulus konkret; stimulus konkret merupakan atribut setiap soal (lihat bagian 1). Metode penilaian ditetapkan untuk setiap soal berdasarkan bukti respons yang diminta, fungsi stimulus dan tugas dalam memunculkan bukti tersebut, serta apakah respons dapat dicocokkan secara objektif dengan kunci a/b/c. Soal Kategori III memakai metode Orang tua; soal Kategori I/II memakai metode dasar indikator.
 
 Rumusan indikator dan soal turunannya tidak boleh menuntut stimulus berupa suara/bunyi, gerakan, video, benda fisik, ataupun modalitas lain di luar teks/kalimat dan gambar. Rumusan indikator juga tidak boleh memakai frasa penutup terbuka seperti "atau jenis unsur lainnya" pada daftar modalitas, dan tidak boleh menuntut modalitas yang tidak disebut KM induknya.
 
@@ -1020,7 +1037,7 @@ Setiap indikator memiliki 10 soal untuk masing-masing jenis soal—10 DIA, 10 PG
 
 **Definisi soal:** Soal adalah satu pertanyaan atau tugas konkret yang dirancang untuk memunculkan bukti tentang kemampuan murid sesuai satu indikator tertentu. Setiap soal memiliki field `pertanyaan` yang berisi tugas untuk murid, menyajikan stimulus sesuai ketentuan indikator, meminta respons yang dapat dinilai dengan tepat satu metode penilaian, dan dilengkapi panduan orang tua. Isi pertanyaan/tugas harus terpisah dari panduan orang tua; panduan tidak mengulang pertanyaan/tugas. Pertanyaan atau tugas, stimulus, respons yang diharapkan, dan kriteria penilaian harus selaras dengan indikator tanpa menuntut kompetensi lain. Dalam Bank Soal ini, setiap indikator diwujudkan melalui empat jenis soal—Diagnostik, Penguatan, Pengayaan, dan Cek Ulang—masing-masing 10 soal; keempat jenis tersebut tetap mengukur indikator yang sama, tetapi memiliki fungsi pembelajaran yang berbeda.
 
-**Pemeriksaan keselarasan soal:** Pada setiap soal, (1) stimulus menyajikan informasi, konteks, atau representasi yang digunakan murid untuk menunjukkan kemampuan dalam indikator; (2) pertanyaan atau tugas meminta tindakan atau hasil yang dirumuskan dalam indikator; dan (3) respons yang diharapkan serta kunci jawaban atau rubrik menilai bukti kemampuan berdasarkan kriteria indikator. Pada metode Otomatis, sistem mencocokkan pilihan murid dengan kunci; pada metode Orang tua, soal dinilai benar apabila seluruh kriteria rubrik terpenuhi. Panduan orang tua menjelaskan cara menyajikan stimulus, menyampaikan pertanyaan/tugas yang terpisah, serta mengamati atau menilai respons tanpa mengubah tuntutan tugas; panduan tidak mengulang tugas atau memuat kunci jawaban. Deskripsi gambar merinci isi visual secara konkret, selaras dengan indikator, stimulus, dan tugas; deskripsi itu tidak memuat tugas murid atau langkah panduan orang tua, dan tidak mengungkap jawaban melalui label atau penanda kecuali informasi tersebut memang bagian stimulus yang harus ditafsirkan. Jika disertakan pada PGT atau PYN, penjelasan konsep mendukung indikator yang sama dan tetap terpisah dari stimulus, pertanyaan/tugas, serta panduan orang tua. Seluruh komponen soal tidak boleh menuntut kemampuan tambahan di luar indikator.
+**Pemeriksaan keselarasan soal:** Pada setiap soal, (1) stimulus menyajikan informasi, konteks, atau representasi yang digunakan murid untuk menunjukkan kemampuan dalam indikator; (2) pertanyaan atau tugas meminta tindakan atau hasil yang dirumuskan dalam indikator; dan (3) respons yang diharapkan serta kunci jawaban atau rubrik menilai bukti kemampuan berdasarkan kriteria indikator. Pada metode Otomatis, sistem mencocokkan pilihan murid dengan kunci; pada metode Orang tua, soal dinilai benar apabila seluruh kriteria rubrik terpenuhi. Panduan orang tua menjelaskan cara menyajikan stimulus, menyampaikan pertanyaan/tugas yang terpisah, serta mengamati atau menilai respons tanpa mengubah tuntutan tugas; panduan tidak mengulang tugas, memuat empat slot wajib sesuai bagian 1, dan ditutup kunci jawaban pada kalimat terakhir. Deskripsi gambar merinci isi visual secara konkret, selaras dengan indikator, stimulus, dan tugas; deskripsi itu tidak memuat tugas murid atau langkah panduan orang tua, dan tidak mengungkap jawaban melalui label atau penanda kecuali informasi tersebut memang bagian stimulus yang harus ditafsirkan. Jika disertakan pada PGT atau PYN, penjelasan konsep mendukung indikator yang sama dan tetap terpisah dari stimulus, pertanyaan/tugas, serta panduan orang tua. Seluruh komponen soal tidak boleh menuntut kemampuan tambahan di luar indikator.
 
 Setiap indikator memiliki empat jenis soal, masing-masing sepuluh soal, sehingga total 40 soal per indikator. Jenis soal adalah dimensi fungsi pembelajaran yang terpisah dari kategori kecakapan berpikir — Diagnostik tidak otomatis Kategori I, dan Pengayaan tidak otomatis Kategori III.
 
@@ -1053,7 +1070,7 @@ Dengan `{kode_jenis}` = `DIA`, `PGT`, `PYN`, atau `CU`, dan `{nomor_soal}` = `01
 
 - **Penguatan (PGT)** — Soal yang didahului komponen penjelasan konsep tersendiri yang disediakan sistem, terpisah dari panduan orang tua. Orang tua membacakan penjelasan konsep tersebut sebelum anak mengerjakan soal. Ditempuh apabila hasil DIA kurang dari 100%.
 
-- **Pengayaan (PYN)** — Anak mengerjakan soal terlebih dahulu, kemudian menerima penjelasan yang lebih dalam yang disediakan sistem sebagai perluasan pemahaman. Ditempuh apabila hasil DIA 100% benar.
+- **Pengayaan (PYN)** — Anak mengerjakan soal terlebih dahulu, kemudian menerima satu tugas penerapan yang disediakan sistem sebagai perluasan pemahaman, disimpan pada field `penerapan_nyata` (lihat bagian 1). Tugas itu dikerjakan anak bersama orang tua di luar sesi soal dan tidak dinilai. Ditempuh apabila hasil DIA 100% benar.
 
 - **Cek Ulang (CU)** — Soal yang dikerjakan anak tanpa penjelasan konsep sebelumnya, seperti DIA. Bertujuan mengukur hasil anak pada indikator setelah menempuh PGT atau PYN. Kompleksitas lebih tinggi daripada DIA, sedangkan kategori kecakapan berpikir ditetapkan berdasarkan tuntutan tugas pada setiap soal. Cakupan indikator tetap sama di seluruh soal. Hasil CU dilaporkan apa adanya sebagai persentase jawaban benar; tidak ada ambang persentase atau label kategoris "tercapai/belum tercapai".
 
@@ -1063,7 +1080,7 @@ Dengan `{kode_jenis}` = `DIA`, `PGT`, `PYN`, atau `CU`, dan `{nomor_soal}` = `01
 |---|---|---|---|
 | DIA | Pertanyaan atau tugas langsung | Ya | Seragam antar 10 soal |
 | PGT | Penjelasan konsep → pertanyaan atau tugas | Tidak | Seragam antar 10 soal |
-| PYN | Pertanyaan atau tugas → penjelasan lebih dalam | Tidak | Seragam antar 10 soal |
+| PYN | Pertanyaan atau tugas → tugas penerapan nyata | Tidak | Seragam antar 10 soal |
 | CU | Pertanyaan atau tugas langsung | Ya | Lebih tinggi dari DIA |
 
 **Aturan anti-duplikasi:**
@@ -1075,6 +1092,13 @@ Dengan `{kode_jenis}` = `DIA`, `PGT`, `PYN`, atau `CU`, dan `{nomor_soal}` = `01
 **Rubrik ceklis:**
 
 Rubrik ceklis adalah instrumen penilaian yang disediakan sistem berupa daftar kriteria keberhasilan yang dapat diamati pada respons anak. Kriteria diturunkan dari indikator dan tugas pada soal, serta tidak menambahkan kemampuan di luar indikator. Jumlah kriteria ceklis bersifat fleksibel dan disesuaikan dengan bukti kemampuan yang perlu dinilai pada soal; jumlahnya tidak harus sama antarsoal. Untuk setiap kriteria, orang tua menandai apakah respons anak memenuhi kriteria tersebut. Rubrik ceklis hanya digunakan pada soal dengan metode penilaian Orang tua; soal dengan metode Otomatis dinilai dengan mencocokkan pilihan anak dengan kunci jawaban. Satu soal dengan metode Orang tua dinilai benar hanya jika seluruh kriteria pada rubriknya terpenuhi; jika ada kriteria yang tidak terpenuhi, soal dinilai belum benar.
+
+Karena satu kriteria yang tidak terpenuhi sudah membuat soal dinilai belum benar, **setiap butir rubrik menaikkan standar kelulusan soal**. Karena itu berlaku ketentuan berikut:
+
+- **Setiap butir harus dapat dicentang.** Butir dinyatakan sebagai keadaan respons anak yang dapat diamati orang tua — *"Anak menyebut …"*, *"Anak melengkapi …"*. Kunci jawaban, contoh jawaban benar, atau keterangan bagi penyusun soal bukan kriteria dan tidak boleh menjadi butir rubrik. Kunci jawaban ditempatkan pada field `jawaban` dan pada kalimat penutup panduan orang tua.
+- **Butir pertama menyatakan ulang jawaban yang diharapkan sebagai sesuatu yang dapat dicentang.** Dengan begitu rubrik, panduan orang tua, dan field `jawaban` tidak dapat saling menyimpang.
+- **Butir generik dilarang.** Kriteria yang sama kata demi kata pada banyak soal berbeda — dan yang karenanya tidak menilai bukti kemampuan soal itu — tidak boleh dipakai. Khususnya, tuntutan agar anak menyebutkan dasar jawabannya tidak boleh ditambahkan sebagai butir rubrik secara otomatis, karena akan membuat anak yang jawabannya benar dinilai belum benar hanya karena tidak menjelaskan.
+- **Miskonsepsi yang disebut pada slot 4 panduan orang tua tidak menjadi butir rubrik tersendiri.** Miskonsepsi adalah bekal orang tua untuk meluruskan, bukan kriteria tambahan yang harus dipenuhi anak.
 
 **Laporan akhir:**
 
@@ -1397,6 +1421,8 @@ Dasar definisi ini merujuk pada bagian **3.8 Kompleksitas Soal** dalam dokumen i
 ### 2. Hubungan Stimulus dengan Panduan Orang Tua
 
 Setiap soal dalam Bank Soal selalu disertai **panduan orang tua**, yaitu instruksi untuk memberi tahu orang tua cara menyajikan stimulus dan menyampaikan atau membacakan pertanyaan/tugas kepada anak, serta cara mendampingi atau mengamati respons sesuai metode penilaian (lihat bagian **1. Definisi Bank Soal** dalam dokumen ini).
+
+Struktur isi panduan orang tua — empat slot wajib, kalimat kunci penutup, dan batas 90 kata — ditetapkan pada bagian **1. Definisi Bank Soal**. Bagian ini hanya mengatur bagaimana jenis stimulus memengaruhi cara penyajian pada slot-slot tersebut.
 
 Hubungan antara stimulus dan panduan orang tua bersifat **satu arah**:
 
@@ -1871,7 +1897,7 @@ Lampiran ini adalah batas desain yang diturunkan dari rumusan indikator dalam [d
 
 | Prinsip | Implementasi |
 |---|---|
-| **Panduan ringkas** | Panduan orang tua ≤ 2 kalimat; konkret, bukan abstrak |
+| **Panduan padat** | Panduan orang tua memuat empat slot wajib (bagian 1), paling banyak 90 kata; konkret, bukan abstrak |
 | **Layar untuk dua orang** | Stimulus besar agar orang tua dan anak bisa melihat bersama |
 | **Anak yang mengetuk** | Tombol pilihan berukuran besar, dirancang untuk jari anak |
 | **Rubrik sederhana** | Ceklis Ya/Belum per kriteria; bukan skala 1–5 |
@@ -1882,8 +1908,10 @@ Lampiran ini adalah batas desain yang diturunkan dari rumusan indikator dalam [d
 #### 5.3 Risiko yang harus dihindari
 
 - Jika pengalaman terasa **seperti ujian** → orang tua dan anak akan menghindarinya.
-- Jika panduan terlalu panjang → orang tua akan skip → tujuan soal tidak tercapai.
+- Jika panduan terlalu panjang → orang tua akan skip → tujuan soal tidak tercapai. Batas 90 kata menahan risiko ini.
+- Jika panduan hanya mengulang apa yang sudah terlihat di kartu soal → orang tua tidak memperoleh apa pun → ia menuntun dengan membocorkan jawaban. Empat slot wajib menahan risiko ini.
 - Jika rubrik terlalu rumit → orang tua menilai tidak akurat atau malas mengisi.
+- Jika butir rubrik ditambahkan tanpa menimbang semantik "seluruh kriteria harus terpenuhi" → standar kelulusan soal naik tanpa disengaja.
 
 ---
 
@@ -2327,6 +2355,8 @@ Definisi soal ditambahkan pemeriksaan operasional yang mengaitkan stimulus, pert
 
 ### 29 November 2026 — audit keselarasan seluruh soal
 
+> **Sebagian entri ini dicabut** oleh revisi 5 Desember 2026: larangan kunci jawaban pada panduan dan penambahan otomatis tuntutan alasan Kategori III sebagai butir rubrik tidak lagi berlaku. Lihat entri *5 Desember 2026 — field didaktis ditetapkan sebagai bahan ajar, bukan parafrase data*.
+
 Generator dan validator diperbarui berdasarkan audit isi seluruh 3.480 soal pada 87 indikator. Panduan orang tua kini tidak memuat kunci jawaban, tidak mengulang instruksi tugas, dan diarahkan untuk menyampaikan pertanyaan/tugas dari field tersendiri. Pertanyaan perbandingan dua kumpulan sejenis menyebut posisi kiri/kanan secara eksplisit. Panduan untuk `bangun_susun` dan `bangun_ruang_berlabel` diselaraskan dengan `deskripsi_gambar`, sehingga tidak meminta gambar sasaran atau label yang justru dilarang oleh spesifikasi visual. Pada soal perhitungan dan perbandingan tertentu, pertanyaan diringkas agar merujuk pada stimulus tanpa menyalin kembali nilai atau konteks yang sudah ditampilkan. Tuntutan alasan Kategori III yang dibentuk otomatis dibuat lebih teramati: murid menyebutkan informasi relevan pada stimulus dan menghubungkannya dengan jawaban. Validator kini memeriksa kebocoran kunci pada panduan, arahan tugas tambahan, dua pertanyaan kumpulan sejenis yang tidak dibedakan, serta dua konflik panduan-deskripsi gambar yang ditemukan dalam audit. Seluruh 87 berkas dibentuk ulang; pemeriksaan config dan data menyatakan bersih.
 
 
@@ -2365,6 +2395,45 @@ Renderer Pillow untuk template `angka_tunggal` diperbarui agar membedakan media 
 - Bagian 1: daftar label diperluas dari 6 menjadi 8.
 - Lampiran A §3.1: tabel rekapitulasi ditambah dua baris "Diagram" dan "Tabel" dengan 0 indikator Fase A; total tetap 87.
 - Lampiran C §7: tabel label diperluas; "Enam label" diubah menjadi "Delapan label".
+
+### 5 Desember 2026 — field didaktis ditetapkan sebagai bahan ajar, bukan parafrase data
+
+**Sebab:** evaluasi pengguna atas bank soal Fase B/C yang sudah terbentuk menemukan bahwa empat field didaktis diisi dengan parafrase data yang sudah ada pada soal, tanpa lapisan pedagogis. Bukti terukur pada 6.920 soal saat evaluasi:
+
+| Temuan | Jumlah |
+|---|---|
+| `panduan` memuat frasa boilerplate "Sampaikan pertanyaan/tugas yang tercantum pada soal" | 6.920 (100%) |
+| `panduan` melebihi batas "≤ 2 kalimat" yang berlaku saat itu | 6.880 (99%) |
+| `panduan` memuat kunci jawaban, yang saat itu dilarang bagian 1 | 6.670 (96%) |
+| `panduan` memuat perintah menilai lebih dari sekali | 1.770 (25%) |
+| `panduan` menyuruh menilai sebelum pertanyaan disampaikan | 6.110 (88%) |
+| `panduan` memuat saran bila anak macet, pertanyaan pancingan, atau antisipasi miskonsepsi | 0 (0%) |
+| Butir rubrik berupa kalimat generik yang sama di banyak soal | 5.950 dari 13.420 butir (44%) |
+| `penerapan_nyata` memuat ajakan melakukan sesuatu | 0 dari 49 teks unik (0%) |
+| `penjelasan_konsep` unik per soal (10 soal PGT satu indikator) | 1 teks untuk 10 soal, pada 143 indikator |
+
+Dokumen induk karena itu tidak berfungsi sebagai kompas: ketentuannya dilanggar di hampir seluruh soal dan tidak ada mekanisme yang menegakkannya.
+
+**Keputusan pengguna:**
+
+1. **Kunci jawaban pada panduan adalah by design.** Larangan lama pada bagian 1 dicabut; pencantuman `Jawaban yang diharapkan: <kunci>` ditetapkan wajib pada kalimat penutup panduan.
+2. **Pembaca panduan adalah orang tua yang belum tentu memahami materi soal.** Panduan berhasil bila orang tua yang semula tidak paham menjadi paham dan mampu menuntun anak tanpa membocorkan jawaban.
+3. **Batas "≤ 2 kalimat" diganti** dengan empat slot wajib dan batas paling banyak 90 kata.
+4. **Butir rubrik generik dicabut**, termasuk penambahan otomatis tuntutan agar anak menyebutkan dasar jawabannya — karena semantik "seluruh kriteria harus terpenuhi" membuat butir itu menaikkan standar kelulusan tanpa disengaja.
+5. **`periksa.py` menegakkan ketentuan ini dengan menggagalkan build** (exit code bukan 0), sehingga dokumen ini menjadi kompas yang mengikat, bukan acuan yang dapat disalip kode.
+
+**Yang tidak diubah:** semantik penilaian "satu soal dinilai benar hanya jika seluruh kriteria rubrik terpenuhi" (bagian 1) dan perhitungan persentase yang bersandar padanya tetap berlaku. Usulan awal berupa "butir inti" dan ambang keputusan per soal **ditolak** karena akan merusak kedua ketentuan itu; kebutuhan yang mendasarinya — orang tua tahu apa yang harus dilakukan sesudah menilai — dipenuhi oleh slot 4 panduan.
+
+**Perubahan pada dokumen ini:**
+- Bagian 1: definisi panduan orang tua diganti — larangan kunci jawaban dicabut, empat slot wajib dan batas 90 kata ditetapkan, larangan panduan yang hanya mengulang isi kartu soal ditambahkan.
+- Bagian 1: definisi `penjelasan_konsep` ditambah ketentuan keterikatan pada stimulus konkret tiap soal, dan larangan definisi umum selayaknya entri kamus.
+- Bagian 1: `penerapan_nyata` ditetapkan sebagai satu tugas penerapan bertiga unsur, bukan keterangan bahwa konsep itu berguna.
+- Bagian 3.5 (jenis soal): definisi PYN dan tabel karakteristik isi soal diselaraskan dengan `penerapan_nyata` sebagai tugas.
+- Bagian 3.5 (rubrik ceklis): empat ketentuan baru — butir harus dapat dicentang, butir pertama menyatakan ulang jawaban yang diharapkan, butir generik dilarang, miskonsepsi tidak menjadi butir.
+- Bagian 3.5 (pemeriksaan keselarasan soal): rujukan empat slot dan kunci penutup menggantikan larangan kunci jawaban.
+- Lampiran C §2: ditambahkan rujukan ke struktur panduan pada bagian 1.
+- Lampiran C §5.2: prinsip "Panduan ringkas ≤ 2 kalimat" menjadi "Panduan padat — empat slot wajib, paling banyak 90 kata".
+- Lampiran C §5.3: dua risiko baru dicatat — panduan yang hanya mengulang kartu soal, dan butir rubrik yang menaikkan standar tanpa disengaja.
 
 **Konsekuensi yang mengikat:**
 1. Indikator Fase B/C yang memakai diagram atau tabel sebagai stimulus wajib menggunakan salah satu dari dua label baru ini — bukan "Data", "Gambar", atau "Kombinasi".

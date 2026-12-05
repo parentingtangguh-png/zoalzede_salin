@@ -110,6 +110,80 @@ Berdasarkan definisi-definisi dalam dokumen hierarki, Bank Soal Matematika Fase 
 1. Setiap TP dari ATP Fase B (19 TP) dan Fase C (38 TP) di atas telah dijabarkan menjadi satu atau lebih **KM** yang masing-masing menyatakan satu kemampuan utama yang spesifik, dapat diamati, dan dapat dinilai.
 2. Setiap KM memiliki satu atau lebih **indikator** yang menjadi dasar pembuatan soal.
 3. Setiap indikator menghasilkan tepat **40 soal** — 10 Diagnostik, 10 Penguatan, 10 Pengayaan, 10 Cek Ulang — dan lulus `python soal_generator/periksa.py` dengan exit code 0.
-4. Setiap soal memiliki **stimulus** bermodalitas teks/kalimat atau gambar — 8 label jenis stimulus formal dan 18 bentuk konkret tercatat di hierarki bagian 1 dan bagian 3.5 — serta **metode penilaian** yang tepat (Otomatis atau Orang tua) dan **panduan orang tua** sesuai definisi dalam dokumen hierarki bagian 1.
-5. Setiap soal yang membutuhkan gambar memiliki **ilustrasi SVG** berstatus `DISETUJUI_CHATGPT_SITES`.
-6. `python soal_generator/build_pages.py` menghasilkan `dist/` tanpa error dan situs dapat diakses di browser — seluruh TP, KM, indikator, dan soal tampil live di GitHub Pages.
+4. Setiap soal memiliki **stimulus** bermodalitas teks/kalimat atau gambar — 8 label jenis stimulus formal dan 18 bentuk konkret tercatat di hierarki bagian 1 dan bagian 3.5 — serta **metode penilaian** yang tepat (Otomatis atau Orang tua).
+5. Setiap soal lulus seluruh butir **ceklis lolos field didaktis** di bawah.
+6. Setiap soal yang membutuhkan gambar memiliki **ilustrasi SVG** berstatus `DISETUJUI_CHATGPT_SITES`.
+7. `python soal_generator/build_pages.py` menghasilkan `dist/` tanpa error dan situs dapat diakses di browser — seluruh TP, KM, indikator, dan soal tampil live di GitHub Pages.
+
+---
+
+## Ceklis lolos field didaktis
+
+Ceklis ini menurunkan ketentuan `panduan`, `penjelasan_konsep`, `penerapan_nyata`, dan `rubrik` dari dokumen hierarki bagian 1 dan 3.5 (revisi 5 Desember 2026) menjadi butir yang dapat diperiksa mesin. Seluruh butir ditegakkan `periksa.py` dengan **menggagalkan build** — pelanggaran membuat exit code bukan 0, sehingga bank soal tidak dapat diterbitkan sebelum lolos.
+
+**Mengukur progres.** Selama pekerjaan berjalan — sebelum butir-butir ini mengikat di `periksa.py` — keadaan bank soal diukur dengan:
+
+```
+python soal_generator/ukur_ceklis.py                                  # tabel progres
+python soal_generator/ukur_ceklis.py --banding soal_generator/ukur_ceklis_baseline.json
+```
+
+Alat itu **mengukur, tidak menggagalkan** (exit code selalu 0). Butir dibagi **tegak** (pemeriksaannya tepercaya, layak dipindahkan ke `periksa.py`) dan **indikatif** (masih kasar, dapat memberi positif palsu, belum boleh menggagalkan build). `ukur_ceklis_baseline.json` merekam keadaan pada 5 Desember 2026 sebagai titik nol, sehingga progres terbaca sebagai selisih dan dapat diverifikasi ulang oleh siapa pun.
+
+**Garis dasar 5 Desember 2026:** 45.972 dari 74.036 butir-soal tegak lolos (**62%**).
+
+### A. Panduan orang tua — berlaku pada seluruh soal
+
+| | Butir | Lolos apabila |
+|---|---|---|
+| A1 | Empat slot wajib hadir | Panduan memuat slot *yang ditanyakan*, *cara orang tua memastikan sendiri*, *kalimat menuntun*, dan *miskonsepsi & cara meluruskannya* |
+| A2 | Batas panjang | Panduan paling banyak **90 kata**, termasuk kalimat kunci |
+| A3 | Kunci jawaban pada penutup | Kalimat terakhir berbentuk `Jawaban yang diharapkan: <kunci>.` dan nilainya cocok dengan field `jawaban` |
+| A4 | Tanpa boilerplate | Panduan tidak memuat frasa yang hanya mengulang isi kartu soal, termasuk *"Sampaikan pertanyaan/tugas yang tercantum pada soal"* |
+| A5 | Perintah menilai tunggal | Instruksi menilai muncul **paling banyak sekali** |
+| A6 | Urutan naskah benar | Instruksi menilai tidak mendahului penyampaian pertanyaan kepada anak |
+| A7 | Terikat soal | Panduan menyebut angka, objek, atau konteks soal itu sendiri |
+
+### B. `penjelasan_konsep` — berlaku pada soal PGT
+
+| | Butir | Lolos apabila |
+|---|---|---|
+| B1 | Terisi | Tidak `null` dan tidak kosong pada seluruh 10 soal PGT setiap indikator |
+| B2 | Unik per soal | **10 teks berbeda** untuk 10 soal PGT dalam satu indikator |
+| B3 | Terikat stimulus konkret | Memuat angka, objek, atau konteks soal itu sendiri |
+| B4 | Bukan definisi umum | Bukan rumusan yang berlaku sama bagi seluruh soal satu `soal_type` |
+
+### C. `penerapan_nyata` — berlaku pada soal PYN
+
+| | Butir | Lolos apabila |
+|---|---|---|
+| C1 | Terisi | Tidak `null` dan tidak kosong pada seluruh 10 soal PYN setiap indikator |
+| C2 | Unik per soal | **10 teks berbeda** untuk 10 soal PYN dalam satu indikator |
+| C3 | Memuat tugas | Ada ajakan melakukan tindakan konkret, bukan keterangan bahwa konsep itu berguna |
+| C4 | Tiga unsur lengkap | Situasi nyata + tindakan memakai angka soal + jawaban/rentang yang diharapkan |
+| C5 | Tanpa pemanis | Tidak memuat pujian kepada anak, tanda seru, atau penyebutan profesi sebagai pengganti penerapan |
+| C6 | Dapat dikerjakan di rumah | Hanya menuntut benda yang lazim tersedia di rumah |
+
+### D. `rubrik` — berlaku pada soal bermetode Orang tua
+
+| | Butir | Lolos apabila |
+|---|---|---|
+| D1 | Ada dan hanya di tempatnya | Rubrik hadir pada soal metode Orang tua, dan tidak hadir pada soal metode Otomatis |
+| D2 | Butir pertama = jawaban yang diharapkan | Butir pertama menyatakan ulang nilai `jawaban` sebagai keadaan yang dapat dicentang |
+| D3 | Seluruh butir dapat dicentang | Tidak ada butir berupa kunci jawaban, contoh jawaban benar, atau keterangan bagi penyusun soal |
+| D4 | Tanpa butir generik | Tidak ada butir yang sama kata demi kata pada soal-soal yang berbeda |
+| D5 | Miskonsepsi bukan kriteria | Miskonsepsi pada slot 4 panduan tidak muncul sebagai butir rubrik |
+
+### E. Koherensi antar-field — berlaku pada seluruh soal
+
+| | Butir | Lolos apabila |
+|---|---|---|
+| E1 | Satu kunci, tiga tempat selaras | Nilai `jawaban`, kunci pada penutup `panduan`, dan butir pertama `rubrik` menunjuk jawaban yang sama |
+| E2 | Kunci tidak bocor ke anak | Kunci tidak muncul pada `pertanyaan`, `penjelasan_konsep`, stimulus, maupun `deskripsi_gambar` |
+| E3 | Semantik penilaian utuh | Penilaian tetap "benar hanya jika seluruh kriteria rubrik terpenuhi"; tidak ada butir inti, bobot, atau ambang per soal |
+
+---
+
+## Catatan revisi
+
+**5 Desember 2026** — Ditambahkan bagian *Ceklis lolos field didaktis* dan butir 5 pada *Kondisi selesai*; butir panduan orang tua dilepas dari butir 4 karena kini diatur tersendiri. Dasar: evaluasi pengguna atas bank soal Fase B/C yang menemukan keempat field didaktis terisi parafrase data tanpa lapisan pedagogis, serta dokumen hierarki yang dilanggar di 96–100% soal tanpa mekanisme penegakan. Rincian temuan, keputusan, dan perubahan dokumen induk tercatat pada `hierarki_CP_ATP_TP_KM_Indikator.md` bagian 7, entri *5 Desember 2026*.

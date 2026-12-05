@@ -48,6 +48,38 @@ Untuk setiap `soal_type` baru:
 - Jangan menganggap checkout root `zoalzede_salin` sebagai baseline jika ada perubahan lokal. Pakai worktree atau branch terpisah untuk setiap batch.
 - Jangan mengedit sumber soal saat ChatGPT Work sedang menghasilkan SVG untuk batch aktif. Bekukan SHA sumber sampai audit batch selesai.
 
+## Batasan kerja — larangan keras
+
+Ditetapkan 2026-12-05 setelah evaluasi field didaktis. Setiap butir di bawah lahir dari cacat nyata yang ditemukan pada sesi itu, bukan kehati-hatian umum.
+
+### Jangan merusak data yang sudah ada
+
+1. **Jangan menjalankan `patch_teks_soal.py` sebelum bug `soal_type`-nya diperbaiki.** Skrip itu membaca `soal.get('soal_type','')`, tetapi tidak ada soal yang menyimpan field tersebut; menjalankannya akan menimpa **2.860 field terisi dengan `None`**.
+2. **Jangan menjalankan `generate_all.py --force`** untuk memperbaiki field teks. Regenerasi menghapus **1.730 `ilustrasi_svg`** yang sudah disetujui. Perbaikan field teks memakai `patch_teks_soal.py` yang mengunci field visual.
+3. **Jangan menyunting `dist/` langsung.** `dist/` adalah artefak turunan dan dihapus `shutil.rmtree` pada setiap build. Sunting `soal/*.json`, lalu jalankan `build_pages.py`.
+4. **Jangan menyentuh** `ilustrasi_svg`, `ilustrasi_svg_source_hash`, `status_visual`, `prompt_gambar`, `prompt_gambar_hash`, `spesifikasi_visual`, `prompt_aset`.
+
+### Dokumen mendahului kode
+
+5. **Setiap perubahan aturan field didaktis ditulis ke `hierarki_CP_ATP_TP_KM_Indikator.md` lebih dulu, lalu `TARGET_AKHIR.md`, baru kode.** Alasan: pada 2026-12-05 ditemukan kode sudah menyalip dokumen induk di 96–100% soal tanpa ada mekanisme yang menahannya, sehingga dokumen berhenti berfungsi sebagai kompas.
+6. **Jangan mengubah semantik penilaian "satu soal benar hanya jika seluruh kriteria rubrik terpenuhi".** Perhitungan persentase laporan bersandar padanya. Usulan butir inti, bobot, atau ambang per soal sudah ditolak.
+7. **Jangan menambah butir rubrik tanpa menyatakan dampaknya pada standar kelulusan soal.** Karena satu butir tak terpenuhi membuat soal dinilai belum benar, setiap butir baru menaikkan standar — itulah yang terjadi tanpa sengaja pada 44% butir.
+
+### Penegakan dipasang terakhir
+
+8. **Aturan ceklis A1–E3 masuk `periksa.py` hanya setelah isi didaktis seluruh `soal_type` siap.** Memasangnya lebih awal mengunci bank soal dari penerbitan selama pengerjaan.
+9. **Butir indikatif tidak boleh dijadikan penggagal build sebelum pemeriksaannya diperhalus.** Saat ini yang berstatus indikatif: E2 (kebocoran kunci), karena angka yang kebetulan sama masih terhitung bocor.
+
+### Lapor dengan angka
+
+10. **Progres dilaporkan sebagai selisih terukur**, bukan pernyataan selesai: `python soal_generator/ukur_ceklis.py --banding soal_generator/ukur_ceklis_baseline.json`. Setiap laporan memuat SHA, hasil `periksa.py`, dan — untuk pengisian isi didaktis — `n/59 soal_type`.
+11. **Penurunan angka yang sudah diperkirakan dinyatakan sebagai penurunan, bukan disembunyikan.** Contoh: A2 (≤90 kata) kini 100% hanya karena panduan masih tipis; ia akan turun ketika empat slot dimasukkan.
+
+### Lingkup
+
+12. **Temuan di luar lingkup tidak diperbaiki diam-diam dalam commit yang sama** — dicatat terpisah lalu ditanyakan. Catatan terbuka saat ini: 4 soal `kelipatan X sampai Y` dengan Y < 2X yang jawabannya hanya bilangan itu sendiri (`SOA-MTK-B-K3-B.5-KM01-I01-PYN-04`, `-CU-02`, `-CU-08`, `-CU-10`).
+13. **Satu langkah per commit**, agar setiap langkah dapat ditinjau dan dibatalkan sendiri.
+
 ## Pembagian tanggung jawab
 
 ### Claude Code
