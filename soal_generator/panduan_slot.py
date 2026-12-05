@@ -531,7 +531,292 @@ def _slot_urut_pecahan(soal):
     }
 
 
+def _slot_hari_minggu_sisa(soal):
+    cocok = re.search(r'(\d+)\s*hari', str(soal.get('teks') or ''))
+    if not cocok:
+        raise ValueError('jumlah hari tidak terbaca')
+    n = int(cocok.group(1))
+    return {
+        'ditanyakan': f'{n} hari dinyatakan sebagai minggu penuh beserta sisa harinya',
+        'memastikan': f'bagi {n} dengan 7: hasil baginya jumlah minggu, sisanya '
+                      f'jumlah hari',
+        'menuntun': f'minta anak menghitung mundur 7-7 dari {n} sambil mencatat '
+                    f'berapa kali, lalu melihat sisa yang kurang dari 7',
+        'miskonsepsi': 'Sisa harus lebih kecil dari 7; bila masih 7 atau lebih, '
+                       'berarti masih ada satu minggu penuh yang belum dihitung.',
+    }
+
+
+def _slot_pola_aturan(soal):
+    objek, unit = soal.get('objek'), soal.get('unit')
+    return {
+        'ditanyakan': 'aturan yang mendasari pola, bukan jumlah seluruh objeknya',
+        'memastikan': f'lihat dari kiri, hitung berapa {objek} muncul sebelum '
+                      f'susunannya mengulang dari awal - di sini {unit}',
+        'menuntun': 'minta anak menutup bagian kanan dengan tangan, lalu bertanya '
+                    '"potongan sekecil apa yang kalau diulang jadi seperti ini?"',
+        'miskonsepsi': 'Menyebut jumlah total berarti anak menghitung, belum '
+                       'melihat pola - tanyakan bagian mana yang muncul lagi.',
+    }
+
+
+def _slot_pola_lengkapi(soal):
+    objek, unit = soal.get('objek'), soal.get('unit')
+    return {
+        'ditanyakan': f'objek apa yang seharusnya mengisi posisi kosong',
+        'memastikan': f'setiap kelompok berisi {unit} {objek}; hitung posisi '
+                      f'kosong itu jatuh di urutan keberapa dalam kelompoknya',
+        'menuntun': 'minta anak menelusuri dari posisi pertama sambil menyebut '
+                    'urutannya, sampai tiba di tempat yang kosong',
+        'miskonsepsi': 'Posisi kosong ditentukan aturan pola, bukan oleh objek '
+                       'yang kebetulan ada di sebelahnya.',
+    }
+
+
+def _slot_pola_operasi(soal):
+    operasi, step = soal.get('operasi'), soal.get('step')
+    nama = 'penjumlahan' if operasi == 'penj' else 'pengurangan'
+    arah = 'bertambah' if operasi == 'penj' else 'berkurang'
+    return {
+        'ditanyakan': f'operasi beserta besar perubahannya, bukan suku berikutnya',
+        'memastikan': f'kurangkan dua suku berurutan; selisihnya tetap {step}, '
+                      f'dan barisannya {arah}, jadi aturannya {nama} {step}',
+        'menuntun': 'minta anak menghitung selisih dua suku pertama, lalu '
+                    'memeriksa apakah selisih itu sama pada pasangan berikutnya',
+        'miskonsepsi': 'Satu pasang suku belum cukup - aturan baru pasti bila '
+                       'selisihnya sama di seluruh barisan.',
+    }
+
+
+def _slot_pola_barisan_baru(soal):
+    operasi, step, awal = soal.get('operasi'), soal.get('step'), soal.get('awal_baru')
+    nama = 'tambah' if operasi == 'penj' else 'kurangi'
+    return {
+        'ditanyakan': f'barisan baru mulai dari {awal} dengan aturan yang sama',
+        'memastikan': f'aturannya {nama} {step}; mulai dari {awal}, {nama} {step} '
+                      f'berulang untuk mendapat suku berikutnya',
+        'menuntun': f'minta anak menulis {awal} dahulu, lalu menyebut hasil tiap '
+                    f'langkah nyaring sebelum menuliskannya',
+        'miskonsepsi': 'Yang berubah hanya suku awalnya; aturannya tetap sama '
+                       'dan tidak boleh ikut diubah.',
+    }
+
+
+def _slot_pola_suku_berikut(soal):
+    operasi, step = soal.get('operasi'), soal.get('step')
+    nama = 'tambah' if operasi == 'penj' else 'kurangi'
+    return {
+        'ditanyakan': 'satu suku berikutnya, bukan seluruh kelanjutan barisan',
+        'memastikan': f'selisih antarsuku tetap {step}, jadi {nama} {step} pada '
+                      f'suku terakhir yang terlihat',
+        'menuntun': 'minta anak menunjuk dua suku terakhir dan menghitung '
+                    'selisihnya sendiri sebelum melanjutkan',
+        'miskonsepsi': 'Selisih harus diperiksa pada lebih dari satu pasang suku '
+                       'agar tidak salah menebak aturannya.',
+    }
+
+
+def _slot_garis_bilangan_baca(soal):
+    low, high = soal.get('low'), soal.get('high')
+    return {
+        'ditanyakan': 'bilangan yang ditunjuk titik bertanda pada garis',
+        'memastikan': f'garis membentang dari {_angka(low)} sampai {_angka(high)}; '
+                      f'hitung berapa langkah skala dari ujung kiri ke titik itu',
+        'menuntun': 'minta anak menunjuk ujung kiri, lalu menghitung tanda skala '
+                    'satu per satu sampai tiba di titik bertanda',
+        'miskonsepsi': 'Satu langkah pada garis belum tentu bernilai satu - '
+                       'periksa dulu berapa nilai satu skalanya.',
+    }
+
+
+def _slot_garis_bilangan_tandai(soal):
+    low, high = soal.get('low'), soal.get('high')
+    return {
+        'ditanyakan': 'perkiraan letak bilangan itu, bukan titik yang tepat benar',
+        'memastikan': f'bagi jarak {_angka(low)} sampai {_angka(high)} menjadi '
+                      f'bagian yang sama, lalu perkirakan letaknya di antara itu',
+        'menuntun': 'minta anak menandai titik tengah lebih dahulu, baru memutuskan '
+                    'bilangan itu di sebelah kiri atau kanan tengah',
+        'miskonsepsi': 'Perkiraan yang dekat sudah benar; yang dinilai letaknya '
+                       'masuk akal, bukan ketepatan menggambar.',
+    }
+
+
+def _slot_perkiraan_kelompok(soal):
+    acuan = soal.get('n_acuan')
+    return {
+        'ditanyakan': 'perkiraan banyak benda Kelompok B dengan Kelompok A sebagai acuan',
+        'memastikan': f'Kelompok A berisi {_angka(acuan)}; bandingkan luas atau '
+                      f'kerapatan Kelompok B terhadapnya, lalu kalikan',
+        'menuntun': 'minta anak bertanya "kira-kira berapa kali lipat Kelompok B '
+                    'dibanding A?" sebelum menyebut angka',
+        'miskonsepsi': 'Menghitung satu per satu bukan tujuannya; yang dilatih '
+                       'memperkirakan dengan acuan.',
+    }
+
+
+def _slot_pecahan_ke_desimal(soal):
+    pembilang, penyebut = soal.get('pembilang'), soal.get('penyebut')
+    return {
+        'ditanyakan': f'bentuk desimal dari {pembilang}/{penyebut}',
+        'memastikan': f'penyebut {penyebut} berarti {len(str(penyebut)) - 1} angka '
+                      f'di belakang koma; tulis {pembilang} pada tempat itu',
+        'menuntun': 'minta anak menyebut penyebutnya dahulu, lalu bertanya "berapa '
+                    'angka di belakang koma yang dibutuhkan?"',
+        'miskonsepsi': 'Angka nol di depan pembilang tetap ditulis: 4/100 menjadi '
+                       '0,04, bukan 0,4.',
+    }
+
+
+def _slot_desimal_dari_gambar(soal):
+    desimal = soal.get('desimal')
+    return {
+        'ditanyakan': 'lambang desimal yang ditunjukkan bagian yang diarsir',
+        'memastikan': 'hitung bagian yang diarsir dan banyak bagian seluruhnya, '
+                      f'lalu tulis sebagai desimal - di sini {desimal}',
+        'menuntun': 'minta anak menghitung bagian terarsir dahulu, baru menyebut '
+                    'dari berapa bagian seluruhnya',
+        'miskonsepsi': 'Dari 100 bagian, 2 yang diarsir ditulis 0,02 - bukan 0,2 '
+                       'yang berarti 20 bagian.',
+    }
+
+
+def _slot_gambar_model_desimal(soal):
+    desimal = soal.get('desimal')
+    return {
+        'ditanyakan': f'menggambar {desimal} sebagai bagian yang diarsir',
+        'memastikan': f'angka di belakang koma menyatakan berapa bagian dari '
+                      f'seratus yang diarsir',
+        'menuntun': 'minta anak menghitung petak yang harus diwarnai sebelum mulai '
+                    'mengarsir, lalu mengarsir berurutan agar mudah diperiksa',
+        'miskonsepsi': 'Banyak petak yang diarsir harus sama persis dengan angka '
+                       'desimalnya, bukan sekadar kira-kira.',
+    }
+
+
+def _slot_garis_desimal_tepat(soal):
+    desimal = soal.get('desimal')
+    return {
+        'ditanyakan': f'letak tepat {desimal} pada garis bilangan',
+        'memastikan': 'lihat kedua ujung garis, hitung berapa bagian di antaranya, '
+                      'lalu hitung langkah dari ujung kiri',
+        'menuntun': 'minta anak menyebut nilai satu langkah skala lebih dahulu, '
+                    'baru menghitung langkahnya',
+        'miskonsepsi': 'Pada bilangan desimal satu langkah bisa bernilai 0,01 atau '
+                       '0,1 - jangan dianggap selalu satu.',
+    }
+
+
+def _slot_garis_desimal_perkiraan(soal):
+    desimal = soal.get('desimal')
+    return {
+        'ditanyakan': f'perkiraan letak {desimal}, bukan titik yang tepat benar',
+        'memastikan': 'bandingkan dengan titik tengah di antara kedua ujung garis, '
+                      'lalu putuskan lebih dekat ke ujung yang mana',
+        'menuntun': 'minta anak menandai tengah dahulu, baru memperkirakan ke kiri '
+                    'atau ke kanan tengah',
+        'miskonsepsi': 'Perkiraan yang masuk akal sudah benar; ketepatan menggambar '
+                       'bukan yang dinilai.',
+    }
+
+
+def _slot_kesimpulan_data(soal):
+    kategori = soal.get('kategori') or []
+    jumlah = soal.get('jumlah') or []
+    return {
+        'ditanyakan': 'satu kesimpulan dari data, disertai angka pendukungnya',
+        'memastikan': f'bandingkan nilai antarkategori - ada {len(kategori)} '
+                      f'kategori dengan nilai {", ".join(str(x) for x in jumlah)}',
+        'menuntun': 'minta anak menyebut nilai tertinggi dan terendah dahulu, lalu '
+                    'merangkainya menjadi satu kalimat',
+        'miskonsepsi': 'Kesimpulan tanpa angka pendukung belum lengkap; yang '
+                       'disebut harus benar-benar ada pada datanya.',
+    }
+
+
+def _slot_cara_penggaris(soal):
+    return {
+        'ditanyakan': 'cara meletakkan penggaris yang benar, bukan hasil ukurannya',
+        'memastikan': 'ujung benda harus tepat di angka nol dan penggaris sejajar '
+                      'benda, tidak miring dan tidak berjarak',
+        'menuntun': 'minta anak memeriksa satu hal pada tiap gambar: di mana ujung '
+                    'benda bertemu penggaris',
+        'miskonsepsi': 'Memulai dari ujung penggaris belum tentu nol - banyak '
+                       'penggaris punya tepi kosong sebelum angka nol.',
+    }
+
+
+def _slot_panjang_penggaris(soal):
+    awal, panjang = soal.get('awal'), soal.get('panjang')
+    return {
+        'ditanyakan': 'panjang benda, bukan angka yang ditunjuk ujungnya',
+        'memastikan': f'benda mulai di {awal}, jadi panjangnya angka ujung dikurangi '
+                      f'{awal}, yaitu {panjang} cm',
+        'menuntun': 'minta anak menunjuk kedua ujung benda dan membaca angkanya, '
+                    'lalu bertanya "berapa jarak dari sini ke sini?"',
+        'miskonsepsi': f'Membaca angka ujung saja keliru bila benda tidak dimulai '
+                       f'dari nol - di sini ia mulai dari {awal}.',
+    }
+
+
+def _slot_cara_timbangan(soal):
+    return {
+        'ditanyakan': 'cara menimbang yang benar, bukan berat bendanya',
+        'memastikan': 'jarum harus menunjuk nol sebelum benda diletakkan, dan benda '
+                      'diletakkan utuh di tengah wadah',
+        'menuntun': 'minta anak memeriksa posisi jarum sebelum menimbang pada tiap '
+                    'gambar',
+        'miskonsepsi': 'Timbangan yang jarumnya tidak dari nol tetap bergerak, '
+                       'tetapi angkanya sudah salah sejak awal.',
+    }
+
+
+def _slot_baca_timbangan(soal):
+    berat = soal.get('berat')
+    return {
+        'ditanyakan': 'berat yang ditunjuk jarum timbangan',
+        'memastikan': 'lihat nilai satu garis skala lebih dahulu, lalu hitung dari '
+                      f'nol sampai posisi jarum - di sini {berat} gram',
+        'menuntun': 'minta anak menyebut dua angka yang mengapit jarum, baru '
+                    'menghitung garis kecil di antaranya',
+        'miskonsepsi': 'Satu garis kecil jarang bernilai satu; periksa dulu '
+                       'loncatan angkanya.',
+    }
+
+
+def _slot_volume_kubus(soal):
+    p, l, t = soal.get('panjang'), soal.get('lebar'), soal.get('tinggi')
+    return {
+        'ditanyakan': 'volume bangun dalam satuan kubus, bukan luas permukaannya',
+        'memastikan': f'volume = panjang x lebar x tinggi, yaitu {p} x {l} x {t}',
+        'menuntun': 'minta anak menghitung kubus pada satu lapis dahulu, lalu '
+                    'bertanya "ada berapa lapis seperti itu?"',
+        'miskonsepsi': 'Menghitung kubus yang terlihat saja akan kurang - kubus di '
+                       'bagian dalam tetap dihitung.',
+    }
+
+
 _SLOT = {
+    'Berapa N hari jika dinyatakan dalam minggu dan hari?': _slot_hari_minggu_sisa,
+    'Apa aturan yang mendasari pola tersebut?': _slot_pola_aturan,
+    'Lengkapi posisi yang kosong sesuai aturan pola.': _slot_pola_lengkapi,
+    'Apa operasi beserta besar perubahan yang menjadi aturan pola tersebut?': _slot_pola_operasi,
+    'Buat barisan bilangan baru yang dimulai dari N dengan aturan yang sama.': _slot_pola_barisan_baru,
+    'Tentukan suku berikutnya.': _slot_pola_suku_berikut,
+    'Bilangan berapa yang ditunjukkan oleh titik yang ditandai pada garis bilangan?': _slot_garis_bilangan_baca,
+    'Tandai perkiraan posisi bilangan N pada garis bilangan tersebut.': _slot_garis_bilangan_tandai,
+    'Perkirakan banyaknya benda pada Kelompok B berdasarkan acuan Kelompok A.': _slot_perkiraan_kelompok,
+    'Tuliskan bilangan desimal yang setara dengan pecahan tersebut.': _slot_pecahan_ke_desimal,
+    'Tuliskan lambang desimal yang ditunjukkan gambar.': _slot_desimal_dari_gambar,
+    'Gambar model luas area (kotak N×N) yang menunjukkan bilangan desimal tersebut.': _slot_gambar_model_desimal,
+    'Tandai posisi tepat bilangan N pada garis bilangan.': _slot_garis_desimal_tepat,
+    'Perkirakan posisi bilangan N pada garis bilangan.': _slot_garis_desimal_perkiraan,
+    'Tuliskan satu kesimpulan dari data di atas. Sertakan data spesifik sebagai pendukung.': _slot_kesimpulan_data,
+    'Pilih gambar yang menunjukkan cara meletakkan penggaris yang benar.': _slot_cara_penggaris,
+    'Berapa panjang benda tersebut dalam sentimeter?': _slot_panjang_penggaris,
+    'Pilih gambar yang menunjukkan cara menggunakan timbangan yang benar.': _slot_cara_timbangan,
+    'Berapa berat benda yang ditunjukkan timbangan?': _slot_baca_timbangan,
+    'Berapa volume bangun ruang tersebut (dalam satuan kubus)?': _slot_volume_kubus,
     'Berapa hasilnya?': _slot_hasil_operasi,
     'Tentukan nilai yang belum diketahui.': _slot_kotak_kosong,
     'Tentukan nilai bilangan yang belum diketahui.': _slot_kotak_kosong,
