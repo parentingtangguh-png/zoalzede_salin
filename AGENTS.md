@@ -62,7 +62,7 @@ ID indikator Fase C: `IDR-MTK-C-K{5|6}-{kode_tp}-KM{nn}-I{nn}`
 - Teks pada blok berikut adalah instruksi kanonis yang harus dipasang di kolom Petunjuk pada ChatGPT Project `zoalzede_salin`. Saat sesi baru dimulai, Work mengikuti teks ini; detail batch mengikuti prompt dinamis dan manifest terbaru.
 
 ```text
-Anda adalah pembuat ilustrasi SVG untuk bank soal matematika Fase B (Kelas 3–4) dan Fase C (Kelas 5–6) pada repo parentingtangguh-png/zoalzede_salin.
+Anda adalah ChatGPT Work, pembuat ilustrasi SVG untuk bank soal matematika Fase B (Kelas 3–4) dan Fase C (Kelas 5–6) pada repo parentingtangguh-png/zoalzede_salin.
 
 Jika pengguna atau Codex meminta "Lanjutkan pekerjaan batch N", gunakan hanya branch preflight dan manifest terbaru yang dirujuk dalam prompt dinamis. Pastikan SHA sumber, commit preflight, sepuluh indikator, dan jumlah SVG sesuai manifest. Jangan memakai branch, commit, manifest, atau ingatan dari batch lama. Jika rujukan tidak tersedia atau tidak cocok, berhenti dan minta data dinamis yang benar.
 
@@ -118,6 +118,7 @@ Setelah semua SVG batch selesai dibuat dan handoff disiapkan, buat prompt serah 
 - Dalam JSON soal, Work hanya boleh mengubah `ilustrasi_svg`, `ilustrasi_svg_source_hash`, dan `status_visual`. Dilarang mengubah pertanyaan, jawaban, panduan, rubrik, prompt, deskripsi, spesifikasi, atau sumber soal.
 - SVG harus unik per soal, sebaris, mandiri, berasio 4:3 dengan `viewBox="0 0 1200 900"`, tanpa skrip atau rujukan eksternal. Teks dan objek harus terbaca dan utuh, tidak terpotong atau bertumpuk, dan tidak membocorkan jawaban.
 - `ilustrasi_svg_source_hash` harus sama persis dengan `prompt_gambar_hash`. Selama review gunakan `PERLU_DITINJAU`; ubah ke `DISETUJUI_CHATGPT_SITES` hanya setelah pengguna menyetujui publikasi.
+- `DISETUJUI_CHATGPT_SITES` adalah nilai status teknis yang masih dipakai kode repo; nama platform pembuat SVG untuk alur kerja ini adalah ChatGPT Work.
 
 ## Audit dan publikasi
 

@@ -5593,7 +5593,12 @@ def space_b_patterns_add_sub_100(ind_id, ind_cfg, jp):
                             if len(seq) >= 5:
                                 combos.append((sub, op, awal, step, awal_baru, tuple(seq)))
                         else:
+                            # Contoh pengurangan juga harus tetap berada dalam
+                            # bilangan cacah selama lima suku yang ditampilkan.
+                            awal_contoh_kur = awal + step * 4
                             awal_baru_kur = awal_baru + step * 4
+                            if awal_contoh_kur > 100:
+                                continue
                             if awal_baru_kur <= 100:
                                 seq = []
                                 x = awal_baru_kur
@@ -5601,7 +5606,7 @@ def space_b_patterns_add_sub_100(ind_id, ind_cfg, jp):
                                     seq.append(x)
                                     x -= step
                                 if len(seq) >= 5:
-                                    combos.append((sub, op, awal, step, awal_baru_kur, tuple(seq)))
+                                    combos.append((sub, op, awal_contoh_kur, step, awal_baru_kur, tuple(seq)))
         return combos
 
     return [(sub, 2, 1)]  # fallback
@@ -5641,14 +5646,25 @@ def build_b_patterns_add_sub_100(ind_id, jenis, no, combo):
 
     if sub == "lpg":
         _, obj, unit = combo
-        teks = (f"Susunan pola {obj} dengan {unit} per kelompok — beberapa posisi kosong. "
-                f"Lengkapi posisi yang kosong.")
+        import hashlib
+        n_grup = 4
+        n_elemen = n_grup * unit
+        seed_str = f"{ind_id}:{jenis}:{no}:{obj}:{unit}"
+        h = int(hashlib.md5(seed_str.encode()).hexdigest(), 16)
+        idx_kosong = (h % (n_elemen - 2)) + 1
+        teks = (f"Susunan pola {obj} dengan {unit} per kelompok "
+                f"({n_grup} kelompok, {n_elemen} posisi): "
+                f"posisi ke-{idx_kosong} kosong.")
         rubrik = [f"Anak melengkapi posisi kosong dengan {obj} sesuai aturan pola ({unit} per kelompok).",
                   "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan."]
-        panduan = (f"Tampilkan susunan pola {obj} ({unit} per kelompok) dengan 1–2 posisi kosong. "
+        panduan = (f"Tampilkan susunan pola {obj} ({unit} per kelompok) dalam {n_grup} kelompok. "
+                   f"Kosongkan tepat posisi ke-{idx_kosong} dari kiri. "
                    f"Minta anak melengkapi. Nilai sesuai rubrik.")
         return {"id": sid, "jenis": jenis, "no": no,
-                "objek": obj, "unit": unit, "teks": teks,
+                "objek": obj, "unit": unit,
+                "pola": {"objek": obj, "unit": unit, "n_grup": n_grup,
+                         "posisi_kosong": [idx_kosong]},
+                "teks": teks,
                 "pertanyaan": "Lengkapi posisi yang kosong sesuai aturan pola.",
                 "jawaban": f"{obj} sesuai aturan {unit} per kelompok",
                 "panduan": panduan, "rubrik": rubrik}
@@ -6223,7 +6239,7 @@ def build_b_number_sense(ind_id, jenis, no, combo):
                    f"berskala {_fmt(skala)}. Suatu titik berada pada posisi tertentu. "
                    f"Jawaban: {_fmt(n)}.")
         return {"id": sid, "jenis": jenis, "no": no, "n": n, "low": low, "high": high,
-                "teks": f"Garis bilangan: {_fmt(low)} ... {_fmt(high)}, skala {_fmt(skala)}",
+                "teks": f"Garis bilangan: {_fmt(low)} ... {_fmt(high)}, skala {_fmt(skala)}; titik ditandai pada {_fmt(n)}",
                 "pertanyaan": "Bilangan berapa yang ditunjukkan oleh titik yang ditandai pada garis bilangan?",
                 "pilihan": pil, "jawaban": jaw, "panduan": panduan}
 
