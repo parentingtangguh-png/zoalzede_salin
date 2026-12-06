@@ -5164,6 +5164,21 @@ def _deskripsi_fase_bc(soal, st):
                 f"batang. Jangan menuliskan kesimpulan, urutan, atau "
                 f"perbandingan apa pun.")
 
+    if st == 'c_kalender':
+        tabel = _tabel_kalender()
+        if soal.get('banyak_bulan'):
+            return (f"Tabel kalender dua kolom berjudul Bulan dan Jumlah Hari, "
+                    f"dua belas baris berurutan: {tabel}. Baris bulan yang "
+                    f"termasuk rentang soal diberi latar berbeda, dimulai dari "
+                    f"{soal.get('bulan_mulai')}. Jangan menuliskan jumlah hari "
+                    f"seluruh rentang.")
+        return (f"Tabel kalender dua kolom berjudul Bulan dan Jumlah Hari, dua "
+                f"belas baris berurutan: {tabel}. Baris {soal.get('bulan_mulai')} "
+                f"diberi tanda panah sebagai titik awal, dan durasi "
+                f"{soal.get('durasi_hari')} hari ditulis pada kartu terpisah di "
+                f"samping tabel. Jangan menuliskan hasil bulan penuh atau sisa "
+                f"harinya.")
+
     if st == 'c_duration_problems':
         return (f"Kartu cerita disertai gambar jam dinding sederhana, memuat "
                 f"persis tulisan: {teks} Gambarkan jam hanya untuk waktu yang "
@@ -5414,11 +5429,20 @@ def tambah_stimulus_gambar(soal, st, ind_cfg):
 
 
 def tambah_penjelasan(soal, st, jenis, operasi):
-    """PGT menerima penjelasan konsep sebelum mengerjakan; PYN menerima perluasan sesudahnya."""
+    """PGT menerima penjelasan konsep sebelum mengerjakan; PYN menerima perluasan sesudahnya.
+
+    Isi berbasis keluarga tugas (`didaktis_slot`) didahulukan karena ia terikat
+    pada stimulus konkret tiap soal. Rantai lama per `soal_type` dipakai hanya
+    bila keluarganya belum ditulis; keduanya sama-sama mengangkat galat bila
+    tidak ada yang terdaftar, sehingga kekosongan tidak pernah diisi diam-diam.
+    """
+    import didaktis_slot
     if jenis == 'PGT':
-        soal['penjelasan_konsep'] = _penjelasan_pgt(soal, st, operasi)
+        baru = didaktis_slot.penjelasan_untuk(soal)
+        soal['penjelasan_konsep'] = baru or _penjelasan_pgt(soal, st, operasi)
     elif jenis == 'PYN':
-        soal['penerapan_nyata']   = _penerapan_nyata_pyn(soal, st, operasi)
+        baru = didaktis_slot.penerapan_untuk(soal)
+        soal['penerapan_nyata'] = baru or _penerapan_nyata_pyn(soal, st, operasi)
     return soal
 
 
@@ -5630,6 +5654,8 @@ def get_param_space(ind_id, ind_cfg, jenis, global_cfg):
         return space_c_pattern_neighbors(ind_id, ind_cfg, jp)
     if st == 'c_perimeter_area':
         return space_c_perimeter_area(ind_id, ind_cfg, jp)
+    if st == 'c_kalender':
+        return space_c_kalender(ind_id, ind_cfg, jp)
     if st == 'c_time_conversion':
         return space_c_time_conversion(ind_id, ind_cfg, jp)
     if st == 'c_clock_reading':
@@ -5931,6 +5957,8 @@ def build_soal(ind_id, ind_cfg, jenis, no, combo, global_cfg):
         soal = build_c_pattern_neighbors(ind_id, jenis, no, combo)
     elif st == 'c_perimeter_area':
         soal = build_c_perimeter_area(ind_id, jenis, no, combo)
+    elif st == 'c_kalender':
+        soal = build_c_kalender(ind_id, jenis, no, combo)
     elif st == 'c_time_conversion':
         soal = build_c_time_conversion(ind_id, jenis, no, combo)
     elif st == 'c_clock_reading':
@@ -9685,6 +9713,95 @@ _BESAR_SATUAN = {
     "detik": 1, "menit": 60, "jam": 3600, "hari": 86400,
     "minggu": 604800, "bulan": 2592000,
 }
+
+
+# Panjang bulan kalender biasa. Dipakai dua subtype yang indikatornya menuntut
+# tabel kalender dan jumlah hari AKTUAL tiap bulan - bukan taksiran 30 hari.
+_BULAN_HARI = [("Januari", 31), ("Februari", 28), ("Maret", 31), ("April", 30),
+               ("Mei", 31), ("Juni", 30), ("Juli", 31), ("Agustus", 31),
+               ("September", 30), ("Oktober", 31), ("November", 30),
+               ("Desember", 31)]
+
+
+def _tabel_kalender():
+    return "; ".join(f"{n} {h} hari" for n, h in _BULAN_HARI)
+
+
+def space_c_kalender(ind_id, ind_cfg, jp):
+    """Ruang parameter dua tugas berbasis tabel kalender.
+
+    Dibuat karena dua indikator menuntut tabel kalender dan jumlah hari aktual
+    tiap bulan, tetapi confignya memakai subtype hari_ke_minggu sehingga
+    menghasilkan tugas milik indikator lain (catatan terbuka T5).
+    """
+    sub = jp.get("subtype", "bulan_ke_hari_kalender")
+    combos = []
+    if sub == "bulan_ke_hari_kalender":
+        # Dibutuhkan sedikitnya 40 kombinasi unik: 10 soal untuk tiap jenis.
+        for banyak in (2, 3, 4, 5, 6):
+            for mulai in range(12):
+                if mulai + banyak <= 12:
+                    combos.append((sub, mulai, banyak))
+    else:
+        for mulai in range(12):
+            for hari in range(40, 200, 7):
+                combos.append((sub, mulai, hari))
+    return combos[:200]
+
+
+def build_c_kalender(ind_id, jenis, no, combo):
+    sid = soal_id(ind_id, jenis, no)
+    sub, mulai = combo[0], combo[1]
+    tabel = _tabel_kalender()
+
+    if sub == "bulan_ke_hari_kalender":
+        banyak = combo[2]
+        nama = [_BULAN_HARI[mulai + i][0] for i in range(banyak)]
+        total = sum(_BULAN_HARI[mulai + i][1] for i in range(banyak))
+        rentang = f"{nama[0]} sampai {nama[-1]}"
+        return {
+            "id": sid, "jenis": jenis, "no": no,
+            "bulan_mulai": nama[0], "banyak_bulan": banyak, "total_hari": total,
+            "teks": f"Tabel kalender: {tabel}. Rentang bulan: {rentang}.",
+            "pertanyaan": f"Berapa hari seluruhnya dari {rentang}?",
+            "jawaban": total,
+            "panduan": (f"Tampilkan tabel kalender dan rentang {rentang}. "
+                        f"Jawaban: {total}."),
+            "rubrik": [
+                f"Anak menjumlahkan hari {rentang} dan memperoleh {total}.",
+                f"Anak memakai jumlah hari aktual tiap bulan dari tabel, bukan "
+                f"menaksir setiap bulan 30 hari.",
+            ],
+        }
+
+    hari = combo[2]
+    sisa = hari
+    penuh = 0
+    idx = mulai
+    while sisa >= _BULAN_HARI[idx % 12][1]:
+        sisa -= _BULAN_HARI[idx % 12][1]
+        penuh += 1
+        idx += 1
+    jawaban = f"{penuh} bulan {sisa} hari" if sisa else f"{penuh} bulan"
+    nama_mulai = _BULAN_HARI[mulai][0]
+    return {
+        "id": sid, "jenis": jenis, "no": no,
+        "bulan_mulai": nama_mulai, "durasi_hari": hari,
+        "bulan_penuh": penuh, "sisa_hari": sisa,
+        "teks": (f"Tabel kalender: {tabel}. Mulai 1 {nama_mulai}, "
+                 f"durasi {hari} hari."),
+        "pertanyaan": (f"Durasi {hari} hari sejak 1 {nama_mulai} sama dengan "
+                       f"berapa bulan penuh dan berapa sisa hari?"),
+        "jawaban": jawaban,
+        "panduan": (f"Tampilkan tabel kalender, titik awal 1 {nama_mulai}, dan "
+                    f"durasi {hari} hari. Jawaban: {jawaban}."),
+        "rubrik": [
+            f"Anak menyatakan {hari} hari sejak 1 {nama_mulai} sebagai "
+            f"{jawaban}.",
+            f"Anak mengurangi hari bulan demi bulan memakai panjang aktual "
+            f"tiap bulan pada tabel, dimulai dari {nama_mulai}.",
+        ],
+    }
 
 
 def space_c_time_conversion(ind_id, ind_cfg, jp):

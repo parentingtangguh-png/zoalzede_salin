@@ -531,6 +531,30 @@ def _slot_urut_pecahan(soal):
     }
 
 
+def _slot_kalender(soal):
+    if soal.get('banyak_bulan'):
+        return {
+            'ditanyakan': 'jumlah hari seluruh rentang bulan itu',
+            'memastikan': 'baca jumlah hari tiap bulan pada tabel, lalu '
+                          'jumlahkan hanya bulan yang termasuk rentangnya',
+            'menuntun': 'minta anak menunjuk baris pertama rentang, lalu '
+                        'menjumlahkan menurun sambil menyebut angkanya',
+            'miskonsepsi': 'Setiap bulan tidak sama panjang; menaksir 30 hari '
+                           'untuk semua bulan akan meleset.',
+        }
+    nama = soal.get('bulan_mulai')
+    return {
+        'ditanyakan': 'berapa bulan penuh dan berapa sisa harinya',
+        'memastikan': f'kurangi durasinya dengan panjang {nama}, lalu bulan '
+                      f'berikutnya, sampai sisanya kurang dari panjang bulan '
+                      f'berikutnya',
+        'menuntun': 'minta anak mencoret bulan demi bulan pada tabel sambil '
+                    'mencatat sisa harinya',
+        'miskonsepsi': 'Panjang bulan berbeda-beda, jadi tidak bisa dibagi 30 '
+                       'begitu saja; ikuti angka pada tabel.',
+    }
+
+
 def _slot_hari_minggu_sisa(soal):
     cocok = re.search(r'(\d+)\s*hari', str(soal.get('teks') or ''))
     if not cocok:
@@ -1436,6 +1460,7 @@ _SLOT = {
     'Ubah bilangan desimal tersebut ke bentuk pecahan paling sederhana.': _slot_desimal_ke_pecahan,
     'Ubah pecahan tersebut ke bentuk persen.': _slot_pecahan_ke_persen,
     'Berapa N hari jika dinyatakan dalam minggu dan hari?': _slot_hari_minggu_sisa,
+    'Berapa hari seluruhnya dari N sampai N?': _slot_kalender,
     'Apa aturan yang mendasari pola tersebut?': _slot_pola_aturan,
     'Lengkapi posisi yang kosong sesuai aturan pola.': _slot_pola_lengkapi,
     'Apa operasi beserta besar perubahan yang menjadi aturan pola tersebut?': _slot_pola_operasi,
@@ -2064,6 +2089,8 @@ _SLOT_POLA = [
     (re.compile(r'N% sebagai bilangan desimal', re.I), _slot_persen_ke_desimal),
     (re.compile(r'^Berapa nilai N \w+ jika dikonversi ke', re.I),
      _slot_konversi_satuan_waktu),
+    (re.compile(r'hari seluruhnya dari|bulan penuh dan berapa sisa hari', re.I),
+     _slot_kalender),
     (re.compile(r'^Buat barisan \w+ baru mulai dari unit', re.I), _slot_pola_objek_baru),
     (re.compile(r'berapa (kue|rupiah|km|liter|buah) yang dihasilkan|'
                 r'^Berapa banyak \w+ yang dihasilkan', re.I), _slot_proporsi_hasil),

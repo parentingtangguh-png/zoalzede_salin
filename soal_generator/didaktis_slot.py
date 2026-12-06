@@ -1374,6 +1374,35 @@ def _garis_pembagi(soal):
     }
 
 
+def _kalender(soal):
+    if soal.get('banyak_bulan'):
+        return {
+            'anak': ("Panjang bulan tidak sama: ada yang 31 hari, 30 hari, dan "
+                     "Februari 28 hari. Karena itu lama beberapa bulan tidak "
+                     "dapat ditaksir dengan mengalikan 30. Bacalah jumlah hari "
+                     "tiap bulan pada tabel, lalu jumlahkan bulan-bulan yang "
+                     "termasuk rentangnya."),
+            'terapan': ("Coba lihat kalender di rumah dan pilih tiga bulan "
+                        "berurutan. Hitung jumlah harinya dari kalender itu, "
+                        "lalu bandingkan dengan jawabanmu pada soal. Minta "
+                        "orang tuamu memeriksa bahwa kamu memakai angka "
+                        "sebenarnya, bukan 30 untuk semua bulan."),
+        }
+    nama = soal.get('bulan_mulai')
+    return {
+        'anak': (f"Durasi dalam hari dapat dinyatakan sebagai beberapa bulan "
+                 f"penuh beserta sisa harinya. Karena panjang bulan "
+                 f"berbeda-beda, hitungnya bulan demi bulan dari titik awal: "
+                 f"kurangi panjang {nama}, lalu bulan berikutnya, sampai "
+                 f"sisanya tidak cukup untuk satu bulan lagi."),
+        'terapan': (f"Coba tandai tanggal hari ini di kalender rumah, lalu "
+                    f"hitung maju sejumlah hari yang kamu pilih sendiri. "
+                    f"Nyatakan hasilnya sebagai berapa bulan penuh dan berapa "
+                    f"sisa hari. Periksa dengan menghitung kotak tanggal pada "
+                    f"kalender."),
+    }
+
+
 _ISI = {
     '_slot_nama_tempat': _nama_tempat,
     '_slot_nilai_tempat': _nilai_tempat,
@@ -1399,6 +1428,7 @@ _ISI = {
     '_slot_luas_bangun': _luas_bangun,
     '_slot_ciri_bangun': _ciri_bangun,
     '_slot_hari_minggu_sisa': _hari_minggu_sisa,
+    '_slot_kalender': _kalender,
     '_slot_jaring_kubus': _jaring_kubus,
     '_slot_tulis_rasio': _tulis_rasio,
     '_slot_data_urut': _data_urut,
