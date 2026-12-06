@@ -960,6 +960,286 @@ def _sifat_operasi(soal):
     }
 
 
+# ── keluarga tugas: pola kali, bentuk pecahan, rasio, data, peluang ───────
+
+def _pola_kali(soal):
+    teks = str(soal.get('teks') or '')
+    return {
+        'anak': (f"Pada pola perkalian, tiap suku diperoleh dengan mengali atau "
+                 f"membagi dengan bilangan yang sama. Selisih antarsuku "
+                 f"berubah-ubah, jadi menambah selisih yang sama akan keliru di "
+                 f"sini. Untuk menemukan aturannya, bagi suku yang besar dengan "
+                 f"suku di sebelahnya. Yang dihadapi: {teks}"),
+        'terapan': (f"Coba mulai dari satu butir kacang, lalu gandakan terus "
+                    f"menjadi dua, empat, delapan, dan seterusnya sampai meja "
+                    f"penuh. Catat deretan angkanya. Bandingkan cara "
+                    f"tumbuhnya dengan barisan pada soal ini."),
+    }
+
+
+def _bentuk_pecahan(soal):
+    teks = str(soal.get('teks') or '')
+    isi = teks.split(':', 1)[1].strip() if ':' in teks else teks
+    q = str(soal.get('pertanyaan') or '')
+    if 'campuran' in q and 'biasa' in q and q.find('campuran') < q.find('biasa'):
+        inti = ('Pecahan campuran diubah menjadi pecahan biasa dengan '
+                'mengalikan bilangan bulatnya dengan penyebut, lalu menambahkan '
+                'pembilang. Bilangan bulat tidak boleh dijumlahkan langsung ke '
+                'pembilang tanpa dikalikan penyebut dahulu.')
+        tugas = ('potong beberapa buah utuh menjadi bagian sama besar, lalu '
+                 'hitung seluruh potongannya')
+    elif 'persen' in q:
+        inti = ('Persen berarti per seratus. Pecahan diubah ke persen dengan '
+                'menjadikannya berpenyebut 100; pembilangnya itulah angka '
+                'persennya.')
+        tugas = ('cari label diskon atau kadar gizi di kemasan, lalu ubah '
+                 'angkanya menjadi pecahan berpenyebut 100')
+    elif 'desimal' in q and 'pecahan' in q:
+        inti = ('Bilangan desimal diubah ke pecahan dengan menulis angka di '
+                'belakang koma sebagai pembilang, dengan penyebut 10, 100, atau '
+                '1.000 mengikuti nama tempat angka terakhirnya, lalu '
+                'disederhanakan.')
+        tugas = ('ukur tinggi badanmu dalam meter, lalu ubah angka desimalnya '
+                 'menjadi pecahan sederhana')
+    else:
+        inti = ('Pecahan biasa yang pembilangnya lebih besar daripada penyebut '
+                'dapat ditulis sebagai pecahan campuran: bagi pembilang dengan '
+                'penyebut, hasil baginya menjadi bilangan bulat dan sisanya '
+                'menjadi pembilang baru. Penyebutnya tidak berubah.')
+        tugas = ('ambil beberapa potong roti berukuran sama, lalu hitung '
+                 'berapa roti utuh dan berapa sisa potongannya')
+    return {
+        'anak': f"{inti} Yang diubah sekarang {isi}.",
+        'terapan': (f"Coba {tugas}. Tulis hasilnya dalam kedua bentuk, lalu "
+                    f"kerjakan juga {isi} dari soal ini. Minta orang tuamu "
+                    f"memeriksa bahwa kedua bentuknya bernilai sama."),
+    }
+
+
+def _urut_desimal(soal):
+    teks = str(soal.get('teks') or '')
+    isi = teks.split(':', 1)[1].strip() if ':' in teks else teks
+    return {
+        'anak': (f"Mengurutkan bilangan desimal dimulai dengan menyamakan "
+                 f"banyaknya angka di belakang koma, dengan menambah nol. "
+                 f"Sesudah itu bandingkan seperti bilangan biasa. Angka di "
+                 f"belakang koma yang lebih banyak tidak berarti lebih besar: "
+                 f"0,5 lebih besar daripada 0,30. Yang diurutkan: {isi}."),
+        'terapan': (f"Coba timbang tiga benda di rumah dengan timbangan dapur "
+                    f"yang menunjukkan angka desimal. Urutkan dari yang paling "
+                    f"ringan. Urutkan juga {isi} dari soal ini, lalu minta orang "
+                    f"tuamu memeriksa keduanya."),
+    }
+
+
+def _operasi_besar(soal):
+    a, b = soal.get('a'), soal.get('b')
+    kurang = 'kurang' in str(soal.get('pertanyaan') or '').lower()
+    inti = ('Mengurangi bilangan besar dikerjakan kolom per kolom dari satuan. '
+            'Bila satu kolom tidak cukup, pinjam satu dari kolom kiri, dan '
+            'kolom itu berkurang satu. Nol yang dilewati berubah menjadi '
+            'sembilan.'
+            if kurang else
+            'Menjumlahkan bilangan besar dikerjakan kolom per kolom dari '
+            'satuan. Bila satu kolom hasilnya lebih dari sembilan, satu '
+            'disimpan ke kolom di kirinya.')
+    return {
+        'anak': (f"{inti} Menulis bilangan bertingkat lurus menurut nilai tempat "
+                 f"membuat tiap kolom mudah dikerjakan. Yang dihitung sekarang "
+                 f"{_angka(a)} dan {_angka(b)}."),
+        'terapan': (f"Coba catat harga dua barang mahal dari struk belanja di "
+                    f"rumah, lalu hitung di kertas dengan cara bertingkat. "
+                    f"Kerjakan juga {_angka(a)} dan {_angka(b)} dari soal ini. "
+                    f"Minta orang tuamu memeriksa dengan kalkulator."),
+    }
+
+
+def _kpk_fpb(soal):
+    bil = soal.get('bilangan') or []
+    daftar = ' dan '.join(str(x) for x in bil)
+    fpb = 'FPB' in str(soal.get('pertanyaan') or '')
+    if fpb:
+        inti = (f"FPB adalah pembagi bersama terbesar. Dicari dengan menulis "
+                f"faktor tiap bilangan, lalu mengambil yang terbesar dan muncul "
+                f"di semua daftar. Bila tidak ada pembagi bersama selain satu, "
+                f"FPB-nya memang 1 - bukan berarti tidak ada.")
+        tugas = (f"bagikan {daftar} butir kacang ke dalam wadah sebanyak-"
+                 f"banyaknya sehingga tiap wadah berisi sama banyak untuk kedua "
+                 f"jenis")
+    else:
+        inti = (f"KPK adalah kelipatan bersama terkecil. Dicari dengan menulis "
+                f"kelipatan tiap bilangan berdampingan, lalu mengambil yang "
+                f"terkecil dan muncul di semua daftar. Mengalikan semua "
+                f"bilangannya belum tentu yang terkecil.")
+        tugas = (f"bertepuk tangan setiap {daftar} hitungan bersama orang tuamu, "
+                 f"lalu catat pada hitungan keberapa kalian bertepuk bersamaan "
+                 f"untuk pertama kali")
+    return {
+        'anak': f"{inti} Bilangan pada soal ini {daftar}.",
+        'terapan': (f"Coba {tugas}. Bandingkan hasilnya dengan hitunganmu di "
+                    f"kertas untuk {daftar}. Keduanya harus sama."),
+    }
+
+
+def _rasio_lanjut(soal):
+    teks = str(soal.get('teks') or '')
+    q = str(soal.get('pertanyaan') or '')
+    if 'makna' in q:
+        inti = ('Rasio menyatakan perbandingan, bukan jumlah sebenarnya. Rasio '
+                'yang sama tetap berlaku walau jumlah bendanya dilipatgandakan.')
+    elif 'hilang' in q or 'pertama' in q:
+        inti = ('Pada tabel rasio, hubungan antara kedua kolom tetap di setiap '
+                'baris. Menambah selisih yang sama keliru di sini - yang tetap '
+                'adalah perbandingannya, jadi kedua angka dikali bilangan yang '
+                'sama.')
+    else:
+        inti = ('Laju satuan adalah nilai untuk satu satuan. Dicari dengan '
+                'membagi nilai seluruhnya dengan banyak satuannya.')
+    return {
+        'anak': f"{inti} Keterangan pada soal ini: {teks}",
+        'terapan': (f"Coba bandingkan dua kemasan di dapur dengan isi berbeda "
+                    f"tetapi barang sama. Hitung harga per satuan masing-masing "
+                    f"untuk melihat mana yang lebih hemat. Kerjakan juga "
+                    f"keterangan soal ini dengan cara yang sama."),
+    }
+
+
+def _proporsi_hasil(soal):
+    teks = str(soal.get('teks') or '')
+    return {
+        'anak': (f"Pada perbandingan senilai, bila satu hal bertambah maka "
+                 f"hal lain bertambah menurut perbandingan yang sama. Cara "
+                 f"termudah mencari nilai untuk satu satuan dahulu, lalu "
+                 f"mengalikannya dengan jumlah yang ditanyakan. Keterangan "
+                 f"soal: {teks}"),
+        'terapan': (f"Coba lihat resep masakan di rumah dan catat takaran untuk "
+                    f"jumlah orang tertentu. Hitung takarannya bila dibuat untuk "
+                    f"dua kali lipat orang. Kerjakan juga keterangan pada soal "
+                    f"ini, lalu minta orang tuamu memeriksa."),
+    }
+
+
+def _data_lanjut(soal):
+    pas = list(zip(soal.get('kategori') or [], soal.get('jumlah') or []))
+    rinci = ', '.join(f"{k} {v}" for k, v in pas) or 'data pada stimulus'
+    q = str(soal.get('pertanyaan') or '')
+    if 'rata-rata' in q:
+        inti = ('Rata-rata diperoleh dengan menjumlahkan seluruh nilai lalu '
+                'membaginya dengan banyaknya data. Pembaginya banyaknya data, '
+                'bukan nilai terbesar.')
+    elif 'terbesar' in q:
+        inti = ('Mencari kategori dengan nilai terbesar berarti membandingkan '
+                'seluruh nilai, lalu menyebut NAMA kategorinya - bukan '
+                'angkanya.')
+    else:
+        inti = ('Temuan dari data adalah satu hal yang menonjol, disertai angka '
+                'pendukungnya. Tanpa angka, temuannya belum lengkap.')
+    return {
+        'anak': f"{inti} Data sekarang: {rinci}.",
+        'terapan': (f"Coba catat berapa menit tiap anggota keluargamu memakai "
+                    f"telepon hari ini. Kerjakan pertanyaan yang sama pada "
+                    f"catatanmu itu, lalu pada data {rinci} dari soal. Minta "
+                    f"orang tuamu memeriksa keduanya."),
+    }
+
+
+def _peluang(soal):
+    teks = str(soal.get('teks') or '')
+    q = str(soal.get('pertanyaan') or '')
+    if 'Urutkan' in q:
+        inti = ('Skala kemungkinan tersusun tetap: tidak mungkin, kecil '
+                'kemungkinannya, mungkin, besar kemungkinannya, pasti. '
+                '"Mungkin" berada di tengah, bukan di ujung - ia berarti bisa '
+                'terjadi dan bisa tidak.')
+        tugas = ('tulis lima kejadian di rumah pada kertas terpisah, lalu susun '
+                 'dari yang paling tidak mungkin sampai yang pasti terjadi')
+    else:
+        inti = ('Kemungkinan dinilai dari perbandingan bagian yang diminta '
+                'terhadap seluruh isi, bukan dari jumlah yang kelihatan banyak. '
+                'Makin besar bagiannya, makin besar kemungkinannya.')
+        tugas = ('masukkan kancing dua warna ke dalam kantong dengan jumlah '
+                 'seperti pada soal, lalu ambil satu tanpa melihat sebanyak '
+                 'dua puluh kali dan catat warnanya')
+    return {
+        'anak': f"{inti} Keterangan soal: {teks}",
+        'terapan': (f"Coba {tugas}. Bandingkan hasilnya dengan perkiraanmu. "
+                    f"Warna yang lebih banyak di kantong seharusnya lebih sering "
+                    f"terambil, walau tidak selalu."),
+    }
+
+
+def _tampak_bangun(soal):
+    return {
+        'anak': (f"Sebuah bangun ruang terlihat berbeda dari arah berbeda. "
+                 f"Tampak atas memperlihatkan bentuk alasnya, sedangkan tampak "
+                 f"depan dan samping memperlihatkan tingginya dari dua arah. "
+                 f"Yang digambar adalah bentuk datar yang terlihat, bukan "
+                 f"bangun ruangnya lagi."),
+        'terapan': (f"Coba letakkan sebuah kotak atau gelas di meja. Lihat dari "
+                    f"atas, dari depan, dan dari samping, lalu gambar ketiga "
+                    f"bentuk datar yang kamu lihat. Minta orang tuamu menebak "
+                    f"benda apa itu hanya dari ketiga gambarmu."),
+    }
+
+
+def _peta_koordinat(soal):
+    return {
+        'anak': (f"Peta berpetak memakai huruf di tepi mendatar dan angka di "
+                 f"tepi tegak. Letak sebuah tempat disebut dengan koordinat: "
+                 f"huruf dahulu, baru angka. Menukar urutannya akan menunjuk "
+                 f"petak yang berbeda."),
+        'terapan': (f"Coba gambar denah kamarmu di kertas berpetak, beri huruf "
+                    f"di tepi atas dan angka di tepi kiri. Tulis koordinat "
+                    f"tempat tidur, lemari, dan pintu. Minta orang tuamu "
+                    f"menyebut satu koordinat, lalu tunjuk benda di petak itu."),
+    }
+
+
+def _keliling(soal):
+    teks = str(soal.get('teks') or '')
+    gabungan = 'gabungan' in teks.lower()
+    inti = ('Keliling bangun gabungan adalah panjang seluruh tepi luarnya. '
+            'Garis sambungan di dalam tidak ikut dihitung, dan menjumlahkan '
+            'keliling kedua bagian terpisah akan berlebih sebab sisi yang '
+            'berimpit terhitung dua kali.'
+            if gabungan else
+            'Keliling adalah jumlah panjang seluruh sisi yang mengelilingi '
+            'bangun. Mengalikan panjang dengan lebar menghasilkan luas, bukan '
+            'keliling. Sisi yang tidak berlabel tetap ikut dihitung.')
+    return {
+        'anak': f"{inti} Ukuran pada soal ini: {teks}",
+        'terapan': (f"Coba ukur keliling meja atau buku di rumah dengan "
+                    f"penggaris, dengan mengukur tiap sisi lalu menjumlahkannya. "
+                    f"Periksa dengan melingkarkan tali mengelilingi benda itu "
+                    f"lalu mengukur panjang talinya. Kedua hasilnya harus "
+                    f"mendekati sama."),
+    }
+
+
+def _waktu_konsep(soal):
+    q = str(soal.get('pertanyaan') or '')
+    if 'menanyakan waktu kejadian atau durasi' in q:
+        inti = ('Pertanyaan tentang waktu ada dua macam. "Pukul berapa" '
+                'menanyakan saat kejadian, jawabannya berupa pukul. "Berapa '
+                'lama" menanyakan durasi, jawabannya berupa lamanya. Perhatikan '
+                'kata tanyanya.')
+        tugas = ('tulis lima pertanyaan tentang kegiatan keluargamu hari ini, '
+                 'lalu kelompokkan mana yang menanyakan saat dan mana yang '
+                 'menanyakan lama')
+    else:
+        inti = ('Jarum pendek pada jam menunjuk jam, jarum panjang menunjuk '
+                'menit. Bagi jarum panjang, satu angka pada jam bernilai lima '
+                'menit. Jarum pendek yang sudah melewati sebuah angka tetap '
+                'dibaca angka sebelumnya.')
+        tugas = ('baca jam dinding di rumah setiap satu jam sekali sepanjang '
+                 'sore, dan catat waktunya')
+    return {
+        'anak': inti,
+        'terapan': (f"Coba {tugas}. Minta orang tuamu memeriksa catatanmu, lalu "
+                    f"bandingkan dengan jawabanmu pada soal ini."),
+    }
+
+
 _ISI = {
     '_slot_nama_tempat': _nama_tempat,
     '_slot_nilai_tempat': _nilai_tempat,
@@ -1034,6 +1314,43 @@ _ISI = {
     '_slot_komutatif_tulis': _sifat_operasi,
     '_slot_asosiatif_tulis': _sifat_operasi,
     '_slot_distributif_tulis': _sifat_operasi,
+    '_slot_pola_kali_aturan': _pola_kali,
+    '_slot_pola_kali_buat': _pola_kali,
+    '_slot_biasa_ke_campuran': _bentuk_pecahan,
+    '_slot_campuran_ke_biasa': _bentuk_pecahan,
+    '_slot_desimal_ke_pecahan': _bentuk_pecahan,
+    '_slot_pecahan_ke_persen': _bentuk_pecahan,
+    '_slot_ke_persen': _bentuk_pecahan,
+    '_slot_persen_ke_desimal': _bentuk_pecahan,
+    '_slot_urut_desimal': _urut_desimal,
+    '_slot_tambah_besar': _operasi_besar,
+    '_slot_kurang_besar': _operasi_besar,
+    '_slot_kpk': _kpk_fpb,
+    '_slot_fpb': _kpk_fpb,
+    '_slot_makna_rasio': _rasio_lanjut,
+    '_slot_tabel_rasio': _rasio_lanjut,
+    '_slot_rasio_nilai_pertama': _rasio_lanjut,
+    '_slot_laju_satuan': _rasio_lanjut,
+    '_slot_proporsi_hasil': _proporsi_hasil,
+    '_slot_data_terbesar': _data_lanjut,
+    '_slot_data_rerata': _data_lanjut,
+    '_slot_data_temuan': _data_lanjut,
+    '_slot_total_data': _data_lanjut,
+    '_slot_selisih_data': _data_lanjut,
+    '_slot_kemungkinan_pilih': _peluang,
+    '_slot_kemungkinan_urut': _peluang,
+    '_slot_peluang_banding': _peluang,
+    '_slot_tampak_bangun': _tampak_bangun,
+    '_slot_tampak_spasial': _tampak_bangun,
+    '_slot_tempat_di_koordinat': _peta_koordinat,
+    '_slot_koordinat_peta': _peta_koordinat,
+    '_slot_keliling_bangun': _keliling,
+    '_slot_keliling_gabungan': _keliling,
+    '_slot_waktu_atau_durasi': _waktu_konsep,
+    '_slot_baca_jam': _waktu_konsep,
+    '_slot_selisih_dua_jam': _waktu_konsep,
+    '_slot_waktu_mulai': _waktu_konsep,
+    '_slot_total_durasi': _waktu_konsep,
 }
 
 
