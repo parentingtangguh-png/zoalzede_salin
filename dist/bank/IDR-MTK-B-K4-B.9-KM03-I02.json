@@ -14,7 +14,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,08, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,08.",
       "rubrik": [
         "Anak memperkirakan posisi 0,08 pada garis bilangan antara 0,00 dan 0,10.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,08 daripada ke 0,00 maupun 0,10."
       ],
       "stimulus": "Gambar",
       "deskripsi_gambar": "Garis bilangan mendatar dari 0,00 di kiri sampai 0,10 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target.",
@@ -24,7 +24,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,00 di kiri sampai 0,10 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "1fee71e20c69778ec355047e998dd3b80b21572750f2c4847ccd0aad34583264",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -48,10 +48,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "1998ba1ed731b4e15bbb8b50a770783116d17adbe1bc56b823c932521169bb27"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-DIA-01\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,00</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,10</text></svg>",
-      "ilustrasi_svg_source_hash": "1fee71e20c69778ec355047e998dd3b80b21572750f2c4847ccd0aad34583264"
+        "source_hash": "43dd38e588fe9eb8b3d742077c7876d6573f3012a52acbf83b64678708bcccff"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-DIA-02",
@@ -64,7 +62,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,17, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,17.",
       "rubrik": [
         "Anak memperkirakan posisi 0,17 pada garis bilangan antara 0,10 dan 0,20.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,17 daripada ke 0,10 maupun 0,20."
       ],
       "stimulus": "Gambar",
       "deskripsi_gambar": "Garis bilangan mendatar dari 0,10 di kiri sampai 0,20 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target.",
@@ -74,7 +72,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,10 di kiri sampai 0,20 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "3ff1da7932505d946a1b44cd6f243f0b15c62dd563cf12e9ac64c5b6d8e43e5f",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -98,10 +96,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "e71970cad25a87f5cd3a05d99b9dbe9999d6c02e5b954b7f583b88456364c0cf"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-DIA-02\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,10</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,20</text></svg>",
-      "ilustrasi_svg_source_hash": "3ff1da7932505d946a1b44cd6f243f0b15c62dd563cf12e9ac64c5b6d8e43e5f"
+        "source_hash": "a479d1bc2e6d0dc5be72dad4f7693874fddbf00596c2233505532595168742df"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-DIA-03",
@@ -114,7 +110,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,07, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,07.",
       "rubrik": [
         "Anak memperkirakan posisi 0,07 pada garis bilangan antara 0,00 dan 0,10.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,07 daripada ke 0,00 maupun 0,10."
       ],
       "stimulus": "Gambar",
       "deskripsi_gambar": "Garis bilangan mendatar dari 0,00 di kiri sampai 0,10 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target.",
@@ -124,7 +120,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,00 di kiri sampai 0,10 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "1fee71e20c69778ec355047e998dd3b80b21572750f2c4847ccd0aad34583264",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -148,10 +144,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "4adaacd1526b737a1259d140d67fbf96060789abac09fe977748867f9bfb699e"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-DIA-03\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,00</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,10</text></svg>",
-      "ilustrasi_svg_source_hash": "1fee71e20c69778ec355047e998dd3b80b21572750f2c4847ccd0aad34583264"
+        "source_hash": "32a16980facda9b4d233b51e0f377ad9b56d0a2e41c4d10a29f875cf264dd8fd"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-DIA-04",
@@ -164,7 +158,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,20, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,20.",
       "rubrik": [
         "Anak memperkirakan posisi 0,20 pada garis bilangan antara 0,20 dan 0,30.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,20 daripada ke 0,20 maupun 0,30."
       ],
       "stimulus": "Gambar",
       "deskripsi_gambar": "Garis bilangan mendatar dari 0,20 di kiri sampai 0,30 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target.",
@@ -174,7 +168,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,20 di kiri sampai 0,30 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "5493a66ed2f924f515a8c09e5e7e60ecc4968a07e7769dd6356d5d5d26126571",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -198,10 +192,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "28238a621877742343375e60a90845d78999db9aff1151c0a54271c02fb44884"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-DIA-04\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,20</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,30</text></svg>",
-      "ilustrasi_svg_source_hash": "5493a66ed2f924f515a8c09e5e7e60ecc4968a07e7769dd6356d5d5d26126571"
+        "source_hash": "b4dd9f1bcbe77fb6add94e7cafd5f8bbe7c6b72f706108544518bcab4a832f36"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-DIA-05",
@@ -214,7 +206,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,03, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,03.",
       "rubrik": [
         "Anak memperkirakan posisi 0,03 pada garis bilangan antara 0,00 dan 0,10.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,03 daripada ke 0,00 maupun 0,10."
       ],
       "stimulus": "Gambar",
       "deskripsi_gambar": "Garis bilangan mendatar dari 0,00 di kiri sampai 0,10 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target.",
@@ -224,7 +216,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,00 di kiri sampai 0,10 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "1fee71e20c69778ec355047e998dd3b80b21572750f2c4847ccd0aad34583264",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -248,10 +240,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "6437f0a9228b6db8ecfd986c3eefbd595cb09091aaf96f7c77f86fa6d8307bf0"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-DIA-05\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,00</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,10</text></svg>",
-      "ilustrasi_svg_source_hash": "1fee71e20c69778ec355047e998dd3b80b21572750f2c4847ccd0aad34583264"
+        "source_hash": "c735317d6e819b6132223ff1bfa46aeb00b77665d6edeed32d14c6a5c211a645"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-DIA-06",
@@ -264,7 +254,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,10, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,10.",
       "rubrik": [
         "Anak memperkirakan posisi 0,10 pada garis bilangan antara 0,10 dan 0,20.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,10 daripada ke 0,10 maupun 0,20."
       ],
       "stimulus": "Gambar",
       "deskripsi_gambar": "Garis bilangan mendatar dari 0,10 di kiri sampai 0,20 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target.",
@@ -274,7 +264,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,10 di kiri sampai 0,20 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "3ff1da7932505d946a1b44cd6f243f0b15c62dd563cf12e9ac64c5b6d8e43e5f",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -298,10 +288,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "1df361ba2e440c8fd3dccdd7a6699a839b527d3f6ae63065b8fa691b405f2166"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-DIA-06\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,10</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,20</text></svg>",
-      "ilustrasi_svg_source_hash": "3ff1da7932505d946a1b44cd6f243f0b15c62dd563cf12e9ac64c5b6d8e43e5f"
+        "source_hash": "46090c40cad5407fb9b957fc304cf6393926aff4267d0a7b4a95a723380a24c4"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-DIA-07",
@@ -314,7 +302,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,12, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,12.",
       "rubrik": [
         "Anak memperkirakan posisi 0,12 pada garis bilangan antara 0,10 dan 0,20.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,12 daripada ke 0,10 maupun 0,20."
       ],
       "stimulus": "Gambar",
       "deskripsi_gambar": "Garis bilangan mendatar dari 0,10 di kiri sampai 0,20 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target.",
@@ -324,7 +312,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,10 di kiri sampai 0,20 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "3ff1da7932505d946a1b44cd6f243f0b15c62dd563cf12e9ac64c5b6d8e43e5f",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -348,10 +336,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "455096bb259dc0f105207ae424b0470de0fea68e5433e025740af547f567e919"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-DIA-07\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,10</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,20</text></svg>",
-      "ilustrasi_svg_source_hash": "3ff1da7932505d946a1b44cd6f243f0b15c62dd563cf12e9ac64c5b6d8e43e5f"
+        "source_hash": "be48e0ebf66507a9750c8c9b0df8bc015f9f78f44fffff6bac4b30afeff8d927"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-DIA-08",
@@ -364,7 +350,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,14, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,14.",
       "rubrik": [
         "Anak memperkirakan posisi 0,14 pada garis bilangan antara 0,10 dan 0,20.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,14 daripada ke 0,10 maupun 0,20."
       ],
       "stimulus": "Gambar",
       "deskripsi_gambar": "Garis bilangan mendatar dari 0,10 di kiri sampai 0,20 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target.",
@@ -374,7 +360,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,10 di kiri sampai 0,20 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "3ff1da7932505d946a1b44cd6f243f0b15c62dd563cf12e9ac64c5b6d8e43e5f",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -398,10 +384,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "d499abf2b69e845235848747192e5549f6708ae557c9a612850f36c8c205e0a8"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-DIA-08\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,10</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,20</text></svg>",
-      "ilustrasi_svg_source_hash": "3ff1da7932505d946a1b44cd6f243f0b15c62dd563cf12e9ac64c5b6d8e43e5f"
+        "source_hash": "d6a807a76c34a1daf7ba1c8f6aa276cdbe6813dd1e60f66c19cb977cf6765970"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-DIA-09",
@@ -414,7 +398,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,18, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,18.",
       "rubrik": [
         "Anak memperkirakan posisi 0,18 pada garis bilangan antara 0,10 dan 0,20.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,18 daripada ke 0,10 maupun 0,20."
       ],
       "stimulus": "Gambar",
       "deskripsi_gambar": "Garis bilangan mendatar dari 0,10 di kiri sampai 0,20 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target.",
@@ -424,7 +408,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,10 di kiri sampai 0,20 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "3ff1da7932505d946a1b44cd6f243f0b15c62dd563cf12e9ac64c5b6d8e43e5f",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -448,10 +432,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "ff5e200a42e2e93a7d7f2ed93e1644bd7c41b32443e31917cef9a7b14485d32b"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-DIA-09\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,10</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,20</text></svg>",
-      "ilustrasi_svg_source_hash": "3ff1da7932505d946a1b44cd6f243f0b15c62dd563cf12e9ac64c5b6d8e43e5f"
+        "source_hash": "f57601aeeec823f60c25f25915c038763b7383b8d29cf8b6465b30e375d24c9e"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-DIA-10",
@@ -464,7 +446,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,01, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,01.",
       "rubrik": [
         "Anak memperkirakan posisi 0,01 pada garis bilangan antara 0,00 dan 0,10.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,01 daripada ke 0,00 maupun 0,10."
       ],
       "stimulus": "Gambar",
       "deskripsi_gambar": "Garis bilangan mendatar dari 0,00 di kiri sampai 0,10 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target.",
@@ -474,7 +456,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,00 di kiri sampai 0,10 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "1fee71e20c69778ec355047e998dd3b80b21572750f2c4847ccd0aad34583264",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -498,10 +480,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "867982c25c4ed79eaf3d874f1c42887f880c2706598552248829ee6e61bee51c"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-DIA-10\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,00</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,10</text></svg>",
-      "ilustrasi_svg_source_hash": "1fee71e20c69778ec355047e998dd3b80b21572750f2c4847ccd0aad34583264"
+        "source_hash": "6c92999f7638177a3f89d69069a4023b5661854882b3e6fbbf2f7ae826e01e56"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-PGT-01",
@@ -514,7 +494,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,34, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,34.",
       "rubrik": [
         "Anak memperkirakan posisi 0,34 pada garis bilangan antara 0,30 dan 0,40.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,34 daripada ke 0,30 maupun 0,40."
       ],
       "penjelasan_konsep": "Bilangan desimal juga punya tempatnya sendiri pada garis bilangan, di antara dua bilangan bulat. Periksa dahulu nilai satu langkah skalanya - pada garis desimal satu langkah bisa bernilai 0,01 atau 0,1, bukan selalu satu. Yang dicari letaknya sekarang 0,34.",
       "stimulus": "Gambar",
@@ -525,7 +505,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,30 di kiri sampai 0,40 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "906cf889c0ab9f95ff42535a227115905358a60a5077cae13393b777a42b67ec",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -549,10 +529,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "0eaec67d2117c576c4771a73a15e148abf6e3bcf82384a99e63d3bab556ce141"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-PGT-01\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,30</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,40</text></svg>",
-      "ilustrasi_svg_source_hash": "906cf889c0ab9f95ff42535a227115905358a60a5077cae13393b777a42b67ec"
+        "source_hash": "809fc89d67b141ff148d0046efa37757cd9612c2e7a42208bc82a306d83612c9"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-PGT-02",
@@ -565,7 +543,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,36, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,36.",
       "rubrik": [
         "Anak memperkirakan posisi 0,36 pada garis bilangan antara 0,30 dan 0,40.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,36 daripada ke 0,30 maupun 0,40."
       ],
       "penjelasan_konsep": "Bilangan desimal juga punya tempatnya sendiri pada garis bilangan, di antara dua bilangan bulat. Periksa dahulu nilai satu langkah skalanya - pada garis desimal satu langkah bisa bernilai 0,01 atau 0,1, bukan selalu satu. Yang dicari letaknya sekarang 0,36.",
       "stimulus": "Gambar",
@@ -576,7 +554,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,30 di kiri sampai 0,40 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "906cf889c0ab9f95ff42535a227115905358a60a5077cae13393b777a42b67ec",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -600,10 +578,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "9297448cde829d99693836b026f60f52a7acbee89db60db822a721c4104259e2"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-PGT-02\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,30</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,40</text></svg>",
-      "ilustrasi_svg_source_hash": "906cf889c0ab9f95ff42535a227115905358a60a5077cae13393b777a42b67ec"
+        "source_hash": "507bc8882de217049feee0b576c2bc78470e72554351cab1090a666e85a9a2ac"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-PGT-03",
@@ -616,7 +592,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,27, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,27.",
       "rubrik": [
         "Anak memperkirakan posisi 0,27 pada garis bilangan antara 0,20 dan 0,30.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,27 daripada ke 0,20 maupun 0,30."
       ],
       "penjelasan_konsep": "Bilangan desimal juga punya tempatnya sendiri pada garis bilangan, di antara dua bilangan bulat. Periksa dahulu nilai satu langkah skalanya - pada garis desimal satu langkah bisa bernilai 0,01 atau 0,1, bukan selalu satu. Yang dicari letaknya sekarang 0,27.",
       "stimulus": "Gambar",
@@ -627,7 +603,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,20 di kiri sampai 0,30 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "5493a66ed2f924f515a8c09e5e7e60ecc4968a07e7769dd6356d5d5d26126571",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -651,10 +627,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "6583b796592d99d1ea5df6eb4b98b5b38324628ebae763425d4ebcb5a9226c2e"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-PGT-03\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,20</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,30</text></svg>",
-      "ilustrasi_svg_source_hash": "5493a66ed2f924f515a8c09e5e7e60ecc4968a07e7769dd6356d5d5d26126571"
+        "source_hash": "2c1481f262b6b6d7f0a8a8c493cd28421423f173e4d7ed4deba97e0ba77a19d9"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-PGT-04",
@@ -667,7 +641,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,42, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,42.",
       "rubrik": [
         "Anak memperkirakan posisi 0,42 pada garis bilangan antara 0,40 dan 0,50.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,42 daripada ke 0,40 maupun 0,50."
       ],
       "penjelasan_konsep": "Bilangan desimal juga punya tempatnya sendiri pada garis bilangan, di antara dua bilangan bulat. Periksa dahulu nilai satu langkah skalanya - pada garis desimal satu langkah bisa bernilai 0,01 atau 0,1, bukan selalu satu. Yang dicari letaknya sekarang 0,42.",
       "stimulus": "Gambar",
@@ -678,7 +652,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,40 di kiri sampai 0,50 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "ff56aa91912622763bda32c1fae8edb85e64f86415b043c1bbd386f20c96475a",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -702,10 +676,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "685b776a05dc7f6c9520f28d1fec5b7b11c8b7b4e28094e00589a810d099ed14"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-PGT-04\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,40</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,50</text></svg>",
-      "ilustrasi_svg_source_hash": "ff56aa91912622763bda32c1fae8edb85e64f86415b043c1bbd386f20c96475a"
+        "source_hash": "3cb98a8a696c2932e08570250b1dc91da9f6b1269700ac0a15dc8353a7213ae1"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-PGT-05",
@@ -718,7 +690,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,28, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,28.",
       "rubrik": [
         "Anak memperkirakan posisi 0,28 pada garis bilangan antara 0,20 dan 0,30.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,28 daripada ke 0,20 maupun 0,30."
       ],
       "penjelasan_konsep": "Bilangan desimal juga punya tempatnya sendiri pada garis bilangan, di antara dua bilangan bulat. Periksa dahulu nilai satu langkah skalanya - pada garis desimal satu langkah bisa bernilai 0,01 atau 0,1, bukan selalu satu. Yang dicari letaknya sekarang 0,28.",
       "stimulus": "Gambar",
@@ -729,7 +701,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,20 di kiri sampai 0,30 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "5493a66ed2f924f515a8c09e5e7e60ecc4968a07e7769dd6356d5d5d26126571",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -753,10 +725,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "c9fba15c2ae1ba064d04104d3f2e3a1e7ccfb080829d39137be3616e255f0634"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-PGT-05\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,20</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,30</text></svg>",
-      "ilustrasi_svg_source_hash": "5493a66ed2f924f515a8c09e5e7e60ecc4968a07e7769dd6356d5d5d26126571"
+        "source_hash": "ceecf2643a1c469a11813ca3b6e1a7ee0509386850783d045f947cc56dbc1daa"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-PGT-06",
@@ -769,7 +739,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,50, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,50.",
       "rubrik": [
         "Anak memperkirakan posisi 0,50 pada garis bilangan antara 0,50 dan 0,60.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,50 daripada ke 0,50 maupun 0,60."
       ],
       "penjelasan_konsep": "Bilangan desimal juga punya tempatnya sendiri pada garis bilangan, di antara dua bilangan bulat. Periksa dahulu nilai satu langkah skalanya - pada garis desimal satu langkah bisa bernilai 0,01 atau 0,1, bukan selalu satu. Yang dicari letaknya sekarang 0,50.",
       "stimulus": "Gambar",
@@ -780,7 +750,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,50 di kiri sampai 0,60 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "b49622a24e2770cb292230f9460d725081dcd24befb96e911dfd9ec38692a9f9",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -804,10 +774,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "a69a9bad50e3da603b50bc5fbfb05efaf6ccefeabee742063534de00706deb6f"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-PGT-06\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,50</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,60</text></svg>",
-      "ilustrasi_svg_source_hash": "b49622a24e2770cb292230f9460d725081dcd24befb96e911dfd9ec38692a9f9"
+        "source_hash": "b44344a43aa18956002ff2e61ecb6a5e19e1c12b29c81fd6b5675a8f8a1939cd"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-PGT-07",
@@ -820,7 +788,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,32, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,32.",
       "rubrik": [
         "Anak memperkirakan posisi 0,32 pada garis bilangan antara 0,30 dan 0,40.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,32 daripada ke 0,30 maupun 0,40."
       ],
       "penjelasan_konsep": "Bilangan desimal juga punya tempatnya sendiri pada garis bilangan, di antara dua bilangan bulat. Periksa dahulu nilai satu langkah skalanya - pada garis desimal satu langkah bisa bernilai 0,01 atau 0,1, bukan selalu satu. Yang dicari letaknya sekarang 0,32.",
       "stimulus": "Gambar",
@@ -831,7 +799,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,30 di kiri sampai 0,40 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "906cf889c0ab9f95ff42535a227115905358a60a5077cae13393b777a42b67ec",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -855,10 +823,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "496e25e3560dc0b31302290af38edc78c1e4c9e98be7027ef7f5ccbb63776982"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-PGT-07\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,30</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,40</text></svg>",
-      "ilustrasi_svg_source_hash": "906cf889c0ab9f95ff42535a227115905358a60a5077cae13393b777a42b67ec"
+        "source_hash": "a4478fc71e4c4ae435bc1a3c2a2e636dcb486930c6af9353a659f669372fae5f"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-PGT-08",
@@ -871,7 +837,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,41, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,41.",
       "rubrik": [
         "Anak memperkirakan posisi 0,41 pada garis bilangan antara 0,40 dan 0,50.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,41 daripada ke 0,40 maupun 0,50."
       ],
       "penjelasan_konsep": "Bilangan desimal juga punya tempatnya sendiri pada garis bilangan, di antara dua bilangan bulat. Periksa dahulu nilai satu langkah skalanya - pada garis desimal satu langkah bisa bernilai 0,01 atau 0,1, bukan selalu satu. Yang dicari letaknya sekarang 0,41.",
       "stimulus": "Gambar",
@@ -882,7 +848,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,40 di kiri sampai 0,50 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "ff56aa91912622763bda32c1fae8edb85e64f86415b043c1bbd386f20c96475a",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -906,10 +872,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "2810e45c05f33f84b08c6b5c4e47ec4302efb5a94661ef4cdf66589fd2a6748e"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-PGT-08\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,40</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,50</text></svg>",
-      "ilustrasi_svg_source_hash": "ff56aa91912622763bda32c1fae8edb85e64f86415b043c1bbd386f20c96475a"
+        "source_hash": "b0ba51f0dad85c03ddeaa4c4b4ba17cec73acf4e7704f4615607a93d57b9882e"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-PGT-09",
@@ -922,7 +886,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,35, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,35.",
       "rubrik": [
         "Anak memperkirakan posisi 0,35 pada garis bilangan antara 0,30 dan 0,40.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,35 daripada ke 0,30 maupun 0,40."
       ],
       "penjelasan_konsep": "Bilangan desimal juga punya tempatnya sendiri pada garis bilangan, di antara dua bilangan bulat. Periksa dahulu nilai satu langkah skalanya - pada garis desimal satu langkah bisa bernilai 0,01 atau 0,1, bukan selalu satu. Yang dicari letaknya sekarang 0,35.",
       "stimulus": "Gambar",
@@ -933,7 +897,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,30 di kiri sampai 0,40 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "906cf889c0ab9f95ff42535a227115905358a60a5077cae13393b777a42b67ec",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -957,10 +921,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "bb26a2a667403a2f7be986838ea40594b24cfc363c888241a83f5060660b00d5"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-PGT-09\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,30</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,40</text></svg>",
-      "ilustrasi_svg_source_hash": "906cf889c0ab9f95ff42535a227115905358a60a5077cae13393b777a42b67ec"
+        "source_hash": "9f931ae0ef0bb717bf2139c03e29d34348583c59143299fe9af6335e2781276d"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-PGT-10",
@@ -973,7 +935,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,40, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,40.",
       "rubrik": [
         "Anak memperkirakan posisi 0,40 pada garis bilangan antara 0,40 dan 0,50.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,40 daripada ke 0,40 maupun 0,50."
       ],
       "penjelasan_konsep": "Bilangan desimal juga punya tempatnya sendiri pada garis bilangan, di antara dua bilangan bulat. Periksa dahulu nilai satu langkah skalanya - pada garis desimal satu langkah bisa bernilai 0,01 atau 0,1, bukan selalu satu. Yang dicari letaknya sekarang 0,40.",
       "stimulus": "Gambar",
@@ -984,7 +946,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,40 di kiri sampai 0,50 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "ff56aa91912622763bda32c1fae8edb85e64f86415b043c1bbd386f20c96475a",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -1008,10 +970,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "2282bdaa6760c1c8761ff265518d43b7062cd4698560297ad61f1fa4cb09637e"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-PGT-10\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,40</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,50</text></svg>",
-      "ilustrasi_svg_source_hash": "ff56aa91912622763bda32c1fae8edb85e64f86415b043c1bbd386f20c96475a"
+        "source_hash": "92f3fcd2ab98166f8801eb74d72471695f3fd7307d274b03cb42a64ee9af2bc9"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-PYN-01",
@@ -1024,7 +984,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,72, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,72.",
       "rubrik": [
         "Anak memperkirakan posisi 0,72 pada garis bilangan antara 0,70 dan 0,80.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,72 daripada ke 0,70 maupun 0,80."
       ],
       "penerapan_nyata": "Coba gambar garis lurus di kertas, beri angka 0 di kiri dan 1 di kanan, lalu bagi menjadi sepuluh bagian sama. Tandai letak 0,72 pada garis itu. Minta orang tuamu memeriksa dengan mengukur jaraknya memakai penggaris.",
       "stimulus": "Gambar",
@@ -1035,7 +995,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,70 di kiri sampai 0,80 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "4ac3024c8ac2be521f44cb822e6883d25e4e42fdae21173c9ff489b35b795fbc",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -1059,10 +1019,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "c161b4b3cae706eb612c2012504b4022f41043ae4614975c9daa590e4b752b0c"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-PYN-01\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,70</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,80</text></svg>",
-      "ilustrasi_svg_source_hash": "4ac3024c8ac2be521f44cb822e6883d25e4e42fdae21173c9ff489b35b795fbc"
+        "source_hash": "567fad9b9c97c0b1148b57a8838fe53f7c6c5b4915319de75561d49842249d20"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-PYN-02",
@@ -1075,7 +1033,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,55, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,55.",
       "rubrik": [
         "Anak memperkirakan posisi 0,55 pada garis bilangan antara 0,50 dan 0,60.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,55 daripada ke 0,50 maupun 0,60."
       ],
       "penerapan_nyata": "Coba gambar garis lurus di kertas, beri angka 0 di kiri dan 1 di kanan, lalu bagi menjadi sepuluh bagian sama. Tandai letak 0,55 pada garis itu. Minta orang tuamu memeriksa dengan mengukur jaraknya memakai penggaris.",
       "stimulus": "Gambar",
@@ -1086,7 +1044,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,50 di kiri sampai 0,60 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "b49622a24e2770cb292230f9460d725081dcd24befb96e911dfd9ec38692a9f9",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -1110,10 +1068,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "c8dd0199454a44497c4674700fc7dd68aa2daa1aac041b23d1736ec43c6ac0bf"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-PYN-02\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,50</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,60</text></svg>",
-      "ilustrasi_svg_source_hash": "b49622a24e2770cb292230f9460d725081dcd24befb96e911dfd9ec38692a9f9"
+        "source_hash": "479308ecc51c04031ff77f752c550351d9f5c6449d1e4018083056ad49497b80"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-PYN-03",
@@ -1126,7 +1082,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,51, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,51.",
       "rubrik": [
         "Anak memperkirakan posisi 0,51 pada garis bilangan antara 0,50 dan 0,60.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,51 daripada ke 0,50 maupun 0,60."
       ],
       "penerapan_nyata": "Coba gambar garis lurus di kertas, beri angka 0 di kiri dan 1 di kanan, lalu bagi menjadi sepuluh bagian sama. Tandai letak 0,51 pada garis itu. Minta orang tuamu memeriksa dengan mengukur jaraknya memakai penggaris.",
       "stimulus": "Gambar",
@@ -1137,7 +1093,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,50 di kiri sampai 0,60 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "b49622a24e2770cb292230f9460d725081dcd24befb96e911dfd9ec38692a9f9",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -1161,10 +1117,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "bd333ac69af0f0433f4c667a94dd9d8638d35bba190b1cd2c608224a885a2a46"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-PYN-03\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,50</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,60</text></svg>",
-      "ilustrasi_svg_source_hash": "b49622a24e2770cb292230f9460d725081dcd24befb96e911dfd9ec38692a9f9"
+        "source_hash": "0eb65b5c809e658ff233cf81ff9ee08e9ce99c361022ef7cfb485d0a917c154d"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-PYN-04",
@@ -1177,7 +1131,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,62, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,62.",
       "rubrik": [
         "Anak memperkirakan posisi 0,62 pada garis bilangan antara 0,60 dan 0,70.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,62 daripada ke 0,60 maupun 0,70."
       ],
       "penerapan_nyata": "Coba gambar garis lurus di kertas, beri angka 0 di kiri dan 1 di kanan, lalu bagi menjadi sepuluh bagian sama. Tandai letak 0,62 pada garis itu. Minta orang tuamu memeriksa dengan mengukur jaraknya memakai penggaris.",
       "stimulus": "Gambar",
@@ -1188,7 +1142,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,60 di kiri sampai 0,70 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "feb8b78c14b51cee56dff2f8eca6371d2ac3c594b4ec6b526cf36a33c4453093",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -1212,10 +1166,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "cb09373efedeebf93eaa206b40d245d689bf1b3aaf7dd0526408595d0dfa0120"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-PYN-04\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,60</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,70</text></svg>",
-      "ilustrasi_svg_source_hash": "feb8b78c14b51cee56dff2f8eca6371d2ac3c594b4ec6b526cf36a33c4453093"
+        "source_hash": "4ef193c5787d04bed9175fc5157b923b092a55a24698e4dc3785add0bb7ebfb9"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-PYN-05",
@@ -1228,7 +1180,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,71, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,71.",
       "rubrik": [
         "Anak memperkirakan posisi 0,71 pada garis bilangan antara 0,70 dan 0,80.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,71 daripada ke 0,70 maupun 0,80."
       ],
       "penerapan_nyata": "Coba gambar garis lurus di kertas, beri angka 0 di kiri dan 1 di kanan, lalu bagi menjadi sepuluh bagian sama. Tandai letak 0,71 pada garis itu. Minta orang tuamu memeriksa dengan mengukur jaraknya memakai penggaris.",
       "stimulus": "Gambar",
@@ -1239,7 +1191,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,70 di kiri sampai 0,80 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "4ac3024c8ac2be521f44cb822e6883d25e4e42fdae21173c9ff489b35b795fbc",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -1263,10 +1215,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "164443bce340d1fd4bc4d1e975e31d8b40117569762fe8554241f12a23f45aa4"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-PYN-05\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,70</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,80</text></svg>",
-      "ilustrasi_svg_source_hash": "4ac3024c8ac2be521f44cb822e6883d25e4e42fdae21173c9ff489b35b795fbc"
+        "source_hash": "da061c5bad5847a6ac1a382f7403062c4927a1b63da884f4c9949f52aaec3709"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-PYN-06",
@@ -1279,7 +1229,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,66, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,66.",
       "rubrik": [
         "Anak memperkirakan posisi 0,66 pada garis bilangan antara 0,60 dan 0,70.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,66 daripada ke 0,60 maupun 0,70."
       ],
       "penerapan_nyata": "Coba gambar garis lurus di kertas, beri angka 0 di kiri dan 1 di kanan, lalu bagi menjadi sepuluh bagian sama. Tandai letak 0,66 pada garis itu. Minta orang tuamu memeriksa dengan mengukur jaraknya memakai penggaris.",
       "stimulus": "Gambar",
@@ -1290,7 +1240,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,60 di kiri sampai 0,70 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "feb8b78c14b51cee56dff2f8eca6371d2ac3c594b4ec6b526cf36a33c4453093",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -1314,10 +1264,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "1cd924f6fd2ef6c17b44ec8e21d98f811d61e114f059297582aaf4a1b7975020"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-PYN-06\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,60</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,70</text></svg>",
-      "ilustrasi_svg_source_hash": "feb8b78c14b51cee56dff2f8eca6371d2ac3c594b4ec6b526cf36a33c4453093"
+        "source_hash": "7611befe354ae7b5d455e2913c57a385ea11fe4674787fdf4b9f4724af677662"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-PYN-07",
@@ -1330,7 +1278,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,52, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,52.",
       "rubrik": [
         "Anak memperkirakan posisi 0,52 pada garis bilangan antara 0,50 dan 0,60.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,52 daripada ke 0,50 maupun 0,60."
       ],
       "penerapan_nyata": "Coba gambar garis lurus di kertas, beri angka 0 di kiri dan 1 di kanan, lalu bagi menjadi sepuluh bagian sama. Tandai letak 0,52 pada garis itu. Minta orang tuamu memeriksa dengan mengukur jaraknya memakai penggaris.",
       "stimulus": "Gambar",
@@ -1341,7 +1289,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,50 di kiri sampai 0,60 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "b49622a24e2770cb292230f9460d725081dcd24befb96e911dfd9ec38692a9f9",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -1365,10 +1313,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "5d4c067aa60693fdd5ce856634d6165782124a504ea34562149300597ee01dfd"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-PYN-07\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,50</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,60</text></svg>",
-      "ilustrasi_svg_source_hash": "b49622a24e2770cb292230f9460d725081dcd24befb96e911dfd9ec38692a9f9"
+        "source_hash": "f9d366c28c9697d0ce72ecbfe5b98168a86ea85dc7661605fa8b2de14240099e"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-PYN-08",
@@ -1381,7 +1327,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,64, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,64.",
       "rubrik": [
         "Anak memperkirakan posisi 0,64 pada garis bilangan antara 0,60 dan 0,70.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,64 daripada ke 0,60 maupun 0,70."
       ],
       "penerapan_nyata": "Coba gambar garis lurus di kertas, beri angka 0 di kiri dan 1 di kanan, lalu bagi menjadi sepuluh bagian sama. Tandai letak 0,64 pada garis itu. Minta orang tuamu memeriksa dengan mengukur jaraknya memakai penggaris.",
       "stimulus": "Gambar",
@@ -1392,7 +1338,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,60 di kiri sampai 0,70 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "feb8b78c14b51cee56dff2f8eca6371d2ac3c594b4ec6b526cf36a33c4453093",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -1416,10 +1362,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "3084c255f439119d0fd6917a3a8fa13a40756b9a80cbd72ea682255173f0ee78"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-PYN-08\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,60</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,70</text></svg>",
-      "ilustrasi_svg_source_hash": "feb8b78c14b51cee56dff2f8eca6371d2ac3c594b4ec6b526cf36a33c4453093"
+        "source_hash": "73628e5905d1d765591c88cf8858ae5cd6d6af48b4155e5744404f8465d21e48"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-PYN-09",
@@ -1432,7 +1376,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,74, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,74.",
       "rubrik": [
         "Anak memperkirakan posisi 0,74 pada garis bilangan antara 0,70 dan 0,80.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,74 daripada ke 0,70 maupun 0,80."
       ],
       "penerapan_nyata": "Coba gambar garis lurus di kertas, beri angka 0 di kiri dan 1 di kanan, lalu bagi menjadi sepuluh bagian sama. Tandai letak 0,74 pada garis itu. Minta orang tuamu memeriksa dengan mengukur jaraknya memakai penggaris.",
       "stimulus": "Gambar",
@@ -1443,7 +1387,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,70 di kiri sampai 0,80 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "4ac3024c8ac2be521f44cb822e6883d25e4e42fdae21173c9ff489b35b795fbc",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -1467,10 +1411,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "a912e6dfb5f9c259b2f8c71b4a4e8caae3506302073f596e63cd18544f1142eb"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-PYN-09\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,70</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,80</text></svg>",
-      "ilustrasi_svg_source_hash": "4ac3024c8ac2be521f44cb822e6883d25e4e42fdae21173c9ff489b35b795fbc"
+        "source_hash": "c0680a445501b6dd5d6799a68730c0233fcf3a0ccab81b8cc86d6eaf9a4ecd6b"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-PYN-10",
@@ -1483,7 +1425,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,75, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,75.",
       "rubrik": [
         "Anak memperkirakan posisi 0,75 pada garis bilangan antara 0,70 dan 0,80.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,75 daripada ke 0,70 maupun 0,80."
       ],
       "penerapan_nyata": "Coba gambar garis lurus di kertas, beri angka 0 di kiri dan 1 di kanan, lalu bagi menjadi sepuluh bagian sama. Tandai letak 0,75 pada garis itu. Minta orang tuamu memeriksa dengan mengukur jaraknya memakai penggaris.",
       "stimulus": "Gambar",
@@ -1494,7 +1436,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,70 di kiri sampai 0,80 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "4ac3024c8ac2be521f44cb822e6883d25e4e42fdae21173c9ff489b35b795fbc",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -1518,10 +1460,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "044a7d043ee934402da98f5f9a41f9d643703bd76dada67d069fd20f71713102"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-PYN-10\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,70</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,80</text></svg>",
-      "ilustrasi_svg_source_hash": "4ac3024c8ac2be521f44cb822e6883d25e4e42fdae21173c9ff489b35b795fbc"
+        "source_hash": "08d97e0cc3eb4145bef9e0eb9b94a983c855fa2acb8160c9564872ef99204f23"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-CU-01",
@@ -1534,7 +1474,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,90, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,90.",
       "rubrik": [
         "Anak memperkirakan posisi 0,90 pada garis bilangan antara 0,90 dan 1,00.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,90 daripada ke 0,90 maupun 1,00."
       ],
       "stimulus": "Gambar",
       "deskripsi_gambar": "Garis bilangan mendatar dari 0,90 di kiri sampai 1,00 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target.",
@@ -1544,7 +1484,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,90 di kiri sampai 1,00 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "ae655f24eafc98634224721706d7933c3167d9904677c957ab9d47089f50ce7b",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -1568,10 +1508,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "12bc37190aba3f23a8117ba4b2682e901d0585aecac96ba94802be18e2ca55e2"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-CU-01\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,90</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">1,00</text></svg>",
-      "ilustrasi_svg_source_hash": "ae655f24eafc98634224721706d7933c3167d9904677c957ab9d47089f50ce7b"
+        "source_hash": "73f20fc9acf17f6123dbc1cc4196249c677da2dc3d19fe81a0327dbb59cc2411"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-CU-02",
@@ -1584,7 +1522,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,91, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,91.",
       "rubrik": [
         "Anak memperkirakan posisi 0,91 pada garis bilangan antara 0,90 dan 1,00.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,91 daripada ke 0,90 maupun 1,00."
       ],
       "stimulus": "Gambar",
       "deskripsi_gambar": "Garis bilangan mendatar dari 0,90 di kiri sampai 1,00 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target.",
@@ -1594,7 +1532,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,90 di kiri sampai 1,00 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "ae655f24eafc98634224721706d7933c3167d9904677c957ab9d47089f50ce7b",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -1618,10 +1556,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "87aaf2df47602079a439152dcbad5365d1d78e719ff9841ac1bf8c60fbcc8a2d"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-CU-02\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,90</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">1,00</text></svg>",
-      "ilustrasi_svg_source_hash": "ae655f24eafc98634224721706d7933c3167d9904677c957ab9d47089f50ce7b"
+        "source_hash": "8fd31824468fae9e974df09482e16edc44dbc30b49be43ab378279396adf4ce1"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-CU-03",
@@ -1634,7 +1570,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,87, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,87.",
       "rubrik": [
         "Anak memperkirakan posisi 0,87 pada garis bilangan antara 0,80 dan 0,90.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,87 daripada ke 0,80 maupun 0,90."
       ],
       "stimulus": "Gambar",
       "deskripsi_gambar": "Garis bilangan mendatar dari 0,80 di kiri sampai 0,90 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target.",
@@ -1644,7 +1580,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,80 di kiri sampai 0,90 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "11e070d06bc166481b2004b2be63eb9b3a0d12b28a599797045c3a914d74282b",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -1668,10 +1604,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "297ba32f7de41b0d82bebad1ecd8ce7007e3ad4d1cb9963f178f0626f73e4bcf"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-CU-03\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,80</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,90</text></svg>",
-      "ilustrasi_svg_source_hash": "11e070d06bc166481b2004b2be63eb9b3a0d12b28a599797045c3a914d74282b"
+        "source_hash": "b21e40873f42b6a9cf879250eec5ae1068791fe870e19799e912a8f157b2ba15"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-CU-04",
@@ -1684,7 +1618,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,88, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,88.",
       "rubrik": [
         "Anak memperkirakan posisi 0,88 pada garis bilangan antara 0,80 dan 0,90.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,88 daripada ke 0,80 maupun 0,90."
       ],
       "stimulus": "Gambar",
       "deskripsi_gambar": "Garis bilangan mendatar dari 0,80 di kiri sampai 0,90 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target.",
@@ -1694,7 +1628,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,80 di kiri sampai 0,90 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "11e070d06bc166481b2004b2be63eb9b3a0d12b28a599797045c3a914d74282b",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -1718,10 +1652,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "7eb4832987d6de28dc5f63541f6b43bd1a9abd98e7cbf4b5f67b87c962223532"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-CU-04\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,80</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,90</text></svg>",
-      "ilustrasi_svg_source_hash": "11e070d06bc166481b2004b2be63eb9b3a0d12b28a599797045c3a914d74282b"
+        "source_hash": "2e51299eafdde00e8ec110996fce8df8601281ed3161d3d0f2d11a9afab65684"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-CU-05",
@@ -1734,7 +1666,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,92, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,92.",
       "rubrik": [
         "Anak memperkirakan posisi 0,92 pada garis bilangan antara 0,90 dan 1,00.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,92 daripada ke 0,90 maupun 1,00."
       ],
       "stimulus": "Gambar",
       "deskripsi_gambar": "Garis bilangan mendatar dari 0,90 di kiri sampai 1,00 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target.",
@@ -1744,7 +1676,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,90 di kiri sampai 1,00 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "ae655f24eafc98634224721706d7933c3167d9904677c957ab9d47089f50ce7b",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -1768,10 +1700,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "65f9e8c0337a4d58b42f191fb75dfc648da67de5efbb14e77360833af2ad177a"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-CU-05\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,90</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">1,00</text></svg>",
-      "ilustrasi_svg_source_hash": "ae655f24eafc98634224721706d7933c3167d9904677c957ab9d47089f50ce7b"
+        "source_hash": "819eb19a664564180dce3e9281f4ebab5275749509df06cd43b65621782f98f3"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-CU-06",
@@ -1784,7 +1714,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,80, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,80.",
       "rubrik": [
         "Anak memperkirakan posisi 0,80 pada garis bilangan antara 0,80 dan 0,90.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,80 daripada ke 0,80 maupun 0,90."
       ],
       "stimulus": "Gambar",
       "deskripsi_gambar": "Garis bilangan mendatar dari 0,80 di kiri sampai 0,90 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target.",
@@ -1794,7 +1724,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,80 di kiri sampai 0,90 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "11e070d06bc166481b2004b2be63eb9b3a0d12b28a599797045c3a914d74282b",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -1818,10 +1748,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "e0cdecaa93f6e42fbcbc75cfd70245cf83fb115910fcaf5998d359ff3fab8849"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-CU-06\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,80</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,90</text></svg>",
-      "ilustrasi_svg_source_hash": "11e070d06bc166481b2004b2be63eb9b3a0d12b28a599797045c3a914d74282b"
+        "source_hash": "759ddd5b3bd768509ddd842ed7dd56a207ac47edd1cd3faa95942c1e6070d21a"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-CU-07",
@@ -1834,7 +1762,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,77, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,77.",
       "rubrik": [
         "Anak memperkirakan posisi 0,77 pada garis bilangan antara 0,70 dan 0,80.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,77 daripada ke 0,70 maupun 0,80."
       ],
       "stimulus": "Gambar",
       "deskripsi_gambar": "Garis bilangan mendatar dari 0,70 di kiri sampai 0,80 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target.",
@@ -1844,7 +1772,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,70 di kiri sampai 0,80 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "4ac3024c8ac2be521f44cb822e6883d25e4e42fdae21173c9ff489b35b795fbc",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -1868,10 +1796,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "437b72865633cb86229afcb83bd99f04285cd1b47cb23eb75a7f09c15a0c62c3"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-CU-07\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,70</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,80</text></svg>",
-      "ilustrasi_svg_source_hash": "4ac3024c8ac2be521f44cb822e6883d25e4e42fdae21173c9ff489b35b795fbc"
+        "source_hash": "fb462ea94b01292ee1cd86071f857c9f4b46770df96a202ab974067b3b6401cf"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-CU-08",
@@ -1884,7 +1810,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,89, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,89.",
       "rubrik": [
         "Anak memperkirakan posisi 0,89 pada garis bilangan antara 0,80 dan 0,90.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,89 daripada ke 0,80 maupun 0,90."
       ],
       "stimulus": "Gambar",
       "deskripsi_gambar": "Garis bilangan mendatar dari 0,80 di kiri sampai 0,90 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target.",
@@ -1894,7 +1820,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,80 di kiri sampai 0,90 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "11e070d06bc166481b2004b2be63eb9b3a0d12b28a599797045c3a914d74282b",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -1918,10 +1844,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "cd829f5da2a30fc19769b23fd705caedfe3e07d2af6dee180fccbdd0ce28afed"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-CU-08\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,80</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,90</text></svg>",
-      "ilustrasi_svg_source_hash": "11e070d06bc166481b2004b2be63eb9b3a0d12b28a599797045c3a914d74282b"
+        "source_hash": "d9e22154437d87ca3767597c8036fa89cc243d7968d56e146f6bc6b7ab815f35"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-CU-09",
@@ -1934,7 +1858,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,76, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,76.",
       "rubrik": [
         "Anak memperkirakan posisi 0,76 pada garis bilangan antara 0,70 dan 0,80.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,76 daripada ke 0,70 maupun 0,80."
       ],
       "stimulus": "Gambar",
       "deskripsi_gambar": "Garis bilangan mendatar dari 0,70 di kiri sampai 0,80 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target.",
@@ -1944,7 +1868,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,70 di kiri sampai 0,80 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "4ac3024c8ac2be521f44cb822e6883d25e4e42fdae21173c9ff489b35b795fbc",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -1968,10 +1892,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "ce85992e1bdb057ff1200abcd1dfeecc6f450ec7bce92e46cb3a637e916c37b7"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-CU-09\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,70</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,80</text></svg>",
-      "ilustrasi_svg_source_hash": "4ac3024c8ac2be521f44cb822e6883d25e4e42fdae21173c9ff489b35b795fbc"
+        "source_hash": "6c802aa092e05e7a34a6fe75c4a1097ca8469ddd0c689629ccc5ba1359163de8"
+      }
     },
     {
       "id": "SOA-MTK-B-K4-B.9-KM03-I02-CU-10",
@@ -1984,7 +1906,7 @@
       "panduan": "Yang diminta: perkiraan letak 0,83, bukan titik yang tepat benar. Cara memastikan: bandingkan dengan titik tengah di antara kedua ujung garis, lalu putuskan lebih dekat ke ujung yang mana. Menuntun: minta anak menandai tengah dahulu, baru memperkirakan ke kiri atau ke kanan tengah. Perkiraan yang masuk akal sudah benar; ketepatan menggambar bukan yang dinilai. Jawaban yang diharapkan: 0,83.",
       "rubrik": [
         "Anak memperkirakan posisi 0,83 pada garis bilangan antara 0,80 dan 0,90.",
-        "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."
+        "Tanda yang dibuat anak berada lebih dekat ke 0,83 daripada ke 0,80 maupun 0,90."
       ],
       "stimulus": "Gambar",
       "deskripsi_gambar": "Garis bilangan mendatar dari 0,80 di kiri sampai 0,90 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target.",
@@ -1994,7 +1916,7 @@
       "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis bilangan mendatar dari 0,80 di kiri sampai 0,90 di kanan, dengan 10 interval sama panjang dan label pada kedua ujung; jangan menandai posisi target atau menulis bilangan target. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_gambar_hash": "11e070d06bc166481b2004b2be63eb9b3a0d12b28a599797045c3a914d74282b",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.1",
       "atp_id": "ATP-MTK-B-K4",
       "tp_id": "TP-MTK-B-K4-B.9",
@@ -2018,10 +1940,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "fbb91c65e88d3e0dc90722b8f29a3dfed47ca65625f36209247f9117104b411d"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM03-I02-CU-10\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><line x1=\"170.0\" y1=\"450.0\" x2=\"1030.0\" y2=\"450.0\" stroke=\"#1f2937\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"422.0\" x2=\"170.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"256.0\" y1=\"422.0\" x2=\"256.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"342.0\" y1=\"422.0\" x2=\"342.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"428.0\" y1=\"422.0\" x2=\"428.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"514.0\" y1=\"422.0\" x2=\"514.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"600.0\" y1=\"422.0\" x2=\"600.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"686.0\" y1=\"422.0\" x2=\"686.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"772.0\" y1=\"422.0\" x2=\"772.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"858.0\" y1=\"422.0\" x2=\"858.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"944.0\" y1=\"422.0\" x2=\"944.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"1030.0\" y1=\"422.0\" x2=\"1030.0\" y2=\"478.0\" stroke=\"#1f2937\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,80</text><text x=\"1030.0\" y=\"550.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"46\" font-weight=\"700\" fill=\"#1f2937\">0,90</text></svg>",
-      "ilustrasi_svg_source_hash": "11e070d06bc166481b2004b2be63eb9b3a0d12b28a599797045c3a914d74282b"
+        "source_hash": "65fff31488f0ec5c56da8874a3b1a1e56b7e9bec76dd48f94232920106a45f96"
+      }
     }
   ]
 }

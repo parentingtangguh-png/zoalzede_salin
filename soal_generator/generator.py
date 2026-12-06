@@ -6178,7 +6178,8 @@ def build_b_place_value(ind_id, jenis, no, combo):
         _, n = combo
         nama = angka_ke_kata(n)
         rubrik = [f"Anak menuliskan lambang bilangan yang tepat: {n}.",
-                  "Anak menempatkan setiap angka pada posisi nilai tempat yang benar."]
+                  f"Setiap angka pada {n} berada di posisi nilai tempat yang "
+                  f"benar, dan jumlah angkanya tepat {len(str(abs(n)))}."]
         panduan = (f"Tampilkan nama bilangan: '{nama}'. "
                    f"Minta anak menuliskan lambangnya. Jawaban: {n}. Nilai sesuai rubrik.")
         return {"id": sid, "jenis": jenis, "no": no, "n": n,
@@ -6307,7 +6308,8 @@ def build_b_place_value(ind_id, jenis, no, combo):
             ] if x
         ) or "0"
         rubrik = [f"Anak menguraikan {_fmt(n)} menjadi penjumlahan nilai tempat yang benar: {urai}.",
-                  "Anak menyebutkan atau menuliskan setiap nilai tempat secara lengkap tanpa melewatkan tempat yang bernilai nol."]
+                  f"Uraian anak memuat seluruh suku pada {urai}, tanpa melewatkan "
+                  f"tempat mana pun."]
         panduan = (f"Tampilkan bilangan {_fmt(n)}. "
                    f"Minta anak menguraikannya menurut nilai tempat. Jawaban acuan: {urai}. Nilai sesuai rubrik.")
         return {"id": sid, "jenis": jenis, "no": no, "n": n,
@@ -6433,7 +6435,8 @@ def build_b_decimal_sense(ind_id, jenis, no, combo):
         _, a, b = combo
         dec_str = _dec_fmt(a, b)
         rubrik = [f"Anak mengarsir tepat {b} bagian dari 100 pada model luas area.",
-                  "Anak memulai dari pojok kiri atas dan mengarsir secara berurutan."]
+                  f"Anak mengarsir dari pojok kiri atas secara berurutan sehingga {b} "
+                  f"bagian itu mudah dihitung ulang."]
         panduan = (f"Tampilkan lambang desimal {dec_str}. "
                    f"Minta anak menggambar model luas area ({b} dari 100 diarsir). Nilai sesuai rubrik.")
         return {"id": sid, "jenis": jenis, "no": no, "desimal": dec_str,
@@ -6484,11 +6487,13 @@ def build_b_decimal_sense(ind_id, jenis, no, combo):
         ac2_str = _dec_fmt(ac2[0], ac2[1])
         if sub == "pe":
             rubrik = [f"Anak menandai posisi tepat {dec_str} pada garis bilangan antara {ac1_str} dan {ac2_str}.",
-                      "Titik yang ditandai berada tepat pada posisi eksak sesuai skala."]
+                      f"Titik berada tepat pada {dec_str}, bukan sekadar di antara "
+                      f"{ac1_str} dan {ac2_str}."]
             jenis_tugas = "Tandai posisi tepat"
         else:
             rubrik = [f"Anak memperkirakan posisi {dec_str} pada garis bilangan antara {ac1_str} dan {ac2_str}.",
-                      "Posisi yang ditandai berada dalam toleransi ±10% panjang interval dari posisi tepat."]
+                      f"Tanda yang dibuat anak berada lebih dekat ke {dec_str} "
+                      f"daripada ke {ac1_str} maupun {ac2_str}."]
             jenis_tugas = "Perkirakan posisi"
         panduan = (f"Tampilkan garis bilangan dengan acuan {ac1_str} dan {ac2_str}. "
                    f"Minta anak menandai posisi {dec_str}. Nilai sesuai rubrik.")
@@ -6810,7 +6815,8 @@ def build_b_patterns_add_sub_100(ind_id, jenis, no, combo):
                 " | ".join([f"kelompok {i + 1}" for i in range(4)]) +
                 f" (setiap kelompok: {unit} {obj})")
         rubrik = [f"Anak menyebut aturan pola dengan benar (setiap {unit} {obj} berulang).",
-                  "Anak konsisten dengan seluruh susunan yang ditampilkan."]
+                  f"Aturan {unit} {obj} itu berlaku pada keempat kelompok yang "
+                  f"ditampilkan, bukan hanya kelompok pertama."]
         panduan = (f"Tampilkan susunan {obj} dalam kelompok berulang sejumlah {unit}. "
                    f"Tanya aturan polanya. Nilai sesuai rubrik.")
         return {"id": sid, "jenis": jenis, "no": no,
@@ -6823,7 +6829,8 @@ def build_b_patterns_add_sub_100(ind_id, jenis, no, combo):
         teks = (f"Contoh pola: {obj} dalam kelompok {unit}. "
                 f"Buat barisan baru dengan {obj} mulai dari unit yang berbeda.")
         rubrik = [f"Anak menghasilkan barisan baru yang dimulai dari unit berbeda dengan aturan yang sama ({unit} {obj}).",
-                  "Seluruh suku barisan baru konsisten dengan aturan pola yang diberikan."]
+                  f"Setiap kelompok pada barisan baru berisi tepat {unit} {obj}, "
+                  f"tanpa ada kelompok yang berbeda jumlahnya."]
         panduan = (f"Tampilkan contoh pola {obj} dengan aturan {unit} per kelompok. "
                    f"Minta anak membuat barisan baru. Nilai sesuai rubrik.")
         return {"id": sid, "jenis": jenis, "no": no,
@@ -6844,7 +6851,8 @@ def build_b_patterns_add_sub_100(ind_id, jenis, no, combo):
                 f"({n_grup} kelompok, {n_elemen} posisi): "
                 f"posisi ke-{idx_kosong} kosong.")
         rubrik = [f"Anak melengkapi posisi kosong dengan {obj} sesuai aturan pola ({unit} per kelompok).",
-                  "Jumlah dan urutan objek pada posisi yang dilengkapi sesuai dengan aturan."]
+                  f"Sesudah dilengkapi, posisi ke-{idx_kosong} membuat kelompoknya "
+                  f"kembali berisi tepat {unit} {obj}."]
         panduan = (f"Tampilkan susunan pola {obj} ({unit} per kelompok) dalam {n_grup} kelompok. "
                    f"Kosongkan tepat posisi ke-{idx_kosong} dari kiri. "
                    f"Minta anak melengkapi. Nilai sesuai rubrik.")
@@ -6881,9 +6889,12 @@ def build_b_patterns_add_sub_100(ind_id, jenis, no, combo):
         _, op, awal_contoh, step, awal_baru, seq_baru = combo
         seq_baru_str = ", ".join(str(x) for x in seq_baru)
         op_kata = "penjumlahan" if op == "penj" else "pengurangan"
+        # Butir "Contoh barisan yang benar: ..." dicabut: itu kunci jawaban,
+        # bukan kriteria yang dapat dicentang orang tua (TARGET_AKHIR.md D3).
+        # Kuncinya sudah tersimpan pada field jawaban dan penutup panduan.
         rubrik = [f"Anak menghasilkan barisan bilangan yang dimulai dari {awal_baru} dengan aturan {op_kata} {step}.",
-                  f"Seluruh suku barisan berada dalam rentang 0–100 dan mengikuti aturan yang diberikan.",
-                  f"Contoh barisan yang benar: {seq_baru_str}."]
+                  f"Selisih antarsuku tetap {step} di sepanjang barisan, dan "
+                  f"seluruh sukunya berada dalam rentang 0 sampai 100."]
         panduan = (f"Tampilkan barisan contoh mulai dari {awal_contoh} dengan aturan {op_kata} {step}. "
                    f"Minta barisan baru mulai dari {awal_baru}. "
                    f"Jawaban acuan: {seq_baru_str}. Nilai sesuai rubrik.")
@@ -7021,7 +7032,8 @@ def build_b_multiples_factors(ind_id, jenis, no, combo):
         faktor = sorted([f for f in range(1, n + 1) if n % f == 0])
         jawaban = ", ".join(str(f) for f in faktor)
         rubrik = [f"Anak menyebutkan semua faktor positif dari {n}: {jawaban}.",
-                  "Anak tidak melewatkan faktor manapun dan tidak menambah bilangan yang bukan faktor."]
+                  f"Anak menyebut tepat {len(faktor)} faktor - tidak kurang, dan "
+                  f"tidak menambah bilangan yang tidak membagi {n} habis."]
         panduan = (f"Minta anak menentukan semua faktor dari {n}. "
                    f"Jawaban: {jawaban}. Nilai sesuai rubrik.")
         return {"id": sid, "jenis": jenis, "no": no, "n": n,
@@ -7436,7 +7448,8 @@ def build_b_number_sense(ind_id, jenis, no, combo):
         tol = max(int((high - low) * 0.1), 1)
         rubrik = [
             f"Anak menandai posisi bilangan {_fmt(n)} pada garis bilangan antara {_fmt(low)} dan {_fmt(high)}.",
-            f"Posisi yang ditandai berada dalam toleransi +/-{_fmt(tol)} dari posisi tepat.",
+            f"Tanda anak berjarak paling jauh {_fmt(tol)} dari posisi "
+            f"{_fmt(n)} yang tepat.",
         ]
         panduan = (f"Tampilkan garis bilangan dari {_fmt(low)} sampai {_fmt(high)} tanpa skala tengah. "
                    f"Minta anak menandai posisi kira-kira bilangan {_fmt(n)}. Nilai sesuai rubrik.")
@@ -7508,7 +7521,8 @@ def build_b_mult_div_100(ind_id, jenis, no, combo):
         q = _kali_q[(_v - 1) % len(_kali_q)]
         rubrik = [
             f"Anak menuliskan kalimat matematika yang bersesuaian dengan model: {a} x {b} = {hasil} atau {b} x {a} = {hasil}.",
-            "Anak membedakan banyak kelompok dan banyak anggota setiap kelompok sesuai model yang diberikan.",
+            f"Anak membedakan {a} sebagai banyak kelompok dan {b} sebagai isi "
+            f"tiap kelompok, tidak tertukar.",
         ]
         panduan = (f"Tampilkan model gambar: {a} kelompok dengan {b} benda per kelompok. "
                    f"Minta anak menuliskan kalimat matematika. "
@@ -7535,7 +7549,8 @@ def build_b_mult_div_100(ind_id, jenis, no, combo):
         q = _bagi_q[(_v - 1) % len(_bagi_q)]
         rubrik = [
             f"Anak menuliskan kalimat matematika pembagian: {c} : {b} = {hasil}.",
-            "Anak membedakan besaran yang diketahui (jumlah benda, banyak kelompok) dan besaran yang ditanya sesuai model.",
+            f"Anak membedakan {c} sebagai jumlah seluruhnya dan {b} sebagai "
+            f"banyak kelompok, tidak tertukar.",
         ]
         panduan = (f"Tampilkan model gambar: {c} benda dibagi rata ke {b} kelompok. "
                    f"Minta anak menuliskan kalimat matematika. "
