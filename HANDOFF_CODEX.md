@@ -1,5 +1,17 @@
 # Handoff ke Codex — Bank Soal Fase B/C
 
+**Pembaruan Codex, 6 Desember 2026:** T10 baru diperbaiki sebagian pada commit
+`6fe0c5b` (branch `codex/t10-deskripsi-visual`): 40 soal indikator
+`IDR-MTK-B-K3-B.1-KM03-I01`, prompt unik 18→40. Pengulangan isi T10 181→159.
+Validator/build/audit exit 0; ceklis tegak tetap 87.374/87.876; panduan 491/491.
+E2 indikatif 6145→6105 karena jumlah sasaran kini dinyatakan pada deskripsi
+pembuatan gambar, tanpa perubahan teks/pertanyaan anak. Lima indikator lain
+belum diubah: status pembatalan review Batch 06 `b9bd296` perlu dipastikan,
+dan konflik tugas tampak bangun dengan indikator memerlukan keputusan pengguna.
+Rincian penyebab, batas perbaikan, dan pemeriksaan tercatat di `AGENTS.md`
+bagian knowledge capture T10. Informasi di bawah adalah laporan awal Claude,
+bukan seluruhnya hasil verifikasi Codex.
+
 **Ditulis:** 6 Desember 2026
 **SHA:** `eadc821` · **cabang:** `docs/ceklis-field-didaktis` (sudah di `origin`, 41 commit di depan `main`)
 **Penulis handoff:** Claude Code
