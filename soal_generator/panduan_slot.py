@@ -1619,6 +1619,45 @@ def _slot_konversi_satuan(soal):
     }
 
 
+def _slot_ke_persen(soal):
+    isi = str(soal.get('teks') or '').split(':', 1)[-1].strip()
+    return {
+        'ditanyakan': f'{isi} dinyatakan dalam persen',
+        'memastikan': 'persen berarti per seratus; ubah bilangannya menjadi '
+                      'berpenyebut 100, lalu ambil pembilangnya',
+        'menuntun': 'minta anak bertanya "kalau seluruhnya seratus bagian, '
+                    'berapa bagian yang ini?"',
+        'miskonsepsi': '0,2 berarti 20 persen, bukan 2 persen - angka di '
+                       'belakang koma dibaca menurut tempatnya.',
+    }
+
+
+def _slot_persen_ke_desimal(soal):
+    isi = str(soal.get('teks') or '').split(':', 1)[-1].strip()
+    return {
+        'ditanyakan': f'{isi} dinyatakan sebagai bilangan desimal',
+        'memastikan': 'persen berarti per seratus, jadi bagi angkanya dengan '
+                      '100 - komanya bergeser dua tempat ke kiri',
+        'menuntun': 'minta anak menulis angkanya di atas 100 lebih dahulu, baru '
+                    'mengubahnya menjadi desimal',
+        'miskonsepsi': '25% menjadi 0,25 - bukan 2,5; pergeserannya dua tempat, '
+                       'bukan satu.',
+    }
+
+
+def _slot_pecahan_senilai(soal):
+    p, q, f = soal.get('p'), soal.get('q'), soal.get('faktor')
+    return {
+        'ditanyakan': f'pecahan senilai dengan {p}/{q} bila dikalikan {f}',
+        'memastikan': f'kalikan pembilang DAN penyebut dengan bilangan yang '
+                      f'sama: {p} x {f} di atas, {q} x {f} di bawah',
+        'menuntun': 'minta anak membayangkan kue yang sama dipotong lebih '
+                    'banyak - bagiannya bertambah, besarnya tetap',
+        'miskonsepsi': 'Mengalikan pembilang saja mengubah nilainya; keduanya '
+                       'harus dikali bilangan yang sama.',
+    }
+
+
 # Ekor varian berisi banyak parafrase untuk tugas yang sama - "Tuliskan kalimat
 # perkalian ...", "Nyatakan model gambar ini ...", "Bagaimana kalimat perkalian
 # ..." adalah satu tugas dengan empat rumusan. Pencocokan berpola menangkap
@@ -1640,6 +1679,12 @@ _SLOT_POLA = [
     (re.compile(r'kemungkinan jumlah \w+ per kelompok', re.I), _slot_pembagi_kelompok),
     (re.compile(r'ditata dalam kelipatan N tanpa sisa', re.I), _slot_kelipatan_batas),
     (re.compile(r'^Berapa N (m|cm|kg|g|km) dalam satuan', re.I), _slot_konversi_satuan),
+    (re.compile(r'sebagai persen|ke bentuk persen', re.I), _slot_ke_persen),
+    (re.compile(r'persen.*sebagai bilangan desimal|persen ke.*desimal', re.I),
+     _slot_persen_ke_desimal),
+    (re.compile(r'senilai dengan N/N|pembilang dan penyebut', re.I),
+     _slot_pecahan_senilai),
+    (re.compile(r'^Urutkan kategori.*(terkecil|terbesar)', re.I), _slot_data_urut),
 ]
 
 
@@ -1650,7 +1695,10 @@ def slot_untuk(soal):
     if fn:
         return fn
     for rx, kandidat in _SLOT_POLA:
-        if rx.match(pola):
+        # `search`, bukan `match`: pola keluarga tugas sengaja tidak berjangkar
+        # di awal, sebab satu tugas yang sama muncul dengan banyak rumusan
+        # pembuka ("Tuliskan ...", "Nyatakan ...", "Bagaimana ...").
+        if rx.search(pola):
             return kandidat
     return None
 
