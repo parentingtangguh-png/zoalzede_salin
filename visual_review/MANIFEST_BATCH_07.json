@@ -1,0 +1,4166 @@
+{
+  "batch": 7,
+  "status": "PREFLIGHT_VALIDATED",
+  "source_sha": "c0b21adc06e87b2a3e5c66705b6967ea2f2a657f",
+  "source_origin_main_sha": "de0ea1a25f7133e116c06a49de280a7c90b89c59",
+  "branch_preflight": "codex/batch07-preflight",
+  "jumlah_indikator": 10,
+  "jumlah_soal": 400,
+  "jumlah_svg_diharapkan": 400,
+  "indikator": [
+    {
+      "indikator_id": "IDR-MTK-B-K3-B.1-KM03-I01",
+      "soal_file": "soal/IDR-MTK-B-K3-B.1-KM03-I01.json",
+      "total_soal": 40,
+      "jumlah_svg_diharapkan": 40,
+      "jenis_counts": {
+        "CU": 10,
+        "DIA": 10,
+        "PGT": 10,
+        "PYN": 10
+      },
+      "soal": [
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-DIA-01",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "2568751464204682c2e796a13bec6195a6b1a30b1773a175a694403a5cad48b5",
+          "spesifikasi_visual_source_hash": "8822e6c886126f3839b8aaa4c1f6b8c8cad97a9643f4f061105606cd64f2afb7",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-DIA-02",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "f59a743c87c760df9da02028f9e5b9af5463e207683477ab735a11a3ecdd5dc1",
+          "spesifikasi_visual_source_hash": "7063d9897084121b37cc618eb930d5ebf2e0de1bbca4b98f511b7c1425392511",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-DIA-03",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "7df663f7a238ff9c956f754561c0b36c7946708fb11aff50f77907cea3e9fa1b",
+          "spesifikasi_visual_source_hash": "63da0926a54518ff8642576276ad32df79ef28e86a11d0d67e25a984c075a93a",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-DIA-04",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "e3bbffd7878c342b3ac6daef2117094188f8ae535c71031bf5d57681c56bf24f",
+          "spesifikasi_visual_source_hash": "62b750c08b5c95d57488695f690f0d3708df4facc63cf174045b0d28f5e1d382",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-DIA-05",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "06e057fc8f5c5a5eff77489e8e2bdc3b7047d4c20798e42fbb13df87a8847b58",
+          "spesifikasi_visual_source_hash": "e62cf82f93c9f4fdf5e1bac409b188c56b5fbf3de2818faa97b3fa60bf151d60",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-DIA-06",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "09849174da5f86adc341295b709fb044e1407e8545d497ca964861117d7a5550",
+          "spesifikasi_visual_source_hash": "6d11226e16f29ef0e0c5f1d9a241561a130155aded50fd1f99276cb683588da4",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-DIA-07",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "157b886ff631138fe2cb001caa380269e8932563369f27fb91f06fee85d59b98",
+          "spesifikasi_visual_source_hash": "6979d5b5fabbff8f146f1f01bc9c42f5f1f332b161e4296a41c6f0ad5f43d21c",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-DIA-08",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "95e23107e144ea5b3014ec42c7077c16da6d7ee429b57ddc4b2d6d17e592d911",
+          "spesifikasi_visual_source_hash": "2808a1def4e12f9ce13166bcf5c3ca1c1eb6a45be6c1e7620e3fe642ce037418",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-DIA-09",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "a30ab5782c8b86ca82ab92c5632283f1d36167bb6c315fe3d786a65b678972b8",
+          "spesifikasi_visual_source_hash": "269a124669dd964a8c3612cda3124cd4fcdb0c516ee8913891a42f6206b09d16",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-DIA-10",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "dc3a34bcc8c2b746961d08eb68894987ec4ea7e1d142c4ea032a386f02445a4d",
+          "spesifikasi_visual_source_hash": "cbc5e16310cb6b8874c3558d207909371b382116f8c77678cf8f1b32f76de9f0",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-PGT-01",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "8511f66143f53d612ee92f5a58afbfd73de982f09eb724a47d71d12b4029798e",
+          "spesifikasi_visual_source_hash": "929cee47776b9b3b99c5398a3ca185f7dc1a5486db9293ddd1052bdbefce50c5",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-PGT-02",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "6c43baac69ece25385c6f51443bb5fa6f93b681dd5469620a51506287bf1934f",
+          "spesifikasi_visual_source_hash": "8ea7045e7e3638b7beee81b1966f45d8ea3130f2435b1e0698404c4980e8c78b",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-PGT-03",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "56abc86623c75a4ed2e8be330aa4fe7d18c9f7f219a1570bcf03a9bcb53d0482",
+          "spesifikasi_visual_source_hash": "a742bf45353519d4e1928536bd80c905d70567ee98664acee3433342743775e7",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-PGT-04",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "29f4a048ca6b077d85342cf2b9c0376a2c0c722563809198d272dabc1eff86c4",
+          "spesifikasi_visual_source_hash": "067d4d83ac18ee17dcf404dc1130b7bc9acba9368575d806fb7d53ff166bed62",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-PGT-05",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "130c32437e22c82a526fff62c5967adc9229072d157e4c2505ac4cff5078271c",
+          "spesifikasi_visual_source_hash": "c24be0b746e901e876ad3379d72aeca0e4a56e98589a72f7fff493147cdb153f",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-PGT-06",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "aa81dded26c13dc1ff7b1c70fa3dde30d55f94e406b36a5d652ff2eb98598766",
+          "spesifikasi_visual_source_hash": "36d808908437bbeec8fb1f6961d9d7e509359da9eeba2c831f4c9093562c001f",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-PGT-07",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "861e2157f37038d4e2811799d42089c0fce0e344dacee07899fc27eecc842eff",
+          "spesifikasi_visual_source_hash": "ca44ce017a6d6e42e9c00e0a49cd97906da532fd66d534047dd6df7ad5e4526f",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-PGT-08",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "5efba50c5924caaea69f383183f22865e9e27901c74630b8223e3f9882f3aff4",
+          "spesifikasi_visual_source_hash": "de98702bccefcf23b418b17d64c063b81f57ce8d5e7d1eedd13ea04314625a3d",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-PGT-09",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "4240544fbe4ed6350b9d67c1108bfbf4c98114264de506e1ec827db07751fc29",
+          "spesifikasi_visual_source_hash": "e806ad991d40ecce28910535256ffcac4c775281a64864fda043ee6f07e72a41",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-PGT-10",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "b56f1bcd5179464a2814569b76964e1e0898d0dbf6da567a6b6af88bffade50f",
+          "spesifikasi_visual_source_hash": "52f664b3b23a2e84999ec008b6c3d3be95fa9e6609a850ef7c9624de5c0ab71e",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-PYN-01",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "5ad868f26dfbf105ad2e732a9b9ead20febffdc8438657ae6740f9265e7c4ada",
+          "spesifikasi_visual_source_hash": "5d5fff33447543b03f1526808d3435013c79d8d8643198d98e9c045ac45b06fc",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-PYN-02",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "e02069a79f3cd72fae936a6016e91d16b1d60fee817af55b5d1d4c9d70ab0c50",
+          "spesifikasi_visual_source_hash": "4435d8af1d2f27d2b1789b72a10dff50121facb02cf112ab1fc1c3ce9162b12c",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-PYN-03",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "2bc212aa096c7fb333b5fff5792cb30520ea9e46e3031dee5e1c73a0f207292f",
+          "spesifikasi_visual_source_hash": "8f5be97fe9feda12e09b5260b4a82e9980403c1b12d26b3b605a0b7ee93919c6",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-PYN-04",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "9e14778431bc64be84ef5f956d4face5b564a4c555540253da4013ccfff9d942",
+          "spesifikasi_visual_source_hash": "cc9a3376c006dcbec5a5cd86fe921f943d1d4a263c0f62872cd6f3ed6b39adcd",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-PYN-05",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "f25991ea5220f9c052bdbebf0fe3b8c1664e57802da570ce3b641e3b46b3ee7b",
+          "spesifikasi_visual_source_hash": "62c30009286c89b007d269f85eefa3979b4269d361184da74294b1e649ff4142",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-PYN-06",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "65e6ecf229effb6e9b71b6731ffe3ea2e172022a5f838baf4d204bdd868b6d67",
+          "spesifikasi_visual_source_hash": "3a5ca34c7334340ca2b7732c78c784a3776764def286a8346d1a5f7eceaf92ba",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-PYN-07",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "ad5ce86f696282ab1d8212e2e62299b43f8fb54e94162e2c8fc5644bf3b6145e",
+          "spesifikasi_visual_source_hash": "8371946cbe96e8bb6209d5538feaf87c2a253cb0d24d4eaf97e4fe10bbe0b988",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-PYN-08",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "b7ae9be46def013cecd47d477e3df73209dfff38d8fd23513d03f35b90b374d4",
+          "spesifikasi_visual_source_hash": "271801d258f9e838e2fe038829d17cc6a4258cab336c269f0e9a635fdf44a798",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-PYN-09",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "c8e8beb4dc82c0e8f7e3f549384db792048de2212a0deee53969f332d7fb8fb9",
+          "spesifikasi_visual_source_hash": "5c6221998804ca0479e6374e33b9843f593d34b61394684fdb33dcae959dff32",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-PYN-10",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "4050dd258703b96b10d3f302b6c85684189ac3520db30e8a13c7fc62e6d1b78f",
+          "spesifikasi_visual_source_hash": "6213e5252b5646a3e00dc07ab69b3a1dae31df347aeafe973088bc7f0015af2b",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-CU-01",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "e4b275055d9fa55a1831411417be64f2fd299978e05d05099558d8576288d329",
+          "spesifikasi_visual_source_hash": "f20c682be03e55cc303785ed55f8c95a07ff83332e588506e58e9f4c580a980e",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-CU-02",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "bd6b8d5d76f313ed05c0386715831e1a1d59aa8eb4f34ae533a7c10dfdbaf97d",
+          "spesifikasi_visual_source_hash": "3c8c00847e1e36f22b5c36ca7e7e43906976198985f522eee3ca5eb85d6b1c0e",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-CU-03",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "7bb98741584b65078c72d79d31e22705d0d0589424d66f4d1c4bb52bee5b3ca6",
+          "spesifikasi_visual_source_hash": "25944e0d7298cf58964de10789cf12ba727111db87d2f59e8ab84bf0f03129c7",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-CU-04",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "e116ba0e3d569e3065e5e8364e1bb0d2e08edda1092a7a79260710ae763f6f77",
+          "spesifikasi_visual_source_hash": "45be688e3fa03292e5589f0f189050d61aeb52d9ee109a53d48b07f62ff31b79",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-CU-05",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "c2fa18c088afc210d8ebb8ed3452f3d10b939099fe129398a66c89ae8fbda413",
+          "spesifikasi_visual_source_hash": "5ae60bf59cc668a06e1c939a92c6950c0e223669f6857438952fe0c428f36b8c",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-CU-06",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "011098a762b96d29a4271ec192d2d6048df3be824f53c7c8692fcff100f5fc01",
+          "spesifikasi_visual_source_hash": "0b082bca8ab198d55374a0fc76c09c8b2689f32d3c1640c7c37cd0653b86cc9c",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-CU-07",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "5fa128d269c229432a1a043a3b016ec5bd3c8f5de6bec2de0352e719f46162ce",
+          "spesifikasi_visual_source_hash": "735553670d413b0c9408010d8ea12cd516e5c3fb7d48a8b6787a1e294bb05624",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-CU-08",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "0debf77cdb8bc321f040fe887e0c383ad87217c1873aede54926e8e86fab8c09",
+          "spesifikasi_visual_source_hash": "776bd40b3e0d9a5a8bf48f4ce5b63924e9996b4e7256408e57d89e3aed8a2a72",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-CU-09",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "81d7218e34624dcce49e3efd5e51ce9db0538d48c1b12fd953a204e77702ace1",
+          "spesifikasi_visual_source_hash": "62b65912ab8738d43d2c1c295b7670cdcca68009b169b1ece357f8a5782e9bb9",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.1-KM03-I01-CU-10",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "27bf0d73a0f52dd5a65593de7614982af414e077ce001d063f8451d9cf87389a",
+          "spesifikasi_visual_source_hash": "a55c79dd601ea62705b0e7a3453508201aa08435ca832bca29c36938ebf549fe",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        }
+      ]
+    },
+    {
+      "indikator_id": "IDR-MTK-B-K3-B.2-KM03-I01",
+      "soal_file": "soal/IDR-MTK-B-K3-B.2-KM03-I01.json",
+      "total_soal": 40,
+      "jumlah_svg_diharapkan": 40,
+      "jenis_counts": {
+        "CU": 10,
+        "DIA": 10,
+        "PGT": 10,
+        "PYN": 10
+      },
+      "soal": [
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-DIA-01",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "3e130e29c7528b698fe87eb7bcf4c1c074dd782494d79c1e206479ba365f8086",
+          "spesifikasi_visual_source_hash": "5e3335c1e92ec05af7820dd369e075f45409242169dfaddf5e13d0d7b2cc491f",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-DIA-02",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "28b73a06bcbd7de0154179eccfa71cc0da6b1b64aaab82c707442afe2e83c578",
+          "spesifikasi_visual_source_hash": "00db46fd67360aa5a06961c472ab56621cfd3e1489284ff4956f63577573d341",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-DIA-03",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "a16f78a4067820261c8ba898d57fe2c0f1ecff50cb69e3869f4951b169e089b8",
+          "spesifikasi_visual_source_hash": "d3c7e50f9e40cddebe5233445963b7e23e28e831c53abb3d2be340fc0dde96a3",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-DIA-04",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "7ba1b6ee29c20f65575a82690e313f0d13f4d4bf574655e7bc4f6d9db03f9de9",
+          "spesifikasi_visual_source_hash": "3d5301170059fe8c003e75165b72ff28c5a30d39efb5db73cc8083131cc9c4bc",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-DIA-05",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "79aa175d2ad53bc5deca5d9b6b942feca7d7d56d1cd0f89c419625774290039d",
+          "spesifikasi_visual_source_hash": "c3207069560c659764fcfefe165b9fc91bca3ab0cd9b660901345162b794865e",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-DIA-06",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "8a698b33d716d6692b134f13f02d9deac4ae1d422268a89362aa1c63f624265a",
+          "spesifikasi_visual_source_hash": "09bbe5b464fc836bede00bf1b1a0db1fefdfb4377d8d7cbbdbb3d923dfda09ed",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-DIA-07",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "829e555269d7768ea46b26da32a7f3885cc84f2a13c4b6e6d919c0a1d3a54050",
+          "spesifikasi_visual_source_hash": "c465a4f8f540796d1327a011f6f49c68ae9034774fafb4c659427511bbce853e",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-DIA-08",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "e22dbb191ae82716642d0f52c81e352c227309068706d840efe24ebc87f31f70",
+          "spesifikasi_visual_source_hash": "61be11b201d1edbe1c8690c3d4756071d622fc9df6dab056308bbe0105f3e288",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-DIA-09",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "aaa7c1867c68611bf2ce86c64359df5d1a7b9e483b4898b09e34f901a774ea48",
+          "spesifikasi_visual_source_hash": "379df345620fae867772791622c7dce52046e724b365b8c1f17820f23dadad0f",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-DIA-10",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "929db2b08265e82df25c1ac04c35eed7afb95e91e11b016b6cd203207a77ec46",
+          "spesifikasi_visual_source_hash": "4722e6e0ecb932b83724179a45f259745914bed833d7a1015857b57fb607fd3f",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-PGT-01",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "670b3d51c9d22f1ddf2d2ab7598c246eddbfa73828cf0be6eea223b80075c8dc",
+          "spesifikasi_visual_source_hash": "58202dae88eb14f2d284ad050854d16a1cb0c4fa084a0166631d1d1034e5534b",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-PGT-02",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "d585feefa661a0dad3db1a4f617c9f3abad1b49745b846d56f8dfa9538bd9e97",
+          "spesifikasi_visual_source_hash": "b5558c65dfc4d4aca503e18926204e54683234b8b506a103dd7ae156b1789f40",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-PGT-03",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "e0758aed9c31472f9f48364475ac2ee9bd349f7caa927cfe0d4a1eeb1ffc4415",
+          "spesifikasi_visual_source_hash": "61d2b5fc708c18258e1d205f571159c87a98d0849d2861bca3e6f5b58f7d647e",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-PGT-04",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "57e9be8b55548b60ca8ecc3a7eab5fb7af6f7e1c63d6e5d8ffba9db69dfe117b",
+          "spesifikasi_visual_source_hash": "136ab8a72c11727b19021ac82d78f67449fafc9db1553b2080e6a04166cb344f",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-PGT-05",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "f9d781ad71a4f263db8ca9e885a95be9a80c25734d0245b50da8f673f73f02bc",
+          "spesifikasi_visual_source_hash": "e09d731b65fefc69f8552ddc845b229d8e4b211f0d0cf007bee0d5bf73ff6b80",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-PGT-06",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "9063ef3591a99c7eb677f69e2dec32d13d546084c7499053744b2070c02a250e",
+          "spesifikasi_visual_source_hash": "6c6406d5ce632d8a66dd30f8b1a7f007acd4e8029da6b07259c5b9be8ab052e4",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-PGT-07",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "d87b3a0bb6efa344f5ff139a07ddf3dd7ed3afa4964377a10430be7892954c6f",
+          "spesifikasi_visual_source_hash": "ece0c92588abe1685c2ada88d84f5c5b679d17f8c25914264d128758f4732333",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-PGT-08",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "9f0fb65e5bfeb0b3ea238fa52aa0957ce21cff5d12f67818557e39084edc4d61",
+          "spesifikasi_visual_source_hash": "5b0e448840167cf570e19223f716ad23f0fcd72ff13d5a4595f2238ebdf41e9d",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-PGT-09",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "013ff399c16713952fad0c09c9f9246d451e6211d0956de6756dabe80593adfc",
+          "spesifikasi_visual_source_hash": "2e4084ff05ba93a8f18bd21bd4b3f9fcdfb9bf82c68ccfe6300ceacb81cd9f2a",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-PGT-10",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "114ea687b3fc981070f48283a1676e43f130531e53b0166c3ddc5cbbdd6f84ae",
+          "spesifikasi_visual_source_hash": "a40edb722a7f59554548064701a2c5919075129db3fa72622bf86b480dde4708",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-PYN-01",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "a3a2e7fda3560cad298c74c242250cd8953b662a0f046bd2655bfe3dcdd9c14a",
+          "spesifikasi_visual_source_hash": "7330ea97e63e5c04bc6bad228ada8b8ee2fa0229aaef9fd755bfeb6cab38abcd",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-PYN-02",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "b068e60e4b4954aff77aabd744cee2b15282816a53d32f7b6636813948c8e31c",
+          "spesifikasi_visual_source_hash": "9cc84c0fcd320b47c7db0180a836cd0ddd61e690a184b65e5748a90ddaaf468d",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-PYN-03",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "c5a2ac791408890e9ba391372269e89a5e1368fad22c5979e8d7d1d48748cdf3",
+          "spesifikasi_visual_source_hash": "19ac03bc0560c17ae8c726799704b1d7c99b55188fdaea3a7b5e3581923a18aa",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-PYN-04",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "e4f8e06df4aaa87a6f92c5afbea33bcda8d7ab398cca1d7af32c9b051d89d858",
+          "spesifikasi_visual_source_hash": "252786d203bbeb11871b3ca1acb074ab84c02b9e35b544da890cf03b4c6c49d8",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-PYN-05",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "f986765db17678ed6c9b2dfd096fccca31922f1127456ef981a67615555f8ec3",
+          "spesifikasi_visual_source_hash": "fe07f3827de908e9e1de429aaf842743d58ee5f6aa00ddba1ae82937914d6520",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-PYN-06",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "2a860c87923231a5b00951c394e570f27c2db43056ad75a0c341f0ac3ebd1fb0",
+          "spesifikasi_visual_source_hash": "b6b6c62953006f490ac35d03b87b2c47f75fc6a471f8f249cdb2a0766a7c956c",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-PYN-07",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "d2e73bc0f9c94c2d09189b0d2979f0e0171c894456ac87ec582e8f38ec3fb46a",
+          "spesifikasi_visual_source_hash": "fa335a51106c23e583c720ed96f9ceee9aca4eb943383b854343c361e200f6d3",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-PYN-08",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "9d109ef0a7518c5d76e2b1dfae9d0545e75b4013bcbd0164d5461e04cc845daf",
+          "spesifikasi_visual_source_hash": "a0b3d2bc273cb7fdadc98012c6167fb9023ff43f20f5c30daac0db6229400592",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-PYN-09",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "ece85253f11ff25c43fe4e031e9c7016ac19332e61d736acd72a5383e7af2559",
+          "spesifikasi_visual_source_hash": "7a37fd6d482d340db8364957dd26e0999fc6a400a8baa6a8934831d98d4b01fe",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-PYN-10",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "b09151be8db6fb63586203b7e081efaf713289ef990ec4b30ed6a281752de6d6",
+          "spesifikasi_visual_source_hash": "a1c35905b1a2a54d7b733b2753c97e69bfc620b2e0d678a3af07550e30182303",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-CU-01",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "19649a4c0a70c9cc728931f8f3c69444642908a182969cfd8f3c356deacc011c",
+          "spesifikasi_visual_source_hash": "6c24a3bb20bce09db6ae2b3fe6339ddd563109d3093cbbb4e7dc1e2b9cbe1696",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-CU-02",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "8340f309ff3e5638ed0501257b9d8bbfdab9aa1f6328a16026933c1287e0f6a6",
+          "spesifikasi_visual_source_hash": "6f05e22f0c308fa223c76c280d9fb7c15002ddd77b7112ece40f8f0e9cc574fa",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-CU-03",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "8bec19d527823a5bf6000228ca57c064537f07e0ae99b4e70bbaacd825cbee0d",
+          "spesifikasi_visual_source_hash": "e235ead873c869a73b2c57f024cb75d6e224c382d5c2373a67dedaa9ccd8c6ed",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-CU-04",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "f33adbcb0262139c62e9ddbb47f81ae21669611e3da2d2f5c1c9ac0843a2899e",
+          "spesifikasi_visual_source_hash": "c441e55a1752bfb1b972975a58cac76bd815a610b06536b8d1d4171a798a331a",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-CU-05",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "6979edcb9e3eba8c89e79ac38569e5740f97e953500d67ecf82123bb06f67cce",
+          "spesifikasi_visual_source_hash": "df7f9ea7cd182e1db3deac75ddf14339591acf8c29d023e0f9867f4c92fb6083",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-CU-06",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "f03358abfcdfbfd694272b21b7670dfbadabbb4c5174b027a9e9b8ea67b3c3e0",
+          "spesifikasi_visual_source_hash": "82d19b65627e2371b6989a8a6ba2028814476b3e35345d97c606e63b0177f4a5",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-CU-07",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "0df2155a34c389c4f480f853fee34e96d3326d537795e992d66ee28edcf9a440",
+          "spesifikasi_visual_source_hash": "52ab8d933a7430024dcae24b239f88868002b7b54a6c1756e820df45f0012a4f",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-CU-08",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "109c702b20889aa8057254bb97f4dabb51490336b46ef8480570a0c43d80114d",
+          "spesifikasi_visual_source_hash": "3d179ef6ac3fde1a805787ad47d1a1b12cfa85443f5bb108737cdd0efd9749e8",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-CU-09",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "86d4cb1a45d0f7d95c8ac36a2ab701268b6195840c80c5ffb1a6e8a1b79550c5",
+          "spesifikasi_visual_source_hash": "a6565688e306e3e8def8528b0f20cf32c31ddf9442a58f690f34ae7d6a59bf86",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K3-B.2-KM03-I01-CU-10",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "a597853109a209c55c3896b986451b3b9ca9cfd3ef969633345f0e52861661f1",
+          "spesifikasi_visual_source_hash": "e6f183c1ffd1acf4fd990a9f7ec20d2b374dd96048c811ce4805a8b016f9fab4",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        }
+      ]
+    },
+    {
+      "indikator_id": "IDR-MTK-B-K4-G.1-KM01-I01",
+      "soal_file": "soal/IDR-MTK-B-K4-G.1-KM01-I01.json",
+      "total_soal": 40,
+      "jumlah_svg_diharapkan": 40,
+      "jenis_counts": {
+        "CU": 10,
+        "DIA": 10,
+        "PGT": 10,
+        "PYN": 10
+      },
+      "soal": [
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-DIA-01",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "fb5005805cee4530623a42f2cd1db0ab9b1317103120ef56c96e650a1eebaa2f",
+          "spesifikasi_visual_source_hash": "1c1e2099137dfb05ade28061414f26d684c5deb6d5b58a74ba062c3305480e7f",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-DIA-02",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "dda70e00458ea7f0271e66a666df6d4dacbf552586656c5c0ca01b8973b4ca8e",
+          "spesifikasi_visual_source_hash": "5f72c9833e9b4ad75997cc634abee819c6d2171420bc794ef8e59da2bcebe931",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-DIA-03",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "1e113eec2393cf9e0df4803bc9b0cf77c0c050fb432ce2b3fe44ed5df44c1f5e",
+          "spesifikasi_visual_source_hash": "c6d4430f01019d92ad6ecd6bf2b482d98bc28e23d2884822d2075c44c9d3ddc3",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-DIA-04",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "2a83d06f3dd1632557555e7dd6c6291dcd4126b8a152223536c5da5bc22057ad",
+          "spesifikasi_visual_source_hash": "e770fd6e50a7aed9a00e1115060ed30ec7fe6d1613db47503d7e7fe23c5e4c7b",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-DIA-05",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "907846c5cff78e87b0ce80aa3af8581730db5b0091a4c137dbcc19605813280f",
+          "spesifikasi_visual_source_hash": "9f83410f37000b400504048e359f52fc6fa018db8565b32a11821d00db688474",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-DIA-06",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "f423e58649b95c488ba1091ae5c828434899c4b65ed3d046519b3e4cc07e0969",
+          "spesifikasi_visual_source_hash": "543638f005ec3a9e9a1cc817faf883216d404d4802ca9dab553b79cae97b630a",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-DIA-07",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "30c8c457c1f5670b80d957eedfa107e548d31fc5b1323335edce5c1b617d3b4e",
+          "spesifikasi_visual_source_hash": "b88eb908dee520108375e1a94ad188890ab7e1cd418f76ef10832f2db7515eab",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-DIA-08",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "a440d423e5cbb982b354d522e51ab48dba888366aa9edcfadb696557c23ab140",
+          "spesifikasi_visual_source_hash": "62779b49f934acd4135d08c0d5b9081e9caa9104108a9f1d6a4a2b250976d55e",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-DIA-09",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "959badddf0e0788a58dd077dcb60e6522f6ab202d7a9f9fe0961d9d2cf51f73c",
+          "spesifikasi_visual_source_hash": "ca831dd0c6ab47fc85b3101f7acf20c9abc0b46c3c7d92a02d9edb4ef1c8872c",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-DIA-10",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "df72929c91e528b53228e33088ef4cef41c93e2164739a0593528400f92e12e0",
+          "spesifikasi_visual_source_hash": "4430c416650c79e0b45ab70c35a31c031590503a5cde9f51b6e9367aad5f2df2",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-PGT-01",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "1a529e7de5402b69e378909cfe195fd5b84b9462fce93af1ab4ce5c32727b422",
+          "spesifikasi_visual_source_hash": "1d253fd15733318f7ca28fbb059f41008c14f755d8b3d3faf42a9276b514c13d",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-PGT-02",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "1c023d12fcf2ac41b03595737cae0011301d62bb2fc933c77e124532ddadf117",
+          "spesifikasi_visual_source_hash": "2f17176af15bf3ac06a8ea05c4c63fd683dc560d973dbc39fef9d5c0ece35a81",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-PGT-03",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "feb7e8d973008e090085c54abd082168612dd592e0c1869e141351cbdba567a1",
+          "spesifikasi_visual_source_hash": "f698b867cc085033b6abd9c2f21aed462c4424f99ed1862877f79cc291514e2b",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-PGT-04",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "656a8d46be6e326ced980ade4c7f830973a0735f6e4fe1be6b5b6cd23398c8b9",
+          "spesifikasi_visual_source_hash": "bafdc140a5bfb840f852d44199044424f40117523eedad3b24e66cefbea3bd55",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-PGT-05",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "3c9ee3ae9ed984b6dbad11797e9feefdd0ada18b0e481bf8982dab67b62f0523",
+          "spesifikasi_visual_source_hash": "68faf4ad60317608d4e289cf198819ff19107987824dedb5c932fc14344f7bda",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-PGT-06",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "ce33b3acd7f8414f6a3bfa1754806c752e12de8d1399b282bb53323e6cceebbc",
+          "spesifikasi_visual_source_hash": "1d6224ea85695b77d1386c2c16043c0bea3e1ed5fec9a24ba50492990fdaf357",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-PGT-07",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "a22a49d73328cc0f975cb6bf197ff1726021f9511d460cc914e6565b3bee8758",
+          "spesifikasi_visual_source_hash": "aff0b8ea48fbdac2c735548a6a8127652e0bb7937eba959356e9ec88f93b0387",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-PGT-08",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "bbf409d16bde95db85bc7f669a3733edcbe37f05a79445d14f3cd8a27cc99508",
+          "spesifikasi_visual_source_hash": "76fe8ec284f66b64fc104702238ad0d11a1e6cbbbfe8eea1f1f17cf3e91aba7b",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-PGT-09",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "0b53abb83b9b17bbb8f022936cebd84b85e6be9281f654ea90ecd8d93fa15267",
+          "spesifikasi_visual_source_hash": "3d3c4633eb69593155bae4d9b547d51ec018b8ad09e401a3be9b2a1b2e7ab871",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-PGT-10",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "2d8d5123f01364e2fdc9e32c3cac0ac64c28951dd58b865206072d50a74f8ed2",
+          "spesifikasi_visual_source_hash": "f4511d15a5486a381d27af761638e8e17892b59e6a9a8a544322c4941a67949f",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-PYN-01",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "634fac74eb12501003978a3c47e6309daf95334c07df1a08827df469ee261da6",
+          "spesifikasi_visual_source_hash": "8736eb63d3020df09bf303c089c2a0068c589551c94b01b4d6f85f901a35ee10",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-PYN-02",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "2cd18175d53f3a04b751ef17ac53a36a54ba3362ef642818fc4b56e81ddf216c",
+          "spesifikasi_visual_source_hash": "ecf8a4a6e69fe737b6b03b37b5aacecd8014019dbd4c98c7c6515724d0a0a91c",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-PYN-03",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "28d45ede29f6ea15911549ff08b6d7bcc78db2c330df0817a897be67058c0895",
+          "spesifikasi_visual_source_hash": "17fddcf699359cdfd6babf6905dbe3545481aae6dc5e7dae6c3c009fc799aa34",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-PYN-04",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "6c6ec45c7e20f74c1e79de9a114a8fcdd7976e5cdc3ffd6bda01a83eae1ca435",
+          "spesifikasi_visual_source_hash": "9d7aa2088c716fc06df29b3517e2aa7b9d5de3be81f6b15d82c1c4fee0f90dc8",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-PYN-05",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "58d8d49341764132c6c6db8aaf111f0b125683ad6b4de648e8960207d5e8ddaf",
+          "spesifikasi_visual_source_hash": "0d64d513786660e323671e8322fbf6e0d17b458c28374557b99f167c1683a487",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-PYN-06",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "ef23448afcd7747932f0732d532b2985d5c724ec401cb4620ad42c4fc3a68fec",
+          "spesifikasi_visual_source_hash": "dafac0bc704c2c6f642aa993f2ec4be2a866a05fc1dfb5b0870d312d241cf313",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-PYN-07",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "a44481d03ebeacfd9ca1ecdeab539d43b02c8ac1dfb52fb1a6c517143ac494db",
+          "spesifikasi_visual_source_hash": "1401e1b6235627ec25272a294a84dcdcb9f46a50a9c645c4b93409300d1eebe5",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-PYN-08",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "693d1e92d6a411b5615dacf94cafeedd7d2dbc3678f5fe4f859a22509a898c50",
+          "spesifikasi_visual_source_hash": "5bac17a3cc14a63be8ca5ebfdd1f04071eef32b3f2af4fd8b72378d7c2506889",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-PYN-09",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "280f07d07b340bc6de51bd32fef2bddf121f7e647d5447477a7285278e3d08e6",
+          "spesifikasi_visual_source_hash": "2101bb658b0932b0f3b7c789d4981dfb8189a2a1a9dd7dc606327ae9b923e429",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-PYN-10",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "201dfb011256663dd7875873aed3d8b2f968b0834109e1acfd096fec2f90dc29",
+          "spesifikasi_visual_source_hash": "579aa91bd4755f75d1dbbc40f6868f8e3c823f6d34290f42cacfb14479d1559a",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-CU-01",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "2fae4dba79af78fb5cfce83d380f11d6f6baf8ea578849df5d306f4b7221f4c8",
+          "spesifikasi_visual_source_hash": "5e291bdf8213df463437bf1310aa96d57adce6011ab248679c22188d79e1e991",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-CU-02",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "7ce035bd39e30c71c9b2b3bbbdaf5666287238980fde8db9126dd9906c2d447a",
+          "spesifikasi_visual_source_hash": "6daddb5980eedaa8d1080cf2a6208b795ca76581b2ca9752e9e578927dd2888e",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-CU-03",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "f75e92dcf34f537c9fc7c86b1bd4a60c1c656ed5fd1d0b961c1281396d594c5b",
+          "spesifikasi_visual_source_hash": "be7eb85e456a4b661035401df010885177eec45ecfe7b6f402648a5759ffff86",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-CU-04",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "669985e660f32314ac3e74f2901b6ebf7db7f6b0fe3ba1e614345cb009a1c57d",
+          "spesifikasi_visual_source_hash": "443fc8f63fda37b6539382cc1c48eee669620f1d934624bf4d35d9fb7e2dfabe",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-CU-05",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "687bc4048e84cbdf1630d995837b447e162e4acca8b0ef0783764b929243b0d3",
+          "spesifikasi_visual_source_hash": "19dcbfd97922951d85b94640a7c4619df4644c4b3a7f76a95aed8b408ef3c9b3",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-CU-06",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "edf25feaecd38eb51c81079b0bf940b670fd7121063bc2aa46f37e0bc411ea05",
+          "spesifikasi_visual_source_hash": "de3862c4dc11edda4261438b24b5f2f8af87020788074b9f642af989daa296e7",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-CU-07",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "e8637e07bb1bac205093af180bfd1ffb12ce928844fc1a6eb9bc9adee506b03d",
+          "spesifikasi_visual_source_hash": "a65bb9bfccf42fffb7adae0a74f08003ac7cabe8c3dbf958b89fb7f169f62652",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-CU-08",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "1f73100b85d4bc8f1f3e34f1c88435825a4c47acbb33b88df8237ff9bb3dfa0d",
+          "spesifikasi_visual_source_hash": "1886fca8af6b9d4462e0202b0fb364374054406cb8e67fd816b3678542443827",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-CU-09",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "a5301eb0498e7bacc2fbaf644fc39d59c4ab8cda4e5e6e4ea66e9e0138e4880b",
+          "spesifikasi_visual_source_hash": "6c81c320e1254ff85c67a5c2a71b5c892ea5f8359e7fd920d198dc3012a2e90f",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I01-CU-10",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "35dc24e6230a33bb8fbd97b3894ab97610958e28d64119f029bb5579fcc01f3e",
+          "spesifikasi_visual_source_hash": "f245a4f2004fabb36c094682c5fea3948cb0ea77da73f3210bbbcc88e307b0bd",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        }
+      ]
+    },
+    {
+      "indikator_id": "IDR-MTK-B-K4-G.1-KM01-I02",
+      "soal_file": "soal/IDR-MTK-B-K4-G.1-KM01-I02.json",
+      "total_soal": 40,
+      "jumlah_svg_diharapkan": 40,
+      "jenis_counts": {
+        "CU": 10,
+        "DIA": 10,
+        "PGT": 10,
+        "PYN": 10
+      },
+      "soal": [
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-DIA-01",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "50c8c35a692cbd08259f88d16141ffc7bcb65c866bf24280a6c120a6be0be8b8",
+          "spesifikasi_visual_source_hash": "160015c7328a20d6e7a0c1cd7806862ad10ec3511584340758a93e61c2701a43",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-DIA-02",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "d9e34ef76173d4b3835638eb27e03884d88196601499cf38447690d267df0dc1",
+          "spesifikasi_visual_source_hash": "5c0313ffcfd45d2eef9c859f6fcf6767c2f64e4db1d5be7cca89646c2e5f41aa",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-DIA-03",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "ab54ddc70555a792b9d57553c735ddc988c5614cc93ce40a00f4624d766931e0",
+          "spesifikasi_visual_source_hash": "0cae7bc889fe0391d4db0940ae9724b3d6ae218489d7086aeaa79577d12bbbbd",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-DIA-04",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "3ab54dac48d5b89e60e2a3ae69ccf151f7b6a1c8e7cd46cb3513122c38c327ba",
+          "spesifikasi_visual_source_hash": "21146d65321cdbef23698535854e30d10b13b8f65bc64908179e8fcaf9fa9904",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-DIA-05",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "d73bc38511bc375fa42ee2d77e99bb1f9834308aa2b133df532d4bdb09314cf7",
+          "spesifikasi_visual_source_hash": "144e9e356c8cbb83319a9ae47ea5a0ced4db6e701e5294134a38e403606e9d79",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-DIA-06",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "15e037e5693adc65ebf6d32f608c7b96dff421bde1141451808ce2a877c5035c",
+          "spesifikasi_visual_source_hash": "f758aa6799f66308adf76cc163784d61557d2315c73c4eb0300253fe32dd5e0e",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-DIA-07",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "a667937946930592bec1a967300ed7f9df83664c6ff9ee1f6cd3851c5c7509b1",
+          "spesifikasi_visual_source_hash": "91ba07ef59ecc4752485ae2239bb4db5e665a61e2e8ac43f82b0bfcd991b612e",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-DIA-08",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "a08610c551f7b7c2ffdb79129c39bb89b7c7bff7155fee761b867e4f2d066db5",
+          "spesifikasi_visual_source_hash": "0d63d041da53e891fd2d000262b7eac1edbf80a430fc41e77cbd55dd79e4905a",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-DIA-09",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "64c9163da79182e2768633d2213cce8ee9dd42ad3915910977cc9ab727432505",
+          "spesifikasi_visual_source_hash": "4941731f3cc7b6137e017837c36352708a758007355efb9296e0b193cd880390",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-DIA-10",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "5b6a1c2a42e513a918f96821b467af1f4fbc6268983a0c093151f0f9f29114c0",
+          "spesifikasi_visual_source_hash": "0bceacb9ac33364c66c32930f902b2b2781389f5c8a0fdbc7b6c881132214dd9",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-PGT-01",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "a637e31bffea0e2cf9cf442ae4f01b353c489ff32e6c33a6b2a50e7587d4d2f4",
+          "spesifikasi_visual_source_hash": "495c11ea09226df5abb8173dba173c22f5495880fc897fb3c7a5cd45599d5f7c",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-PGT-02",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "a64c6f687f6be49e0837f244794ba2b7d89b8ebb5322b4e536e3197b627f6639",
+          "spesifikasi_visual_source_hash": "c6234a1d7f8e8dacefc649b88b5db5da5acfb5feb0c76150839b4e1125e1f436",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-PGT-03",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "bd81661d7460cf4ad08b1e2dae7a9a617a43e56136c286f10216efd09937accf",
+          "spesifikasi_visual_source_hash": "9925d1c3cbf20291a08a58cd32f38bff6c49c559c287290022f55421385cbd4f",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-PGT-04",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "eaa1214d85fa95ef13f64a8dca12ee5b5ed0960d6d1cb057b4d633df74640ff8",
+          "spesifikasi_visual_source_hash": "2d6255a09433725fb82910fcc7c8729b32a9b15a5f97734629b64fa1297505e2",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-PGT-05",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "7a5b4153bb71b080d560c5a999077eae3913f161bb9ee06f6ffba2857eefd664",
+          "spesifikasi_visual_source_hash": "def8218f1fe76325c5a6f37d22b99cd7f0a365c0d9be91a3844a61f6df2fa4d9",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-PGT-06",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "85e43bfb319cdeb125708bb53f5147d5ab4e4b46fb78d34e27be5b3984be8473",
+          "spesifikasi_visual_source_hash": "4013329fd797747c4da8a4440df6e4a038413e2b04a0119303e88ccf0ad7a12c",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-PGT-07",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "4b2091d23979b3ff632c02a9722a7673c202ab14f1c4f4b1e1439290b0f34d19",
+          "spesifikasi_visual_source_hash": "9046b6d186cf348c09c477fc34004f7050216d81ece781f04747d3c7b1f368cc",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-PGT-08",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "f2b8b847f1993551ffd924d52c3a4652599b3dc295225c041cb50773b154a810",
+          "spesifikasi_visual_source_hash": "0ac9ef01169b0b861e02924b0af9fbecb8aa61b9d696db07ab754c3ffe5ecee2",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-PGT-09",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "804d478dc421951aa0c3526e0a5d74e3d4bbce4872db400ca5c4f49b8775b76c",
+          "spesifikasi_visual_source_hash": "675b882b834f8ab18ba4a76790fea8a6924d5d10e68a11601d482262031cd244",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-PGT-10",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "fb25c10f94fd0d48b66b9444bfd4f76664c87ed56652a5adbd82cee7e6bd4de9",
+          "spesifikasi_visual_source_hash": "f252723990ad029b69590ccbcd8201d9bac2b72ea5b094a46a8ff909b40471ef",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-PYN-01",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "cfc2d7d30bba864d9fedfe08959901d187ea0adc9c2d22e942880d6acb32efaa",
+          "spesifikasi_visual_source_hash": "9e6e126aa5826cd37f506c6c99d9a26b1269209a253ae8e549e7d22fec1bb7c1",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-PYN-02",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "8a5e734948e7be114fbf54bd0d78cf87a035f35e011a9a659644632d6568e56a",
+          "spesifikasi_visual_source_hash": "1f19b9e52684ee9e85a56ebda362fec3f76ef3b12e6fe20d455b2ce1b34fc769",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-PYN-03",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "209b9335c1495956cd6191499bda0109d48d80bf99d2ca3c82133fa6dfba635d",
+          "spesifikasi_visual_source_hash": "6bff1332aa62b6ad75069f84419dbbe78e7c2f54f616eb347eb313f8b13bcfd7",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-PYN-04",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "143660455a22f609c685366cfe12e4795438d5c32415bf0bad3f6e971ac1c37c",
+          "spesifikasi_visual_source_hash": "5f32d915c24a46a1b55bac2b04a40a6dfb8536bd286b2160ec52852c9f476732",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-PYN-05",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "be4d5aeabb60a4920807592173a317b8220ac5bb3fc4d879cf88a6c068fd25be",
+          "spesifikasi_visual_source_hash": "57dddbda14716bcda00de5f2d49953420145cc02ddc1a7c6be5a5d8a42937224",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-PYN-06",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "10f8455e415506f4d408b104a109f45dd565693e91778d562895f803a4254df6",
+          "spesifikasi_visual_source_hash": "9864d396a613c1f30115ff82d996474a73879bca9a0bd72774f5960aafbf409c",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-PYN-07",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "897ea9eb02c2ea02763f235c66e8792a8bc0684aeb18cc53bb432152626129b8",
+          "spesifikasi_visual_source_hash": "7fd13e195b7fd6d813b02fde585628100b1c07e74a1cd6ea81dd5cb85cec7d2d",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-PYN-08",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "1ff384cec6f9aac1a363d007d0cb51232d118bb3a1ddee8d341e5167f0888535",
+          "spesifikasi_visual_source_hash": "975562582f26c8b43d43988025a45bb9d1b2da4aa5566e9a3983b85dbf7aca2d",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-PYN-09",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "25d9843b4ed6e45abfcf71d197a5486ad1d88bbfc82c28ca8bf62f22729c7464",
+          "spesifikasi_visual_source_hash": "9d2409e2755f4716cedb303ba8f0c832c04981811cd139407a016a241077134f",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-PYN-10",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "d665f67daa5e4276ed581182aab954981e0b98b2609cd190209e1d8d11ebff56",
+          "spesifikasi_visual_source_hash": "df714152b6fd8cc1186fb7c089f294a059bee7b5f102e34fddc84c4bece11e86",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-CU-01",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "98ea279c8786ae9a32f98bd4bcb62b4b14aa671aa335687dc7509b81b802f07f",
+          "spesifikasi_visual_source_hash": "1e9cbbb8980142dba2e257934b1a33c2fc749ac04a5ae5cbbc846a45e535cac1",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-CU-02",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "948c31edfbb332980e47ec0d6b2f2a4933e8c86891f0cf11c5642e64b7fed9ce",
+          "spesifikasi_visual_source_hash": "f849a931eb30f6f870e6138031f783e2f03877e56b503f417d53d5b65ca20a28",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-CU-03",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "8dfc22ab6977f8d448d7939295011f7d790927a556d359f886ca8c77e118ae65",
+          "spesifikasi_visual_source_hash": "0cb329abc9308c7b1a76a78f42974d4ed43ab2d6a116082756a432bcf5bcab2b",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-CU-04",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "f6265ea53ace573991dfc75fb4ac654452952202be4b5205e14724e7325a18b4",
+          "spesifikasi_visual_source_hash": "7de36efa59561371255826133377f0e5daf03d26c683d70e55db9be4c96d28e5",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-CU-05",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "20c7019d20c6050a7d950b4c666bef4274c98c3ef167b8aa1d294a2038894e13",
+          "spesifikasi_visual_source_hash": "ef2ffaa0baff8c9f9b23f301c1d5095e5cdbf2fa8492912e6d77a4f929f11eef",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-CU-06",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "a6ea2199a12859768db5534ab2e83d69c909c0c1cf5bbde116c103dab67ab141",
+          "spesifikasi_visual_source_hash": "12dfe39a8f3c2e50af8945e913e3af32c5f453547ccf3dd882db6fb5a6d1fbe4",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-CU-07",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "5bd703feba44024096ae2b2ab34f8f74b997d02075fa766a9006ed1a9b58c327",
+          "spesifikasi_visual_source_hash": "28ab1b36f5cdc2a2fd3e2c7d60403f4fdc8eecfcf98624dbec387e04e12164f9",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-CU-08",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "0571b7dcf453eb39effc1435d494e27bca75a976f021d9daa2df424e434ada12",
+          "spesifikasi_visual_source_hash": "2967245522218861bb92ce9b475c5da926036e03824ec2e70a77264ab4c45ed4",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-CU-09",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "47638a5c5de1ef84eac2186b795a377144a9d7ad780df963f22d15e737f2ebe1",
+          "spesifikasi_visual_source_hash": "708022230ceb30e7a0949730b76274bd7f864b5f43df83a19e6167b5c16e2d17",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-G.1-KM01-I02-CU-10",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "106a3ff1307105c0f744c759e4fda0cc667e37c01af80565d34f3abaf56ea5e1",
+          "spesifikasi_visual_source_hash": "8d3d20739bf14470a07321bc12e4317c49160bd167586658d80481a5d413a57c",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        }
+      ]
+    },
+    {
+      "indikator_id": "IDR-MTK-B-K4-P.3-KM01-I01",
+      "soal_file": "soal/IDR-MTK-B-K4-P.3-KM01-I01.json",
+      "total_soal": 40,
+      "jumlah_svg_diharapkan": 40,
+      "jenis_counts": {
+        "CU": 10,
+        "DIA": 10,
+        "PGT": 10,
+        "PYN": 10
+      },
+      "soal": [
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-DIA-01",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "df4976a90c6a8f91cde649e77435ffc590882d7ae0fb761e991ede4cef1a058a",
+          "spesifikasi_visual_source_hash": "994df833609460cbe3e4f623f82a7493ed7f3a916feeaf212abb0061e287640d",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-DIA-02",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "aebf9ef2019bdb796c1cd669cfcd6e3db99547c635cf4c1e95710aafc4b06391",
+          "spesifikasi_visual_source_hash": "bcdd859ced00e6ebbadbe418545089c47c083b008a645d3b92d76771da5fd83b",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-DIA-03",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "d7e7f302337b363b9473b74457362150ac446de61b37e36eb1d81f6f5362fb50",
+          "spesifikasi_visual_source_hash": "96e1818f8da9f36e2b5b87a328634e19fb16aadc5de2ed66f5c567cd1ade3c6a",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-DIA-04",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "c9fe4baac97e1b9f44ec60fbd74c2d8f1441e6399d9728f038b48d10f0117569",
+          "spesifikasi_visual_source_hash": "4434c2fdb0d4c6c08992f8fe5cc7bba9370a187e67307aca83dc7f12345d6833",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-DIA-05",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "0ba73771e69907babe67b9e784ca37cd1fa13892e1d9f2c8552639bef4d438dd",
+          "spesifikasi_visual_source_hash": "f78698ca5cc61079968f5e548c0b6d20e76edd06c1763b6c3a089f2ee3602cfe",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-DIA-06",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "70d1f48f2aca5afbf6903bd1f03e447ff0f9af6851f42fd11df1dd91d36a1686",
+          "spesifikasi_visual_source_hash": "23552eecd5d361199939b4b63488423cd4c2a27cf1884d75e4d00faa033b6b4c",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-DIA-07",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "c90fb59e1f1703c211be5305d2b4d30c4fd1ae195c5671f0c7321c530c2a8e90",
+          "spesifikasi_visual_source_hash": "74a5f31ec603ec32526a61fea1bf23aacd9f458538763c08cc55e2f7db037892",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-DIA-08",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "276e4943669a0e66322b21a8c3a173672fa3bde8d2583e7b03581f4fbfbbd470",
+          "spesifikasi_visual_source_hash": "3721e4759c27fb529e13d7d375132ed8de0177372d001bdd2d3e318880aa6ea5",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-DIA-09",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "2beaf141c270af99426554a1fac4749a6067b4fa7f2f5dbcc9d25e59782fad06",
+          "spesifikasi_visual_source_hash": "b2d103b570e3ad6787987545634390753e1a9b3e3d33ea9c747add40a88e621e",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-DIA-10",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "a16b5b142b893e40be8360ba426e73b7af675f189443b6cbf3dbe7ea2ddc76cf",
+          "spesifikasi_visual_source_hash": "04ac1e70ed2c7004fc462af7840bd9e465bc6475fba95b491307ae756b97ef7f",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-PGT-01",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "e19d84a5d4f0d902b6d6bd399d13e7ecd4443a11eb1487d967d5dc4f3e144827",
+          "spesifikasi_visual_source_hash": "3b67edc9cbb60404815b3462bec34f9a4078bb2a4a77148492a98981fb14004f",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-PGT-02",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "16812d671eafd11f3ad82cf3f6e75f6bc6ff4f59fac3653c60e9aae46764fe8c",
+          "spesifikasi_visual_source_hash": "bb3b54a9d41a52e1160a96ae0fbdcd9428417bef6d595706f64bd8362ce653eb",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-PGT-03",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "af504f9a496d6b10b68fec37c8f2beb6c95c9af9f99132a438224888a174a574",
+          "spesifikasi_visual_source_hash": "6eb114d3061452b10535b93c9050426a2640c1b0bb33c1411dba8af7c2a27cb1",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-PGT-04",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "a223ac0a40f5c3161a6b3a13fc5c6e1249c0d9ff65232c4296b63573a00e7569",
+          "spesifikasi_visual_source_hash": "34e2e4acff4dd77dae0e3163c2e10551a47a2dc66bc83759045641400cc43ffe",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-PGT-05",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "67c966ca879875dcb976730b36cd8d3aedbacbca157080a4999f5189ddcb6ceb",
+          "spesifikasi_visual_source_hash": "704114e8b1136a8794906f76432ea77fe3125464d2dcf13b48608ffe4d1981db",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-PGT-06",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "081f1e90543de972b6dd5631479ebe9e1bd18c5591ca665709e33ef63ea766b0",
+          "spesifikasi_visual_source_hash": "0387d822a24abaa42b3ea4b300ae78e957e8ccdb729bf993ac13c7bb91116e88",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-PGT-07",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "3eea0dd225639d3fce7b147107d659c10649b4420999039d12cabc8225cf9b6b",
+          "spesifikasi_visual_source_hash": "7970a12748932d72da4feb0bb4be3d8f84750d4ddfba4e5f65ef23567ba1c82a",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-PGT-08",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "a9ee29277074173c59a2be63be41ab56a81db89a8a978d524d876a85dbcaf71c",
+          "spesifikasi_visual_source_hash": "3ba6c464edb905e373195557a99e0168af9c5e814824bb9e2d9b18cada296e32",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-PGT-09",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "03fe82ea374679edfdea807866369af806f0a5208382b6ce6602fb4236f38dfc",
+          "spesifikasi_visual_source_hash": "13b2368178c3252d07c1e255352419495a55bf6e66c50c5eb008e15e2aa9b6a1",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-PGT-10",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "6e8490d1b3bd436561e9a0549aad820f57cb7657f6d728e5629e5c1ec86226c7",
+          "spesifikasi_visual_source_hash": "0ef5efe209e3e1699dd53dd6571b972f53046a2c2a1d416d265316864142a1f5",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-PYN-01",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "77b20d2183e67568a62fcb16ee266159fe4d8b58ab15dcb7650637d964b03905",
+          "spesifikasi_visual_source_hash": "c35f6ca5887ce086bcdfd1d10f6a03800539a760f50fb9daf8d14a82137997ef",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-PYN-02",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "eb6c6cfcbe1e40a1ab1f63a49c1fa3ada18feb271eac27499b0b7b5e09ed89f6",
+          "spesifikasi_visual_source_hash": "f3cd137a1b5d654cdec39d984ad23cb0617d96e7fb2a895a4267f69e50a63ea5",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-PYN-03",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "c4beb9ff175f38e75f614d6bea0fdb860d67252d3f31ac1bbf4b931920f9bec7",
+          "spesifikasi_visual_source_hash": "3f77f97e3f3320367f89fe49a033bb8006fa17bf80bdbb156b5e27a51078b1c7",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-PYN-04",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "53ffceb69cb31257b6f0cdb37b08d12b2ff36d4021ecdbc42e9a3bf44e9a1d95",
+          "spesifikasi_visual_source_hash": "fc676981befb45623fcfc6ed0b21e2792621f64c3066ce7f4093905a3989bb54",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-PYN-05",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "21773897d3fc33a3e5cd524bdb636aa7e732a303beb916bf56a11190363ab1a8",
+          "spesifikasi_visual_source_hash": "a99e2b6fc1e89ca8d38217cf844b34ab388b157e374eea2642bb7eea2626f4a3",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-PYN-06",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "5094941af3aaf4ef1ae35cd520121209df3c7aeeb7060f8d821590085ba0953d",
+          "spesifikasi_visual_source_hash": "8a726a76ff3567fd88908b03159e2e7b5f33374929e25f6b32ec8d0ace23095a",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-PYN-07",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "32f084a331a2f9930e6eb47aee8073b1acb66ffabe55c46a256f9bf0a0cac07d",
+          "spesifikasi_visual_source_hash": "f3e82c276b6af126be0ca99a10b94caac9babbec12092b7fab8528b86bf52cb0",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-PYN-08",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "f8a45bd8e56b4b9584539710b08185878f81ba46d479e6b64c75b8bac9579229",
+          "spesifikasi_visual_source_hash": "7fc6e1e9928ed405b092e3faafeb01bc572953c1470397e336b1cd16ed1f6843",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-PYN-09",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "6a3f4905422e999c31f9778057165f56b67f802339571912cf7f822bbb675cf4",
+          "spesifikasi_visual_source_hash": "eb90818b77ec8a0c6c29d32dbf9206eb1d050e4b56895798cf34ab288e1fc31f",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-PYN-10",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "33425acd6fa910ae0c14abb8c8952936b11b2f2d5f4381b95a9c70b992c90313",
+          "spesifikasi_visual_source_hash": "602107be131afe46a4382436b133dfb035899b38bad4cbf951f1ab8f8d5ed1b0",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-CU-01",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "ae3f3722e31525be2389369e5fd5b289c7163dc91206840128353e12693ab14a",
+          "spesifikasi_visual_source_hash": "66d8ca19ca720738985523c0eb4cfeb8dce26f8c576c10f9f62a5efa127acf31",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-CU-02",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "f7e5a0cf3b0d83dfc54d17c1a799a41738005ba8db7e4a7673227dcd0aef26c2",
+          "spesifikasi_visual_source_hash": "b6ff86839146d93f8c3a855ae42bbeac647db2b8cd59f53c655ace3cb56820e0",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-CU-03",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "5e38a35fd49c199c439e66f645f29228cf6091098a9104f57570afd56615c912",
+          "spesifikasi_visual_source_hash": "c2bc50de4567bab0f47127061666b01fa2a7e78c8d5301fe7b4b2b37d45b3e00",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-CU-04",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "748eae09224d981438aff3b5a51938197fd803a8899270a969f63d82474b56a2",
+          "spesifikasi_visual_source_hash": "4aa9c46987e85e00c3f59cf388bb381866494295fd9d525475e1f235940d9c3b",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-CU-05",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "d1991f526e5a0e4775629930480d3d57fd025b3888201bb93fb7dd3d8363a40f",
+          "spesifikasi_visual_source_hash": "6620362e1a008580df3cf2da9b90305ed7895b4da5a28a51f3f379391e15728a",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-CU-06",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "1041468c1dee0652b4d9e8de170ec02d559ba8be5f7e72df1b0d97723ba3e613",
+          "spesifikasi_visual_source_hash": "d9aec19bc3ebeb816e18487b043e2893e1d564c27919a5590df99ba6d1bec462",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-CU-07",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "09142682006e4560f3a0a88b588acb18899b4ff4b73ad3caf8b49a54d0e18a48",
+          "spesifikasi_visual_source_hash": "af7a4aa0ce2e93c612f33534a113778ac90be5aaaef190ff2129619f496c74f4",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-CU-08",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "fcc1b157c644a2872078456cea9d88407eae4af24d7819dc301f313695719c7d",
+          "spesifikasi_visual_source_hash": "ddadb5431da4fcbe5c926a32cecb3352955b8e36781d833af13f05348d7a2cc6",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-CU-09",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "f79e3e2ba4d8996f631cc5dc720720243fb45e0928493efa976fdad09e447ed2",
+          "spesifikasi_visual_source_hash": "6cfa19225fccfa70d0d227a7a582b8a9fdcbb1df01dd33ccdad7b971b75118eb",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-B-K4-P.3-KM01-I01-CU-10",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "efc26240ea0c6a264244b792123b0046a245384394772c2a54a86fb587921630",
+          "spesifikasi_visual_source_hash": "94e111e22c77c4e2e38e7ccad569d955913b2596632a20d60f060eb721ce581a",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        }
+      ]
+    },
+    {
+      "indikator_id": "IDR-MTK-C-K5-B.1-KM01-I01",
+      "soal_file": "soal/IDR-MTK-C-K5-B.1-KM01-I01.json",
+      "total_soal": 40,
+      "jumlah_svg_diharapkan": 40,
+      "jenis_counts": {
+        "CU": 10,
+        "DIA": 10,
+        "PGT": 10,
+        "PYN": 10
+      },
+      "soal": [
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-DIA-01",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "2d4b4ad991417dc2593c1b760f8ddf50e22ac7988ad5fc2a9ec4cc82105af4a5",
+          "spesifikasi_visual_source_hash": "fa6d14209b42c3f8ed90a495491e2d16b4e04364e2d4bc5f10430ed6f7156e7e",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-DIA-02",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "1fb29b1cf9cf83d0d044eae10bef04a100474cd32e5f09716f46c4f502ea9c25",
+          "spesifikasi_visual_source_hash": "d153984238852c9a29c5251089baf51bb1be566ad1c4a4e4db843028baa98176",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-DIA-03",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "5018af57f987eb5c0876ab409265fbf7dc877f1fcf03278ed08ba986ec9eff53",
+          "spesifikasi_visual_source_hash": "d4559af3a7ee9263fbf9dfba57605d5bdfbfa7a8a84753e14b65a3c6613f89d1",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-DIA-04",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "353dddb7c3424e7c2d57234ebe5ea89a0479e38e1dcace00c1b17e437528b1aa",
+          "spesifikasi_visual_source_hash": "05514178d8ed2e77cc4df0f6c350dca699765d198bd298d9fe5f76c1e9b2e26c",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-DIA-05",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "bf78f38f0c4ca6060fe9cbb567154637210f3bc02dc537262273588f97ba84d3",
+          "spesifikasi_visual_source_hash": "1a52ce9930adb1a5dd09e7093c60e541dee923e6b1887519aa13f9e59c075284",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-DIA-06",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "697af452f8bdb44f3b45fad9c3bc368d0cf12669aaba439c35015c7a02713ef6",
+          "spesifikasi_visual_source_hash": "1a920f43cecbf65642f84545d08a5fc68e5fbcecfa5c24a65933da7a873d6351",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-DIA-07",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "55ab7ec24ece4f31295797700f40f880f9378795b34031130e796c7db8784599",
+          "spesifikasi_visual_source_hash": "e41436bc907de6f1d02777f6febd9e1231ca133317d3e3057129ae74e46e2127",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-DIA-08",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "825698f66a3813d05f524242feec0a3f63b7ff152511133d95b080b7f2897875",
+          "spesifikasi_visual_source_hash": "42c5e94d2414118085dd9e53a45ef604076e325014d70d8ac3f4a659072c6648",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-DIA-09",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "50321e094869831dfb4024d0836a54c70ab19282398cbe7fa7e0fa03af5b1def",
+          "spesifikasi_visual_source_hash": "97d453e6f269ff7c3a3e97d4d9263f2ae5c10b114dc570f31c048e1e1f1a170e",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-DIA-10",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "9b8d8e1b25f419e0237ce34135d661783a6a96dc114b94fc894cc83fcaafa4cf",
+          "spesifikasi_visual_source_hash": "cee2ab9e415443a1329c03b3c5ed524eadd8540dd4eaaece0d6af2f1f0213d01",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-PGT-01",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "e16ba083aa1eedde4a1bb6ed92e0a89a2bb0d6d9ff491385127c769ce5461bc4",
+          "spesifikasi_visual_source_hash": "b50dd2c98c742693a13becaca088edf22efd1aa34a239ef9dab503d0b785ad5d",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-PGT-02",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "708afb893cddb5509a52291d42dcb850f5dae2d650c80e8d0da8e1365666a0f4",
+          "spesifikasi_visual_source_hash": "2d7669816d7ca0b9f370d4465a8bd8ef4d0a4cb5ba362a972f7bf9329f187d5f",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-PGT-03",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "2c05d68c224a04067fdbf570f4fcf53f858dd00740a03f27a847ab2f9f28871c",
+          "spesifikasi_visual_source_hash": "0b282ce4fdda03d1d979bd4e3cf53054f2e7f2dcd0922f4fce4e5ad8f22b7970",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-PGT-04",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "eb5d013e6557e689500750d8c998a0bd2544185fd9aa5bdf05f6219490dcb8a0",
+          "spesifikasi_visual_source_hash": "53a14bc5985aa91362a7a1bf8da99c8671bc7d672ac9ce40f6212d2514d3854e",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-PGT-05",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "52a14fbb4f0f6c9167de7a34d711f6808e3e65f74a4b22d7b7d2de1cd6ee78a1",
+          "spesifikasi_visual_source_hash": "568d7aeb4c3f63cb5590d5ceebc6979c591817738aaaf2e1bcdd376879149597",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-PGT-06",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "3093df4996abfa394f5e9a33a80289ce70a053d37a0834d711dfc599b2e4e704",
+          "spesifikasi_visual_source_hash": "c76bdc269412a437346a91bfbcb97b58ac72411b5faddd3e479be9784978f1ca",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-PGT-07",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "da99b4f0655fb7c00efc83e2e961528fc6bf061db3a5170e4a1923104dfd9c2b",
+          "spesifikasi_visual_source_hash": "53b0657296943220002a3829b4bb53b9978a34748c958c97bb1bdaff68e3e00e",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-PGT-08",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "c99d27502ce6694fbc2364375640feb2b17c62ec3010e8f177ea160156ac029f",
+          "spesifikasi_visual_source_hash": "1d7693428c823ec92ab3cd376f622b86a999ebc5875d475453bd8d096a4b5130",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-PGT-09",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "ab52e909db0a2cd2e10bae676088ef302aaf61e30a66237d1fc6a741115fcf72",
+          "spesifikasi_visual_source_hash": "e6a34e7742a290a9eb8fc8c08adc95d2803a06a08c12e978bc9def3e16c90b8f",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-PGT-10",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "22dced624023e4e733c0ec4dcd50a76c38138b85b902b3066ea9567025bf7cae",
+          "spesifikasi_visual_source_hash": "ccd13abe39a419b9856cc2e1d26e46590295c97d7d450925954b4065ffd97fc6",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-PYN-01",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "9544b6c10e5d581f8b8aa1856cd5b3091356c094459dcbac9696fecc7ce6c8c2",
+          "spesifikasi_visual_source_hash": "f94245dcf050b15047f3f5c6d3e4066c6f62a1e4fb237cbaf843b8f4899e8553",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-PYN-02",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "2b266d88753f4385a0bb29cf9724c7097672a39ca8ab07e2b4cf5b3a9a41e5cc",
+          "spesifikasi_visual_source_hash": "b73466d6bc7ca6041ad7832fc0b6d8773ef79f405a841760d1818d1aee8f35e6",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-PYN-03",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "743d902ced84f84dcb9040398691e53402ec34d795556dbf4109e4ffdfe9bf2a",
+          "spesifikasi_visual_source_hash": "5e42b02308993a42b6be8f9390fbffc2117ffb18f6c5439767f4eb37f762f106",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-PYN-04",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "8bf2b38c479af0ad49a4612f984b5acf795a2c5a12ca166b0884ec74b629cd59",
+          "spesifikasi_visual_source_hash": "82ade2c2fc7c39db68e00e49125c098a608926bb32950bd7a341935cca7a0c00",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-PYN-05",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "710c961c16bb9fc72c54c8f53b4d70ad925a649597197f20c89678090d13e485",
+          "spesifikasi_visual_source_hash": "7445bc42a9c679be5a5e0b7ab65ab42167f0cc059e33fed178f8d423df36b3bd",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-PYN-06",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "16bf1fac293577e499d031da8638e80c7f676ebef7e86177b9e7404f2020ae49",
+          "spesifikasi_visual_source_hash": "8172fe23edc7aca7300494e6561ad9adaf63dbfef26bd87560b698bb2c9624a1",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-PYN-07",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "dec97ec53590d7976dec850e7f8b1ab6c23b7536ce6bcc3946a4a02127d3e2a5",
+          "spesifikasi_visual_source_hash": "e342ec37556bd195cb6339892a983c9248f3044b8803d6c144550d111c47c4f9",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-PYN-08",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "e81098af7899919e5cf45346bb2f1ee94f1f4f15ceab0f91517f101d2206211a",
+          "spesifikasi_visual_source_hash": "55e3aeeb5a3cfc1da11cad05d621ba9866ae0c5a6865dcc9111358b3d2a5b46f",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-PYN-09",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "bab3369f64a44107b7906fc18df4d1a1610cf518dedacd10cde9376ff3cca078",
+          "spesifikasi_visual_source_hash": "4b9b137da0f4c1d2d9324e6500f428aa8a9b10d2d66555902bcd71fe30d1556f",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-PYN-10",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "60041ff37a27b98ae17e0bc102fb3cc237415f5c78409f171fc920476ee8504b",
+          "spesifikasi_visual_source_hash": "5a3be8ff41f1488f7f7f50e3e7d27e2be885f8036293aea7a146669226be98d8",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-CU-01",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "ef86ec2b37d307cfac602769f6907aa3d40f2ae3e076e8fa3ebb982ab94b32fc",
+          "spesifikasi_visual_source_hash": "51fea8e845d283ac0d05debc3038bba71cbb4c054572d941e71cba7a30ffb1cb",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-CU-02",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "22b0336db889d406ae6a6fcb49acedd91f86867f7b7a07023908c6724f0e6f83",
+          "spesifikasi_visual_source_hash": "4c08e6b2a279391946be9cece37e5880b78cb6d2533d79f28a7ee46d91c32a53",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-CU-03",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "0ce659cabcb24d212cec6afe574bcc8df9775199f48c631b145f45aeed80c918",
+          "spesifikasi_visual_source_hash": "e2344455645ce258f36be8391ededff1103ad2fac45711238b343bbca915652e",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-CU-04",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "1c3d92e95bcdde9bc3cc08abd94d908e4f224e0b1a242c66ff415540a876b98f",
+          "spesifikasi_visual_source_hash": "d995069503a1def991a90b114af4ee5544cbf2fb626f97df6e3bc84ec53f8bc1",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-CU-05",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "a3ecabda5b5683d835bb5d292441fb1a359a9b5c2607d73257ebadfd3c2732b6",
+          "spesifikasi_visual_source_hash": "8eb675c08d554f606bd66d438767ce301c61a946151c314b680253fcb103e40c",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-CU-06",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "e5937d2b0aaa7f2e64c5b2204a908c3048da8e1d03cee507c43c27b0c60698ab",
+          "spesifikasi_visual_source_hash": "25a5dc0d3cff54b3d4093a3176bd47bba0b635ae9247fb9dc01835ae986df65f",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-CU-07",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "76dd2b80a4998dbebc9882e65d453be1cea3e5ae7adec3f4ebfa581506690006",
+          "spesifikasi_visual_source_hash": "797e41872b836011ff63db88d45dea676a2a3e4a0485608d4ba211cbf0344d75",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-CU-08",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "5ee2c4b5954b293ee742fabf56e43e96158d6eecfcd31281af1dab804a67ddc3",
+          "spesifikasi_visual_source_hash": "e07e8998ab6e135d665ca431603ae59ec4e18da49462107fa715fe38ebef06ca",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-CU-09",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "6224d2efe9c41e9856a2803a092a029b8dd6d830af12afce731bb1177edd5428",
+          "spesifikasi_visual_source_hash": "4a1a3704e6b260c1440fe3e98a7e644d2fb0f1fa6cde4557dfc9262de5ed2977",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM01-I01-CU-10",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "9464933538ebcea875b4d7ac51f99a8232cf95dcca7dd2aa30b7c5ef31db3359",
+          "spesifikasi_visual_source_hash": "3b457476ba44e009241576eee06bb5510603219f281417443f49730bde0b5095",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        }
+      ]
+    },
+    {
+      "indikator_id": "IDR-MTK-C-K5-B.1-KM02-I01",
+      "soal_file": "soal/IDR-MTK-C-K5-B.1-KM02-I01.json",
+      "total_soal": 40,
+      "jumlah_svg_diharapkan": 40,
+      "jenis_counts": {
+        "CU": 10,
+        "DIA": 10,
+        "PGT": 10,
+        "PYN": 10
+      },
+      "soal": [
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-DIA-01",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "e66daa241ae4576e1c70b5d953d034e8d1f22ab6a6bff9e5142b36f9e2bc2dd7",
+          "spesifikasi_visual_source_hash": "513e7c0cc12a18c46d5d9a35dce245dee49e9272891d79ac52e51d09e40ed6c6",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-DIA-02",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "aa96987a7074f9be7e7db945a5233907fb42bb278a86489200da2961c73187c8",
+          "spesifikasi_visual_source_hash": "fc4997fe203b83324997403d0c1b9b2b16342b62daf8d7c4fb31e292d62fadbe",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-DIA-03",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "79740bcb9092e7d12f13d66578db3cb16035c4fb3b06025a6518df1f57cf29f6",
+          "spesifikasi_visual_source_hash": "4c8aa68291f9850a81263246369aa2d3d3aa727b35a7cafac4d354a12cb43588",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-DIA-04",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "2e58355f209a962619eb789fda60010ff6e8443dc9e9d323661195f9bc82e426",
+          "spesifikasi_visual_source_hash": "afd1d320ccc632d651def8af962894b5dc14c47fbb331f2a597acc5f4fd2f14a",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-DIA-05",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "7fdb1220d03601cd16f7adb3e0747016956d8caa37b07ed0b5382071d545629f",
+          "spesifikasi_visual_source_hash": "1813c67292948570a8aeb2eca15dcca5ea70d42ce3becc3836c3c0505487171c",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-DIA-06",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "6ecdeb70512d569eacbe85d84edc7c8991111904037925b1b04ac1375399e2f7",
+          "spesifikasi_visual_source_hash": "6d3d784dcf14e0fde0ca4065b6236d562dcc286ed66649da76546ade04e747e7",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-DIA-07",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "df3c25ce5aa8b2f87cf2d81584d638993fad8365bfcf8492a08ed80856d330a1",
+          "spesifikasi_visual_source_hash": "135608c801900b254d48340be04e5dd8568a34000f4bead5e39f4162140abbe4",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-DIA-08",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "aa14980bc107860f979087455fc0a79a9ce0ddd409bc9ea1e90125d3f0448d5a",
+          "spesifikasi_visual_source_hash": "d658878811c21b5862f5e47e3cba3f902dae78c98333315f7120f62377bc1ace",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-DIA-09",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "c0fb46c6d5e86c94e7a1cedb943a4923052506f72b0a741e750883154765a380",
+          "spesifikasi_visual_source_hash": "0c34db625d5894ea38b2d85036867d7b6c24a496a39060bfb2f2bd9aa0f25758",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-DIA-10",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "a27bd51a8bb2b21cbff19fb9e599b651e0b12ed5e278de38941b34c5f02a7eb2",
+          "spesifikasi_visual_source_hash": "14e3d3d510035c149cec08d1b5c98db41a4865cee9712befbd239e4c47aeed5d",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-PGT-01",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "7e1bc492c1b77823794a53e53301bf49ed40fcf516295a795635c54140fccfff",
+          "spesifikasi_visual_source_hash": "28a3b362f97693720e1176c2dc8f9a55129dd768d6c15f1e6c6cffff61067105",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-PGT-02",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "f6d3a18b3a5b00b5d7f91131be925613223a33772c9441c9d7240964b2dd8945",
+          "spesifikasi_visual_source_hash": "0d0327bfff30e594814b48e3ca945f021722587b92b60b153633230e759746ca",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-PGT-03",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "0f6e89cde3e3958151a6cb71c616ee013cc101d6ebad2f6fbbabab8bf204b24a",
+          "spesifikasi_visual_source_hash": "ca4bd1cd5a9cfd532fcad9ce4a4c90d1960cf741e10b9191221f9b165c6134b6",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-PGT-04",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "9665dab988914ac405162bf76eb6ff40d6cfa868ce80f88c039117b09a64204b",
+          "spesifikasi_visual_source_hash": "92804281d7afbaad7afdee6db0a3cc5529b86aac2b62b77578b79f926c4b4ec5",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-PGT-05",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "a46ee99ff3a201025fc30fcec6e8b64ad9d8c325ae4e7e0d73569ad57d612b0c",
+          "spesifikasi_visual_source_hash": "bb141cec3c8be44594d56262b00e43f1de25131c708621e7e864ddcad83f104a",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-PGT-06",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "4f6242f8bf586cf186b439477b1906dc420d6a8124a48bc91554e24ca3ad0c64",
+          "spesifikasi_visual_source_hash": "41282cb2d9abd83b8e48be2335881b2cea1d6fa3000a52c7b63559b168b47a42",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-PGT-07",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "c9f275343a4b9333d82436b587749712298c75955a4f065bcedf1268febdf64a",
+          "spesifikasi_visual_source_hash": "3b09de8549448e450d13267a21f22345e218349f1491363b6278ab1cd0f736cc",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-PGT-08",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "782e43a31a4ff897e1739f312d2f4567b90f2330a078fd297adf079f4411a554",
+          "spesifikasi_visual_source_hash": "6a26943612c0680621baa59984e3d24538636cb550cde26fe6b2e730aa96cd84",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-PGT-09",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "1ba845aca849eee99d4d47d66b7c1a2735c1e6a9c9e38cc00bade2ae6b559404",
+          "spesifikasi_visual_source_hash": "f43380288bc9a1732d4682386f829f4a9c1e0407e5344637c57edc7fc02efe7c",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-PGT-10",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "899b017b9610f76971e3a9696b280355e18a831ddd6265b3b69d84a6f7643dc7",
+          "spesifikasi_visual_source_hash": "cfc337b1a8beaef0f7e5912673a4e4434f71addfd9f84e84fdb65c81bdb26d20",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-PYN-01",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "233c111276b3b1521140c363fea61f62f86f8aaf5760f02c605c4aee5671f9c0",
+          "spesifikasi_visual_source_hash": "22a64724f3aefaff5a540040fe4ebf944e027fc40290a8fa089086a9681ce049",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-PYN-02",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "2dfb81b2237071ddfe4db96c87ca68e85529add27935a98b0eea25d1df8e367f",
+          "spesifikasi_visual_source_hash": "5f71ae3fb6c586365cdc0833c7ac79af005618bcbc14b2d82229ad775a825fc9",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-PYN-03",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "b16f422f59da1d0a35177c3b4fa33d78f91278dafbf580531fbc72bced1e72b7",
+          "spesifikasi_visual_source_hash": "d366cb7f212edd4dee706db9a824ba25028918b56e57d7c1267eb5d2ed18556f",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-PYN-04",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "b40012e58d22bf207de6747e46070702ca6b4d9c0e0e2a02fb4617da21603bf3",
+          "spesifikasi_visual_source_hash": "20007e06fd48aa3a49fc6952036ac8839d024a00d7314e9e544647f1d20836c8",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-PYN-05",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "d1cd38ea188c44ddb25cae270cc73b626de0d72a3cbdd55a85651afc2dda6f9c",
+          "spesifikasi_visual_source_hash": "4c0704b14223575a9a245a4e9ec792ff9b53c69170b8154e1f7dced7a62218c6",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-PYN-06",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "68c4a5e63dbb346e80ab38b785b5b38c93dc0d080f89992182c10cd7c9cf9d92",
+          "spesifikasi_visual_source_hash": "f15ee3736dc74b32e89ed739b7ba57ba64a84dfd673f103ab8bf45a34fe749db",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-PYN-07",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "4497e4379b894060d99f37246b9f2708aa52b07414d673e53feea2662335b3dd",
+          "spesifikasi_visual_source_hash": "00841ebd8ae4d44b4c6a896e5d634ed0a473a5df9634345a897e692ce45c9a7f",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-PYN-08",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "b15d232a13d5e5205803dc21997db63aa7c7a8daede636b8cb3b106a899af28f",
+          "spesifikasi_visual_source_hash": "1d188693b5df7d10b27e526bbefd17290aa72f2d8d3e701bcbec62009a0716d1",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-PYN-09",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "7c8248ce8ec8fa55b4058177a79f6d55d9596593e2ca33fe25d4d5c76241b7d3",
+          "spesifikasi_visual_source_hash": "d12ace202be918247e230ac6751059aa490f131c1336a9f65d8954b176482bd8",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-PYN-10",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "7863017c97214dd5f3b1e8b260a23ed28512def86e6340861dbe83429de1d24e",
+          "spesifikasi_visual_source_hash": "0f033385b2d2afea31493b7016867e6c822a8653597d41fc783516d862aa6ecb",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-CU-01",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "8301292d39a19e388478819e986e2459b2d66da02abc2747cd09449477ea8ac0",
+          "spesifikasi_visual_source_hash": "ff095e6480070c54850ba44cdd803f1bce0577dfe3da3d88e17c1d78e5595c21",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-CU-02",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "d9bc66236995931a9151dbec0d144a0a0ca677874ae3e4f7365d3767d14ceb06",
+          "spesifikasi_visual_source_hash": "517035dea0097f553f87ac95b9d18a9d370c8f611c78554920174fde3487faec",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-CU-03",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "915f3533524aa0714cddbb84fc6d78caa337246c89de02e7d93234a61257c577",
+          "spesifikasi_visual_source_hash": "95b5ba8746d5a86bdae1f809ce63c2a83d4e0f6b7fb1e2c57926d29b806386ad",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-CU-04",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "4c5f0c65a415f8f457cb2d641c009223d2fa1de5c15528b9a7ce193ba41a3660",
+          "spesifikasi_visual_source_hash": "781f4511352805269e94e1462d69db3bcfa284e205a1dc545d732e5699b81c51",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-CU-05",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "a9fa8b9b26e8d070b2f7d118706d5cad8fd0bd37dd0c88a6a835c53bc308e1ea",
+          "spesifikasi_visual_source_hash": "bea4c1f8cc9433dc15b750d676f9ee188f94b676e441f226555de46d5b9c6a9c",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-CU-06",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "0b14ba1ed1a2e552ac0e8b2e9c43db8653e56ffe41955846ad1cf224a135f7e9",
+          "spesifikasi_visual_source_hash": "1d4908482040f7fc6e1972ed0bc9642da08c95d96d60532f9252d84b5f689769",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-CU-07",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "fd19a2d09224492ee1a2442176678acb591ce0f90f01f221b95c97c202ed09cf",
+          "spesifikasi_visual_source_hash": "ce1d34c85cf3ca99d5c8a07e7d1d992459cf814f4d88eef096c1c6570f0d9784",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-CU-08",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "0c26817006481170419fc13c653bfcc0ceb51747768066c6780f95a3ac99cba8",
+          "spesifikasi_visual_source_hash": "bb1c95d5c8127bd04f422ee9268995a353edfefcaa60f319b295968f5b82e355",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-CU-09",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "283095bbe3133ff75b580b2c23195664d2bc91cbe4c713a3205c76b7c610c1af",
+          "spesifikasi_visual_source_hash": "c68f215964b4d6ba8758605ccaf0523bf1d36913136bee0ea7b1c775b0a160e4",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.1-KM02-I01-CU-10",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "d1c35f869ea86770d887702ec6c090172d9c4226cedfe4e0e7a858e32af79247",
+          "spesifikasi_visual_source_hash": "6e8b1bcfca0e280c0452bab2a2ceca28c2197c0bc727c56dc2bf4c7d143eac2c",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        }
+      ]
+    },
+    {
+      "indikator_id": "IDR-MTK-C-K5-B.11-KM03-I01",
+      "soal_file": "soal/IDR-MTK-C-K5-B.11-KM03-I01.json",
+      "total_soal": 40,
+      "jumlah_svg_diharapkan": 40,
+      "jenis_counts": {
+        "CU": 10,
+        "DIA": 10,
+        "PGT": 10,
+        "PYN": 10
+      },
+      "soal": [
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-DIA-01",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "6034cbf316565a95785611d6a2763bb991f66ee7e0df9913a94b4345b47ed5d4",
+          "spesifikasi_visual_source_hash": "85bb61dae494d2e72123953e29d404f8f1316514bd09774003ca7f1ad47c36dc",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-DIA-02",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "9752d84d7a859231123b74095e806cd6372ab39d2b4be6882bc0e512b323e157",
+          "spesifikasi_visual_source_hash": "8709bf93bd42649f00b0ecb0cccd1d4bbaf69f17c835c5904374ef98a6b169ad",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-DIA-03",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "2625cd1411ef3e2fda404af37b5b343fcedf5bdc51a391075d6307788f0afd38",
+          "spesifikasi_visual_source_hash": "45635b6ddca4497c9ca693ad7b41fc45e17615515ed8792edc92209424550e02",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-DIA-04",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "995628f4ac9938131f22cecfb40e46bf15f2f052108d584eafe328264235a241",
+          "spesifikasi_visual_source_hash": "84014ff5eeb44f882d95f70de788be0e5e6d2ed72d9ec66b01372f0325f4abb5",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-DIA-05",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "81171debca522cae9ea1ff68e983c1c5fa2f078856cbddc4ced5b528b3ae3e51",
+          "spesifikasi_visual_source_hash": "903ee05050c71970c3010a19c8dd44b5d8e7c6a552426fff75d40c6efd099e06",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-DIA-06",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "f2b09ea223e168ab7dc0274e0f9a52be44d2e6c958b42102f45da56d034ebab8",
+          "spesifikasi_visual_source_hash": "5152c82de76b126b487fcf523eda2d80612f4e21c96ddda601663f1856bcb6bd",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-DIA-07",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "330aeedebbd8ee180dc09448a795b2ef534a6af5f338dfb92767a9bf0bf99bde",
+          "spesifikasi_visual_source_hash": "c0da561292eb918666c9d4ee5bba178835f080c0e72a927dc80c517263dd71bd",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-DIA-08",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "9315fac119b30f7d690611c1728ea564da752b44ecb9cebf8a27c26ff908d84e",
+          "spesifikasi_visual_source_hash": "cd0f2ce3abc29177ff054582c96dab1766ad2eedadb1fc3039c56b671420f533",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-DIA-09",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "43cce45609f600042c95782016e11b6a80f1a63844e10e828476385f982682b9",
+          "spesifikasi_visual_source_hash": "ce0abf005bd9beadb39379a61f243cfbf7dd19cbac6286bfb61fd2e2bed7e927",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-DIA-10",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "052c4bfde7e0fab49f11c6da9197e01f1edbabc89c1f439cadf859b5602718b4",
+          "spesifikasi_visual_source_hash": "2ba3b8e50f9ce3e991d12f931babe7399d355e4397a22db6ccfec465c5864af2",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-PGT-01",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "7289efbd7398877c7e990e87c7a3021254fa26e5a7003046a9ff3cd2d0c68a6d",
+          "spesifikasi_visual_source_hash": "bb4af2ab9aa8753a24132ca1760b7be6f9f18325f55d25392db17b20a038a467",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-PGT-02",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "6692a6801d73233b61fbec38d89f39ddbf451db635ebedd19df37f916e97bcee",
+          "spesifikasi_visual_source_hash": "e1692458e7b16a58cc1d5f44df250b21bcb72bc07ea32a1abadd5a17c7c43d65",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-PGT-03",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "3ef0d6ad6cdb50727a663071da4d0723149ced4fdfa3a5cd57f17620168c4faf",
+          "spesifikasi_visual_source_hash": "8d81d6cd0ba96d8eef5d659bba7109a6e0047d92b3b6847f9a6f31b824d37b3a",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-PGT-04",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "4bff58228f1728f7a947f38d9c1654ad0c922a6e1a51e599b26fc053c5ad3eab",
+          "spesifikasi_visual_source_hash": "a64152ec13485b461f4fd9f3f16e8c06e61ba6c0656c079f83d014cf525036da",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-PGT-05",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "3e875610f099719aaa4080adb0ed74d0d6dda894665b2dcc59cdbdc7944017ee",
+          "spesifikasi_visual_source_hash": "93f22624ea2c82c33020c521ee4c713fa046fd26929cdbc8822d9d407e79cf08",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-PGT-06",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "a7b50026b80478e1858bf66d879d3edae85e5ddfc16315715dae3a756f887de0",
+          "spesifikasi_visual_source_hash": "fdebbc9066b073bc7177db6f8e594579cc9bec3e5ebb5e5f1bdb356e44b7cb2a",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-PGT-07",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "7319989716912d333fc040eb5cafe84763771841e6ac92f2f1ba369df63ed484",
+          "spesifikasi_visual_source_hash": "a5bbad2100f7836c846d356b2a34eeec2378cc2ab807387b6230b72d8aa27c85",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-PGT-08",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "7227a6dbaea7a5d800a0bbb3d709617fedad3ae8eec3737e6ec0fa1a24aad346",
+          "spesifikasi_visual_source_hash": "3132cc5e2de962374c48cd0c9fe4b41365043c7532a118a1a83826c76c36acd9",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-PGT-09",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "a5a6d9f4848d5d886746df84e9e0885dab7b63335dc707a9f147f5fac5b2c912",
+          "spesifikasi_visual_source_hash": "e0941b93c4c4ab9f4bfa38a36213ea97213c40933e717b0ba5cedeb09119ed7b",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-PGT-10",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "45bde6351b914b27b53feb649038f4ecc3c71573666c972e57a675b2f5f275a5",
+          "spesifikasi_visual_source_hash": "d445e8251782ba30f211445e8756029a7aff87677313eaecabc8cf7f18bfe5ec",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-PYN-01",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "655cf65cd2f36be5537a519091ad9f6a73f671fed3e22838459787005eb1f476",
+          "spesifikasi_visual_source_hash": "522b7a00114b3d3509f0f6a9028e0aa931e81c79a137f406bcfb43a86e60b252",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-PYN-02",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "46497b35cd725f44102ce8938e5d89794f39e4a0ca21d8fe0e8a59c288cd80ee",
+          "spesifikasi_visual_source_hash": "5714cec8eef263e4b3c493c3f8958b10adfdb84cb1143e0731d86744bab6884d",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-PYN-03",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "7a948eefffc810c1539fa76611ca5e2f92d9f0eb4f07eed143b318591ecea068",
+          "spesifikasi_visual_source_hash": "9bb5dd3d2ece09169a6077c583431f9e67020d8a49ba9ad149bffa7699f9d693",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-PYN-04",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "ab27ffbc388e022f69584c0dd69995354492d8a3593dfe2059aa04c0f609c8a3",
+          "spesifikasi_visual_source_hash": "820132d24b228825503ea2233222d351d25cd08bf45b5469d3d9d66c4e6c277b",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-PYN-05",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "7e1ecb8b2c41023cbea795c42ba4cbe79cb5be322d7fc0e96224c53c49b65841",
+          "spesifikasi_visual_source_hash": "0b0a1c101c954249fe8d8102e4e41b7ee3a50354b116cebbf1cbfdd95cc7e794",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-PYN-06",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "cd62f0270702fdfe7dc378715685e7d3c4590840cf573a338f843c0865cd2fe4",
+          "spesifikasi_visual_source_hash": "006bd610a75628b770e61edae2cab2852518e9b47a15f490b5f0d80c8e88efce",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-PYN-07",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "a8276891feb3972e499328901cc7f5794b8fa1255d94205ac4d86c3f23bd256c",
+          "spesifikasi_visual_source_hash": "c50bc6d2721ac190dd1fff26927da946bb324ca6cd43aa0b1e1094e832aca8aa",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-PYN-08",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "dba3a0de6a66c35aba94b65ac189c02ae1f210d37bc8c4ea8c398a14452ed023",
+          "spesifikasi_visual_source_hash": "d3deb1ad356508d789bb8aac36255bbeb7a0af83d5980a64d41241749ea57fa3",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-PYN-09",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "74a366400b8469af464cc32e8c58eea1cb0bd5b1a2c48f9eb48a3d641963ee3d",
+          "spesifikasi_visual_source_hash": "1d4798bedcbf3de18392b0e4d94dcaaddb11e2c1ffb596617c0163f4a24fba3c",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-PYN-10",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "cfbde67ce1f0e423705b2f4f7074b0426faa8d5d981acaae81419fb7b8f2f56a",
+          "spesifikasi_visual_source_hash": "a3455ff9f6c5d3ca5c3ba5d8229c5d358071894c97301a3dfcc892c245b49d11",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-CU-01",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "178c1a95544e02e71cca66a3bb14b7fb3ecf2cbf07ad9b1745c312236135dbbe",
+          "spesifikasi_visual_source_hash": "357bb989da8c2f051ca650f1b6befae2aca74400e6f1a1bc59d23ada6e8957e9",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-CU-02",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "6b2f85cf2e585e29198cd8066e0db50bf39b5404bcfdb8f0abf82bcc2af855cf",
+          "spesifikasi_visual_source_hash": "f6438a12ccf80a73a0ffcee56dbf82bf4d4a03c3a80156f2c51784d86b557272",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-CU-03",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "026de48c63bccf3586b29367942a0161535ed125e9779c2e7c9720cf6f6b0f26",
+          "spesifikasi_visual_source_hash": "7c9b3128a78d7b254f8207b49fdbfcfb09c34294940758fd11d30c34640d8640",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-CU-04",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "ba7ac02f20e22a63a3e09a7bbb7ec066d61cbbdceb4407e39599c15e3a8ed292",
+          "spesifikasi_visual_source_hash": "99e778208852489dff021d3d2f54d083875961aa7e92989908e917cf35c2e284",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-CU-05",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "4f2207b1c95df9271d8253cc078fa71de931fc2bcfa28bfdb287b71777aaf6aa",
+          "spesifikasi_visual_source_hash": "df9fa9624fad0fd3de96677d78bfc0a4bf7b4f7af0ce72e9d5f49d5026088708",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-CU-06",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "a2618a0f71bf426ff8cc17f51fe0bd4333faba551ac4850a5eb121ad6ef5c18b",
+          "spesifikasi_visual_source_hash": "837a72aa0275454d26ca80efdc32621da2b5d17a28cfd40580f2bdf8d339f711",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-CU-07",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "d7df573740c1e24347e4e91087e4e8a69e3fcdbaeb5b3cc338bedd2e26caf458",
+          "spesifikasi_visual_source_hash": "214ca347db93d48d8b5f5804724c4dfd626323d653c7cb55747892f912211aca",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-CU-08",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "60426e941165a8928a346bccaaa93b1bbb5de5a0950d2cbd8745e0bcc0d4dd1b",
+          "spesifikasi_visual_source_hash": "9530d4e71e36dbc7df0b8bdab9432079c2d00702669ceaf19fc470cfdf24e247",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-CU-09",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "e574527835fabeed047c88d497832e88cb0b1e613d8e2dfbeaab638f3b7fefdf",
+          "spesifikasi_visual_source_hash": "1215fe5ae0efd611368363447bd3794bb6f9023b9045acbf2c92c6ee6295a379",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.11-KM03-I01-CU-10",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "b27965b159a68fe4434f752d1304e52878b857c140a5723a863d174f0dc78df1",
+          "spesifikasi_visual_source_hash": "ad07dee179b6b293451dedc7acea0d4d758ec415c1c945132f5bb495767bd07c",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        }
+      ]
+    },
+    {
+      "indikator_id": "IDR-MTK-C-K5-B.4-KM01-I01",
+      "soal_file": "soal/IDR-MTK-C-K5-B.4-KM01-I01.json",
+      "total_soal": 40,
+      "jumlah_svg_diharapkan": 40,
+      "jenis_counts": {
+        "CU": 10,
+        "DIA": 10,
+        "PGT": 10,
+        "PYN": 10
+      },
+      "soal": [
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-DIA-01",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "2c877395c6ea4ea62b0abc527786ed5afe765fe15ab6e5770f5efdf36f733127",
+          "spesifikasi_visual_source_hash": "bb18a6b3c1f4d125515d6cf50d19da45ad26aa7f4dea2da9ab960f9ddd1b0ece",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-DIA-02",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "d94d1471291c95943693ccd38a574ef1347b4b613e48328ff3db47b98cd16ddf",
+          "spesifikasi_visual_source_hash": "75f8ef26bfd7f384de855b4b7517c6c174bb85686ac5c1dceb470331f8c83d11",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-DIA-03",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "8fc939ba302aa0614ba58f13ce3052ed86809e7f54e96a6546702664c9cc338c",
+          "spesifikasi_visual_source_hash": "ccd27015620e504b5d187baa6cdc37d45e56df4b0bfab3a0de15edf4358a23c0",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-DIA-04",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "59ae8216bd12c5a483fe7bc70867ec99f4d60b88167c1eb5e39e15e54365539e",
+          "spesifikasi_visual_source_hash": "cd7bf9966803cd3cee62c4b4b3325bc5a7ba80eb395535cfbede0ece8831f189",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-DIA-05",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "dcf16c48661788331dd86e29c36b0265b674880a39b6156002c84525bfcd524f",
+          "spesifikasi_visual_source_hash": "1f9c4164992cb258693ff02fa54bae4bdc7267fdbdcad4a988254873e058ee82",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-DIA-06",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "0752c2dced8dc7f27795085535f6d70ad9d6610cba1b82c8072442542182b127",
+          "spesifikasi_visual_source_hash": "cada0ea6702e78f69e901a8312c1a1cf8667914dafebfffa9fd72474d4f2353d",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-DIA-07",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "360e15329e1297f77f27fc79d5778f32e6d1ec16a073f3f9f221ede03638b2a0",
+          "spesifikasi_visual_source_hash": "245f8e8a429922853d6fb6f41158ffac9991bfd1a353045866764616df2d0465",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-DIA-08",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "9247cd1015c71c02099bd90074c1934c312133d305c625eff82958c008d38dd6",
+          "spesifikasi_visual_source_hash": "859a96618950be8fc1d2843daa0aee520dbac52dc31c424969b85ffb3dd176ed",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-DIA-09",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "3176d5cdb189b32d80ec93a79f828f71cf4c40dd4481ed1bb8b2e8c1d0ac7d94",
+          "spesifikasi_visual_source_hash": "5d2ffe91d1734f231547119240731d21bb7a1d4c23ab30dd71c35471aca196ee",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-DIA-10",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "7ff6c3d723c77131a3691cb740e89bcfbe23551a3e957ea36d122d3d33009f87",
+          "spesifikasi_visual_source_hash": "7f660ed5e80d7d720023e7c11a25d92dfd3d0b4bf80d7450cc6b075a0acb71b8",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-PGT-01",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "d13d58e909523c1e5bc2caa07efb9af98b786018395504367f91ba780269a001",
+          "spesifikasi_visual_source_hash": "bcd9a7db8b9182162753af2c0a31cd41bb26aa3b70cfe6ee671c15a2723bf8b4",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-PGT-02",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "77d108c97270802c8e51f83448827b36c56e1b6e9cddd415504c46886c05e482",
+          "spesifikasi_visual_source_hash": "3a368f830dcf51f527df1d84cd8c44ea78cff8fa3c91b4aab64898bde3b87251",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-PGT-03",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "8faf2b7e5d1d92a294c7d1d9c5dc93fff46e98b1fbc24526f81a7e245a30e471",
+          "spesifikasi_visual_source_hash": "26a6f80932f16a373551c7ffd9df7b046c6f8538f92aab4ceb7fb54f63bbbe10",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-PGT-04",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "0dddac92fd986619a43521ab3ff9f4f2ee05f50a4effa1352cab546849145149",
+          "spesifikasi_visual_source_hash": "f27d6d2ee40ba9c99f6f4829b0ad694de78a28cd8865fc4173a3de645eed7be2",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-PGT-05",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "58fce408b256d3e134c8df5efd5a3b25611954a243041bfb2cc8ac4611ad4337",
+          "spesifikasi_visual_source_hash": "231e0d2b41b9881fe367ddc12a65a7591e19ee5a2d6a159624e78a3e1a67c42e",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-PGT-06",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "2a170fe2b1e06a0d38aaef95e0fed827e840be623fcb22785e9682562272de85",
+          "spesifikasi_visual_source_hash": "8e13529434a0320a51efd70fdd0b6d61753db8cd17822062e6fcdff3805d0f5d",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-PGT-07",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "94bacf152b35bfd7501df746ebcd6c4a5f90157196f235b49aa951010ed498b4",
+          "spesifikasi_visual_source_hash": "4b239e8e310728510cee6d0673423a4fd8ed53e2f1db63c3c7c45e3dce5ac539",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-PGT-08",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "fb53b3eb821a390dff9fa9cdd6cbf0700300e4d8f4d13e86c4010625c26af77d",
+          "spesifikasi_visual_source_hash": "beb83203ab7dc84f70e778e920dc985767b343c8dabbfc5b6007f1e2ba6565ce",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-PGT-09",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "d28902c8ec32052b2eef3e6c3f03704c994b653761ab63d84b282fd3ee3382be",
+          "spesifikasi_visual_source_hash": "7efd9915f5c80ba318175a1b57ac18124b9a7d4d228699d0c502365499e29c7f",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-PGT-10",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "bc5e81f901aa8ea4cbb9ca01c6bf9d3ee2b0de77c3943924cfbcc9555d1e12f1",
+          "spesifikasi_visual_source_hash": "4ef3932d19788350b4ad6034306f6e4551723438b0891964f82a793fed8d9c6b",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-PYN-01",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "837f299997d836c8b1c049dbaecae60c0199fcaedb293a6b1afe0c7e860f7bc1",
+          "spesifikasi_visual_source_hash": "984153aebdb04a25e8a5b88bf2f4b659d0907a8381a27d99081beaec7943c816",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-PYN-02",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "bfc3349c8ddc78e71c592a641aaf9f370cc0eed4ef08c2790258973444957ee1",
+          "spesifikasi_visual_source_hash": "8ee5faabf178cd8b3fc5b58a60313bd569863e0acf0ee8cd16e39a59256d336c",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-PYN-03",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "9343e66be5dae57cd7b2f38ee2f50b843cbae7e1b548f8bf50e7f4de42a398f6",
+          "spesifikasi_visual_source_hash": "85986df01989c05a8f805bdfa23827be468ea444582d91f6aa7c37692413da5e",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-PYN-04",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "9d0b279fe9cca5ae577385d9c4f4c4aba230279f13d6de9ccad7f92ba053a7f5",
+          "spesifikasi_visual_source_hash": "f6727e072dca2737bb6be7bfb627890e0d280c3e25e53305fce93083ae36066f",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-PYN-05",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "6d5bed645d11d2f11a22dccf3787298d83f65d2841275a6d9bca0e9d6152a5bd",
+          "spesifikasi_visual_source_hash": "17a00ea9d4d931e34cc3e3c4b56b66464cdf844cc52c1bd3c8add7ed28d4d691",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-PYN-06",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "c79edf0274de7c56828fa542512a06966415fc003206b0f284a48696eadd2340",
+          "spesifikasi_visual_source_hash": "3721e064d3471a9ed617b43e83bb358d3fc1b05b91412a9b2fa99aec34d38e81",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-PYN-07",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "9af923b22b3bf0e5b2a3d59a08a025d597d6748d25c0348385ef8824c4a7a4a7",
+          "spesifikasi_visual_source_hash": "7ab34c8ea1692b8cf28b385ead012c9475067cf14ae4daa4a393929c2c4428c8",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-PYN-08",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "e97919bb0e84d1dc45b510e5a5051d5f194bf3b86245f2957a6d29e24dee18d8",
+          "spesifikasi_visual_source_hash": "de9c8b9f87d5faf2a6e1d09744b649b74a0af65acdac3afb3a59ee2618f03c01",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-PYN-09",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "af9f13e921a33dee075cdce0f962aaf97d38515727387e19c8d37c5c1820da63",
+          "spesifikasi_visual_source_hash": "f9d750dc52f3847041a69283068095922f058ec607d73f21c966e1317e8620e3",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-PYN-10",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "d9f07052a817fdae95d2ad77b04bacd3d54b0119d5db3b9bc01522ca84ee4d8e",
+          "spesifikasi_visual_source_hash": "11e6a14d717dd8a7af7c29b2a2a6e9a09d830e2175a30a819a23c39673b23da8",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-CU-01",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "7831110f09908081daa6827df2e2dd5460b30d69de68f56a9524a1165c5644a1",
+          "spesifikasi_visual_source_hash": "577bb686fd3dd06aa1e1e144a0697ab3ff5c9e1994077cf7f1c44a44bc376699",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-CU-02",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "8d665d96979977354cb7a2b3b8f9bfe7adb54b0cbb230d1dda9a30c7a4e79cc9",
+          "spesifikasi_visual_source_hash": "90f6b90462445f4f8b82546461b2f47043641339660e1981d7dc3c654e83df12",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-CU-03",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "2798b86caf658c29d7c803b7d2105472c898877652ffb45d5e9c754d974dfa84",
+          "spesifikasi_visual_source_hash": "95fb22380834b257503f2dc54d71714345a45955177f2ef26a3894184d3cc1cd",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-CU-04",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "e63fa6b6e4e1669ab62a4653743ca9faccfc53581936056f8bb916b371d88352",
+          "spesifikasi_visual_source_hash": "84921690068585ad4f6ed77d3d36ff8872046e9b8ec262e75c9ef2d3eb8a9710",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-CU-05",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "7cc8ff8c699496e77cdda90f1ddc2a7490eee6e82e9b9d37c7fc8f185de8415b",
+          "spesifikasi_visual_source_hash": "e89e5e7faf53708157b76594db1ddf6df29e8bac2d82c8190ecafddc2a093c21",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-CU-06",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "b9a8cedabaebb83768cb6b80285988a793777d80cc36040a7e988b47466aaf4f",
+          "spesifikasi_visual_source_hash": "43209f3a006cb39b38f80c614e12318ea7cb64d6876c544bafc2ee325bac1c55",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-CU-07",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "fb58e5f79b071db431bee90e8f74a9f2b1e01811d75ee02e124b218447d81a7f",
+          "spesifikasi_visual_source_hash": "2c9f1f47e882deb4926a8803de6c505b50a4dafdecb95fe5e6eb60c23098d577",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-CU-08",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "aad18de96f22215cc3b42a519446e33b1f2581a34d6b33783de08d3fa9cb5cf8",
+          "spesifikasi_visual_source_hash": "df24b0849e1e3d9f4dd3018073a6c65d822159b279691c08a32dbf80e9ad9acb",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-CU-09",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "0d97bda0829f8df5b8003ac422a1c10b74ef9619016a8bc85ca7a6da84d7a60f",
+          "spesifikasi_visual_source_hash": "4cd97ad0f227bcf5ff7db1d7e515fe5150e80efd7eeebac6507522ecc50e748f",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM01-I01-CU-10",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "fba04019750fcf685ac05f6f22d33ad1014498ab72b6652a0bb8d496088b2bda",
+          "spesifikasi_visual_source_hash": "f6053859f289b9438d08ecb906b6ec60496504388267358b8675e654e0fce286",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        }
+      ]
+    },
+    {
+      "indikator_id": "IDR-MTK-C-K5-B.4-KM02-I01",
+      "soal_file": "soal/IDR-MTK-C-K5-B.4-KM02-I01.json",
+      "total_soal": 40,
+      "jumlah_svg_diharapkan": 40,
+      "jenis_counts": {
+        "CU": 10,
+        "DIA": 10,
+        "PGT": 10,
+        "PYN": 10
+      },
+      "soal": [
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-DIA-01",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "e81567d57d09d9afca6b3fc31b8b2439d4e65df58cc0216a23070f56540169fc",
+          "spesifikasi_visual_source_hash": "622cda46bf4782d492758d8460594c51cb8922f150d085a6db605cfd8f25e007",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-DIA-02",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "f35f0914402d240f6f6a62c6dc53dc956a79baf2a385c49404849cdf20c0b2cc",
+          "spesifikasi_visual_source_hash": "29f20145c1d023517cdeeb4c49ea455fa54bf3dcf09a33ad15652cabf7151d91",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-DIA-03",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "e281df0b9341324fd49655dca6444eb01baf5a2ed62ed95be772b22e1f64f15b",
+          "spesifikasi_visual_source_hash": "476ee408bc0615294a25c03bd67b011a6afa35e0f957e5716811935b8d26d3eb",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-DIA-04",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "80f3cb8d83ae006d05d6e522b3309316d5431c7283c56fa67d640eb8fd9381c7",
+          "spesifikasi_visual_source_hash": "a5678b8ba59c04427e752ed1ab89192e456d6750b4bc6e837827688593a4588e",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-DIA-05",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "ac9c64493746485391c19766534f7cf81e3f475a5257bcc4f77f476228803abf",
+          "spesifikasi_visual_source_hash": "6c968aa5270cabe6a29bfae39f5e4e0a0f5fd62b353dbac8d0bfa2145bf19c26",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-DIA-06",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "4f9574a513ea0265e2dad6b97fa263e17110e6dcc39986e01f4d96dc43a544e0",
+          "spesifikasi_visual_source_hash": "35f9dab6003bf3c7d8b38d5b192573c9d415216b6523197a41d98479491810cb",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-DIA-07",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "02818b2379a0a6a6d1aaef1fe9d8a826fb19f95f0974abc74df5b70f6456b504",
+          "spesifikasi_visual_source_hash": "dad3585ebc1d0fbda735d39b8025916bb415519972cbad1e19e1c4c2c78604fb",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-DIA-08",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "a04fa758ea2e0b4efd695eb0464e2a5c3abe64ec92b5435967909c640c7fe7f5",
+          "spesifikasi_visual_source_hash": "f8d278d3946554a44f323afcc1e9dd390dba7eb9bbd5fd9b112c791511a8a379",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-DIA-09",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "be9d2521dc813cbecebfdc90210d85bd984cd6e318624503520272a8a6d603ec",
+          "spesifikasi_visual_source_hash": "913a6357a58927b34192d173fc1ececf1a2e25a34c4bf6a956a236d2a0ea3aeb",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-DIA-10",
+          "jenis": "DIA",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "cd6d58743fd2a46184bc591b21b282e839e2002acc613dce0a41716c952bea68",
+          "spesifikasi_visual_source_hash": "0eb63daf08ec5d39b882fa1b63c520b0e652ff50bba0610c873091c7de0879f8",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-PGT-01",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "7401fe2ecf24e1b0fd0f5ec5803006a32106c5bb2b4c6eb5c8aa8a1dfd295d4d",
+          "spesifikasi_visual_source_hash": "423cfcd54c1977baba4bcb08f6cd2a53bd7794eb1ea90155b6a12a9aecdd5ff4",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-PGT-02",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "66d8823a326b7a7843a3c77566e04ced22e202d2737ce8dcd47c882b03b5eb14",
+          "spesifikasi_visual_source_hash": "1cf02aba899fbe88379ff87604d85e947e49449fd651db7fabfe4d529e6c104e",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-PGT-03",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "26ba89a03cefbe870cd1899d42e4021a61a3bcd6d30d82c709a55a0eca14506f",
+          "spesifikasi_visual_source_hash": "076059b7dff632173ad48a0a689d4167cc88c79b271810247f692501027a7e7f",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-PGT-04",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "b0e1905abff0e8ff1fd24f21555c9de0e3353ef5e44fd6e04e8e9628abeddf81",
+          "spesifikasi_visual_source_hash": "a12233d9a3c1da94a7e071f1f11695b8e8fa16f1ec7a678682338f3ac735a3b7",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-PGT-05",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "dc7cfc52934b12b1c275e1fe91258f97ea43e8cb69e142814ff352e6dfcee18a",
+          "spesifikasi_visual_source_hash": "2355b2d652e3dc170d906055346e8ee0551c08e7383f35a8cd7c7a2ccd6b8653",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-PGT-06",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "d1bc8dcdb00bf4d6cbb795bfcc4fc34c0db71944b67240eec1830e94c391635a",
+          "spesifikasi_visual_source_hash": "69385b7477a821980040e628009e88767e9a0e04315d95f1ab0c4ee4d7d275fc",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-PGT-07",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "9ddc1d477505d7ed854e846f1e2b78f98648f0e9fafe41fdcb9b5d42a36db1da",
+          "spesifikasi_visual_source_hash": "39368dd25a49cfddcfa98eac67232be4eab810fa74c4ed259595d9ef25146ebf",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-PGT-08",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "e077a4df0f6361c0418ce3a35e6a0620b165ce2be10771fe4bf2da89acff73af",
+          "spesifikasi_visual_source_hash": "685a25cd78adc32fc36bdbc356f90e4e4f17bb52bb720de4b48a023ae1089094",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-PGT-09",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "798520c3e8ac4df1407f22192b2445a5f9834422f12359c8f57ced7b66aa14cc",
+          "spesifikasi_visual_source_hash": "172d38b549a8d301534b7956a3364e95e3af82cf256d4d53e32cbb73f6cc7f9c",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-PGT-10",
+          "jenis": "PGT",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "ebd563374cb52fe32e26a8245477693099c70a436659ebf413a4c01a3c1bc657",
+          "spesifikasi_visual_source_hash": "76b9003b448ff4062b2ed3ad5d6514156962599f018a0190ee0dc6fd7f6f600c",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-PYN-01",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "d951d9cff12147e7d7dd6ab1b127185575e64adbe106089122a1f71990e0de65",
+          "spesifikasi_visual_source_hash": "63aee1f2f243e78075a0159ff49942ae884ba7e4f356fd0f0e95ba4bac231f4f",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-PYN-02",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "aad8414602175928a5860349626294b9dab4579d2da110b1c5e8a52fb953507a",
+          "spesifikasi_visual_source_hash": "cfad7a3d4a31b3a88b46ff12c4c69f7839d1d18b5ddfbb8423b28d0f6799bb18",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-PYN-03",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "8217572deb83e716f714888b73f6e05f13a867dec2c3b749bf663615aedc27fc",
+          "spesifikasi_visual_source_hash": "c1ffc71a0cd13373d95c6dea54f3d7454f1b13d2d9e008eb33cd9d77aa6a326b",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-PYN-04",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "7734be996e2509f061a7cbdd185b353c05c98ce077c9161402883298dd38cddc",
+          "spesifikasi_visual_source_hash": "0b37d8aedde0cd4810d8cafb6fd702dc56d5906db8ce5bdaa0e69580d33b85de",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-PYN-05",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "3ed24e5f746692c26f75d79f35ac6b0cbb5b0b10fe359bb3c9cdb7c2cc4c589f",
+          "spesifikasi_visual_source_hash": "4ff539501e2f67414518aebb87c6a2ea518aab1cfd5999c30c49133746e55951",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-PYN-06",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "967ee4e7eeca16e56ed6b5b3e45f6bda80e8260a931f15cb2414065c3d056e3d",
+          "spesifikasi_visual_source_hash": "d946c665c066e146982384f01258691f435f801ace334b7592603f8edd33c26c",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-PYN-07",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "8dc44244c2fc5527ebbba5603250c929c306083a3306bcbdf458b75acc4420a2",
+          "spesifikasi_visual_source_hash": "d9dc51acb2e90c59026ef8f13aa791818154eef9c50e29de2286d247e57f409f",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-PYN-08",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "4388822084762d0e4c466a468576d567d8f64a83839b3458f85fa3baeb94889d",
+          "spesifikasi_visual_source_hash": "6c38b72fd8e5862880858088156c829f36b7d0feaa6924ec9ff66247c15a3dc5",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-PYN-09",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "0464f503c0295cb1624bff9b83fec0c6931cd15fcea14038f85987e6b0d21351",
+          "spesifikasi_visual_source_hash": "99ca2a23cc82a1c56839edf78e4dc9bce9162670871185e46e8b08662c98a096",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-PYN-10",
+          "jenis": "PYN",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "f6401edfb0bfc41d63534f14f8999b68aa4529da23f4b43891a580fe1fbe9dcb",
+          "spesifikasi_visual_source_hash": "2f9f549fbd43f0e3d671766140820c2caea7e86dbdf2154df1e646898135430d",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-CU-01",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "3889048d9debc17db1d7c99fa309f25c3c4df97a52cf31b79b202e80fc6dd417",
+          "spesifikasi_visual_source_hash": "f41203232063aad50ee82870c003c9ca992a5e2fce7350a64fa5784a32f6a781",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-CU-02",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "9fb0c9bdcf9728e570b69a7840d200934b4de550f7384cdbc156a11f0a106d26",
+          "spesifikasi_visual_source_hash": "b5b28b604a46bced99414163f0f3ece76c06c9e993ea87a853a81342ba4d254d",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-CU-03",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "be00581b4322e4681b700ccf1e8af9f5b4708fc406fd59fd9df89acfa7d67db8",
+          "spesifikasi_visual_source_hash": "5dd8ec0dac6d77f33d35103e6cefdd6d5cbccd6591f017d2d756f7d92ea67f0c",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-CU-04",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "88c57730f67426b0076c42c07b68d82ca35cfe49ae5db19bf0ad2bd0d2af9ad9",
+          "spesifikasi_visual_source_hash": "495659704953c3814a6e42b2e7e30b4965e6cee8d46437aad8eda4fe343e43b1",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-CU-05",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "508db299f1567c416e7fed6561595332a3610f213a6ba19580813bf6e9e80875",
+          "spesifikasi_visual_source_hash": "ecd20031a021467322a2e40495bddb518211d0abddaf0a40797bd44339476b76",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-CU-06",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "e066ff76c3f30661f9014e11da327bc1ed0a6bfb1067c46ee843d5efded4b5f6",
+          "spesifikasi_visual_source_hash": "29be545efef10386886a52a3986eb82a06435e74e7ce3aa3e381c36c5238c2b9",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-CU-07",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "f25ee577c754482c2bdc629d20994b09bb84da645ac896f8b54975b6b37a216f",
+          "spesifikasi_visual_source_hash": "ebe3cb0a509c520d0ff66e5935fd6eb18253d5b69b0920f4a1b8f5e57bb691e5",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-CU-08",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "63870c134feb399a6f62989814a80b9c4da6be7b1a143d0649dc7a4dbbe5c2ed",
+          "spesifikasi_visual_source_hash": "95473fcbd7e6a96f77f3b5dd9b716ca7130d5a85854c361a15ff5c05bcfc7fd7",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-CU-09",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "a4eb20c981a84860e5ded846b5539bcb7573cc1bfb19b35a066ff2a329dbdba5",
+          "spesifikasi_visual_source_hash": "474f29ed85f4836130a3c58b46c37444a3d2cfa9347dbdcb2881466a6034dcf1",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        },
+        {
+          "id": "SOA-MTK-C-K5-B.4-KM02-I01-CU-10",
+          "jenis": "CU",
+          "status_visual": "MENUNGGU_CHATGPT_SITES",
+          "prompt_gambar_hash": "eb43be6a41d46dcbce3b4184b2cd9b17fa1d64ae54fc4fc929c39afa3de0e1f2",
+          "spesifikasi_visual_source_hash": "1e852a7201612a30f111103046c121ea29668bf4a29487d19d159f7d995ec416",
+          "ilustrasi_svg_source_hash": null,
+          "svg_ada": false,
+          "jumlah_svg_diharapkan": 1
+        }
+      ]
+    }
+  ],
+  "audit_semantik": {
+    "status": "lulus",
+    "jumlah_soal_diperiksa": 400,
+    "cek": [
+      "40 prompt unik per indikator",
+      "40 deskripsi stimulus unik per indikator",
+      "hash prompt SHA-256 sesuai",
+      "spesifikasi visual data/deskripsi terisi",
+      "ID/teks/pertanyaan/kunci terisi",
+      "kunci pilihan tersedia dan nilai opsi tidak duplikat",
+      "SVG kosong dan status menunggu"
+    ]
+  },
+  "pengecualian": []
+}
