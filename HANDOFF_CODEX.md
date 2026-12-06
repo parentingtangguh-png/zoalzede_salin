@@ -1,24 +1,24 @@
 # Handoff ke Codex — Bank Soal Fase B/C
 
-**Status terbaru Codex, 6 Desember 2026, sumber `eb08a70`: T10 selesai pada
-sumber keenam indikator (240 soal), T9 diputuskan pengguna.** Prompt unik
-40/40 di masing-masing indikator; pengulangan tuple teks/pertanyaan/deskripsi
-181→0. Validator, build, audit tambalan exit 0; 5 uji regresi lulus; 167
-indikator lain tetap identik saat diregenerasi di memori. Panduan 493/493
-varian; ceklis tegak 87.376/87.876; E2 indikatif 6067/6920. Build menyalin
-173 bank JSON, menghasilkan 0 SVG disetujui (sesuai status menunggu).
+**Status terbaru Codex, 6 Desember 2026, commit kerja `f2d2f36` plus perubahan
+B2/C2 yang belum dikomit: T10 selesai pada sumber keenam indikator (240 soal),
+T9 diputuskan pengguna, B2/C2 selesai.** Prompt unik 40/40 di masing-masing
+indikator T10; pengulangan tuple teks/pertanyaan/deskripsi 181→0. Validator,
+build, dan audit tambalan exit 0. B2 dan C2 masing-masing 173/173; ceklis
+tegak 87.500/87.876; E2 indikatif 6.059/6.920. Build menyalin 173 bank JSON,
+menghasilkan 0 SVG disetujui (sesuai status menunggu).
 Pengguna membatalkan review Batch 06 lama dan mengizinkan koreksi menyeluruh
 tampak bangun. Untuk T9 pengguna memilih **sah bila stimulus gambar berbeda**;
 304 pengulangan teks/pertanyaan pada 11 indikator kini dibedakan oleh
 deskripsi stimulus. Dua konflik sumber B2/C2 yang kemudian ditemukan
 (ukuran sisi segitiga tidak cocok dengan label; opsi pengurutan berulang)
-telah diperbaiki pada branch `codex/b2-c2-parameter`, commit `3ee510c`:
-empat indikator terkait diregenerasi, `periksa.py` bersih, build
-berhasil. Ceklis sesudah koreksi: 87.384/87.876; B2 131/173; C2 89/173;
-E2 indikatif 6.059/6.920. Belum ada SVG baru, preview, push, merge, atau
-publikasi. Berikutnya berurutan: selesaikan B2/C2, siapkan rintisan SVG
-melalui ChatGPT Work, lalu pertimbangkan penegakan ceklis hanya setelah
-seluruh syarat isi siap. Rincian izin, batas koreksi, dan perintah ada di
+telah diperbaiki pada branch `codex/b2-c2-parameter`: sumber segitiga dan
+tiga indikator urutan diregenerasi pada `3ee510c`; teks didaktis diperbaiki
+pada perubahan kerja setelah `f2d2f36`. Belum ada SVG baru, preview, push,
+merge, atau publikasi. Berikutnya: siapkan batch SVG sesuai manifest untuk
+ChatGPT Work, audit handoff dan preview, lalu pertimbangkan penegakan ceklis
+hanya setelah seluruh syarat isi siap. Rincian izin, batas koreksi, dan
+perintah ada di `AGENTS.md` dan `soal_generator/patch_t10.py`. Catatan parsial dan laporan
 `AGENTS.md` dan `soal_generator/patch_t10.py`. Catatan parsial dan laporan
 Claude berikut dipertahankan sebagai riwayat, bukan status terkini.
 
@@ -114,9 +114,9 @@ python soal_generator/ukur_ceklis.py --banding soal_generator/ukur_ceklis_baseli
 |---|---:|---:|
 | A1–A7 panduan (empat slot, ≤90 kata, kunci di penutup, tanpa boilerplate, terikat angka) | 6920/6920 | **100%** |
 | B1 `penjelasan_konsep` terisi | 1730/1730 | **100%** |
-| **B2 `penjelasan_konsep` unik 10/10 per indikator** | **128/173** | **74%** |
+| **B2 `penjelasan_konsep` unik 10/10 per indikator** | **173/173** | **100%** |
 | C1 `penerapan_nyata` terisi | 1730/1730 | **100%** |
-| **C2 `penerapan_nyata` unik 10/10 per indikator** | **82/173** | **47%** |
+| **C2 `penerapan_nyata` unik 10/10 per indikator** | **173/173** | **100%** |
 | C3 memuat ajakan bertindak · C5 tanpa pemanis | 1730/1730 | **100%** |
 | D1 rubrik hadir tepat · D3 seluruh butir dapat dicentang | — | **100%** |
 | D2 butir pertama = jawaban yang diharapkan | 6027/6110 | 99% |
@@ -180,7 +180,7 @@ Lengkapnya 13 butir di `CLAUDE.md` bagian "Batasan kerja". Yang paling mudah dil
 
 Dua butir berikut sudah **disetujui pengguna** lewat dialog pilihan; dua lagi adalah temuan baru yang **belum pernah ditanyakan**.
 
-### Butir 3 — B2/C2: ikat teks didaktis ke lebih banyak parameter *(disetujui, belum dikerjakan)*
+### Butir 3 — B2/C2: ikat teks didaktis ke lebih banyak parameter *(selesai 6 Desember 2026)*
 
 Pengguna memilih "Ikat ke lebih banyak parameter". Diagnosis saya yang lama — "konsepnya tidak bergantung parameter" — **keliru**; sebab sebenarnya adalah teks didaktis yang hanya menyebut sebagian parameter soal, sehingga dua soal berbeda menerima teks sama kata demi kata.
 
@@ -214,11 +214,13 @@ for k,v in fam.most_common(): print(v,k)
 "
 ```
 
-Terdampak **74 keluarga slot**. Ini perbaikan mutu, bukan mengejar meter: penjelasan yang menyebut "sisi 5 cm, 5 cm, 8 cm" memang lebih berguna bagi anak daripada yang hanya menyebut "segitiga sama kaki".
+Terdampak **74 keluarga slot** pada diagnosis awal. Perbaikan akhir mengubah 1.259 soal di 88 indikator. Teks kini mengikat stimulus dan instruksi; penerapan menyertakan acuan hasil, dan kasus yang masih berulang mendapat strategi belajar atau latihan rumah yang sesuai keluarga tugas. `patch_teks_soal.py` hanya mengubah indikator gagal serta menyegarkan hash spesifikasi.
 
-### Butir 4 — Rintisan SVG satu batch *(disetujui, belum dikerjakan — tetapi lihat T10 lebih dahulu)*
+**Hasil terverifikasi:** B2 173/173 dan C2 173/173; `periksa.py`, `build_pages.py`, dan `audit_tambalan.py` exit 0. Ceklis tegak 87.500/87.876; E2 indikatif 6.059/6.920. B2/C2 selesai; perubahan kerja setelah commit `f2d2f36` menunggu commit terpisah.
 
-Pengguna memilih "Rintis satu batch dulu": siapkan 40 SVG untuk **satu** indikator, audit dengan mata, pastikan `deskripsi_gambar` yang kini konkret benar-benar menghasilkan gambar yang cocok dengan kuncinya, **baru** lanjut ke 6.880 sisanya. Premis itu belum pernah diuji sekali pun.
+### Butir 4 — Rintisan SVG *(menunggu preflight terbaru sesuai AGENTS.md)*
+
+Catatan handoff lama menyebut 40 SVG untuk satu indikator. Instruksi Codex `AGENTS.md` yang lebih baru mensyaratkan batch tepat sepuluh indikator; ikuti aturan terbaru itu dan bekukan manifest setelah memeriksa `main` terbaru. Audit visual harus memastikan deskripsi menghasilkan gambar yang cocok dengan kunci sebelum pekerjaan diperluas.
 
 Prosedur batch ada di `CLAUDE.md` bagian "Prosedur setiap batch". Claude Code tidak membuat SVG (`CLAUDE.md`: "Jangan membuat SVG pengganti"); bagiannya menyiapkan manifest.
 
@@ -309,8 +311,8 @@ for i,n in buta: print(' ',i,n)
 
 1. **T10 lebih dahulu** — 181 soal tak dapat digambar. Perbaikannya di `generator.py`: `_deskripsi_fase_bc()` harus menyebut isi yang membedakan soal (posisi jarum jam, besar sudut, koordinat peta, tampak bangun). Karena `prompt_gambar` ikut berubah, ini **pembentukan ulang** — wajib lewat penjaga, dan `status_visual` 6 indikator itu memang sudah `MENUNGGU_CHATGPT_SITES` sehingga tidak ada SVG disetujui yang hilang.
 2. **T9** — keputusan pengguna sudah dicatat di hierarki, TARGET_AKHIR.md, CLAUDE.md, dan prompt pembuka.
-3. **Butir 3 (B2/C2)** — lanjutkan dari hitungan terverifikasi terbaru 131/173 dan 89/173; audit semantik teks sebelum patch.
-4. **Butir 4** — rintisan SVG pada `IDR-MTK-B-K4-D.1-KM02-I01`, 40 soal, audit mata, baru skala penuh.
+3. **Butir 3 (B2/C2)** — selesai: 173/173 masing-masing, terverifikasi pada 6 Desember 2026.
+4. **Butir 4** — siapkan batch sepuluh indikator dari `main` terbaru sesuai `AGENTS.md`; `IDR-MTK-B-K4-D.1-KM02-I01` tetap calon prioritas bila memenuhi inventaris/preflight terkini.
 5. **Sisa D2/D4/E1** (83 · 200 · 83 soal) — sebabnya sama dengan T9: dua soal berbagi parameter relevan. Selesai sendiri bila T9 selesai.
 6. **Terakhir** — pasang aturan A1–E3 ke `periksa.py` sebagai penggagal build, dan haluskan E2 sebelum menegakkannya.
 

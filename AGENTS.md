@@ -21,10 +21,23 @@
   permutasi berbeda dan desimal mengacak pilihan yang sama prinsipnya.
   Empat indikator diregenerasi setelah memastikan SVG kosong dan status masih
   menunggu. Pada 6 Desember 2026 `periksa.py` bersih dan build berhasil.
+- Tindak lanjut B2/C2 memperluas `didaktis_slot.py`: penjelasan dan penerapan
+  membawa data stimulus serta instruksi spesifik; penerapan memetakan kunci
+  pilihan ke isi pilihan dan menyebut hasil yang bisa diperiksa. Jika satu
+  indikator masih berulang, `lensa_unik()` menambah strategi belajar atau
+  kegiatan rumah yang sesuai keluarga soal. `patch_teks_soal.py` hanya
+  mengubah field B2/C2 pada indikator yang gagal dan menyegarkan
+  `spesifikasi_visual.source_hash` sesudah lensa ditambahkan. Jangan menyebut
+  koordinat/waktu/sudut jawaban di `penjelasan_konsep`; lensa jam dan busur
+  sengaja hanya mengajarkan prosedur.
+- Verifikasi setelah tindak lanjut: B2 173/173, C2 173/173; validator,
+  build, dan `audit_tambalan.py` lulus. Audit mengecualikan tidak ada field
+  terlarang; hanya `penjelasan_konsep`, `penerapan_nyata`, dan subfield
+  `source_hash` berubah. Ceklis tegak 87.500/87.876; E2 indikatif 6.059/6.920.
 - Batas aman: perbaikan ini hanya membenahi konsistensi kelas sisi dan
-  keunikan opsi urutan. Ia tidak menuntaskan semua indikator B2/C2, tidak
-  mengizinkan regenerasi indikator lain, dan tidak menyetujui atau menerbitkan
-  SVG.
+  keunikan opsi urutan serta keunikan teks didaktis. Ia tidak mengizinkan
+  regenerasi soal untuk indikator lain, tidak menegakkan ceklis di
+  `periksa.py`, dan tidak menyetujui atau menerbitkan SVG.
 
 ## Knowledge capture T10 — deskripsi kehilangan parameter (6 Desember 2026)
 

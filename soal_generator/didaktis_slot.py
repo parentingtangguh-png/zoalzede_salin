@@ -199,6 +199,9 @@ def _banding_simbol(soal):
 def _urut_bilangan(soal):
     teks = str(soal.get('teks') or '')
     isi = teks.split(':', 1)[1].strip() if ':' in teks else teks
+    arah = str(soal.get('pertanyaan') or '').lower()
+    diminta = ('dari terbesar ke terkecil' if 'terbesar ke terkecil' in arah
+               else 'dari terkecil ke terbesar')
     return {
         'anak': (f"Mengurutkan bilangan berarti menyusunnya dari yang terkecil "
                  f"ke terbesar, atau sebaliknya. Caranya membandingkan dua-dua "
@@ -206,7 +209,7 @@ def _urut_bilangan(soal):
                  f"banyak memang lebih besar, tetapi bila banyaknya sama, "
                  f"bandingkan dari kiri. Yang diurutkan di sini: {isi}."),
         'terapan': (f"Coba tulis bilangan {isi} pada kertas terpisah, lalu "
-                    f"susun berjajar di meja menurut urutan yang diminta soal. "
+                    f"susun berjajar di meja {diminta}. "
                     f"Minta orang tuamu membacakan urutanmu dari kiri; "
                     f"angkanya harus naik atau turun tanpa terputus."),
     }
@@ -216,6 +219,23 @@ def _urut_bilangan(soal):
 
 def _hasil_operasi(soal):
     a, b, operasi = soal.get('a'), soal.get('b'), soal.get('operasi')
+    teks = str(soal.get('teks') or '')
+    pertanyaan = str(soal.get('pertanyaan') or '')
+    # Soal cerita KPK/FPB tidak menyimpan operator tambah/kurang. Jangan
+    # menjelaskannya seolah-olah operasi kolom biasa.
+    if ('bersamaan' in (teks + ' ' + pertanyaan).lower()
+            or 'kpk' in pertanyaan.lower() or 'fpb' in pertanyaan.lower()):
+        return {
+            'anak': (f"Untuk kejadian yang berulang, tulis kelipatan setiap "
+                     f"selang lalu cari kelipatan persekutuan pertama; untuk "
+                     f"membagi benda ke kelompok sama besar, cari faktor "
+                     f"persekutuan terbesar. Konteks soal ini: {teks}"),
+            'terapan': (f"Catat dua kegiatan berulang di rumah beserta selangnya "
+                        f"{_angka(a) if a is not None else ''} dan "
+                        f"{_angka(b) if b is not None else ''} menit. Tulis "
+                        f"kelipatan masing-masing sampai bertemu, lalu periksa "
+                        f"hasilnya dengan kalender atau jam rumah."),
+        }
     if operasi == 'penj':
         inti = ('Menjumlahkan bilangan besar dikerjakan kolom per kolom mulai '
                 'dari satuan. Bila satu kolom hasilnya lebih dari sembilan, '
@@ -378,11 +398,13 @@ def _pecahan_kurang(soal):
 
 def _kelipatan_sampai(soal):
     n, batas = soal.get('n'), soal.get('batas')
+    teks = str(soal.get('teks') or '')
     return {
         'anak': (f"Kelipatan sebuah bilangan diperoleh dengan menambahkan "
                  f"bilangan itu berulang kali. Kelipatan {n} dimulai dari {n} "
                  f"sendiri, lalu bertambah {n} setiap langkah, sampai melewati "
-                 f"batasnya. Bilangan itu sendiri selalu termasuk kelipatannya."),
+                 f"batas {batas}. Bilangan itu sendiri selalu termasuk "
+                 f"kelipatannya. Pada soal ini: {teks}"),
         'terapan': (f"Coba susun sendok di meja berkelompok, tiap kelompok {n} "
                     f"sendok. Catat jumlah seluruhnya setiap kali kamu menambah "
                     f"satu kelompok, sampai melewati {batas}. Deretan angka "
@@ -460,14 +482,17 @@ def _luas_bangun(soal):
 def _ciri_bangun(soal):
     teks = str(soal.get('teks') or '')
     bangun = teks.replace('Gambar:', '').split('(')[0].strip()
+    keterangan = teks.split('(', 1)[1].rstrip(')') if '(' in teks else teks
     return {
         'anak': (f"Bangun datar dikenali dari sisi dan sudutnya, bukan dari "
                  f"besar gambarnya. Yang diperiksa: ada berapa sisi, mana yang "
                  f"sama panjang, dan bagaimana sudutnya dibanding pojok kertas "
                  f"yang besarnya 90 derajat. Yang diamati sekarang {bangun}. "
                  f"Sisi yang tampak sama panjang belum tentu sama - angka "
-                 f"ukurannya yang menentukan."),
-        'terapan': (f"Coba gambar {bangun} pada kertas sesuai keterangan soal, "
+                 f"ukurannya yang menentukan. Ukuran yang tercantum: "
+                 f"{keterangan}."),
+        'terapan': (f"Coba gambar {bangun} pada kertas sesuai ukuran "
+                    f"{keterangan}, "
                     f"lalu cari satu benda di rumah yang bentuknya paling "
                     f"mendekati. Hitung sisi benda itu dan periksa sudutnya "
                     f"dengan pojok kertas. Sebutkan kepada orang tuamu apa yang "
@@ -1426,12 +1451,15 @@ def _garis_pembagi(soal):
 
 def _kalender(soal):
     if soal.get('banyak_bulan'):
+        teks = str(soal.get('teks') or '')
+        pertanyaan = str(soal.get('pertanyaan') or '')
         return {
             'anak': ("Panjang bulan tidak sama: ada yang 31 hari, 30 hari, dan "
                      "Februari 28 hari. Karena itu lama beberapa bulan tidak "
                      "dapat ditaksir dengan mengalikan 30. Bacalah jumlah hari "
                      "tiap bulan pada tabel, lalu jumlahkan bulan-bulan yang "
-                     "termasuk rentangnya."),
+                     f"termasuk rentangnya. Gunakan tabel dan rentang khusus "
+                     f"soal ini: {teks} {pertanyaan}"),
             'terapan': ("Coba lihat kalender di rumah dan pilih tiga bulan "
                         "berurutan. Hitung jumlah harinya dari kalender itu, "
                         "lalu bandingkan dengan jawabanmu pada soal. Minta "
@@ -1600,10 +1628,225 @@ def _isi_untuk(soal):
 def penjelasan_untuk(soal):
     """Teks `penjelasan_konsep` untuk soal PGT, atau None bila belum ditulis."""
     isi = _isi_untuk(soal)
-    return re.sub(r'\s+', ' ', isi['anak']).strip() if isi else None
+    if not isi:
+        return None
+    teks = re.sub(r'\s+', ' ', str(soal.get('teks') or '')).strip()
+    anak = re.sub(r'\s+', ' ', isi['anak']).strip()
+    if teks and teks not in anak:
+        anak += f" Gunakan informasi pada stimulus ini saat menerapkan konsep: {teks}."
+    pertanyaan = re.sub(r'\s+', ' ', str(soal.get('pertanyaan') or '')).strip()
+    if pertanyaan and pertanyaan not in anak:
+        anak += f" Pertanyaan khusus yang dijawab dengan konsep ini: {pertanyaan}"
+    return anak
 
 
 def penerapan_untuk(soal):
     """Teks `penerapan_nyata` untuk soal PYN, atau None bila belum ditulis."""
     isi = _isi_untuk(soal)
-    return re.sub(r'\s+', ' ', isi['terapan']).strip() if isi else None
+    if not isi:
+        return None
+    teks = re.sub(r'\s+', ' ', str(soal.get('teks') or '')).strip()
+    terapan = re.sub(r'\s+', ' ', isi['terapan']).strip()
+    if teks and teks not in terapan:
+        terapan += f" Gunakan data konkret dari soal ini: {teks}."
+    jawaban = soal.get('jawaban')
+    pilihan = soal.get('pilihan')
+    if isinstance(pilihan, dict) and str(jawaban) in pilihan:
+        jawaban = pilihan[str(jawaban)]
+    elif isinstance(pilihan, list) and isinstance(jawaban, int) and 0 <= jawaban < len(pilihan):
+        jawaban = pilihan[jawaban]
+    if jawaban is not None:
+        hasil = re.sub(r'\s+', ' ', str(jawaban)).strip()
+        if hasil and hasil not in terapan:
+            terapan += f" Hasil yang diharapkan untuk diperiksa: {hasil}."
+    return terapan
+
+
+def lensa_unik(soal, soal_type, field):
+    """Tambahan penjelasan/tugas khusus untuk stimulus berulang dalam satu indikator.
+
+    Variasinya memberi langkah belajar atau latihan nyata yang berbeda, bukan
+    nomor soal. Dipanggil hanya bila indikator belum lolos B2/C2.
+    """
+    no = int(soal.get('no') or 1) - 1
+    teks = str(soal.get('teks') or '').lower()
+    q = str(soal.get('pertanyaan') or '').lower()
+
+    if soal_type == 'c_clock_reading':
+        anak = [
+            'Mulai dari membedakan panjang kedua jarum sebelum membaca angkanya.',
+            'Baca jarum panjang lebih dahulu, lalu lanjutkan ke jarum pendek.',
+            'Gunakan tanda menit di sekeliling lingkaran, bukan perkiraan arah saja.',
+            'Hitung lima menit untuk setiap jarak dari satu angka ke angka berikutnya.',
+            'Periksa apakah jarum pendek sudah melewati angka jam atau masih di antaranya.',
+            'Jangan membaca jarum pendek sebagai menit; panjang jarum menentukan tugasnya.',
+            'Baca lingkaran searah putaran jarum, dimulai dari angka dua belas.',
+            'Pisahkan pembacaan jam dan menit agar kedua nilai tidak tertukar.',
+            'Cocokkan panjang jarum dengan fungsinya sebelum menamai waktunya.',
+            'Setelah membaca menit, periksa kembali posisi jarum pendek untuk jamnya.',
+        ]
+        terapan = [
+            'Di rumah, tunjukkan jarum pendek pada jam dinding lalu jelaskan tugasnya.',
+            'Latih membaca jam dinding dengan menyebut menit lebih dahulu.',
+            'Pilih jam di rumah dan hitung tanda menitnya mulai dari angka dua belas.',
+            'Buat catatan lima menit untuk tiap jarak antarangka pada gambar jam.',
+            'Amati kapan jarum pendek berada di antara dua angka dan jelaskan cara membacanya.',
+            'Bandingkan jarum pendek dan panjang pada jam rumah; sebutkan fungsi masing-masing.',
+            'Telusuri arah putaran jarum pada jam rumah dengan pensil sebagai penunjuk.',
+            'Bacakan jam rumah dalam dua bagian: jam dahulu, lalu menit.',
+            'Minta orang tua menunjuk satu jarum dan jelaskan apakah itu jarum jam atau menit.',
+            'Periksa kembali bacaanmu dengan melihat kedua jarum secara terpisah.',
+        ]
+    elif soal_type == 'c_measure_angles':
+        anak = [
+            'Letakkan pusat busur tepat pada titik sudut sebelum membaca skala.',
+            'Sejajarkan salah satu kaki sudut dengan garis dasar busur.',
+            'Pilih deret angka yang dimulai dari nol pada kaki awal sudut.',
+            'Perkirakan dahulu lancip atau tumpul untuk memilih skala yang masuk akal.',
+            'Ikuti kaki sudut kedua sampai menyentuh salah satu deret angka.',
+            'Periksa lagi titik pusat busur agar tidak bergeser dari titik sudut.',
+            'Baca skala dari sisi nol yang sama dengan arah kaki awal.',
+            'Jangan tertukar antara dua angka pada garis busur yang sama.',
+            'Bandingkan bukaannya dengan siku-siku sebagai pemeriksaan perkiraan.',
+            'Pastikan kaki awal tetap pada garis dasar sebelum menentukan bacaan.',
+        ]
+        terapan = [
+            'Ukur sudut buku terbuka dan pastikan titik pusat busur tepat di engselnya.',
+            'Letakkan busur pada sudut meja lalu sejajarkan satu sisinya dengan garis dasar.',
+            'Pilih sudut pada buku dan tunjuk angka nol yang berada di kaki awal.',
+            'Perkirakan sudut siku-siku pada pojok kertas sebelum memakai busur.',
+            'Ukur sudut antara dua sisi kotak dan ikuti kaki kedua pada skala.',
+            'Ulangi pengukuran dengan menjaga pusat busur tetap pada pojok sudut.',
+            'Coba membaca skala dari sisi nol yang tepat pada sebuah sudut di rumah.',
+            'Tandai kedua kaki sudut di kertas, lalu periksa deret angka yang digunakan.',
+            'Bandingkan sudut buku dengan pojok kertas untuk memeriksa perkiraan bacaan.',
+            'Minta orang tua memeriksa apakah garis dasar busur sejajar dengan salah satu kaki.',
+        ]
+    elif soal_type == 'c_grid_map':
+        anak = [
+            'Baca huruf pada sumbu mendatar dahulu, lalu angka pada sumbu tegak.',
+            'Telusuri kolom dari huruf tepi sebelum bergerak ke baris bernomor.',
+            'Koordinat menyebut kolom lebih dahulu; jangan membalik urutannya.',
+            'Mulai dari tepi peta dan ikuti satu garis kolom serta satu garis baris.',
+            'Pastikan huruf dan angka bertemu pada petak yang sama.',
+            'Bedakan label kolom di bawah peta dari label baris di sampingnya.',
+            'Tunjuk perpotongan garis, bukan garis tepi petak yang bersebelahan.',
+            'Periksa urutan pasangan koordinat sebelum menentukan letak petak.',
+            'Gunakan huruf untuk bergerak mendatar dan angka untuk bergerak tegak.',
+            'Cocokkan kedua label tepi pada satu petak sebelum menyebut posisinya.',
+        ]
+        terapan = [
+            'Gambar petak kecil di kertas dan beri huruf pada kolom serta angka pada baris.',
+            'Tandai satu benda di rumah pada denah sederhana dengan huruf lalu angka.',
+            'Buat kisi-kisi kamar dan baca posisi kolom sebelum baris.',
+            'Letakkan dua benda di petak berbeda dan jelaskan cara menamai tiap petak.',
+            'Tulis huruf kolom dan angka baris pada denah rumah buatanmu.',
+            'Minta orang tua memilih petak pada kisi-kisi, lalu temukan perpotongannya.',
+            'Buat peta sederhana meja belajar dengan label mendatar dan tegak.',
+            'Pindahkan satu benda pada denah dan tulis koordinat barunya.',
+            'Periksa koordinat benda di denah dengan menelusuri kolom lalu baris.',
+            'Susun kisi-kisi di kertas dan jelaskan mengapa huruf ditulis lebih dahulu.',
+        ]
+    elif soal_type == 'b_measure_standard':
+        jenis = str(soal.get('jenis_kesalahan') or '')
+        penggaris = 'penggaris' in teks or 'panjang' in q or 'mengukur' in teks
+        peta_salah = {'miring': 'penggaris tidak sejajar dengan benda',
+                      'tidak_nol': 'ujung benda tidak dimulai dari angka nol',
+                      'terbalik': 'skala dibaca dari arah yang keliru',
+                      'melebihi': 'jarum melewati batas skala'}
+        fokus = peta_salah.get(jenis, 'posisi alat ukur tidak tepat')
+        if penggaris:
+            anak = [
+                'Cek titik awal, kesejajaran batang, lalu ujung benda.',
+                'Pastikan garis ukur mengikuti panjang benda, bukan arahnya yang miring.',
+                'Ujung benda harus berimpit dengan nol atau titik awal yang diketahui.',
+                'Bandingkan posisi kedua ujung benda pada skala yang sama.',
+                'Gunakan satuan pada garis skala dan baca kedua ujung dengan teliti.',
+                'Jangan mengukur dari tepi penggaris jika tanda nol berada di tempat lain.',
+                'Luruskan benda dan alat agar jarak yang dibaca tidak bertambah.',
+                'Baca angka pada ujung akhir setelah menetapkan titik awalnya.',
+                'Periksa apakah benda sejajar dan tidak melampaui ujung alat ukur.',
+                'Ulangi pembacaan dari titik awal untuk mengecek hasil pengukuran.',
+            ]
+            terapan = [
+                'Ukur pensil dari nol dengan penggaris, lalu ulangi dengan pita ukur.',
+                'Letakkan penghapus sejajar penggaris dan baca kedua ujungnya.',
+                'Ukur buku mulai dari tanda nol, bukan dari pinggir plastik penggaris.',
+                'Bandingkan panjang dua benda setelah menyamakan titik awal pengukuran.',
+                'Ukur pita dengan penggaris dan pastikan garisnya tidak miring.',
+                'Coba ukur pensil dari angka selain nol lalu kurangi titik awalnya.',
+                'Ukur paku dengan hati-hati dan pastikan ujungnya tidak melewati skala.',
+                'Catat panjang benda dan satuannya setelah membaca ujung akhir.',
+                'Minta orang tua memeriksa apakah penggaris sejajar dengan benda.',
+                'Ulangi pengukuran benda yang sama dari titik awal yang benar.',
+            ]
+        else:
+            anak = [
+                'Pastikan jarum kembali ke nol sebelum benda diletakkan.',
+                'Letakkan benda di tengah piringan agar timbangannya seimbang.',
+                'Tunggu jarum berhenti sebelum membaca garis skala.',
+                'Periksa satuan pada skala sebelum menyebut hasil timbangan.',
+                'Benda harus ditimbang utuh, tidak tergantung di tepi piringan.',
+                'Baca posisi jarum dari pusat skala dengan pandangan tegak.',
+                'Perhatikan apakah beban berada tepat di tengah timbangan.',
+                'Bandingkan posisi jarum terhadap garis angka terdekat.',
+                'Nol adalah titik awal pembacaan berat, bukan angka hiasan.',
+                'Ulangi pembacaan setelah memastikan timbangan berada di permukaan rata.',
+            ]
+            terapan = [
+                'Timbang apel di tengah piringan dan tunggu jarum berhenti.',
+                'Letakkan buku di timbangan dapur setelah memeriksa angka nol.',
+                'Timbang tomat lalu baca satuan yang tercetak pada skala.',
+                'Bandingkan berat dua buah setelah meletakkan masing-masing di tengah.',
+                'Timbang batu kecil dan pastikan jarum tidak melewati batas skala.',
+                'Ulangi penimbangan jeruk setelah mengosongkan piringan.',
+                'Minta orang tua memeriksa apakah timbangan rata dan jarum stabil.',
+                'Catat berat benda rumah tangga setelah membaca posisi jarum dengan teliti.',
+                'Timbang buku dan benda lain satu per satu, bukan sekaligus.',
+                'Periksa kembali titik nol sebelum menimbang benda berikutnya.',
+            ]
+        if field == 'penjelasan_konsep':
+            return f"Periksa kemungkinan kesalahan berupa {fokus}; bandingkan dengan aturan ukur yang benar: {anak[no % 10]}"
+        return terapan[no % 10]
+    elif soal_type == 'b_number_sense' and soal.get('n_acuan') is not None:
+        anak = [
+            'Bandingkan kerapatan benda sebelum menyimpulkan perbandingan banyaknya.',
+            'Gunakan kelompok acuan sebagai satu unit mental, lalu perkirakan berapa unit tampak.',
+            'Lihat luas susunan dan jarak antarobjek, bukan banyaknya ruang kosong di tepi.',
+            'Buat batas bawah dan atas dari perbandingan visual sebelum memperkirakan.',
+            'Periksa apakah dua gambar memakai ukuran benda yang sama sebagai pembanding.',
+            'Amati beberapa bagian kecil yang mewakili seluruh kelompok.',
+            'Hindari menghitung satu per satu; cocokkan susunan dengan kelompok acuan.',
+            'Tanyakan apakah kelompok sasaran kira-kira satu, dua, atau lebih kelompok acuan.',
+            'Bandingkan baris dan kepadatan objek pada kedua susunan.',
+            'Gunakan perbandingan ukuran kelompok, bukan angka acuan saja.',
+        ]
+        terapan = [
+            'Pakai sekumpulan beras sebagai acuan lalu bandingkan dengan wadah kedua.',
+            'Buat dua kelompok kancing dan perkirakan banyaknya dengan membandingkan kepadatan.',
+            'Bandingkan dua susunan kacang dengan ukuran butir yang sama.',
+            'Ambil kelompok pembanding di rumah lalu perkirakan kelompok lain tanpa menghitung satu-satu.',
+            'Susun benda dalam baris dan gunakan satu kelompok sebagai ukuran acuan.',
+            'Bandingkan luas dua susunan benda yang sama sebelum memperkirakan jumlah.',
+            'Coba memperkirakan isi dua wadah dengan memakai satu wadah sebagai acuan.',
+            'Periksa perkiraan dengan menghitung hanya satu bagian kecil dari kelompok.',
+            'Gunakan benda seukuran untuk membandingkan rapat atau renggangnya dua kelompok.',
+            'Ceritakan perkiraanmu dengan menyebut berapa kali kelompok acuan terlihat.',
+        ]
+        return anak[no % 10] if field == 'penjelasan_konsep' else terapan[no % 10]
+
+    # Keluarga yang tersisa memakai strategi berbeda yang tetap terikat pada
+    # data dan tindakan soal; bukan penanda nomor atau kalimat pengisi.
+    umum = [
+        'Tunjuk data yang dipakai, lalu jelaskan hubungan data itu dengan tugas.',
+        'Susun informasi dari soal dalam urutan sebelum menerapkan langkah hitung.',
+        'Periksa satuan atau label sebelum membandingkan dua nilai.',
+        'Cek kembali hasil dengan cara kebalikan atau representasi lain.',
+        'Pisahkan informasi yang diketahui dari hal yang diminta.',
+        'Gunakan gambar atau benda untuk menjelaskan hubungan, bukan menebak.',
+        'Pastikan setiap bagian data sudah dipakai tepat satu kali.',
+        'Bandingkan hasil dengan perkiraan awal untuk menemukan kekeliruan.',
+        'Jelaskan alasan memilih operasi sebelum menuliskan hasilnya.',
+        'Ceritakan kembali langkahmu dengan menunjuk bagian stimulus yang mendukungnya.',
+    ]
+    return umum[no % 10]

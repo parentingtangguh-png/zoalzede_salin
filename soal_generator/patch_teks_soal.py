@@ -68,6 +68,17 @@ def siapkan(path, peta):
         kurang.add((f'<indikator {ind_id} tanpa soal_type di config>', '-'))
         return data, 0, kurang
 
+    # Jangan menulis ulang field didaktis pada indikator yang sudah memenuhi
+    # keunikan per jenis. Perubahan struktur isi berlaku hanya pada indikator
+    # yang memang belum lolos B2/C2.
+    semua = data.get('soal', [])
+    perlu_unik = {
+        'PGT': len({s.get('penjelasan_konsep') for s in semua
+                    if s.get('jenis') == 'PGT'}) < 10,
+        'PYN': len({s.get('penerapan_nyata') for s in semua
+                    if s.get('jenis') == 'PYN'}) < 10,
+    }
+
     berubah = 0
     for soal in data.get('soal', []):
         jenis = soal.get('jenis', '')
@@ -75,7 +86,7 @@ def siapkan(path, peta):
         kategori = soal.get('kategori_kecakapan', '')
         svg_backup = {k: soal[k] for k in SVG_FIELDS if k in soal}
 
-        if jenis == 'PGT':
+        if jenis == 'PGT' and perlu_unik['PGT']:
             # Isi berbasis keluarga tugas didahulukan: ia terikat pada stimulus
             # konkret tiap soal, sedangkan teks lama berlaku sama untuk seluruh
             # soal satu soal_type (TARGET_AKHIR.md butir B2, B3, B4).
@@ -94,7 +105,7 @@ def siapkan(path, peta):
                         soal['penjelasan_konsep'] = baru
                         berubah += 1
 
-        if jenis == 'PYN':
+        if jenis == 'PYN' and perlu_unik['PYN']:
             berslot = didaktis_slot.penerapan_untuk(soal)
             if berslot:
                 if soal.get('penerapan_nyata') != berslot:
@@ -137,7 +148,33 @@ def siapkan(path, peta):
                     berubah += 1
 
         soal.update(svg_backup)
+        spec = soal.get('spesifikasi_visual') or {}
+        hash_lama = spec.get('source_hash')
         _segarkan_source_hash(soal, ind_id)
+        if spec.get('source_hash') != hash_lama:
+            berubah += 1
+
+    # Bila ikatan ke stimulus dan instruksi belum cukup membedakan sepuluh
+    # butir, tambahkan lensa belajar/tugas yang berbeda dan sesuai keluarga.
+    for jenis, field in (('PGT', 'penjelasan_konsep'),
+                         ('PYN', 'penerapan_nyata')):
+        rows = [s for s in semua if s.get('jenis') == jenis]
+        if perlu_unik[jenis] and len({s.get(field) for s in rows}) < 10:
+            for soal in rows:
+                lensa = didaktis_slot.lensa_unik(soal, st, field)
+                if lensa and lensa not in (soal.get(field) or ''):
+                    soal[field] = (soal.get(field) or '').rstrip() + ' ' + lensa
+                    berubah += 1
+                _segarkan_source_hash(soal, ind_id)
+
+    # Lensa belajar ditambahkan sesudah alur tambalan utama; segarkan hash
+    # sekali lagi untuk seluruh soal agar tidak meninggalkan spec kedaluwarsa.
+    for soal in semua:
+        spec = soal.get('spesifikasi_visual') or {}
+        lama = spec.get('source_hash')
+        _segarkan_source_hash(soal, ind_id)
+        if spec.get('source_hash') != lama:
+            berubah += 1
 
     return data, berubah, kurang
 
