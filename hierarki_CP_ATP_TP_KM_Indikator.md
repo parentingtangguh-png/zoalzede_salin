@@ -957,6 +957,17 @@ Contoh isi KM pada `TP B.1` Kelas 1:
 
 ### 3.5 Indikator
 
+**Penerapan T10 Fase C, 6 Desember 2026.** Pada
+`IDR-MTK-C-K6-G.2-KM01-I01`, stimulus memuat acuan susunan kubus tiga dimensi
+dengan orientasi depan dan samping yang jelas serta tiga panel tampak dua
+dimensi. Tugas menyebut arah yang harus dicocokkan; anak menentukan panel
+yang sesuai dan menjelaskan dasarnya. Gunakan susunan dengan ukuran panjang,
+lebar, dan tinggi berbeda sehingga ketiga panel dapat dibedakan secara
+objektif. Ukuran dan isi setiap panel ditetapkan pada spesifikasi sumber,
+bukan diserahkan untuk ditebak penggambar. Panel tidak diberi nama arah
+tampaknya atau penanda benar. Penilaian tetap mengikuti kategori per soal
+dan seluruh kriteria rubrik; koreksi ini tidak menambah syarat kelulusan.
+
 Indikator adalah rumusan bukti unjuk kemampuan murid untuk satu KM, yang dapat diamati dan dinilai. Indikator menyebutkan tindakan atau hasil yang harus ditunjukkan murid, konten atau objek yang dikerjakan, serta kriteria keberhasilan yang dapat diperiksa; kondisi atau konteks tugas dicantumkan bila diperlukan untuk memperjelas bukti tersebut. Jika satu KM mencakup beberapa unjuk kemampuan yang berbeda, indikator dapat dirumuskan lebih dari satu. Secara bersama-sama, indikator dalam satu KM harus mewakili seluruh cakupan KM tanpa menambah atau mengubah kompetensinya.
 
 Indikator menetapkan satu atau lebih **label jenis stimulus** yang wajib digunakan oleh soal-soal turunannya. Jika kemampuan yang sama dapat dibuktikan menggunakan representasi yang berbeda tanpa mengubah substansi kemampuan, indikator boleh menetapkan beberapa label alternatif (mis. `Diagram atau Tabel`); setiap soal turunannya menggunakan tepat satu label dari daftar tersebut. Jika perbedaan representasi mengubah substansi kemampuan yang diukur, buat indikator terpisah. Label yang digunakan ialah **Gambar, Kombinasi, Kalimat matematika, Lambang bilangan, Teks cerita, Data, Diagram,** atau **Tabel**. Semua label tersebut diwujudkan melalui satu atau gabungan modalitas **teks/kalimat dan gambar**; tidak ada modalitas lain yang diizinkan.

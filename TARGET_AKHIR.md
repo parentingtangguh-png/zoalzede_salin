@@ -179,6 +179,15 @@ Bila pemeriksaan sebuah butir diperbaiki, **garis dasar wajib dihitung ulang** t
 
 ### E. Koherensi antar-field — berlaku pada seluruh soal
 
+Untuk koreksi T10 (6 Desember 2026), parameter pembuatan gambar harus lengkap:
+posisi kedua jarum jam, bukaan sudut, isi/lokasi peta, dan ukuran serta panel
+tampak bangun. Sesuai definisi deskripsi gambar pada hierarki bagian 1,
+parameter yang diperlukan penggambar boleh menyatakan nilai yang akan dibaca
+anak dari gambar. Yang dilarang ialah mencetak jawaban atau memberi penanda
+jawaban pada gambar, maupun memindahkannya ke teks/pertanyaan anak. E2 di
+bawah dibaca dengan pembedaan ini; meter E2 masih indikatif dan tidak diubah
+atau dijadikan penggagal build dalam koreksi T10.
+
 | | Butir | Lolos apabila |
 |---|---|---|
 | E1 | Satu kunci, tiga tempat selaras | Nilai `jawaban`, kunci pada penutup `panduan`, dan butir pertama `rubrik` menunjuk jawaban yang sama |

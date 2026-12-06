@@ -2,6 +2,14 @@
 
 ## Knowledge capture T10 — deskripsi kehilangan parameter (6 Desember 2026)
 
+- Arahan pengguna setelah laporan parsial: hasil Work Batch 06 lama boleh
+  dianggap dibatalkan; perbaikan stimulus, pertanyaan, pilihan/kunci, panduan,
+  dan rubrik indikator tampak bangun diizinkan agar mengikuti indikator
+  kanonis. Kelima indikator T10 boleh diperbaiki di branch lanjutan; ini
+  bukan persetujuan publikasi atau izin menerbitkan SVG lama. Fetch lanjutan
+  juga menemukan `codex/svg-batch06-source-corrections` di `28e4cbb`; hasil
+  visual berbasis sumber lama itu tidak dipakai sebagai hasil koreksi T10.
+
 - Baseline terverifikasi: `060a79f9cecc1d00ffbaf87ca1815e965534a98e`, cabang handoff `docs/ceklis-field-didaktis`; `origin/main` setelah fetch adalah `de0ea1a25f7133e116c06a49de280a7c90b89c59`. Angka pipeline lama di bawah bukan inventaris baseline ini.
 - Gejala: 181 pengulangan tuple `(teks, pertanyaan, deskripsi_gambar)` pada enam indikator T10. Jumlah prompt unik berturut-turut untuk jam, busur, koordinat, tampak bangun, kuantitas, dan nama tempat adalah 1, 1, 2, 14, 18, 23 dari 40; klaim handoff bahwa semuanya 1/40 tidak tepat.
 - Penyebab yang diperiksa: `_deskripsi_fase_bc()` mengabaikan `n_sasaran` pada `b_number_sense/qty_estimate`; deskripsi hanya menetapkan jumlah acuan. Cabang jam/busur juga tidak menyebut posisi jarum/besar sudut; cabang peta mengambil nama tempat dari teks generik, sedangkan tampak bangun justru memerintahkan gambar miring tanpa arah tampak yang diminta.
