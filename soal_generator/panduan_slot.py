@@ -1857,6 +1857,137 @@ def _slot_ciri_bangun(soal):
     }
 
 
+def _slot_susun_bangun(soal):
+    keping = str(soal.get('teks') or '').split(':', 1)[-1].split('(')[0].strip()
+    return {
+        'ditanyakan': f'menyusun {keping} menjadi satu bangun baru',
+        'memastikan': 'seluruh keping harus terpakai, saling berimpit rapat '
+                      'tanpa celah dan tanpa tumpang tindih',
+        'menuntun': 'minta anak mencocokkan sisi yang sama panjang lebih dahulu, '
+                    'sebab di situlah keping dapat dirapatkan',
+        'miskonsepsi': 'Keping boleh diputar dan dibalik; yang tidak boleh '
+                       'hanyalah menyisakan keping atau membiarkan celah.',
+    }
+
+
+def _slot_urai_bangun(soal):
+    bangun = str(soal.get('teks') or '').replace('Gambar:', '').split('(')[0].strip()
+    return {
+        'ditanyakan': f'cara menguraikan {bangun} menjadi bangun yang lebih kecil',
+        'memastikan': 'seluruh bagian harus menutupi bangun semula tanpa celah '
+                      'dan tanpa tumpang tindih',
+        'menuntun': 'minta anak menarik satu garis lurus dahulu dan melihat dua '
+                    'bangun apa yang terbentuk, baru melanjutkan',
+        'miskonsepsi': 'Potongan yang tersisa di luar bangun semula tidak sah - '
+                       'uraian harus pas menutupi seluruhnya.',
+    }
+
+
+def _slot_ciri_sudut_bangun(soal):
+    teks = str(soal.get('teks') or '')
+    bangun = teks.replace('Gambar:', '').split('(')[0].strip()
+    rinci = teks.split('(', 1)[1].rstrip(') ') if '(' in teks else ''
+    return {
+        'ditanyakan': f'ciri sudut {bangun} pada gambar, bukan besar tiap sudutnya',
+        'memastikan': f'bandingkan tiap sudut dengan pojok kertas yang besarnya '
+                      f'90 derajat; keterangan gambar menyebut {rinci}',
+        'menuntun': 'minta anak menempelkan pojok kertas pada tiap sudut dan '
+                    'menyebut lebih sempit, pas, atau lebih lebar',
+        'miskonsepsi': 'Satu sudut saja tidak menentukan jenis segitiganya - '
+                       'ketiga sudut harus diperiksa.',
+    }
+
+
+def _slot_segi_banyak(soal):
+    teks = str(soal.get('teks') or '')
+    bangun = teks.replace('Gambar:', '').split('(')[0].strip()
+    return {
+        'ditanyakan': f'jumlah sisi dan sudut {bangun}, beserta jenisnya',
+        'memastikan': 'hitung ruas lurus pada tepinya; pada segi banyak jumlah '
+                      'sudut selalu sama dengan jumlah sisi',
+        'menuntun': 'minta anak menandai titik awal lalu menelusuri tepi sekali '
+                    'putaran sambil menghitung tiap ruas',
+        'miskonsepsi': 'Menghitung dua kali pada titik awal membuat jumlahnya '
+                       'berlebih satu - tandai titik mulainya.',
+    }
+
+
+def _slot_laju_satuan(soal):
+    return {
+        'ditanyakan': 'nilai untuk satu satuan, bukan untuk seluruhnya',
+        'memastikan': 'bagi nilai seluruhnya dengan banyak satuannya',
+        'menuntun': 'minta anak bertanya "kalau sebanyak itu seharga sekian, '
+                    'satu saja berapa?"',
+        'miskonsepsi': 'Laju satuan selalu per satu; mengalikan akan memberi '
+                       'nilai untuk lebih dari satu.',
+    }
+
+
+def _slot_gambar_sudut(soal):
+    jenis = str(soal.get('teks') or '').split(':', 1)[-1].strip().rstrip('.')
+    return {
+        'ditanyakan': f'menggambar sudut {jenis}',
+        'memastikan': 'sudut lancip lebih sempit dari pojok kertas, siku-siku '
+                      'tepat sama, tumpul lebih lebar, lurus membentuk garis',
+        'menuntun': 'minta anak menggunakan pojok kertas sebagai pembanding '
+                    'sebelum menarik kaki kedua',
+        'miskonsepsi': 'Panjang kaki yang digambar tidak mengubah jenis sudut; '
+                       'yang menentukan hanya bukaannya.',
+    }
+
+
+def _slot_tampak_spasial(soal):
+    return {
+        'ditanyakan': 'bentuk bangun itu bila dilihat dari arah yang diminta',
+        'memastikan': 'tampak atas memperlihatkan bentuk alas, tampak depan dan '
+                      'samping memperlihatkan tinggi dari dua arah berbeda',
+        'menuntun': 'minta anak memegang benda serupa dan memutarnya, lalu '
+                    'menyebut bentuk yang terlihat dari tiap arah',
+        'miskonsepsi': 'Yang digambar bentuk datar yang terlihat, bukan bangun '
+                       'ruangnya lagi.',
+    }
+
+
+def _slot_kembalian(soal):
+    return {
+        'ditanyakan': 'uang kembalian, bukan total belanjanya',
+        'memastikan': 'jumlahkan harga seluruh barang dahulu, lalu kurangkan '
+                      'dari uang yang dibayarkan',
+        'menuntun': 'minta anak menghitung total belanja dan menuliskannya, '
+                    'baru bertanya "dibayar berapa?"',
+        'miskonsepsi': 'Menjawab dengan total belanja adalah kekeliruan paling '
+                       'sering - yang diminta sisanya, bukan jumlahnya.',
+    }
+
+
+def _slot_selisih_data(soal):
+    dua = re.findall(r'jumlah (\w+) dan (\w+)', str(soal.get('pertanyaan') or ''))
+    pasangan = f'{dua[0][0]} dan {dua[0][1]}' if dua else 'kedua kategori'
+    return {
+        'ditanyakan': f'selisih nilai {pasangan}, bukan jumlahnya',
+        'memastikan': 'baca kedua nilai pada data, lalu kurangkan yang kecil '
+                      'dari yang besar',
+        'menuntun': 'minta anak menyebut kedua nilai nyaring, lalu bertanya '
+                    '"berapa bedanya?"',
+        'miskonsepsi': 'Selisih selalu tidak negatif - kurangkan yang kecil '
+                       'dari yang besar, bukan mengikuti urutan pertanyaannya.',
+    }
+
+
+def _slot_garis_pembagi(soal):
+    bangun = str(soal.get('teks') or '').replace('Gambar:', '').split('(')[0].strip()
+    return {
+        'ditanyakan': f'garis pembagi pada {bangun} sehingga terbentuk bangun '
+                      f'yang lebih kecil',
+        'memastikan': 'garis ditarik lurus dari satu titik tepi ke titik tepi '
+                      'lain; seluruh bagian harus menutupi bangun semula',
+        'menuntun': 'minta anak menghubungkan dua sudut yang berseberangan '
+                    'dahulu, lalu melihat bangun apa yang terbentuk',
+        'miskonsepsi': 'Garis yang berhenti di tengah tidak membagi bangun - '
+                       'ia harus mencapai tepi di kedua ujungnya.',
+    }
+
+
 # Ekor varian berisi banyak parafrase untuk tugas yang sama - "Tuliskan kalimat
 # perkalian ...", "Nyatakan model gambar ini ...", "Bagaimana kalimat perkalian
 # ..." adalah satu tugas dengan empat rumusan. Pencocokan berpola menangkap
@@ -1912,6 +2043,28 @@ _SLOT_POLA = [
      _slot_ciri_bangun),
     (re.compile(r'(Selesaikan|Apa hasil dari) (operasi )?perkalian', re.I),
      _slot_pecahan_kali),
+    (re.compile(r'(Susun|Gabungkan|Rangkai).*(bangun|potongan)', re.I),
+     _slot_susun_bangun),
+    (re.compile(r'(menguraikan|Uraikan|membagi) bangun', re.I), _slot_urai_bangun),
+    (re.compile(r'(ciri|besar|sifat) sudut.*segitiga|sudut-sudut segitiga', re.I),
+     _slot_ciri_sudut_bangun),
+    (re.compile(r'segi banyak|jumlah sisi dan sudut|jumlah sisinya dan jumlah',
+                re.I), _slot_segi_banyak),
+    (re.compile(r'hubungan panjang sisi', re.I), _slot_ciri_bangun),
+    (re.compile(r'Jenis sudut yang diminta|[Gg]ambarkan sudut', re.I),
+     _slot_gambar_sudut),
+    (re.compile(r'tampak (depan|atas|samping)|[Gg]ambarkan tampak', re.I),
+     _slot_tampak_spasial),
+    (re.compile(r'(harga|nilai) per satu|per satuan|^Berapa .* per ', re.I),
+     _slot_laju_satuan),
+    (re.compile(r'uang kembalian', re.I), _slot_kembalian),
+    (re.compile(r'selisih jumlah \w+ dan \w+', re.I), _slot_selisih_data),
+    (re.compile(r'garis pembagi|[Pp]otong bangun', re.I), _slot_garis_pembagi),
+    (re.compile(r'ciri-ciri bangun datar|termasuk sisi, sudut', re.I),
+     _slot_ciri_bangun),
+    (re.compile(r'menyusun semua bangun|dari semua potongan', re.I),
+     _slot_susun_bangun),
+    (re.compile(r'^Berapa banyak \w+\?$', re.I), _slot_rasio_banyak),
 ]
 
 
