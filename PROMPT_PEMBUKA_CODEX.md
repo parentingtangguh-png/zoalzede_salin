@@ -67,6 +67,6 @@ Bila meter bergerak tajam, periksa meternya dahulu sebelum mempercayai angkanya.
 
 ## Yang menunggu keputusan pemilik proyek, bukan keputusanmu
 
-**T9** — 293 soal pada 11 indikator kembar diukur atas `(teks, pertanyaan)`. Dari jumlah itu, 112 soal dibedakan hanya oleh `deskripsi_gambar`-nya. Apakah pembeda yang hanya ada di gambar sah menurut hierarki 3.5, atau `teks` wajib ikut membedakan — tanyakan, jangan diputuskan sendiri.
+**T9 — SUDAH DIPUTUSKAN PENGGUNA (6 Desember 2026):** teks/pertanyaan yang sama sah bila stimulus gambar berbeda dan mendukung jawaban yang sesuai. Keputusan ini tidak menggantikan pemeriksaan kecocokan visual dan tidak menyetujui SVG/publikasi. Jangan tanyakan ulang.
 
 Temuan lain di luar lingkup: catat terpisah lalu tanyakan. Jangan diperbaiki diam-diam dalam commit yang sama.

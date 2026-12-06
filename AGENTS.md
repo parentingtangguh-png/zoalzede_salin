@@ -1,5 +1,31 @@
 # AGENTS.md — Panduan Codex untuk Bank Soal Fase B/C
 
+## Knowledge capture B2/C2 — kelas sisi segitiga dan opsi urutan (6 Desember 2026)
+
+- Pemeriksaan indikator B2/C2 menemukan dua kelas konflik sumber. Pada
+  `IDR-MTK-B-K4-G.1-KM01-I01`, generator memilih ukuran sisi dari satu pool
+  lintas kelas, sehingga label sama sisi/sama kaki/sembarang tidak selalu
+  cocok dengan angka dan beberapa kombinasi tidak memenuhi segitiga. Pada
+  indikator urutan `IDR-MTK-B-K3-B.2-KM05-I01`,
+  `IDR-MTK-B-K4-B.9-KM05-I01`, dan `IDR-MTK-C-K5-B.2-KM03-I01`, sebagian
+  pilihan dapat identik dengan kunci; ruang combo juga terlalu sedikit atau
+  bertumpang tindih.
+- Deteksi yang dapat diulang: hitung kelompok nilai `pilihan` pada semua soal
+  pilihan ganda urutan; pastikan kunci hanya muncul sekali. Untuk segitiga,
+  cocokkan label dengan relasi tiga panjang sisi serta ketaksamaan segitiga.
+  Jalankan `python soal_generator/periksa.py` untuk duplikasi isi, kemudian
+  audit seluruh 40 hasil setiap indikator.
+- Koreksi sumber: pool sisi kini dipisahkan menurut tiga kelas dan memuat 15
+  ukuran valid per kelas. Ruang urutan memakai jendela kombinasi yang
+  bertumpang tindih agar menyediakan variasi cukup; pengecoh dibentuk dari
+  permutasi berbeda dan desimal mengacak pilihan yang sama prinsipnya.
+  Empat indikator diregenerasi setelah memastikan SVG kosong dan status masih
+  menunggu. Pada 6 Desember 2026 `periksa.py` bersih dan build berhasil.
+- Batas aman: perbaikan ini hanya membenahi konsistensi kelas sisi dan
+  keunikan opsi urutan. Ia tidak menuntaskan semua indikator B2/C2, tidak
+  mengizinkan regenerasi indikator lain, dan tidak menyetujui atau menerbitkan
+  SVG.
+
 ## Knowledge capture T10 — deskripsi kehilangan parameter (6 Desember 2026)
 
 - Penyelesaian sumber: `6a97cac` memperbaiki 160 soal jam/busur/peta;

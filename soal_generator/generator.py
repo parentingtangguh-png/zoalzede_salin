@@ -5760,6 +5760,21 @@ def _auto_pilihan_fallback(soal, ind_id, jenis, no):
     import random as _rnd
     jaw = soal.get('jawaban')
     seed = f"{ind_id}:{jenis}:{no}:autopil"
+    if 'urutkan' in (soal.get('pertanyaan') or '').lower() and isinstance(soal.get('bilangan'), list):
+        vals = soal['bilangan']
+        ascending = 'terkecil ke terbesar' in soal['pertanyaan'].lower()
+        benar = sorted(vals, reverse=not ascending)
+        import itertools
+        distractors = [sorted(vals, reverse=ascending)]
+        distractors.extend(p for p in itertools.permutations(vals)
+                           if list(p) != benar and list(p) != distractors[0])
+        distractors = distractors[:2]
+        choices = [', '.join(_fmt(n) for n in opsi) for opsi in [benar, *distractors]]
+        if len(set(choices)) != 3:
+            raise ValueError(f'Pengecoh urutan tidak unik: {soal.get("id")}')
+        pilihan, jawaban = _make_pilihan_teks3(choices, choices[0], seed)
+        soal['pilihan'], soal['jawaban'] = pilihan, jawaban
+        return soal
     if isinstance(jaw, int):
         pilihan, jawaban = make_pilihan_angka(jaw, seed)
         soal['pilihan'] = pilihan
@@ -5780,6 +5795,22 @@ def _auto_pilihan_fallback(soal, ind_id, jenis, no):
         soal['pilihan'] = pilihan
         soal['jawaban'] = jawaban
     elif isinstance(jaw, str) and jaw:
+        if 'urutkan' in (soal.get('pertanyaan') or '').lower() and 'bilangan' in soal:
+            vals = soal['bilangan']
+            ascending = 'terkecil ke terbesar' in soal['pertanyaan'].lower()
+            benar = sorted(vals, reverse=not ascending)
+            import itertools
+            distractors = [sorted(vals, reverse=ascending)]
+            distractors.extend(p for p in itertools.permutations(vals)
+                               if list(p) != benar and list(p) != distractors[0])
+            distractors = distractors[:2]
+            choices = [', '.join(_fmt(n) for n in opsi) for opsi in [benar, *distractors]]
+            if len(set(choices)) != 3:
+                raise ValueError(f'Pengecoh urutan tidak unik: {soal.get("id")}')
+            pilihan, jawaban = _make_pilihan_teks3(choices, choices[0], seed)
+            soal['pilihan'] = pilihan
+            soal['jawaban'] = jawaban
+            return soal
         # String jawaban: keep the correct answer, add generic distractors
         rng = _rnd.Random(int(_hlib.md5(seed.encode()).hexdigest(), 16) % 2**32)
         alt1 = jaw + " (pengecoh A)"
@@ -6207,10 +6238,10 @@ def space_b_place_value(ind_id, ind_cfg, jp):
         bil = list(range(jp["n_min"], jp["n_max"] + 1, step))
         ng = jp.get("n_per_group", 3)
         combos = []
-        for arah in ("naik", "turun"):
-            for i in range(0, len(bil) - ng + 1, ng):
-                g = tuple(bil[i: i + ng])
-                if len(g) == ng:
+        for i in range(0, len(bil) - ng + 1):
+            g = tuple(bil[i: i + ng])
+            if len(g) == ng:
+                for arah in ("naik", "turun"):
                     combos.append(("srt", g, arah))
         return combos
     if sub == "kmp":
@@ -6300,6 +6331,23 @@ def build_b_place_value(ind_id, jenis, no, combo):
                 "pertanyaan": f"Berapa nilai angka pada tempat {posisi}?",
                 "pilihan": pil, "jawaban": jaw, "panduan": panduan}
 
+    if sub == "srt":
+        _, nums, arah = combo
+        ascending = arah == 'naik'
+        benar = sorted(nums, reverse=not ascending)
+        salah_arah = sorted(nums, reverse=ascending)
+        import itertools
+        digit = next(p for p in itertools.permutations(nums)
+                     if list(p) != benar and list(p) != salah_arah)
+        choices = [', '.join(_fmt(n) for n in vals)
+                   for vals in (benar, salah_arah, digit)]
+        if len(set(choices)) != 3:
+            raise ValueError(f'Pengecoh urutan tidak unik untuk {sid}: {choices}')
+        pil, jaw = _make_pilihan_teks3(choices, choices[0], seed_base(ind_id))
+        return {"id": sid, "jenis": jenis, "no": no, "bilangan": list(nums), "arah": arah,
+                "teks": f"Bilangan: {', '.join(_fmt(n) for n in nums)}",
+                "pertanyaan": f"Urutkan bilangan-bilangan tersebut dari {'terkecil ke terbesar' if ascending else 'terbesar ke terkecil'}.",
+                "pilihan": pil, "jawaban": jaw, "panduan": f"Susun bilangan {'menaik' if ascending else 'menurun'} berdasarkan nilai tempat. Jawaban: {choices[0]}."}
     if sub == "cmp":
         _, a, b = combo
         if a < b:
@@ -6471,7 +6519,7 @@ def space_b_decimal_sense(ind_id, ind_cfg, jp):
     if sub == "srtd":
         result = []
         for arah in ("naik", "turun"):
-            for i in range(0, len(pairs) - 2, 3):
+            for i in range(0, len(pairs) - 2):
                 grp = tuple(pairs[i: i + 3])
                 if len(grp) == 3:
                     result.append(("srtd", grp, arah))
@@ -6610,12 +6658,20 @@ def build_b_decimal_sense(ind_id, jenis, no, combo):
             kata_arah = "terbesar ke terkecil"
         teks_acak = ", ".join(_dec_fmt(a, b) for (a, b) in acak)
         teks_urut = ", ".join(_dec_fmt(a, b) for (a, b) in urutan)
+        salah_arah = sorted(grp, key=val, reverse=(arah == "naik"))
+        import itertools
+        pengecoh = next(p for p in itertools.permutations(grp)
+                        if list(p) != urutan and list(p) != salah_arah)
+        opsi = [teks_urut,
+                ", ".join(_dec_fmt(a, b) for (a, b) in salah_arah),
+                ", ".join(_dec_fmt(a, b) for (a, b) in pengecoh)]
+        pil, jaw = _make_pilihan_teks3(opsi, teks_urut, seed)
         panduan = (f"Tampilkan desimal: {teks_acak}. "
                    f"Minta diurutkan {kata_arah}. Jawaban: {teks_urut}.")
         return {"id": sid, "jenis": jenis, "no": no,
                 "teks": f"Desimal: {teks_acak}",
                 "pertanyaan": f"Urutkan bilangan desimal tersebut dari {kata_arah}.",
-                "jawaban": teks_urut, "panduan": panduan}
+                "pilihan": pil, "jawaban": jaw, "panduan": panduan}
 
     return {"id": sid, "jenis": jenis, "no": no, "teks": "?",
             "pertanyaan": "?", "jawaban": "?", "panduan": "?"}
@@ -7977,13 +8033,16 @@ def build_b_shape_properties(ind_id, jenis, no, combo):
         nama, ciri_sisi, _ = _SEGITIGA_SISI[idx % len(_SEGITIGA_SISI)]
         q = _q_sisi[(_v - 1) % len(_q_sisi)]
         # v determines the side-length set shown in the gambar (keeps teks unique)
-        _ukuran_pool = [
-            (3, 3, 3), (4, 4, 4), (5, 5, 5), (6, 6, 6),   # sama sisi
-            (3, 4, 4), (4, 5, 5), (5, 6, 6), (3, 5, 5),   # sama kaki
-            (3, 4, 5), (4, 5, 6), (5, 7, 8), (3, 5, 7),   # sembarang (approx)
-            (2, 2, 2), (7, 7, 7), (8, 9, 10),
-        ]
-        ukuran = _ukuran_pool[(_v - 1) % len(_ukuran_pool)]
+        _ukuran_pool = {
+            0: [(n,n,n) for n in range(3,18)],
+            1: [(3,4,4), (3,5,5), (3,6,6), (4,5,5), (4,6,6),
+                (4,7,7), (5,6,6), (5,7,7), (5,8,8), (6,7,7),
+                (6,8,8), (6,9,9), (7,8,8), (7,9,9), (7,10,10)],
+            2: [(3,4,5), (4,5,6), (5,7,8), (3,5,7), (8,9,10),
+                (4,6,7), (5,6,8), (6,7,9), (5,8,9), (7,9,11),
+                (8,10,13), (9,11,15), (10,12,17), (11,13,19), (12,15,20)],
+        }
+        ukuran = _ukuran_pool[idx % 3][(_v - 1) % 15]
         u_str = f"{ukuran[0]} cm, {ukuran[1]} cm, {ukuran[2]} cm"
         rubrik = [
             f"Anak menyebutkan bahwa bangun ini segitiga {nama}.",

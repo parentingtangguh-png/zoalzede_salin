@@ -10,9 +10,15 @@ varian; ceklis tegak 87.376/87.876; E2 indikatif 6067/6920. Build menyalin
 Pengguna membatalkan review Batch 06 lama dan mengizinkan koreksi menyeluruh
 tampak bangun. Untuk T9 pengguna memilih **sah bila stimulus gambar berbeda**;
 304 pengulangan teks/pertanyaan pada 11 indikator kini dibedakan oleh
-deskripsi stimulus. Belum ada SVG baru, preview, push, merge, atau publikasi.
-Berikutnya: B2/C2 (saat ini 129/173 dan 83/173); rintisan SVG dan penegakan
-ceklis belum selesai. Rincian izin, batas koreksi, dan perintah ada di
+deskripsi stimulus. Dua konflik sumber B2/C2 yang kemudian ditemukan
+(ukuran sisi segitiga tidak cocok dengan label; opsi pengurutan berulang)
+telah diperbaiki pada branch `codex/b2-c2-parameter`, commit kerja belum
+dibuat: empat indikator terkait diregenerasi, `periksa.py` bersih, build
+berhasil. Ceklis sesudah koreksi: 87.384/87.876; B2 131/173; C2 89/173;
+E2 indikatif 6.059/6.920. Belum ada SVG baru, preview, push, merge, atau
+publikasi. Berikutnya berurutan: selesaikan B2/C2, siapkan rintisan SVG
+melalui ChatGPT Work, lalu pertimbangkan penegakan ceklis hanya setelah
+seluruh syarat isi siap. Rincian izin, batas koreksi, dan perintah ada di
 `AGENTS.md` dan `soal_generator/patch_t10.py`. Catatan parsial dan laporan
 Claude berikut dipertahankan sebagai riwayat, bukan status terkini.
 
@@ -228,7 +234,7 @@ Ada **134 indikator** yang `prompt_gambar` dan `deskripsi_gambar`-nya unik 40/40
 
 Kedua temuan ini muncul saat menyusun handoff ini, di luar lingkup butir 3 dan 4. Sesuai larangan keras #12, keduanya **dicatat, tidak diperbaiki**, dan perlu keputusan pengguna.
 
-### T9 — 293 soal kembar di dalam satu indikator *(pelanggaran hierarki 3.5)*
+### T9 — 293 soal dengan teks/pertanyaan sama *(keputusan pengguna: stimulus gambar boleh membedakan)*
 
 Diukur atas pasangan `(teks, pertanyaan)`:
 
@@ -246,7 +252,7 @@ Diukur atas pasangan `(teks, pertanyaan)`:
 | `IDR-MTK-B-K3-B.2-KM03-I01` | 2 | `b_place_value` |
 | `IDR-MTK-C-K5-B.2-KM01-I01` | 1 | `c_place_value_1000000` |
 
-**11 indikator, 293 soal.** Sebagian memang sah secara desain — pada soal berstimulus gambar, pembedanya ada di gambar, bukan di `teks`. Dari 293 itu, **112 soal** memang dibedakan oleh `deskripsi_gambar`-nya. Sisanya tidak. Lihat T10.
+**11 indikator, 293 soal awalnya terdeteksi.** Keputusan pengguna (6 Desember 2026): sah bila stimulus gambar berbeda dan mendukung jawaban sesuai. Pemeriksaan setelah koreksi tampak bangun mencatat 304 pengulangan teks/pertanyaan pada 11 indikator, semuanya dengan deskripsi gambar unik. Ini tidak membuktikan SVG benar; verifikasi visual tetap diperlukan.
 
 T6 pernah menutup masalah serupa, tetapi ia diukur atas "isi soal" yang sudah menyertakan `deskripsi_gambar`. Ukuran `(teks, pertanyaan)` lebih ketat dan menyingkap sisa ini.
 
@@ -302,8 +308,8 @@ for i,n in buta: print(' ',i,n)
 ## 8. Urutan kerja yang disarankan
 
 1. **T10 lebih dahulu** — 181 soal tak dapat digambar. Perbaikannya di `generator.py`: `_deskripsi_fase_bc()` harus menyebut isi yang membedakan soal (posisi jarum jam, besar sudut, koordinat peta, tampak bangun). Karena `prompt_gambar` ikut berubah, ini **pembentukan ulang** — wajib lewat penjaga, dan `status_visual` 6 indikator itu memang sudah `MENUNGGU_CHATGPT_SITES` sehingga tidak ada SVG disetujui yang hilang.
-2. **T9** — putuskan bersama pengguna: 112 soal yang dibedakan hanya oleh gambar, apakah sah menurut hierarki 3.5 atau harus dibedakan juga pada `teks`.
-3. **Butir 3 (B2/C2)** — 120 kegagalan yang dapat diperbaiki di `didaktis_slot.py`, mulai dari keluarga terbanyak (`_slot_ciri_bangun` 8, `_slot_urut_bilangan` 6, `_slot_jaring_kubus` 5).
+2. **T9** — keputusan pengguna sudah dicatat di hierarki, TARGET_AKHIR.md, CLAUDE.md, dan prompt pembuka.
+3. **Butir 3 (B2/C2)** — lanjutkan dari hitungan terverifikasi terbaru 131/173 dan 89/173; audit semantik teks sebelum patch.
 4. **Butir 4** — rintisan SVG pada `IDR-MTK-B-K4-D.1-KM02-I01`, 40 soal, audit mata, baru skala penuh.
 5. **Sisa D2/D4/E1** (83 · 200 · 83 soal) — sebabnya sama dengan T9: dua soal berbagi parameter relevan. Selesai sendiri bila T9 selesai.
 6. **Terakhir** — pasang aturan A1–E3 ke `periksa.py` sebagai penggagal build, dan haluskan E2 sebelum menegakkannya.
