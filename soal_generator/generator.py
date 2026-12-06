@@ -5135,8 +5135,10 @@ def _deskripsi_fase_bc(soal, st):
         if teks.startswith('Kelompok A'):
             return (f"Dua kelompok benda identik berdampingan berlabel A dan B. "
                     f"Kelompok A berisi tepat {soal.get('n_acuan')} benda "
-                    f"tersusun rapi sebagai acuan; Kelompok B digambar lebih "
-                    f"rapat sehingga tidak mudah dihitung satu per satu. Jangan "
+                    f"tersusun rapi sebagai acuan; Kelompok B berisi tepat "
+                    f"{soal['n_sasaran']} benda. Ukuran benda dan jarak "
+                    f"antarbenda sama pada kedua kelompok, tanpa tumpang tindih, "
+                    f"sehingga luas kelompok sebanding dengan jumlahnya. Jangan "
                     f"menuliskan jumlah benda Kelompok B.")
         # Keterangan `teks` memuat elipsis, yang dilarang muncul di
         # deskripsi_gambar (dokumen induk bagian 1). Nilainya karena itu disusun
