@@ -1240,6 +1240,140 @@ def _waktu_konsep(soal):
     }
 
 
+# ── keluarga tugas penutup: sudut, jaring, bangun, kembalian ──────────────
+
+def _sudut_lanjut(soal):
+    teks = str(soal.get('teks') or '')
+    q = str(soal.get('pertanyaan') or '')
+    if 'ketiga' in q:
+        inti = ('Jumlah ketiga sudut segitiga selalu 180 derajat, berapa pun '
+                'bentuknya. Sudut yang belum diketahui dicari dengan '
+                'mengurangkan 180 dengan jumlah dua sudut yang diketahui.')
+        tugas = ('gunting segitiga dari kertas, sobek ketiga sudutnya, lalu '
+                 'susun ketiganya berdampingan - ketiganya akan membentuk satu '
+                 'garis lurus')
+    elif 'keempat' in q:
+        inti = ('Jumlah keempat sudut segiempat selalu 360 derajat. Angkanya '
+                'dua kali lipat segitiga, sebab segiempat dapat dibagi menjadi '
+                'dua segitiga.')
+        tugas = ('gunting segiempat dari kertas, lalu potong menjadi dua '
+                 'segitiga dengan satu garis dari sudut ke sudut')
+    elif 'belum diketahui' in q:
+        inti = ('Dua sudut berpelurus bersama-sama membentuk garis lurus, jadi '
+                'jumlahnya selalu 180 derajat. Yang berjumlah 90 derajat '
+                'disebut berpenyiku - keduanya sering tertukar.')
+        tugas = ('buka pintu sedikit demi sedikit dan perhatikan dua sudut yang '
+                 'terbentuk di kedua sisinya; keduanya selalu berjumlah sama')
+    elif 'diukur' in q or 'busur' in q:
+        inti = ('Busur derajat punya dua deret angka. Mulailah membaca dari '
+                'deret yang bernilai nol pada salah satu kaki sudut; membaca '
+                'deret yang salah akan memberi selisihnya terhadap 180.')
+        tugas = ('ukur beberapa sudut di rumah dengan busur derajat, dan tiap '
+                 'kali sebutkan dahulu deret angka mana yang kamu pakai')
+    elif 'Gambarlah' in q or 'jenis' in q.lower():
+        inti = ('Jenis sudut ditentukan bukaannya, bukan panjang kakinya. '
+                'Kurang dari 90 derajat lancip, tepat 90 siku-siku, antara 90 '
+                'dan 180 tumpul, tepat 180 lurus.')
+        tugas = ('gambar keempat jenis sudut di kertas dengan panjang kaki yang '
+                 'sengaja berbeda-beda, lalu periksa dengan pojok kertas')
+    else:
+        inti = ('Sudut dibandingkan dari bukaannya. Kaki yang digambar lebih '
+                'panjang tidak membuat sudutnya lebih besar. Pojok kertas yang '
+                'besarnya 90 derajat berguna sebagai pembanding.')
+        tugas = ('bandingkan bukaan gunting, buku terbuka, dan pintu di rumah, '
+                 'lalu urutkan dari yang paling sempit')
+    return {
+        'anak': f"{inti} Keterangan pada soal ini: {teks}",
+        'terapan': (f"Coba {tugas}. Bandingkan temuanmu dengan jawabanmu pada "
+                    f"soal ini, lalu minta orang tuamu memeriksa keduanya."),
+    }
+
+
+def _konversi_waktu_turun(soal):
+    cocok = re.search(r'(\d+)\s*(\w+)\s*=\s*_+\s*(\w+)', str(soal.get('teks') or ''))
+    n, asal, target = cocok.groups() if cocok else ('', 'satuan kecil', 'satuan besar')
+    faktor = {'hari': 7, 'menit': 60, 'detik': 60, 'jam': 24}.get(asal, 60)
+    return {
+        'anak': (f"Satu {target} berisi {faktor} {asal}. Mengubah dari satuan "
+                 f"kecil ke satuan besar membuat angkanya mengecil, jadi "
+                 f"dibagi. Bila hasilnya justru membesar, berarti arah "
+                 f"operasinya terbalik. Yang diubah sekarang {n} {asal}."),
+        'terapan': (f"Coba catat lama tidurmu semalam dalam {asal}, lalu ubah "
+                    f"menjadi {target}. Kerjakan juga {n} {asal} dari soal ini. "
+                    f"Minta orang tuamu memeriksa bahwa angka dalam {target} "
+                    f"selalu lebih kecil."),
+    }
+
+
+def _gambar_jaring(soal):
+    bangun = str(soal.get('teks') or '').replace('Gambar', '').replace(
+        'ditampilkan.', '').strip()
+    return {
+        'anak': (f"Jaring-jaring adalah bangun ruang yang dibuka dan "
+                 f"direbahkan menjadi datar. Jumlah bidang pada jaring harus "
+                 f"sama persis dengan jumlah sisi bangunnya - tidak boleh "
+                 f"kurang atau lebih. Bangun yang dibuka sekarang {bangun}."),
+        'terapan': (f"Coba ambil kemasan berbentuk {bangun} di rumah, misalnya "
+                    f"kaleng atau kotak, lalu buka lipatannya sampai datar. "
+                    f"Jiplak bentuknya di kertas, gunting, dan lipat kembali "
+                    f"untuk memastikan terbentuk bangun semula."),
+    }
+
+
+def _unsur_bangun_datar(soal):
+    teks = str(soal.get('teks') or '')
+    q = str(soal.get('pertanyaan') or '')
+    if 'lebih banyak' in q:
+        inti = ('Bangun dibandingkan dari jumlah unsurnya, bukan dari besar '
+                'gambarnya. Hitung satu per satu sambil menandai yang sudah '
+                'dihitung agar tidak terlewat.')
+    elif 'sudut' in q:
+        inti = ('Jenis segitiga ditentukan oleh ketiga sudutnya, bukan satu '
+                'sudut saja. Bandingkan tiap sudut dengan pojok kertas yang '
+                'besarnya 90 derajat.')
+    else:
+        inti = ('Pada segi banyak, jumlah sudut selalu sama dengan jumlah '
+                'sisinya. Menghitung dua kali pada titik awal akan membuat '
+                'jumlahnya berlebih satu, jadi tandai titik mulainya.')
+    return {
+        'anak': f"{inti} Bangun pada soal ini: {teks}",
+        'terapan': (f"Coba cari tiga benda berbentuk bangun datar di rumah, "
+                    f"misalnya ubin, buku, dan tatakan gelas. Hitung sisi dan "
+                    f"sudut tiap benda sambil menandai titik mulaimu. Sebutkan "
+                    f"hasilnya kepada orang tuamu beserta alasannya."),
+    }
+
+
+def _kembalian(soal):
+    teks = str(soal.get('teks') or '')
+    return {
+        'anak': (f"Uang kembalian adalah sisa uang sesudah belanja dibayar. "
+                 f"Menghitungnya dua langkah: jumlahkan harga seluruh barang "
+                 f"dahulu, baru kurangkan dari uang yang dibayarkan. Menjawab "
+                 f"dengan total belanja adalah kekeliruan yang sering terjadi. "
+                 f"Belanja pada soal ini: {teks}"),
+        'terapan': (f"Coba bermain toko-tokoan dengan orang tuamu memakai uang "
+                    f"mainan atau kertas bertulis angka. Beli dua barang, bayar "
+                    f"dengan uang lebih besar, lalu hitung kembaliannya. "
+                    f"Kerjakan juga belanja pada soal ini dengan cara yang sama."),
+    }
+
+
+def _garis_pembagi(soal):
+    bangun = str(soal.get('teks') or '').replace('Gambar:', '').split('(')[0].strip()
+    return {
+        'anak': (f"Sebuah bangun datar dapat dibagi menjadi bangun yang lebih "
+                 f"kecil dengan menarik garis lurus dari satu titik tepi ke "
+                 f"titik tepi lain. Garis yang berhenti di tengah tidak membagi "
+                 f"bangun. Seluruh bagian harus menutupi bangun semula tanpa "
+                 f"celah. Bangun sekarang {bangun}."),
+        'terapan': (f"Coba gunting {bangun} dari kertas, lalu potong dengan satu "
+                    f"garis lurus. Sebutkan dua bangun apa yang terbentuk. "
+                    f"Susun kembali potongannya untuk memastikan keduanya pas "
+                    f"menutupi bangun semula."),
+    }
+
+
 _ISI = {
     '_slot_nama_tempat': _nama_tempat,
     '_slot_nilai_tempat': _nilai_tempat,
@@ -1351,6 +1485,21 @@ _ISI = {
     '_slot_selisih_dua_jam': _waktu_konsep,
     '_slot_waktu_mulai': _waktu_konsep,
     '_slot_total_durasi': _waktu_konsep,
+    '_slot_sudut_lebih_besar': _sudut_lanjut,
+    '_slot_sudut_simbol': _sudut_lanjut,
+    '_slot_gambar_sudut': _sudut_lanjut,
+    '_slot_ukur_sudut': _sudut_lanjut,
+    '_slot_posisi_busur': _sudut_lanjut,
+    '_slot_sudut_ketiga': _sudut_lanjut,
+    '_slot_sudut_keempat': _sudut_lanjut,
+    '_slot_sudut_berpelurus': _sudut_lanjut,
+    '_slot_ciri_sudut_bangun': _unsur_bangun_datar,
+    '_slot_banding_sisi': _unsur_bangun_datar,
+    '_slot_segi_banyak': _unsur_bangun_datar,
+    '_slot_konversi_satuan_waktu': _konversi_waktu_turun,
+    '_slot_gambar_jaring': _gambar_jaring,
+    '_slot_kembalian': _kembalian,
+    '_slot_garis_pembagi': _garis_pembagi,
 }
 
 
