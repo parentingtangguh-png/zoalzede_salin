@@ -2,6 +2,34 @@
 
 ## Knowledge capture T10 — deskripsi kehilangan parameter (6 Desember 2026)
 
+- Penyelesaian sumber: `6a97cac` memperbaiki 160 soal jam/busur/peta;
+  `eb08a70` memperbaiki 40 soal tampak bangun sesuai izin pengguna. Bersama
+  `6fe0c5b`, seluruh 240 soal pada enam indikator mempunyai prompt unik
+  40/40 per indikator; pengulangan tuple isi lengkap turun 181→0.
+- Jam memakai sudut jarum panjang `6*menit` dan jarum pendek
+  `30*(jam%12)+menit/2`; sudut dihitung dari angka 12 searah jarum jam.
+  Busur menetapkan kaki awal ke kanan, bukaan berlawanan arah jarum jam,
+  tanda tiap 1 derajat, serta kedua skala berlawanan. Peta menyimpan
+  objek, kolom huruf, dan baris angka dari combo; nama variabel combo lama
+  terbalik sehingga jangan menyimpulkan orientasi dari namanya. Spesifikasi
+  kini memuat data tersebut dan tidak meminta pencetakan koordinat jawaban.
+- Tampak bangun memakai balok penuh kubus satuan dengan panjang/kedalaman/
+  tinggi berbeda. Panel depan berukuran panjang×tinggi, atas panjang×kedalaman,
+  samping kanan kedalaman×tinggi. Label panel diacak secara deterministik;
+  satu panel benar dibuktikan melalui proyeksi koordinat kubus independen.
+  Seluruh 40 soal tetap satu butir rubrik; penjelasan alasan tidak ditambahkan
+  sebagai syarat kelulusan. Ini tidak menyelesaikan catatan T11 di luar lingkup.
+- Pemeriksaan: validator/build/audit exit 0, lima uji regresi lulus,
+  regenerasi 167 indikator di luar T10 identik dengan data tersimpan,
+  soal/dist 173/173 identik. Ceklis tegak 87.374→87.376/87.876;
+  B2 128→129/173, C2 82→83/173; panduan 491/491→493/493 varian.
+  E2 indikatif 6145→6067 dari baseline awal T10: turun 78, jangan disamarkan.
+- Keputusan T9 pengguna: **sah bila stimulus gambar berbeda**. Setelah koreksi
+  tampak bangun, hitungan teks/pertanyaan sama naik 293→304 pada 11 indikator,
+  tetapi tuple dengan deskripsi gambar unik. Aturan dicatat di hierarki 3.5
+  dan TARGET_AKHIR; keputusan ini tidak mengesahkan SVG yang belum dibuat.
+  T10 selesai pada sumber, bukan produksi/audit visual atau publikasi.
+
 - Arahan pengguna setelah laporan parsial: hasil Work Batch 06 lama boleh
   dianggap dibatalkan; perbaikan stimulus, pertanyaan, pilihan/kunci, panduan,
   dan rubrik indikator tampak bangun diizinkan agar mengikuti indikator

@@ -119,6 +119,11 @@ Berdasarkan definisi-definisi dalam dokumen hierarki, Bank Soal Matematika Fase 
 
 ## Ceklis lolos field didaktis
 
+**Keputusan T9, 6 Desember 2026:** teks/pertanyaan yang sama dibolehkan bila
+stimulus gambarnya berbeda dan mendukung jawaban yang sesuai, mengikuti
+hierarki bagian 3.5. B2/C2 tetap menuntut teks didaktis yang berbeda dan
+bermakna untuk stimulus konkret tiap soal, bukan tambahan ID atau hiasan.
+
 Ceklis ini menurunkan ketentuan `panduan`, `penjelasan_konsep`, `penerapan_nyata`, dan `rubrik` dari dokumen hierarki bagian 1 dan 3.5 (revisi 5 Desember 2026) menjadi butir yang dapat diperiksa mesin. Seluruh butir ditegakkan `periksa.py` dengan **menggagalkan build** — pelanggaran membuat exit code bukan 0, sehingga bank soal tidak dapat diterbitkan sebelum lolos.
 
 **Mengukur progres.** Selama pekerjaan berjalan — sebelum butir-butir ini mengikat di `periksa.py` — keadaan bank soal diukur dengan:

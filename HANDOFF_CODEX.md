@@ -1,5 +1,21 @@
 # Handoff ke Codex — Bank Soal Fase B/C
 
+**Status terbaru Codex, 6 Desember 2026, sumber `eb08a70`: T10 selesai pada
+sumber keenam indikator (240 soal), T9 diputuskan pengguna.** Prompt unik
+40/40 di masing-masing indikator; pengulangan tuple teks/pertanyaan/deskripsi
+181→0. Validator, build, audit tambalan exit 0; 5 uji regresi lulus; 167
+indikator lain tetap identik saat diregenerasi di memori. Panduan 493/493
+varian; ceklis tegak 87.376/87.876; E2 indikatif 6067/6920. Build menyalin
+173 bank JSON, menghasilkan 0 SVG disetujui (sesuai status menunggu).
+Pengguna membatalkan review Batch 06 lama dan mengizinkan koreksi menyeluruh
+tampak bangun. Untuk T9 pengguna memilih **sah bila stimulus gambar berbeda**;
+304 pengulangan teks/pertanyaan pada 11 indikator kini dibedakan oleh
+deskripsi stimulus. Belum ada SVG baru, preview, push, merge, atau publikasi.
+Berikutnya: B2/C2 (saat ini 129/173 dan 83/173); rintisan SVG dan penegakan
+ceklis belum selesai. Rincian izin, batas koreksi, dan perintah ada di
+`AGENTS.md` dan `soal_generator/patch_t10.py`. Catatan parsial dan laporan
+Claude berikut dipertahankan sebagai riwayat, bukan status terkini.
+
 **Pembaruan Codex, 6 Desember 2026:** T10 baru diperbaiki sebagian pada commit
 `6fe0c5b` (branch `codex/t10-deskripsi-visual`): 40 soal indikator
 `IDR-MTK-B-K3-B.1-KM03-I01`, prompt unik 18→40. Pengulangan isi T10 181→159.

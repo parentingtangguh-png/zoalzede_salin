@@ -957,6 +957,16 @@ Contoh isi KM pada `TP B.1` Kelas 1:
 
 ### 3.5 Indikator
 
+**Keunikan soal berstimulus gambar — keputusan pemilik proyek, 6 Desember
+2026 (T9).** Dua soal dalam satu indikator boleh mempunyai teks dan pertanyaan
+yang sama apabila stimulus gambar konkretnya berbeda dan masing-masing
+mendukung jawaban yang sesuai. Keunikan tidak dinilai dari teks/pertanyaan
+saja: periksa isi stimulus bersama tugasnya. Perbedaan ID, warna dekoratif,
+atau hash semata tidak menggantikan perbedaan isi stimulus. `deskripsi_gambar`
+dipakai sebagai kontrak sumber sebelum SVG tersedia; kesesuaian gambar
+aktual tetap harus diaudit setelah Work menggambarnya. Keputusan ini tidak
+menghapus kewajiban penjelasan konsep dan penerapan nyata yang terikat soal.
+
 **Penerapan T10 Fase C, 6 Desember 2026.** Pada
 `IDR-MTK-C-K6-G.2-KM01-I01`, stimulus memuat acuan susunan kubus tiga dimensi
 dengan orientasi depan dan samping yang jelas serta tiga panel tampak dua
