@@ -6938,8 +6938,13 @@ def space_b_multiples_factors(ind_id, ind_cfg, jp):
     if sub in ("dlk", "ujk"):
         n_pool = jp.get("n_pool", list(range(2, 11)))
         batas_pool = jp.get("batas_pool", [20, 30, 40, 50])
+        # Batas harus memuat sedikitnya dua kelipatan. Bila batas kurang dari
+        # dua kali bilangannya, satu-satunya jawaban adalah bilangan itu
+        # sendiri - yang sudah tertulis pada pertanyaannya, sehingga anak tidak
+        # belajar apa pun tentang kelipatan (catatan terbuka T1).
         if sub == "dlk":
-            return [(sub, n, b) for n in n_pool for b in batas_pool]
+            return [(sub, n, b) for n in n_pool for b in batas_pool
+                    if b >= 2 * n]
         else:  # ujk: (n, uji, is_multiple)
             combos = []
             for n in n_pool:
@@ -8798,7 +8803,10 @@ def space_c_multiples_factors(ind_id, ind_cfg, jp):
     if sub == "dlk":
         n_pool = jp.get("n_pool", list(range(2, 13)))
         batas_pool = jp.get("batas_pool", [30, 50, 60, 100])
-        return [("dlk", n, b) for n in n_pool for b in batas_pool]
+        # Lihat catatan pada space_b_multiples_factors: batas kurang dari dua
+        # kali bilangannya menghasilkan soal yang jawabannya sudah tertulis.
+        return [("dlk", n, b) for n in n_pool for b in batas_pool
+                if b >= 2 * n]
     elif sub == "ujk":
         n_pool = jp.get("n_pool", list(range(2, 13)))
         batas_pool = jp.get("batas_pool", [60, 100])
@@ -8842,11 +8850,16 @@ def space_c_lcm_gcf(ind_id, ind_cfg, jp):
     sub = jp.get("subtype", "kpk")
     n_pool = jp.get("n_pool", list(range(2, 16)))
     batas = jp.get("batas", 3)
-    combos = set()
+    # Dulu combos dikumpulkan ke dalam set lalu dipotong [:200]. Tuple-nya
+    # memuat `sub` yang berupa string, sehingga urutan set berubah pada tiap
+    # proses Python karena pengacakan hash - dan potongan 200 pertamanya ikut
+    # berbeda. Akibatnya dua indikator c_lcm_gcf tidak pernah dapat dibentuk
+    # ulang secara sama (catatan terbuka T3). itertools.combinations sudah
+    # menghasilkan tuple unik berurutan, jadi set-nya memang tidak diperlukan.
     import itertools
-    for combo in itertools.combinations(n_pool, batas):
-        combos.add((sub,) + combo)
-    return list(combos)[:200]
+    combos = [(sub,) + combo
+              for combo in itertools.combinations(n_pool, batas)]
+    return combos[:200]
 
 
 def build_c_lcm_gcf(ind_id, jenis, no, combo):

@@ -83,9 +83,9 @@ Ditetapkan 2026-12-05 setelah evaluasi field didaktis. Setiap butir di bawah lah
 
 | # | Temuan | Lingkup |
 |---|---|---|
-| T1 | 4 soal `kelipatan X sampai Y` dengan Y < 2X, sehingga jawabannya hanya bilangan itu sendiri yang sudah tertulis di pertanyaan — anak tidak belajar apa pun tentang kelipatan: `SOA-MTK-B-K3-B.5-KM01-I01-PYN-04`, `-CU-02`, `-CU-08`, `-CU-10` | isi soal |
+| T1 | **SELESAI 2026-12-06.** Ruang parameter kelipatan kini menuntut batas sedikitnya dua kali bilangannya, pada `b_multiples_factors` dan `c_multiples_factors`. Nol soal degeneratif tersisa | isi soal |
 | T2 | **SELESAI 2026-12-06.** 250 panduan tanpa kalimat kunci kini nol: penyusun berslot selalu menutup dengan `Jawaban yang diharapkan:`. Butir A3 mencapai 100% | panduan |
-| T3 | **Data tersimpan melenceng dari generator** pada 4 indikator — pembentukan ulang menghasilkan isi berbeda, sehingga tambalan berbasis regenerasi tidak aman di sana: `IDR-MTK-C-K5-B.6-KM01-I01` dan `-KM02-I01` (`c_lcm_gcf`, stimulus berbeda); `IDR-MTK-B-K3-B.4-KM01-I01` (`b_mult_div_100`) dan `IDR-MTK-B-K4-D.2-KM02-I01` (`b_data_analyze`) (`deskripsi_gambar` dan `prompt_gambar_hash` berbeda) | integritas data |
+| T3 | **SELESAI 2026-12-06.** Penyebabnya `space_c_lcm_gcf` mengumpulkan combo ke dalam `set` berisi tuple bermuatan string, sehingga urutannya berubah tiap proses karena pengacakan hash dan potongan `[:200]`-nya ikut berbeda. Set dicabut — `itertools.combinations` sudah menghasilkan tuple unik berurutan. Nol indikator melenceng dari 173 | integritas data |
 
 | T4 | **SELESAI 2026-12-06.** Arah konversi waktu ditentukan dari nama satuan asal, bukan ukurannya, sehingga `hari_ke_minggu` ikut dikalikan. 120 soal diperbaiki lewat pembentukan ulang. Dua subtype lain yang cacat dengan sebab sama (`menit_ke_detik`, `jam_ke_hari`) ikut benar; keduanya belum dipakai config | isi soal |
 | T5 | **Indikator dan soal tidak selaras pada 80 soal.** `IDR-MTK-C-K6-P.4-KM02-I02` menuntut tabel kalender dengan arah bulan→hari, `-I03` menuntut durasi dinyatakan sebagai bulan penuh dan sisa hari. Keduanya justru memakai `subtype: hari_ke_minggu`, sehingga menghasilkan tugas milik `-I01`. Perlu subtype baru (`hari_ke_bulan`) dan stimulus tabel kalender; bukan sekadar perbaikan config | hierarki |
