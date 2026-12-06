@@ -1988,6 +1988,41 @@ def _slot_garis_pembagi(soal):
     }
 
 
+def _slot_gambar_jaring(soal):
+    bangun = str(soal.get('teks') or '').replace('Gambar', '').replace(
+        'ditampilkan.', '').strip()
+    return {
+        'ditanyakan': f'jaring-jaring yang bila dilipat membentuk {bangun}',
+        'memastikan': f'hitung seluruh sisi {bangun}, lalu gambar tiap sisi '
+                      f'mendatar sehingga semuanya bersambung pada tepinya',
+        'menuntun': 'minta anak membayangkan membuka bangun itu seperti kardus, '
+                    'satu sisi tetap di tempat dan sisanya direbahkan',
+        'miskonsepsi': 'Jumlah bidang pada jaring harus sama persis dengan '
+                       'jumlah sisi bangunnya - tidak boleh kurang atau lebih.',
+    }
+
+
+def _slot_unsur_bangun_ruang(soal):
+    q = str(soal.get('pertanyaan') or '')
+    unsur = ('titik sudut' if 'titik_sudut' in q or 'titik sudut' in q else
+             'rusuk' if 'rusuk' in q else 'sisi')
+    bangun = str(soal.get('teks') or '').replace('Gambar', '').strip(' .')
+    arti = {
+        'sisi': 'sisi adalah permukaan yang membatasi bangun, datar maupun lengkung',
+        'rusuk': 'rusuk adalah garis pertemuan dua sisi',
+        'titik sudut': 'titik sudut adalah tempat bertemunya beberapa rusuk',
+    }[unsur]
+    return {
+        'ditanyakan': f'jumlah {unsur} pada {bangun}',
+        'memastikan': f'{arti}; hitung termasuk yang tersembunyi di balik gambar',
+        'menuntun': f'minta anak memegang benda berbentuk serupa dan meraba '
+                    f'tiap {unsur} sambil menghitungnya',
+        'miskonsepsi': f'Bangun melengkung seperti bola dan kerucut bisa tidak '
+                       f'punya {unsur} sama sekali; jumlahnya nol, dan bagian '
+                       f'yang tidak terlihat pada gambar tetap dihitung.',
+    }
+
+
 # Ekor varian berisi banyak parafrase untuk tugas yang sama - "Tuliskan kalimat
 # perkalian ...", "Nyatakan model gambar ini ...", "Bagaimana kalimat perkalian
 # ..." adalah satu tugas dengan empat rumusan. Pencocokan berpola menangkap
@@ -2065,6 +2100,15 @@ _SLOT_POLA = [
     (re.compile(r'menyusun semua bangun|dari semua potongan', re.I),
      _slot_susun_bangun),
     (re.compile(r'^Berapa banyak \w+\?$', re.I), _slot_rasio_banyak),
+    (re.compile(r'harga (satu|per)|nilai satuan|untuk membeli satu', re.I),
+     _slot_laju_satuan),
+    (re.compile(r'jaring-jaring|pola lipatan', re.I), _slot_gambar_jaring),
+    (re.compile(r'sudut (lancip|tumpul|siku-siku|lurus)|'
+                r'(berjenis|termasuk|jenisnya adalah) (lancip|tumpul|siku-siku|lurus)',
+                re.I), _slot_gambar_sudut),
+    (re.compile(r'(sisi|rusuk|titik_sudut|titik sudut).*(bangun|tersebut)|'
+                r'jumlah (sisi|rusuk|titik_sudut) pada', re.I),
+     _slot_unsur_bangun_ruang),
 ]
 
 
