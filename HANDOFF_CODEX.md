@@ -12,8 +12,8 @@ tampak bangun. Untuk T9 pengguna memilih **sah bila stimulus gambar berbeda**;
 304 pengulangan teks/pertanyaan pada 11 indikator kini dibedakan oleh
 deskripsi stimulus. Dua konflik sumber B2/C2 yang kemudian ditemukan
 (ukuran sisi segitiga tidak cocok dengan label; opsi pengurutan berulang)
-telah diperbaiki pada branch `codex/b2-c2-parameter`, commit kerja belum
-dibuat: empat indikator terkait diregenerasi, `periksa.py` bersih, build
+telah diperbaiki pada branch `codex/b2-c2-parameter`, commit `3ee510c`:
+empat indikator terkait diregenerasi, `periksa.py` bersih, build
 berhasil. Ceklis sesudah koreksi: 87.384/87.876; B2 131/173; C2 89/173;
 E2 indikatif 6.059/6.920. Belum ada SVG baru, preview, push, merge, atau
 publikasi. Berikutnya berurutan: selesaikan B2/C2, siapkan rintisan SVG
