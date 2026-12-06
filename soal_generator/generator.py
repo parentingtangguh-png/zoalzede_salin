@@ -5292,6 +5292,9 @@ def _deskripsi_fase_bc(soal, st):
                 f"{_LARANG_HASIL}")
 
     if st == 'c_spatial_views':
+        if 'panel_tampak' in soal:
+            from spatial_views import deskripsi_tampak
+            return deskripsi_tampak(soal)
         return (f"Gambar sesuai keterangan: {teks} Bangun digambar dalam "
                 f"pandangan miring dengan rusuk belakang putus-putus. Jangan "
                 f"menampilkan tampak depan, atas, atau samping sebagai gambar "
@@ -6059,6 +6062,14 @@ def build_soal(ind_id, ind_cfg, jenis, no, combo, global_cfg):
     kategori = ind_cfg['kategori_per_jenis'][jenis][no - 1]
     soal = terapkan_kategori_dan_penilaian(
         soal, kategori, ind_cfg['penilaian'], soal_type=st)
+    if st == 'c_spatial_views' and 'panel_tampak' in soal and soal['metode_penilaian'] == 'Orang tua':
+        # Tetap satu kriteria: identifikasi panel. Ukuran hanya memperjelas
+        # acuan orang tua, bukan tuntutan anak menyebutkan ukuran atau alasan.
+        soal['rubrik'] = [
+            f"Anak menunjuk atau menyebut {soal['jawaban']} sebagai tampak "
+            f"{soal['arah_tampak']} susunan dengan panjang {soal['panjang_kubus']}, "
+            f"kedalaman {soal['lebar_kubus']}, dan tinggi {soal['tinggi_kubus']} kubus."
+        ]
     soal = pisahkan_pertanyaan_dari_panduan(soal)
     soal = rapikan_panduan(soal)
     soal = terapkan_panduan_berslot(soal)
@@ -10632,6 +10643,9 @@ def build_c_shape_characteristics(ind_id, jenis, no, combo):
 def space_c_spatial_views(ind_id, ind_cfg, jp):
     sub = jp.get("subtype", "identifikasi_tampak")
     views = jp.get("views", ["depan", "atas", "samping"])
+    if sub == 'identifikasi_tampak':
+        from spatial_views import ruang_tampak
+        return ruang_tampak(views)
     # Default benda_pool diperluas agar 14 benda × 3 views = 42 combo unik
     _default_benda = [
         "kubus satuan", "balok", "menara kubus",
@@ -10654,20 +10668,21 @@ def build_c_spatial_views(ind_id, jenis, no, combo):
     sub, benda, view = combo[:3]
     sid = soal_id(ind_id, jenis, no)
     seed = f"{seed_base(ind_id)}:{jenis}:{str(combo)}"
-    all_views = ["depan", "atas", "samping"]
     if sub == "identifikasi_tampak":
-        opts = all_views.copy()
-        import hashlib, random
-        rng = random.Random(int(hashlib.md5(seed.encode()).hexdigest(), 16) % 2**32)
-        rng.shuffle(opts)
-        pil = {"a": opts[0], "b": opts[1], "c": opts[2]}
-        jaw = chr(97 + opts.index(view))
-        panduan = (f"Tampilkan tampak {view} dari {benda} (gambar 2D). "
-                   f"Tanya tampak apa yang terlihat. Jawaban: {view}.")
-        return {"id": sid, "jenis": jenis, "no": no,
-                "teks": f"Gambar tampak bangun/benda ({benda}) dari sudut tertentu.",
-                "pertanyaan": "Tampak manakah yang ditunjukkan gambar tersebut?",
-                "pilihan": pil, "jawaban": jaw, "panduan": panduan}
+        from spatial_views import bidang_target, panel_untuk, teks_panel
+        p, l, t = benda  # Combo baru membawa ukuran, bukan nama benda simetris.
+        soal = {"id": sid, "jenis": jenis, "no": no,
+                "panjang_kubus": p, "lebar_kubus": l, "tinggi_kubus": t,
+                "arah_tampak": view, "panel_tampak": panel_untuk(p, l, t, seed),
+                "teks": "Amati susunan kubus satuan dengan panah Depan dan Samping, serta panel A, B, dan C.",
+                "pertanyaan": f"Panel mana menunjukkan tampak {view} susunan kubus tersebut? Jelaskan dasar jawabanmu."}
+        target = bidang_target(soal)
+        panel = next(o for o in soal['panel_tampak']
+                     if (o['mendatar'], o['tegak']) == target)
+        soal['pilihan'] = {o['label'].lower(): teks_panel(o) for o in soal['panel_tampak']}
+        soal['jawaban'] = panel['label'].lower()
+        soal['panduan'] = f"Cocokkan tampak {view} dengan {teks_panel(panel)}."
+        return soal
     else:  # gambar_tampak
         rubrik = [f"Anak menggambar tampak {view} dari {benda} dengan benar.",
                   f"Bentuk dan perbandingan ukuran pada gambar anak sesuai dengan "

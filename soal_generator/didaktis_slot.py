@@ -1168,6 +1168,28 @@ def _peluang(soal):
     }
 
 
+def _panel_tampak(soal):
+    from spatial_views import bidang_target
+    p, l, t = (soal[k] for k in ('panjang_kubus', 'lebar_kubus', 'tinggi_kubus'))
+    arah = soal['arah_tampak']
+    w, h = bidang_target(soal)
+    return {
+        'anak': (f"Susunan kubus ini panjangnya {p}, kedalamannya {l}, dan "
+                 f"tingginya {t} kubus. Tampak {arah} berarti melihat lurus "
+                 "dari satu arah, bukan melihat miring seperti gambar 3D. "
+                 "Panah Depan dan Samping menetapkan orientasinya. Dua ukuran "
+                 "akan terlihat sebagai bidang datar; ukuran yang menjauh "
+                 "dari pengamat tidak dijumlahkan. Cocokkan bidang itu dengan "
+                 "petak pada setiap panel."),
+        'terapan': (f"Coba rancang kotak penyimpanan kecil di kertas dengan "
+                    f"panjang {p} cm, kedalaman {l} cm, dan tinggi {t} cm. "
+                    f"Gunakan penggaris untuk menggambar tampak {arah} kotak "
+                    "itu. Orang tua memeriksa bahwa gambar berupa persegi "
+                    f"panjang {w} cm mendatar dan {h} cm tegak. Bandingkan "
+                    "dengan panel yang kamu tentukan pada soal."),
+    }
+
+
 def _tampak_bangun(soal):
     return {
         'anak': (f"Sebuah bangun ruang terlihat berbeda dari arah berbeda. "
@@ -1505,6 +1527,7 @@ _ISI = {
     '_slot_kemungkinan_urut': _peluang,
     '_slot_peluang_banding': _peluang,
     '_slot_tampak_bangun': _tampak_bangun,
+    '_slot_panel_tampak': _panel_tampak,
     '_slot_tampak_spasial': _tampak_bangun,
     '_slot_tempat_di_koordinat': _peta_koordinat,
     '_slot_koordinat_peta': _peta_koordinat,

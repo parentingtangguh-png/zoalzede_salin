@@ -1,11 +1,52 @@
 """Regresi semantik T10; tidak membuat SVG atau mengubah berkas soal."""
 import re
 import unittest
+import copy
+import json
+from unittest.mock import patch
 
 from generator import _data_peta_t10, _deskripsi_fase_bc
+from spatial_views import ruang_tampak, panel_untuk, bidang_target
+import patch_t10
 
 
 class KontrakVisualT10(unittest.TestCase):
+    def test_penjaga_menolak_kunci_atau_data_visual_yang_bergeser(self):
+        ind = 'IDR-MTK-C-K6-P.3-KM01-I01'
+        path = patch_t10.ROOT / 'soal' / f'{ind}.json'
+        isi = path.read_bytes()
+        sumber = json.loads(isi)['soal']
+        for jenis in ('kunci', 'data_visual'):
+            hasil = copy.deepcopy(sumber)
+            if jenis == 'kunci':
+                hasil[0]['jawaban'] = 'pukul 12.00'
+            else:
+                hasil[0]['spesifikasi_visual']['data']['jam'] = -1
+            with patch.object(patch_t10, 'generate_indicator', return_value=hasil):
+                with self.assertRaises(AssertionError):
+                    patch_t10.siapkan(ind)
+            self.assertEqual(path.read_bytes(), isi)
+
+    def test_proyeksi_kubus_memberi_tepat_satu_panel_benar(self):
+        ruang = ruang_tampak(['depan', 'atas', 'samping'])
+        self.assertGreaterEqual(len(ruang), 40)
+        self.assertEqual(len({c[1] for c in ruang}), len(ruang))
+        for _, (p, l, t), _ in ruang:
+            # Proyeksi independen: hilangkan sumbu pandang dari setiap kubus,
+            # lalu hitung koordinat petak unik, bukan memanggil rumus builder.
+            kubus = [(x, y, z) for x in range(p) for y in range(l) for z in range(t)]
+            for arah, sumbu in [('depan', (0, 2)), ('atas', (0, 1)), ('samping', (1, 2))]:
+                proyeksi = {(v[sumbu[0]], v[sumbu[1]]) for v in kubus}
+                w = max(x for x, y in proyeksi) + 1
+                h = max(y for x, y in proyeksi) + 1
+                self.assertEqual(len(proyeksi), w * h)
+                s = {'panjang_kubus': p, 'lebar_kubus': l, 'tinggi_kubus': t, 'arah_tampak': arah}
+                self.assertEqual(bidang_target(s), (w, h))
+                panels = panel_untuk(p, l, t, f'{p}:{l}:{t}:{arah}')
+                self.assertEqual(sum((o['mendatar'], o['tegak']) == (w, h) for o in panels), 1)
+        with self.assertRaises(ValueError):
+            panel_untuk(3, 3, 3, 'kubus simetris')
+
     def test_jarum_dapat_dibaca_kembali_termasuk_pergeseran_jam(self):
         for jam in range(1, 13):
             for menit in range(60):

@@ -11,6 +11,9 @@ from pathlib import Path
 from generator import generate_indicator, load_config
 from visual_spec import build_visual_spec, image_prompt_hash, source_hash
 
+if not __debug__:
+    raise RuntimeError('Jangan jalankan patch_t10 dengan -O: pemeriksaan wajib aktif.')
+
 ROOT = Path(__file__).resolve().parents[1]
 INDIKATOR = (
     'IDR-MTK-B-K3-B.1-KM03-I01',
@@ -18,6 +21,7 @@ INDIKATOR = (
     'IDR-MTK-C-K6-P.8-KM01-I01',
     'IDR-MTK-C-K6-G.4-KM01-I01',
     'IDR-MTK-C-K6-G.4-KM02-I01',
+    'IDR-MTK-C-K6-G.2-KM01-I01',
 )
 BOLEH = {'deskripsi_gambar', 'prompt_gambar', 'prompt_gambar_hash',
          'spesifikasi_visual'}
@@ -31,6 +35,10 @@ def siapkan(ind):
     st = load_config()['indicators'][ind]['soal_type']
     tambahan = ({'tempat_peta', 'kolom_peta', 'baris_peta', 'objek_peta'}
                 if st == 'c_grid_map' else set())
+    if st == 'c_spatial_views':
+        tambahan = {'panjang_kubus', 'lebar_kubus', 'tinggi_kubus',
+                    'arah_tampak', 'panel_tampak', 'teks', 'pertanyaan',
+                    'jawaban', 'panduan', 'rubrik', 'penjelasan_konsep', 'penerapan_nyata'}
     assert len(lama) == len(baru) == 40, ind
     assert [s['id'] for s in lama] == [s['id'] for s in baru], ind
     perubahan = Counter()
@@ -65,6 +73,17 @@ def siapkan(ind):
                 assert jaw == b['tempat_peta'] and koordinat in b['pertanyaan'], sid
             else:
                 assert jaw == koordinat and b['tempat_peta'] in b['pertanyaan'], sid
+        elif st == 'c_spatial_views':
+            from spatial_views import bidang_target, teks_panel
+            assert len({b[k] for k in ('panjang_kubus', 'lebar_kubus', 'tinggi_kubus')}) == 3, sid
+            assert [o['label'] for o in b['panel_tampak']] == list('ABC'), sid
+            assert len({(o['mendatar'], o['tegak']) for o in b['panel_tampak']}) == 3, sid
+            kunci = [o for o in b['panel_tampak']
+                     if (o['mendatar'], o['tegak']) == bidang_target(b)]
+            assert len(kunci) == 1 and jaw == teks_panel(kunci[0]), sid
+            assert len(a['rubrik']) == len(b['rubrik']) == 1, sid
+            assert jaw in b['rubrik'][0] and jaw in b['panduan'], sid
+            assert jaw not in b['teks'] and jaw not in b['pertanyaan'], sid
         perubahan.update(beda)
     assert len({s['prompt_gambar'] for s in baru}) == 40, ind
     print(ind, dict(perubahan))

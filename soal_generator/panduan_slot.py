@@ -1205,6 +1205,24 @@ def _slot_peluang_banding(soal):
     }
 
 
+def _slot_panel_tampak(soal):
+    from spatial_views import bidang_target
+    w, h = bidang_target(soal)
+    arah = soal['arah_tampak']
+    pasangan = {'depan': 'panjang dan tinggi', 'atas': 'panjang dan kedalaman',
+                'samping': 'kedalaman dan tinggi'}[arah]
+    return {
+        'ditanyakan': f'panel yang cocok dengan tampak {arah} susunan kubus',
+        'memastikan': f'ikuti panah orientasi; tampak {arah} memakai {pasangan}, '
+                      f'yaitu {w} petak mendatar dan {h} petak tegak; cocokkan panelnya',
+        'menuntun': 'tanyakan sisi mana yang menghadap pengamat dan arah mana '
+                    'yang tidak terlihat dari posisi itu',
+        'miskonsepsi': 'Jangan menjumlah semua kubus; hitung lebar dan tinggi '
+                       'bidang yang terlihat. Ukuran dalam kunci hanya acuan '
+                       'orang tua; anak cukup mengidentifikasi panel.',
+    }
+
+
 def _slot_tampak_bangun(soal):
     return {
         'ditanyakan': 'dari arah mana bangun itu dilihat, bukan nama bangunnya',
@@ -1413,6 +1431,9 @@ def _slot_sudut_berpelurus(soal):
 _SLOT = {
     'Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar?': _slot_peluang_banding,
     'Tampak manakah yang ditunjukkan gambar tersebut?': _slot_tampak_bangun,
+    'Panel mana menunjukkan tampak depan susunan kubus tersebut? Jelaskan dasar jawabanmu.': _slot_panel_tampak,
+    'Panel mana menunjukkan tampak atas susunan kubus tersebut? Jelaskan dasar jawabanmu.': _slot_panel_tampak,
+    'Panel mana menunjukkan tampak samping susunan kubus tersebut? Jelaskan dasar jawabanmu.': _slot_panel_tampak,
     'Tentukan keliling bangun datar tersebut.': _slot_keliling_bangun,
     'Tentukan keliling bangun gabungan tersebut.': _slot_keliling_gabungan,
     'Apakah pertanyaan tersebut menanyakan waktu kejadian atau durasi?': _slot_waktu_atau_durasi,
