@@ -659,6 +659,307 @@ def _rasio_banyak(soal):
     }
 
 
+# ── keluarga tugas: pola, garis bilangan, desimal, pengukuran ──────────────
+
+def _pola_objek(soal):
+    objek = soal.get('objek') or (soal.get('pola') or {}).get('objek') or 'objek'
+    unit = soal.get('unit') or (soal.get('pola') or {}).get('unit') or ''
+    return {
+        'anak': (f"Pola adalah susunan yang mengulang aturan yang sama. Untuk "
+                 f"menemukan aturannya, cari potongan terkecil yang muncul "
+                 f"kembali - bukan menghitung seluruh objeknya. Pada susunan "
+                 f"ini, setiap kelompok berisi {unit} {objek}, dan kelompok itu "
+                 f"berulang persis sama."),
+        'terapan': (f"Coba susun sendok atau kancing di meja menjadi beberapa "
+                    f"kelompok, tiap kelompok berisi {unit} benda seperti pada "
+                    f"soal. Minta orang tuamu menutup sebagian susunan, lalu "
+                    f"tebak isi bagian yang tertutup. Jawabanmu benar bila "
+                    f"aturannya tetap sama."),
+    }
+
+
+def _pola_bilangan(soal):
+    teks = str(soal.get('teks') or '')
+    step = soal.get('step')
+    operasi = soal.get('operasi')
+    arah = 'bertambah' if operasi == 'penj' else 'berkurang'
+    return {
+        'anak': (f"Pola bilangan mengikuti aturan yang sama di seluruh barisan. "
+                 f"Untuk menemukannya, kurangkan dua suku berurutan dan periksa "
+                 f"apakah selisihnya tetap pada pasangan berikutnya. Satu pasang "
+                 f"saja belum cukup. Barisan ini {arah} {step} tiap langkah: "
+                 f"{teks}"),
+        'terapan': (f"Coba hitung uang tabunganmu, lalu bayangkan menambah atau "
+                    f"mengurangi {step} setiap hari selama lima hari. Tulis "
+                    f"deretan angkanya. Minta orang tuamu memeriksa bahwa "
+                    f"selisih tiap langkah tetap {step}, sama seperti barisan "
+                    f"pada soal."),
+    }
+
+
+def _garis_bilangan(soal):
+    low, high = soal.get('low'), soal.get('high')
+    return {
+        'anak': (f"Garis bilangan menyusun bilangan berurutan dari kiri ke "
+                 f"kanan. Satu langkah pada garis belum tentu bernilai satu - "
+                 f"periksa dahulu berapa nilai satu skalanya. Garis pada soal "
+                 f"ini membentang dari {_angka(low)} sampai {_angka(high)}."),
+        'terapan': (f"Coba buat garis bilangan sendiri di kertas panjang, dari "
+                    f"{_angka(low)} sampai {_angka(high)} seperti pada soal. "
+                    f"Beri tanda berjarak sama dan tulis angkanya. Minta orang "
+                    f"tuamu menyebut satu bilangan, lalu tunjuk letaknya."),
+    }
+
+
+def _perkiraan_kelompok(soal):
+    acuan = soal.get('n_acuan')
+    return {
+        'anak': (f"Memperkirakan banyak benda dilakukan dengan memakai kelompok "
+                 f"lain sebagai acuan, bukan menghitung satu per satu. Kelompok "
+                 f"acuan di sini berisi {_angka(acuan)} benda. Bandingkan luas "
+                 f"atau kerapatan kelompok yang ditanya terhadap acuan itu, "
+                 f"lalu kalikan."),
+        'terapan': (f"Coba hitung tepat {_angka(acuan)} butir beras dan taruh di "
+                    f"satu wadah sebagai acuan. Ambil segenggam beras di wadah "
+                    f"lain, lalu perkirakan jumlahnya dengan membandingkan. "
+                    f"Hitung sesudahnya untuk melihat seberapa dekat "
+                    f"perkiraanmu."),
+    }
+
+
+def _kelipatan_batas(soal):
+    n, batas = soal.get('n'), soal.get('batas')
+    return {
+        'anak': (f"Benda dapat ditata habis dalam kelompok berisi {n} hanya bila "
+                 f"jumlahnya kelipatan {n}. Jumlah yang bukan kelipatan akan "
+                 f"menyisakan benda yang tidak cukup membentuk satu kelompok "
+                 f"penuh. Batas pada soal ini {batas}."),
+        'terapan': (f"Coba ambil beberapa kancing, lalu tata berkelompok {n} "
+                    f"sampai tidak cukup lagi. Catat berapa yang tertata habis "
+                    f"dan berapa yang tersisa. Ulangi dengan jumlah berbeda "
+                    f"sampai kamu menemukan jumlah terbesar di bawah {batas} "
+                    f"yang tidak bersisa."),
+    }
+
+
+def _pembagi_kelompok(soal):
+    n = soal.get('n')
+    return {
+        'anak': (f"Membagi {n} benda sama rata hanya mungkin dengan bilangan "
+                 f"yang membagi {n} tanpa sisa. Setiap pembagi itu memberi satu "
+                 f"kemungkinan isi kelompok. Pembagian yang menyisakan benda "
+                 f"tidak sah, sebab kelompoknya tidak lagi sama banyak."),
+        'terapan': (f"Coba ambil {n} butir kacang, lalu bagi ke dalam 2 wadah, "
+                    f"3 wadah, 4 wadah, dan seterusnya. Catat pembagian mana "
+                    f"yang tidak bersisa. Semua angka yang kamu catat adalah "
+                    f"kemungkinan jawabannya."),
+    }
+
+
+def _desimal_pecahan(soal):
+    teks = str(soal.get('teks') or '')
+    isi = teks.split(':', 1)[1].strip() if ':' in teks else teks
+    return {
+        'anak': (f"Pecahan berpenyebut 10 atau 100 dapat ditulis sebagai "
+                 f"desimal. Penyebut 10 memberi satu angka di belakang koma, "
+                 f"penyebut 100 memberi dua angka. Nol di depan pembilang tetap "
+                 f"ditulis: 4 dari 100 menjadi 0,04 - bukan 0,4. Yang diubah "
+                 f"sekarang {isi}."),
+        'terapan': (f"Coba ambil kertas berpetak 10 kali 10, lalu warnai bagian "
+                    f"sebanyak {isi}. Tulis bagian berwarna itu sebagai pecahan "
+                    f"dan sebagai desimal. Minta orang tuamu memeriksa bahwa "
+                    f"jumlah petak berwarna cocok dengan kedua tulisanmu."),
+    }
+
+
+def _garis_desimal(soal):
+    desimal = soal.get('desimal')
+    return {
+        'anak': (f"Bilangan desimal juga punya tempatnya sendiri pada garis "
+                 f"bilangan, di antara dua bilangan bulat. Periksa dahulu nilai "
+                 f"satu langkah skalanya - pada garis desimal satu langkah bisa "
+                 f"bernilai 0,01 atau 0,1, bukan selalu satu. Yang dicari "
+                 f"letaknya sekarang {desimal}."),
+        'terapan': (f"Coba gambar garis lurus di kertas, beri angka 0 di kiri dan "
+                    f"1 di kanan, lalu bagi menjadi sepuluh bagian sama. Tandai "
+                    f"letak {desimal} pada garis itu. Minta orang tuamu "
+                    f"memeriksa dengan mengukur jaraknya memakai penggaris."),
+    }
+
+
+def _banding_kategori(soal):
+    pas = list(zip(soal.get('kategori') or [], soal.get('jumlah') or []))
+    rinci = ', '.join(f"{k} {v}" for k, v in pas) or 'data pada stimulus'
+    return {
+        'anak': (f"Membandingkan dua kategori pada data dilakukan dengan membaca "
+                 f"nilai keduanya, lalu memakai simbol yang tepat. Bila kedua "
+                 f"nilainya sama, simbolnya adalah sama dengan - bukan harus "
+                 f"memilih salah satu yang lebih besar. Data sekarang: {rinci}."),
+        'terapan': (f"Coba catat berapa lama tiap anggota keluargamu membaca hari "
+                    f"ini. Pilih dua orang, lalu tulis perbandingannya dengan "
+                    f"simbol. Lakukan juga untuk dua kategori pada data {rinci}. "
+                    f"Minta orang tuamu memeriksa arah simbolmu."),
+    }
+
+
+def _sajikan_data(soal):
+    pas = list(zip(soal.get('kategori') or [], soal.get('jumlah') or []))
+    rinci = ', '.join(f"{k} {v}" for k, v in pas) or 'data pada stimulus'
+    return {
+        'anak': (f"Menyajikan data berarti memindahkannya ke bentuk yang mudah "
+                 f"dibaca tanpa mengubah angkanya. Setiap kategori harus muncul "
+                 f"beserta nilainya, dan tiap batang atau baris diberi label. "
+                 f"Tanpa label, pembacanya tidak tahu angka itu milik siapa. "
+                 f"Data yang disajikan: {rinci}."),
+        'terapan': (f"Coba catat berapa gelas air diminum tiap anggota keluargamu "
+                    f"hari ini, lalu buat diagram batangnya di kertas berpetak. "
+                    f"Buat juga diagram untuk data {rinci} pada soal. Minta "
+                    f"orang tuamu memeriksa bahwa tiap batang berlabel."),
+    }
+
+
+def _kesimpulan_data(soal):
+    pas = list(zip(soal.get('kategori') or [], soal.get('jumlah') or []))
+    rinci = ', '.join(f"{k} {v}" for k, v in pas) or 'data pada stimulus'
+    return {
+        'anak': (f"Kesimpulan dari data adalah satu kalimat tentang apa yang "
+                 f"terlihat, disertai angka pendukungnya. Tanpa angka, "
+                 f"kesimpulannya belum lengkap. Yang dapat dibandingkan: nilai "
+                 f"tertinggi, terendah, atau yang sama. Data sekarang: {rinci}."),
+        'terapan': (f"Coba catat cuaca selama satu minggu di rumahmu, lalu tulis "
+                    f"satu kesimpulan beserta angkanya. Tulis juga satu "
+                    f"kesimpulan dari data {rinci} pada soal. Minta orang tuamu "
+                    f"memeriksa bahwa angkamu memang ada pada datanya."),
+    }
+
+
+def _susun_bangun(soal):
+    keping = str(soal.get('teks') or '').split(':', 1)[-1].split('(')[0].strip()
+    return {
+        'anak': (f"Beberapa bangun datar dapat digabung menjadi bangun baru. "
+                 f"Syaratnya seluruh keping terpakai, saling berimpit rapat "
+                 f"tanpa celah dan tanpa tumpang tindih. Keping boleh diputar "
+                 f"dan dibalik. Keping yang tersedia: {keping}."),
+        'terapan': (f"Coba gunting kertas menjadi keping seperti pada soal: "
+                    f"{keping}. Susun keping itu menjadi satu bangun tanpa "
+                    f"celah. Gambar hasilnya, lalu minta orang tuamu memeriksa "
+                    f"bahwa semua keping terpakai."),
+    }
+
+
+def _cara_ukur(soal):
+    teks = str(soal.get('teks') or '')
+    penggaris = 'penggaris' in teks
+    alat = 'penggaris' if penggaris else 'timbangan'
+    inti = ('ujung benda harus tepat di angka nol dan penggaris sejajar benda'
+            if penggaris else
+            'jarum harus menunjuk nol sebelum benda diletakkan, dan benda '
+            'diletakkan utuh di tengah piringan')
+    return {
+        'anak': (f"Hasil pengukuran hanya benar bila caranya benar. Memakai "
+                 f"{alat}, {inti}. Alat yang dipakai dengan cara keliru tetap "
+                 f"menunjukkan angka, tetapi angkanya sudah salah sejak awal."),
+        'terapan': (f"Coba ukur panjang pensilmu dengan {alat} yang ada di rumah, "
+                    f"sekali dengan cara benar dan sekali dengan sengaja salah. "
+                    f"Catat kedua angkanya, lalu tunjukkan kepada orang tuamu "
+                    f"mengapa keduanya berbeda."),
+    }
+
+
+def _baca_ukur(soal):
+    awal = soal.get('awal')
+    berat = soal.get('berat')
+    if berat is not None:
+        return {
+            'anak': (f"Membaca timbangan dimulai dari memeriksa nilai satu garis "
+                     f"skalanya; satu garis jarang bernilai satu. Sesudah itu "
+                     f"hitung dari nol sampai posisi jarum. Berat pada soal ini "
+                     f"{berat} gram."),
+            'terapan': (f"Coba timbang beberapa benda di rumah dengan timbangan "
+                        f"dapur. Sebelum membaca, sebutkan dahulu berapa nilai "
+                        f"satu garis skalanya. Cari satu benda yang beratnya "
+                        f"mendekati {berat} gram seperti pada soal."),
+        }
+    return {
+        'anak': (f"Panjang benda adalah jarak antara kedua ujungnya, bukan angka "
+                 f"yang ditunjuk ujung kanannya. Bila benda tidak dimulai dari "
+                 f"nol, panjangnya angka ujung dikurangi angka awal. Benda pada "
+                 f"soal ini mulai di angka {awal}."),
+        'terapan': (f"Coba ukur beberapa benda di rumah dengan penggaris, tetapi "
+                    f"sengaja mulai dari angka {awal}, bukan nol. Hitung "
+                    f"panjangnya dengan mengurangi. Ukur ulang dari nol untuk "
+                    f"memastikan hasilnya sama."),
+    }
+
+
+def _konversi_panjang(soal):
+    asal = soal.get('asal')
+    naik = str(soal.get('arah', '')).startswith('m2')
+    return {
+        'anak': (f"Satu meter sama dengan 100 sentimeter. Dari satuan besar ke "
+                 f"satuan kecil angkanya bertambah, jadi dikalikan; dari kecil "
+                 f"ke besar angkanya mengecil, jadi dibagi. Bila hasilnya "
+                 f"bergerak ke arah sebaliknya, berarti operasinya terbalik. "
+                 f"Yang diubah sekarang {asal}."),
+        'terapan': (f"Coba ukur tinggi badanmu dalam sentimeter, lalu ubah ke "
+                    f"meter. Ukur juga panjang satu ruangan dalam meter dan ubah "
+                    f"ke sentimeter. Minta orang tuamu memeriksa bahwa angka "
+                    f"dalam sentimeter selalu lebih besar."),
+    }
+
+
+def _volume_kubus(soal):
+    p_, l_, t_ = soal.get('panjang'), soal.get('lebar'), soal.get('tinggi')
+    return {
+        'anak': (f"Volume adalah banyak kubus satuan yang mengisi sebuah ruang. "
+                 f"Menghitungnya dengan mengalikan panjang, lebar, dan tinggi. "
+                 f"Kubus di bagian dalam tetap dihitung walau tidak terlihat "
+                 f"pada gambar. Susunan pada soal ini {p_} kali {l_} kali {t_}."),
+        'terapan': (f"Coba susun kotak korek api atau dadu menjadi balok "
+                    f"berukuran {p_} kali {l_} kali {t_}. Hitung seluruhnya satu "
+                    f"per satu, lalu bandingkan dengan hasil perkalianmu. "
+                    f"Keduanya harus sama."),
+    }
+
+
+def _perkiraan_volume(soal):
+    return {
+        'anak': (f"Memperkirakan volume dilakukan dengan membayangkan satuan "
+                 f"pembanding disusun mengisi benda itu. Hitung dahulu berapa "
+                 f"yang muat pada satu lapis, lalu perkirakan jumlah lapisnya. "
+                 f"Perkiraan yang dekat sudah benar."),
+        'terapan': (f"Coba ambil gelas dan sendok makan di dapur. Perkirakan "
+                    f"berapa sendok air yang memenuhi gelas itu, lalu buktikan "
+                    f"dengan menuangnya satu per satu sambil menghitung. "
+                    f"Bandingkan perkiraanmu dengan hasil sebenarnya."),
+    }
+
+
+def _sifat_operasi(soal):
+    teks = str(soal.get('teks') or '')
+    q = str(soal.get('pertanyaan') or '')
+    nama = ('asosiatif' if 'asosiatif' in q else
+            'distributif' if 'distributif' in q else 'komutatif')
+    inti = {
+        'komutatif': ('Sifat komutatif berarti menukar urutan bilangan tidak '
+                      'mengubah hasilnya. Berlaku pada penjumlahan dan '
+                      'perkalian, tetapi tidak pada pengurangan dan pembagian.'),
+        'asosiatif': ('Sifat asosiatif berarti memindahkan tanda kurung tidak '
+                      'mengubah hasilnya. Urutan bilangannya tetap sama; yang '
+                      'berpindah hanya pengelompokannya.'),
+        'distributif': ('Sifat distributif berarti pengali di luar kurung '
+                        'dikenakan pada SETIAP suku di dalam kurung, lalu '
+                        'hasilnya dijumlahkan.'),
+    }[nama]
+    return {
+        'anak': f"{inti} Persamaan yang diperiksa sekarang: {teks}",
+        'terapan': (f"Coba buktikan sifat {nama} dengan kancing di meja. Susun "
+                    f"sesuai persamaan {teks}, hitung kedua ruas secara "
+                    f"terpisah, lalu bandingkan. Bila hasilnya sama, sifat itu "
+                    f"memang berlaku."),
+    }
+
+
 _ISI = {
     '_slot_nama_tempat': _nama_tempat,
     '_slot_nilai_tempat': _nilai_tempat,
@@ -699,6 +1000,40 @@ _ISI = {
     '_slot_unsur_bangun_ruang': _banding_unsur_bangun,
     '_slot_rasio_banyak': _rasio_banyak,
     '_slot_rasio_bagian': _rasio_banyak,
+    '_slot_pola_aturan': _pola_objek,
+    '_slot_pola_objek_baru': _pola_objek,
+    '_slot_pola_lengkapi': _pola_objek,
+    '_slot_pola_operasi': _pola_bilangan,
+    '_slot_pola_barisan_baru': _pola_bilangan,
+    '_slot_pola_suku_berikut': _pola_bilangan,
+    '_slot_garis_bilangan_baca': _garis_bilangan,
+    '_slot_garis_bilangan_tandai': _garis_bilangan,
+    '_slot_perkiraan_kelompok': _perkiraan_kelompok,
+    '_slot_kelipatan_batas': _kelipatan_batas,
+    '_slot_pembagi_kelompok': _pembagi_kelompok,
+    '_slot_pecahan_ke_desimal': _desimal_pecahan,
+    '_slot_desimal_dari_gambar': _desimal_pecahan,
+    '_slot_gambar_model_desimal': _desimal_pecahan,
+    '_slot_garis_desimal_tepat': _garis_desimal,
+    '_slot_garis_desimal_perkiraan': _garis_desimal,
+    '_slot_banding_kategori_simbol': _banding_kategori,
+    '_slot_sajikan_data': _sajikan_data,
+    '_slot_kesimpulan_data': _kesimpulan_data,
+    '_slot_susun_bangun': _susun_bangun,
+    '_slot_urai_bangun': _susun_bangun,
+    '_slot_cara_penggaris': _cara_ukur,
+    '_slot_cara_timbangan': _cara_ukur,
+    '_slot_panjang_penggaris': _baca_ukur,
+    '_slot_baca_timbangan': _baca_ukur,
+    '_slot_konversi_satuan': _konversi_panjang,
+    '_slot_volume_kubus': _volume_kubus,
+    '_slot_perkiraan_volume': _perkiraan_volume,
+    '_slot_komutatif_uji': _sifat_operasi,
+    '_slot_asosiatif_uji': _sifat_operasi,
+    '_slot_distributif_uji': _sifat_operasi,
+    '_slot_komutatif_tulis': _sifat_operasi,
+    '_slot_asosiatif_tulis': _sifat_operasi,
+    '_slot_distributif_tulis': _sifat_operasi,
 }
 
 
