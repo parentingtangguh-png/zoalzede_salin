@@ -494,6 +494,171 @@ def _tulis_rasio(soal):
     }
 
 
+
+# ── keluarga tugas: data, pola, waktu, desimal ─────────────────────────────
+
+def _data_urut(soal):
+    pas = list(zip(soal.get('kategori') or [], soal.get('jumlah') or []))
+    rinci = ', '.join(f"{k} {v}" for k, v in pas) or 'data pada stimulus'
+    return {
+        'anak': (f"Mengurutkan data berarti menyusun nama kategorinya mengikuti "
+                 f"besar nilainya, bukan mengurutkan angkanya saja. Bacalah "
+                 f"nilai tiap kategori dahulu, lalu susun namanya. Data yang "
+                 f"dihadapi sekarang: {rinci}."),
+        'terapan': (f"Coba catat berapa kali tiap anggota keluargamu minum air "
+                    f"hari ini, lalu urutkan namanya dari yang paling sedikit. "
+                    f"Bandingkan caranya dengan mengurutkan data {rinci} pada "
+                    f"soal ini. Minta orang tuamu memeriksa kedua urutanmu."),
+    }
+
+
+def _perkiraan_luas(soal):
+    total = soal.get('total_grid')
+    return {
+        'anak': (f"Memperkirakan luas bidang tak beraturan dilakukan dengan "
+                 f"menghitung petak yang penuh dahulu, lalu memasangkan "
+                 f"petak-petak separuh menjadi petak utuh. Seluruh grid di sini "
+                 f"{total} petak. Perkiraan yang dekat sudah benar - yang "
+                 f"dilatih menaksir, bukan menghitung tepat."),
+        'terapan': (f"Coba letakkan telapak tanganmu di atas kertas berpetak dan "
+                    f"jiplak bentuknya. Hitung petak penuh, lalu pasangkan yang "
+                    f"separuh. Bandingkan hasilmu dengan perkiraan orang tuamu "
+                    f"pada jiplakan yang sama; selisih satu atau dua petak masih "
+                    f"wajar."),
+    }
+
+
+def _pola_kali_lanjut(soal):
+    deret = str(soal.get('teks') or '').split(':', 1)[-1].strip()
+    return {
+        'anak': (f"Pada pola perkalian, selisih antarsuku berubah-ubah; yang "
+                 f"tetap adalah pengali atau pembaginya. Mencarinya dengan "
+                 f"membagi suku yang besar dengan suku di sebelahnya. Barisan "
+                 f"yang dihadapi sekarang: {deret}."),
+        'terapan': (f"Coba ambil selembar kertas dan lipat menjadi dua, lalu dua "
+                    f"lagi, berulang kali. Catat banyak bagian setiap kali "
+                    f"melipat. Deretan angkamu adalah pola perkalian - "
+                    f"bandingkan aturannya dengan barisan {deret} pada soal."),
+    }
+
+
+def _durasi_dua_jam(soal):
+    waktu = re.findall(r'(\d{1,2})[.:](\d{2})', str(soal.get('teks') or ''))
+    rinci = (f"pukul {waktu[0][0]}.{waktu[0][1]} sampai pukul {waktu[1][0]}.{waktu[1][1]}"
+             if len(waktu) >= 2 else 'waktu mulai sampai selesai')
+    return {
+        'anak': (f"Lama suatu kegiatan dihitung dari selisih waktu mulai dan "
+                 f"waktu selesai. Satu jam bernilai 60 menit, jadi bila menitnya "
+                 f"tidak cukup untuk dikurangi, satu jam dipecah dahulu menjadi "
+                 f"60 menit. Yang dihitung sekarang {rinci}."),
+        'terapan': (f"Coba catat jam saat kamu mulai makan malam dan jam saat "
+                    f"selesai. Hitung lamanya dalam menit, lalu hitung juga "
+                    f"durasi {rinci} dari soal ini. Minta orang tuamu memeriksa "
+                    f"keduanya dengan jam dinding."),
+    }
+
+
+def _jenis_sudut(soal):
+    besar = soal.get('besar_sudut')
+    return {
+        'anak': (f"Sudut digolongkan menurut bukaannya, bukan panjang kakinya. "
+                 f"Kurang dari 90 derajat disebut lancip, tepat 90 siku-siku, "
+                 f"antara 90 dan 180 tumpul, dan tepat 180 lurus. Pojok kertas "
+                 f"besarnya tepat 90 derajat, jadi berguna sebagai pembanding. "
+                 f"Sudut pada soal ini {besar} derajat."),
+        'terapan': (f"Coba cari lima sudut di rumah: pojok meja, bukaan pintu, "
+                    f"jarum jam, dan lainnya. Bandingkan tiap sudut dengan pojok "
+                    f"kertas, lalu sebutkan jenisnya. Cari juga satu sudut yang "
+                    f"kira-kira sebesar {besar} derajat seperti pada soal."),
+    }
+
+
+def _total_belanja(soal):
+    teks = str(soal.get('teks') or '')
+    return {
+        'anak': (f"Menghitung total belanja dilakukan dua langkah: kalikan harga "
+                 f"tiap barang dengan banyaknya, baru jumlahkan seluruh "
+                 f"hasilnya. Menjumlahkan harga satuan saja akan melupakan "
+                 f"banyak barangnya. Belanja pada soal ini: {teks}"),
+        'terapan': (f"Coba temani orang tuamu berbelanja atau lihat struk "
+                    f"terakhir. Pilih tiga barang, kalikan harga dengan "
+                    f"jumlahnya, lalu jumlahkan ketiganya. Hitung juga total "
+                    f"belanja pada soal ini dengan cara yang sama, dan minta "
+                    f"orang tuamu memeriksa keduanya."),
+    }
+
+
+def _konversi_bersisa(soal):
+    cocok = re.search(r'(\d+)\s*(detik|menit|jam|hari)', str(soal.get('teks') or ''))
+    n, asal = (cocok.group(1), cocok.group(2)) if cocok else ('', 'satuan')
+    besar = {'detik': 'menit', 'menit': 'jam', 'hari': 'minggu'}.get(asal, 'satuan besar')
+    faktor = {'detik': 60, 'menit': 60, 'hari': 7}.get(asal, 60)
+    return {
+        'anak': (f"Satuan kecil dapat dinyatakan sebagai satuan besar beserta "
+                 f"sisanya. Satu {besar} berisi {faktor} {asal}, jadi bagi "
+                 f"jumlahnya dengan {faktor}: hasil baginya jumlah {besar}, "
+                 f"sisanya tetap dalam {asal}. Sisa selalu kurang dari "
+                 f"{faktor}. Yang dihitung sekarang {n} {asal}."),
+        'terapan': (f"Coba catat berapa {asal} kamu membantu pekerjaan rumah hari "
+                    f"ini, lalu nyatakan sebagai {besar} dan sisa {asal}. "
+                    f"Lakukan hal yang sama untuk {n} {asal} pada soal ini. "
+                    f"Minta orang tuamu memeriksa bahwa sisanya kurang dari "
+                    f"{faktor}."),
+    }
+
+
+def _pecahan_bagi(soal):
+    try:
+        kiri, _, kanan = PS._pecahan_dari_teks(soal)
+    except Exception:
+        kiri = kanan = ''
+    return {
+        'anak': (f"Membagi pecahan berarti membagi sesuatu menjadi beberapa "
+                 f"bagian sama besar. Caranya mengalikan dengan kebalikan "
+                 f"pembaginya - kebalikan diambil pada pembagi saja, bukan pada "
+                 f"keduanya. Yang dihitung sekarang {kiri} dibagi {kanan}."),
+        'terapan': (f"Coba ambil roti atau buah, potong sebanyak pembilang dan "
+                    f"penyebut {kiri}, lalu bagi bagian itu rata kepada {kanan} "
+                    f"orang. Hitung berapa bagian yang diterima satu orang, dan "
+                    f"bandingkan dengan hitunganmu di kertas."),
+    }
+
+
+def _banding_unsur_bangun(soal):
+    q = str(soal.get('pertanyaan') or '')
+    unsur = ('titik sudut' if 'titik_sudut' in q else 'rusuk' if 'rusuk' in q
+             else 'sudut' if 'sudut' in q else 'sisi')
+    teks = str(soal.get('teks') or '')
+    return {
+        'anak': (f"Bangun dibandingkan dari unsurnya, bukan dari besar "
+                 f"gambarnya. Yang dihitung sekarang jumlah {unsur}. Bangun "
+                 f"melengkung seperti bola dan tabung bisa tidak punya {unsur} "
+                 f"sama sekali - jumlahnya nol, dan itu tetap sah "
+                 f"dibandingkan. {teks}"),
+        'terapan': (f"Coba cari dua benda di rumah yang bentuknya seperti pada "
+                    f"soal ini, lalu hitung {unsur} masing-masing sambil "
+                    f"menyentuhnya satu per satu agar tidak terlewat. Sebutkan "
+                    f"kepada orang tuamu mana yang lebih banyak dan berapa "
+                    f"selisihnya."),
+    }
+
+
+def _rasio_banyak(soal):
+    teks = str(soal.get('teks') or '')
+    return {
+        'anak': (f"Rasio memberi tahu perbandingan, bukan jumlah sebenarnya. "
+                 f"Untuk mencari jumlah satu jenis: jumlahkan kedua angka rasio "
+                 f"menjadi banyak bagian, bagi total dengan itu untuk memperoleh "
+                 f"nilai satu bagian, lalu kalikan dengan angka rasio yang "
+                 f"ditanyakan. Keterangan soal: {teks}"),
+        'terapan': (f"Coba ambil kacang atau kelereng sebanyak total pada soal "
+                    f"ini, lalu bagi ke dalam kotak sebanyak jumlah bagian "
+                    f"rasionya, sama rata. Hitung isi kotak untuk jenis yang "
+                    f"ditanyakan. Jumlahnya harus sama dengan hitunganmu di "
+                    f"kertas."),
+    }
+
+
 _ISI = {
     '_slot_nama_tempat': _nama_tempat,
     '_slot_nilai_tempat': _nilai_tempat,
@@ -521,6 +686,19 @@ _ISI = {
     '_slot_hari_minggu_sisa': _hari_minggu_sisa,
     '_slot_jaring_kubus': _jaring_kubus,
     '_slot_tulis_rasio': _tulis_rasio,
+    '_slot_data_urut': _data_urut,
+    '_slot_perkiraan_luas': _perkiraan_luas,
+    '_slot_pola_kali_lanjut': _pola_kali_lanjut,
+    '_slot_pola_kali_sebelum': _pola_kali_lanjut,
+    '_slot_durasi_dari_dua_jam': _durasi_dua_jam,
+    '_slot_jenis_sudut': _jenis_sudut,
+    '_slot_total_belanja': _total_belanja,
+    '_slot_konversi_bersisa': _konversi_bersisa,
+    '_slot_pecahan_bagi': _pecahan_bagi,
+    '_slot_banding_unsur_bangun': _banding_unsur_bangun,
+    '_slot_unsur_bangun_ruang': _banding_unsur_bangun,
+    '_slot_rasio_banyak': _rasio_banyak,
+    '_slot_rasio_bagian': _rasio_banyak,
 }
 
 
