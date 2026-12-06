@@ -1773,6 +1773,90 @@ def _slot_sajikan_data(soal):
     }
 
 
+def _slot_pola_objek_baru(soal):
+    objek = soal.get('objek') or 'objek'
+    unit = soal.get('unit')
+    return {
+        'ditanyakan': f'barisan {objek} baru dengan aturan yang sama, dimulai '
+                      f'dari unit berbeda',
+        'memastikan': f'aturannya tetap {unit} {objek} per kelompok; yang boleh '
+                      f'berubah hanya titik mulainya',
+        'menuntun': f'minta anak menyusun satu kelompok berisi {unit} {objek} '
+                    f'dahulu, lalu mengulanginya persis sama',
+        'miskonsepsi': 'Mengubah jumlah per kelompok berarti mengganti '
+                       'aturannya, bukan memulai dari unit yang berbeda.',
+    }
+
+
+def _slot_proporsi_hasil(soal):
+    teks = str(soal.get('teks') or '')
+    return {
+        'ditanyakan': 'hasil untuk jumlah baru, memakai perbandingan yang sama',
+        'memastikan': 'cari dahulu hasil untuk satu satuan, lalu kalikan dengan '
+                      'jumlah yang ditanyakan',
+        'menuntun': 'minta anak bertanya "kalau satu saja menghasilkan berapa?" '
+                    'sebelum menghitung yang diminta',
+        'miskonsepsi': 'Menambahkan selisih keliru di sini - yang tetap adalah '
+                       'perbandingannya, jadi dikalikan.',
+    }
+
+
+def _slot_total_belanja(soal):
+    return {
+        'ditanyakan': 'total yang harus dibayar untuk seluruh barang',
+        'memastikan': 'kalikan harga tiap barang dengan banyaknya, lalu '
+                      'jumlahkan seluruh hasilnya',
+        'menuntun': 'minta anak menghitung satu jenis barang sampai selesai, '
+                    'menuliskannya, baru beralih ke jenis berikutnya',
+        'miskonsepsi': 'Menjumlahkan harga satuan saja melupakan banyaknya '
+                       'barang - tiap harga harus dikalikan jumlahnya dahulu.',
+    }
+
+
+def _slot_tempat_di_koordinat(soal):
+    cocok = re.search(r'\(([A-Z]),\s*(\d+)\)', str(soal.get('teks') or ''))
+    titik = f'({cocok.group(1)},{cocok.group(2)})' if cocok else 'koordinat itu'
+    return {
+        'ditanyakan': f'tempat apa yang berada di petak {titik}',
+        'memastikan': 'telusuri huruf pada tepi mendatar, lalu angka pada tepi '
+                      'tegak, dan lihat ikon di petak pertemuannya',
+        'menuntun': 'minta anak menaruh satu jari pada huruf dan satu jari pada '
+                    'angka, lalu menggerakkan keduanya sampai bertemu',
+        'miskonsepsi': 'Huruf dibaca lebih dahulu, baru angka; menukarnya '
+                       'menunjuk petak yang berbeda.',
+    }
+
+
+def _slot_banding_kategori_simbol(soal):
+    q = str(soal.get('pertanyaan') or '')
+    dua = re.match(r'(\w+)\s*_+\s*(\w+)', q)
+    pasangan = f'{dua.group(1)} dengan {dua.group(2)}' if dua else 'kedua kategori'
+    return {
+        'ditanyakan': f'simbol pembanding untuk {pasangan} berdasarkan datanya',
+        'memastikan': 'baca nilai kedua kategori pada data, lalu bandingkan '
+                      'seperti membandingkan bilangan biasa',
+        'menuntun': 'minta anak menyebut kedua nilai nyaring sebelum memilih '
+                    'simbolnya',
+        'miskonsepsi': 'Bila kedua nilainya sama, simbolnya "=" - bukan harus '
+                       'memilih salah satu yang lebih besar.',
+    }
+
+
+def _slot_ciri_bangun(soal):
+    teks = str(soal.get('teks') or '')
+    bangun = teks.replace('Gambar:', '').split('(')[0].strip()
+    rinci = teks.split('(', 1)[1].rstrip(') ') if '(' in teks else ''
+    return {
+        'ditanyakan': f'ciri {bangun} pada gambar, bukan namanya',
+        'memastikan': f'hitung sisi dan sudutnya, lalu bandingkan panjang antar '
+                      f'sisi; keterangan gambar menyebut {rinci}',
+        'menuntun': 'minta anak menelusuri tepi bangun sambil menghitung sisi, '
+                    'baru memeriksa mana yang sama panjang',
+        'miskonsepsi': 'Sisi yang tampak sama panjang pada gambar belum tentu '
+                       'sama - periksa angka ukurannya.',
+    }
+
+
 # Ekor varian berisi banyak parafrase untuk tugas yang sama - "Tuliskan kalimat
 # perkalian ...", "Nyatakan model gambar ini ...", "Bagaimana kalimat perkalian
 # ..." adalah satu tugas dengan empat rumusan. Pencocokan berpola menangkap
@@ -1814,6 +1898,20 @@ _SLOT_POLA = [
     (re.compile(r'N% sebagai bilangan desimal', re.I), _slot_persen_ke_desimal),
     (re.compile(r'^Berapa nilai N \w+ jika dikonversi ke', re.I),
      _slot_konversi_satuan_waktu),
+    (re.compile(r'^Buat barisan \w+ baru mulai dari unit', re.I), _slot_pola_objek_baru),
+    (re.compile(r'berapa (kue|rupiah|km|liter|buah) yang dihasilkan|'
+                r'^Berapa banyak \w+ yang dihasilkan', re.I), _slot_proporsi_hasil),
+    (re.compile(r'total (uang|biaya)|uang yang (harus dibayar|perlu disiapkan)|'
+                r'rupiah yang harus dikeluarkan', re.I), _slot_total_belanja),
+    (re.compile(r'Tempat apa yang berada di koordinat', re.I),
+     _slot_tempat_di_koordinat),
+    (re.compile(r'_+\s*\w+\s*\(berdasarkan jumlah data\)', re.I),
+     _slot_banding_kategori_simbol),
+    (re.compile(r'ciri sisi|sifat sisi|sifat sudut|jumlah sisi dan hubungan|'
+                r'banyak sisi dan sudut|Deskripsikan sisi, sudut', re.I),
+     _slot_ciri_bangun),
+    (re.compile(r'(Selesaikan|Apa hasil dari) (operasi )?perkalian', re.I),
+     _slot_pecahan_kali),
 ]
 
 
