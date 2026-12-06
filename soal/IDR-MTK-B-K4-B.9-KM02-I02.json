@@ -518,7 +518,7 @@
       },
       "jawaban": "c",
       "panduan": "Yang diminta: nilai angka di tempat perseratusan, bukan angkanya sendiri. Cara memastikan: di tempat perseratusan berdiri angka 3, dan satu satuan di tempat itu bernilai 0,01. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 3 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,03.",
-      "penjelasan_konsep": "Nilai sebuah angka bergantung pada tempatnya berdiri. Angka yang sama bernilai berbeda bila tempatnya berbeda: pada None, angka di tempat perseratusan tidak bernilai angkanya sendiri, melainkan angka itu dikalikan nilai tempatnya. Satuan bernilai 1, puluhan 10, ratusan 100, ribuan 1.000.",
+      "penjelasan_konsep": "Pada 0,33, mulai dari koma lalu cari tempat perseratusan. Setiap satu bagian di tempat itu adalah 1 dari 100 bagian yang sama besar. Gunakan angka di tempat itu untuk menghitung banyak bagiannya.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,33; lingkari hanya angka 3 pada digit kedua setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "II",
@@ -551,7 +551,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "10f0df810065ba72bca8a0ce3f3775f4fe1efadd5affe1f9d9f6c8b3d0095593"
+        "source_hash": "5a65ee7a49477e8ce5ec900e43e7fff7a94817c3a97f9a8d924582b58b74b5e0"
       }
     },
     {
@@ -569,7 +569,7 @@
       },
       "jawaban": "b",
       "panduan": "Yang diminta: nilai angka di tempat persepuluhan, bukan angkanya sendiri. Cara memastikan: di tempat persepuluhan berdiri angka 3, dan satu satuan di tempat itu bernilai 0,1. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 3 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,30.",
-      "penjelasan_konsep": "Nilai sebuah angka bergantung pada tempatnya berdiri. Angka yang sama bernilai berbeda bila tempatnya berbeda: pada None, angka di tempat persepuluhan tidak bernilai angkanya sendiri, melainkan angka itu dikalikan nilai tempatnya. Satuan bernilai 1, puluhan 10, ratusan 100, ribuan 1.000.",
+      "penjelasan_konsep": "Pada 0,34, mulai dari koma lalu cari tempat persepuluhan. Setiap satu bagian di tempat itu adalah 1 dari 10 bagian yang sama besar. Gunakan angka di tempat itu untuk menghitung banyak bagiannya.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,34; lingkari hanya angka 3 pada digit pertama setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "II",
@@ -602,7 +602,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "96cd6bb4541657b861472172f3642079ae61159efa8d6232fb83c5cdf92d510a"
+        "source_hash": "68519db2f93f07f048c3927c8a95c5ac388c00a456a85a49f76790f6b7e53d87"
       }
     },
     {
@@ -620,7 +620,7 @@
       },
       "jawaban": "c",
       "panduan": "Yang diminta: nilai angka di tempat persepuluhan, bukan angkanya sendiri. Cara memastikan: di tempat persepuluhan berdiri angka 4, dan satu satuan di tempat itu bernilai 0,1. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 4 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,40.",
-      "penjelasan_konsep": "Nilai sebuah angka bergantung pada tempatnya berdiri. Angka yang sama bernilai berbeda bila tempatnya berbeda: pada None, angka di tempat persepuluhan tidak bernilai angkanya sendiri, melainkan angka itu dikalikan nilai tempatnya. Satuan bernilai 1, puluhan 10, ratusan 100, ribuan 1.000.",
+      "penjelasan_konsep": "Pada 0,41, mulai dari koma lalu cari tempat persepuluhan. Setiap satu bagian di tempat itu adalah 1 dari 10 bagian yang sama besar. Gunakan angka di tempat itu untuk menghitung banyak bagiannya.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,41; lingkari hanya angka 4 pada digit pertama setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "II",
@@ -653,7 +653,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "e0dd66ccb672d76dd7556032493a54d53dd1e85e82fea209141778bc3e49950f"
+        "source_hash": "fd625f677bf85cb0facf2ffc54ef018bb8d6baf2b0126a93294a8fef197eab58"
       }
     },
     {
@@ -671,7 +671,7 @@
       },
       "jawaban": "c",
       "panduan": "Yang diminta: nilai angka di tempat persepuluhan, bukan angkanya sendiri. Cara memastikan: di tempat persepuluhan berdiri angka 2, dan satu satuan di tempat itu bernilai 0,1. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 2 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,20.",
-      "penjelasan_konsep": "Nilai sebuah angka bergantung pada tempatnya berdiri. Angka yang sama bernilai berbeda bila tempatnya berbeda: pada None, angka di tempat persepuluhan tidak bernilai angkanya sendiri, melainkan angka itu dikalikan nilai tempatnya. Satuan bernilai 1, puluhan 10, ratusan 100, ribuan 1.000.",
+      "penjelasan_konsep": "Pada 0,27, mulai dari koma lalu cari tempat persepuluhan. Setiap satu bagian di tempat itu adalah 1 dari 10 bagian yang sama besar. Gunakan angka di tempat itu untuk menghitung banyak bagiannya.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,27; lingkari hanya angka 2 pada digit pertama setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "II",
@@ -704,7 +704,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "c7b12a133b9117cf31d89e71f324d08e26122c8504cb902b60616eaea0aede43"
+        "source_hash": "5422be0f66b797f41891996e4b450538f5a5745d7540b21be41ecde87dfa7c46"
       }
     },
     {
@@ -722,7 +722,7 @@
       },
       "jawaban": "c",
       "panduan": "Yang diminta: nilai angka di tempat persepuluhan, bukan angkanya sendiri. Cara memastikan: di tempat persepuluhan berdiri angka 3, dan satu satuan di tempat itu bernilai 0,1. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 3 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,30.",
-      "penjelasan_konsep": "Nilai sebuah angka bergantung pada tempatnya berdiri. Angka yang sama bernilai berbeda bila tempatnya berbeda: pada None, angka di tempat persepuluhan tidak bernilai angkanya sendiri, melainkan angka itu dikalikan nilai tempatnya. Satuan bernilai 1, puluhan 10, ratusan 100, ribuan 1.000.",
+      "penjelasan_konsep": "Pada 0,32, mulai dari koma lalu cari tempat persepuluhan. Setiap satu bagian di tempat itu adalah 1 dari 10 bagian yang sama besar. Gunakan angka di tempat itu untuk menghitung banyak bagiannya.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,32; lingkari hanya angka 3 pada digit pertama setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "II",
@@ -755,7 +755,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "d10cec7afeefdd06f7e60eca06b90df2c27dcdb1acadc2d65d28a09379cad373"
+        "source_hash": "e93c8e6eb4997baa23468c0beed9f40276633c42623764c99f27ff063cc5b59c"
       }
     },
     {
@@ -773,7 +773,7 @@
       },
       "jawaban": "b",
       "panduan": "Yang diminta: nilai angka di tempat perseratusan, bukan angkanya sendiri. Cara memastikan: di tempat perseratusan berdiri angka 6, dan satu satuan di tempat itu bernilai 0,01. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 6 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,06.",
-      "penjelasan_konsep": "Nilai sebuah angka bergantung pada tempatnya berdiri. Angka yang sama bernilai berbeda bila tempatnya berbeda: pada None, angka di tempat perseratusan tidak bernilai angkanya sendiri, melainkan angka itu dikalikan nilai tempatnya. Satuan bernilai 1, puluhan 10, ratusan 100, ribuan 1.000.",
+      "penjelasan_konsep": "Pada 0,36, mulai dari koma lalu cari tempat perseratusan. Setiap satu bagian di tempat itu adalah 1 dari 100 bagian yang sama besar. Gunakan angka di tempat itu untuk menghitung banyak bagiannya.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,36; lingkari hanya angka 6 pada digit kedua setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "II",
@@ -806,7 +806,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "7fc4f5faaef6214ef6bb157d76a0ecc99218300c23bad4f65924ffc4f0fa962f"
+        "source_hash": "32d3662285bdb2efb4072aaca99f2d7dc93b46a2977fd8311dd0b28453e00b99"
       }
     },
     {
@@ -824,7 +824,7 @@
       },
       "jawaban": "b",
       "panduan": "Yang diminta: nilai angka di tempat perseratusan, bukan angkanya sendiri. Cara memastikan: di tempat perseratusan berdiri angka 6, dan satu satuan di tempat itu bernilai 0,01. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 6 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,06.",
-      "penjelasan_konsep": "Nilai sebuah angka bergantung pada tempatnya berdiri. Angka yang sama bernilai berbeda bila tempatnya berbeda: pada None, angka di tempat perseratusan tidak bernilai angkanya sendiri, melainkan angka itu dikalikan nilai tempatnya. Satuan bernilai 1, puluhan 10, ratusan 100, ribuan 1.000.",
+      "penjelasan_konsep": "Pada 0,26, mulai dari koma lalu cari tempat perseratusan. Setiap satu bagian di tempat itu adalah 1 dari 100 bagian yang sama besar. Gunakan angka di tempat itu untuk menghitung banyak bagiannya.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,26; lingkari hanya angka 6 pada digit kedua setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "II",
@@ -857,7 +857,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "202325468af9858808c6d06bc1a94b809a24ddd067ab13260169e380f65f90ad"
+        "source_hash": "2056229ad6f1db02f942f4cb614c37dedee3d53da8abb600705a433c7134328b"
       }
     },
     {
@@ -875,7 +875,7 @@
       },
       "jawaban": "c",
       "panduan": "Yang diminta: nilai angka di tempat persepuluhan, bukan angkanya sendiri. Cara memastikan: di tempat persepuluhan berdiri angka 4, dan satu satuan di tempat itu bernilai 0,1. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 4 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,40.",
-      "penjelasan_konsep": "Nilai sebuah angka bergantung pada tempatnya berdiri. Angka yang sama bernilai berbeda bila tempatnya berbeda: pada None, angka di tempat persepuluhan tidak bernilai angkanya sendiri, melainkan angka itu dikalikan nilai tempatnya. Satuan bernilai 1, puluhan 10, ratusan 100, ribuan 1.000.",
+      "penjelasan_konsep": "Pada 0,40, mulai dari koma lalu cari tempat persepuluhan. Setiap satu bagian di tempat itu adalah 1 dari 10 bagian yang sama besar. Gunakan angka di tempat itu untuk menghitung banyak bagiannya.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,40; lingkari hanya angka 4 pada digit pertama setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "II",
@@ -908,7 +908,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "0092b9baa3219a39556bf32ae23fc52e227cb1909343b5e787bf25a53fa67c89"
+        "source_hash": "c3b7200ddfd8bd571bda7151aeb083bac978b0c377396fe214a6778263752c1d"
       }
     },
     {
@@ -926,7 +926,7 @@
       },
       "jawaban": "a",
       "panduan": "Yang diminta: nilai angka di tempat perseratusan, bukan angkanya sendiri. Cara memastikan: di tempat perseratusan berdiri angka 4, dan satu satuan di tempat itu bernilai 0,01. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 4 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,04.",
-      "penjelasan_konsep": "Nilai sebuah angka bergantung pada tempatnya berdiri. Angka yang sama bernilai berbeda bila tempatnya berbeda: pada None, angka di tempat perseratusan tidak bernilai angkanya sendiri, melainkan angka itu dikalikan nilai tempatnya. Satuan bernilai 1, puluhan 10, ratusan 100, ribuan 1.000.",
+      "penjelasan_konsep": "Pada 0,44, mulai dari koma lalu cari tempat perseratusan. Setiap satu bagian di tempat itu adalah 1 dari 100 bagian yang sama besar. Gunakan angka di tempat itu untuk menghitung banyak bagiannya.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,44; lingkari hanya angka 4 pada digit kedua setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "II",
@@ -959,7 +959,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "6e54863fc12b189bc1b9504dc083e8c0d953cfd784e2331800ce26a9e446bb1e"
+        "source_hash": "8f723cf3995549f2f6967cdb4fa9f9bc78231eb30cb43e12c47de200da93d755"
       }
     },
     {
@@ -977,7 +977,7 @@
       },
       "jawaban": "c",
       "panduan": "Yang diminta: nilai angka di tempat persepuluhan, bukan angkanya sendiri. Cara memastikan: di tempat persepuluhan berdiri angka 4, dan satu satuan di tempat itu bernilai 0,1. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 4 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,40.",
-      "penjelasan_konsep": "Nilai sebuah angka bergantung pada tempatnya berdiri. Angka yang sama bernilai berbeda bila tempatnya berbeda: pada None, angka di tempat persepuluhan tidak bernilai angkanya sendiri, melainkan angka itu dikalikan nilai tempatnya. Satuan bernilai 1, puluhan 10, ratusan 100, ribuan 1.000.",
+      "penjelasan_konsep": "Pada 0,49, mulai dari koma lalu cari tempat persepuluhan. Setiap satu bagian di tempat itu adalah 1 dari 10 bagian yang sama besar. Gunakan angka di tempat itu untuk menghitung banyak bagiannya.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,49; lingkari hanya angka 4 pada digit pertama setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "II",
@@ -1010,7 +1010,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "305ba56e03bfee597d4f2f428d0ebbfdf6ed0ed5a5223efc77f276bdc8298832"
+        "source_hash": "2a9d8616590ec69983c0a59b2404b82bc6db67f09f367c19b4a3f7350fcca214"
       }
     },
     {
@@ -1023,7 +1023,7 @@
       "pertanyaan": "Berapa nilai angka pada tempat persepuluhan? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "0,50",
       "panduan": "Yang diminta: nilai angka di tempat persepuluhan, bukan angkanya sendiri. Cara memastikan: di tempat persepuluhan berdiri angka 5, dan satu satuan di tempat itu bernilai 0,1. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 5 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,50.",
-      "penerapan_nyata": "Coba tulis None di kertas, lalu tulis nilai tiap angkanya di bawahnya - bukan angkanya, melainkan nilainya di tempat itu. Jumlahkan seluruh nilai yang kamu tulis; hasilnya harus kembali menjadi None.",
+      "penerapan_nyata": "Coba buat label panjang 0,53 meter untuk pita di rumah. Pada label, lingkari tempat persepuluhan dan tulis angka itu sebagai pembilang dengan penyebut 10. Orang tua memeriksa pembilangnya sama dengan angka yang dilingkari.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,53; lingkari hanya angka 5 pada digit pertama setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "III",
@@ -1059,7 +1059,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "35203027ff37a57157767574b197dd1306d7d06aef80150a32696eea911107e2"
+        "source_hash": "f9e01784a108123becea14a26fbac0722c32b7704308c16ae792f5356e696772"
       }
     },
     {
@@ -1072,7 +1072,7 @@
       "pertanyaan": "Berapa nilai angka pada tempat perseratusan? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "0,05",
       "panduan": "Yang diminta: nilai angka di tempat perseratusan, bukan angkanya sendiri. Cara memastikan: di tempat perseratusan berdiri angka 5, dan satu satuan di tempat itu bernilai 0,01. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 5 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,05.",
-      "penerapan_nyata": "Coba tulis None di kertas, lalu tulis nilai tiap angkanya di bawahnya - bukan angkanya, melainkan nilainya di tempat itu. Jumlahkan seluruh nilai yang kamu tulis; hasilnya harus kembali menjadi None.",
+      "penerapan_nyata": "Coba buat label panjang 0,65 meter untuk pita di rumah. Pada label, lingkari tempat perseratusan dan tulis angka itu sebagai pembilang dengan penyebut 100. Orang tua memeriksa pembilangnya sama dengan angka yang dilingkari.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,65; lingkari hanya angka 5 pada digit kedua setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "III",
@@ -1108,7 +1108,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "1aa7819cadf3a290f7da5c7f114e4e066ca8c5f3454909b1c17a999309a6e086"
+        "source_hash": "23f87d266e31d0d25e47d79fd9700fbd65ee0e8f9dc7973b0d6ad5a5acaf4fca"
       }
     },
     {
@@ -1121,7 +1121,7 @@
       "pertanyaan": "Berapa nilai angka pada tempat perseratusan? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "0,03",
       "panduan": "Yang diminta: nilai angka di tempat perseratusan, bukan angkanya sendiri. Cara memastikan: di tempat perseratusan berdiri angka 3, dan satu satuan di tempat itu bernilai 0,01. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 3 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,03.",
-      "penerapan_nyata": "Coba tulis None di kertas, lalu tulis nilai tiap angkanya di bawahnya - bukan angkanya, melainkan nilainya di tempat itu. Jumlahkan seluruh nilai yang kamu tulis; hasilnya harus kembali menjadi None.",
+      "penerapan_nyata": "Coba buat label panjang 0,73 meter untuk pita di rumah. Pada label, lingkari tempat perseratusan dan tulis angka itu sebagai pembilang dengan penyebut 100. Orang tua memeriksa pembilangnya sama dengan angka yang dilingkari.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,73; lingkari hanya angka 3 pada digit kedua setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "III",
@@ -1157,7 +1157,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "0e36a8afa571b71ef43038e88346c50ad4834772de2744ddedcfdae48814cdc0"
+        "source_hash": "19d7a656a2798fe931d935a80d9014092b2a45f75bc8a44e7589dcf3a6c06988"
       }
     },
     {
@@ -1170,7 +1170,7 @@
       "pertanyaan": "Berapa nilai angka pada tempat persepuluhan? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "0,60",
       "panduan": "Yang diminta: nilai angka di tempat persepuluhan, bukan angkanya sendiri. Cara memastikan: di tempat persepuluhan berdiri angka 6, dan satu satuan di tempat itu bernilai 0,1. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 6 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,60.",
-      "penerapan_nyata": "Coba tulis None di kertas, lalu tulis nilai tiap angkanya di bawahnya - bukan angkanya, melainkan nilainya di tempat itu. Jumlahkan seluruh nilai yang kamu tulis; hasilnya harus kembali menjadi None.",
+      "penerapan_nyata": "Coba buat label panjang 0,64 meter untuk pita di rumah. Pada label, lingkari tempat persepuluhan dan tulis angka itu sebagai pembilang dengan penyebut 10. Orang tua memeriksa pembilangnya sama dengan angka yang dilingkari.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,64; lingkari hanya angka 6 pada digit pertama setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "III",
@@ -1206,7 +1206,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "b6cf1fe8a145fcd0854529fc7740151a82b919fe02e0060b6bd4050e42322bcb"
+        "source_hash": "d154e06f78ba7e25164b4ea5210e41f336025b49862fb1c73ae069e4b14aa6c4"
       }
     },
     {
@@ -1219,7 +1219,7 @@
       "pertanyaan": "Berapa nilai angka pada tempat perseratusan? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "0,09",
       "panduan": "Yang diminta: nilai angka di tempat perseratusan, bukan angkanya sendiri. Cara memastikan: di tempat perseratusan berdiri angka 9, dan satu satuan di tempat itu bernilai 0,01. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 9 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,09.",
-      "penerapan_nyata": "Coba tulis None di kertas, lalu tulis nilai tiap angkanya di bawahnya - bukan angkanya, melainkan nilainya di tempat itu. Jumlahkan seluruh nilai yang kamu tulis; hasilnya harus kembali menjadi None.",
+      "penerapan_nyata": "Coba buat label panjang 0,59 meter untuk pita di rumah. Pada label, lingkari tempat perseratusan dan tulis angka itu sebagai pembilang dengan penyebut 100. Orang tua memeriksa pembilangnya sama dengan angka yang dilingkari.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,59; lingkari hanya angka 9 pada digit kedua setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "III",
@@ -1255,7 +1255,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "13ba381eb0a21a2ebcf8105a22c5e44333b88d8b71b7a7f2e1c0a9784a256b6a"
+        "source_hash": "59135894092ffb4fe3009cf5e638f54ed13a421c83695cc7981ff506b3189779"
       }
     },
     {
@@ -1268,7 +1268,7 @@
       "pertanyaan": "Berapa nilai angka pada tempat persepuluhan? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "0,50",
       "panduan": "Yang diminta: nilai angka di tempat persepuluhan, bukan angkanya sendiri. Cara memastikan: di tempat persepuluhan berdiri angka 5, dan satu satuan di tempat itu bernilai 0,1. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 5 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,50.",
-      "penerapan_nyata": "Coba tulis None di kertas, lalu tulis nilai tiap angkanya di bawahnya - bukan angkanya, melainkan nilainya di tempat itu. Jumlahkan seluruh nilai yang kamu tulis; hasilnya harus kembali menjadi None.",
+      "penerapan_nyata": "Coba buat label panjang 0,55 meter untuk pita di rumah. Pada label, lingkari tempat persepuluhan dan tulis angka itu sebagai pembilang dengan penyebut 10. Orang tua memeriksa pembilangnya sama dengan angka yang dilingkari.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,55; lingkari hanya angka 5 pada digit pertama setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "III",
@@ -1304,7 +1304,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "5843b2a39c9de00d7a866ff9c107867665b32b996289195f36106185a928cd4d"
+        "source_hash": "b9bb731d5f35c9d08a6f6ed984c95a231ce67439987e168fde4e911207b8e120"
       }
     },
     {
@@ -1317,7 +1317,7 @@
       "pertanyaan": "Berapa nilai angka pada tempat persepuluhan? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "0,60",
       "panduan": "Yang diminta: nilai angka di tempat persepuluhan, bukan angkanya sendiri. Cara memastikan: di tempat persepuluhan berdiri angka 6, dan satu satuan di tempat itu bernilai 0,1. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 6 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,60.",
-      "penerapan_nyata": "Coba tulis None di kertas, lalu tulis nilai tiap angkanya di bawahnya - bukan angkanya, melainkan nilainya di tempat itu. Jumlahkan seluruh nilai yang kamu tulis; hasilnya harus kembali menjadi None.",
+      "penerapan_nyata": "Coba buat label panjang 0,62 meter untuk pita di rumah. Pada label, lingkari tempat persepuluhan dan tulis angka itu sebagai pembilang dengan penyebut 10. Orang tua memeriksa pembilangnya sama dengan angka yang dilingkari.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,62; lingkari hanya angka 6 pada digit pertama setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "III",
@@ -1353,7 +1353,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "98ce85dc90a4a3ed994c726a6d39a8b85700d4062dcf9ff3cfd321935408bacf"
+        "source_hash": "518eb28bdecffbfb982c8bf023c6e9125f56f2f5fa0d48edb9905dc7ea5f2b9c"
       }
     },
     {
@@ -1366,7 +1366,7 @@
       "pertanyaan": "Berapa nilai angka pada tempat persepuluhan? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "0,60",
       "panduan": "Yang diminta: nilai angka di tempat persepuluhan, bukan angkanya sendiri. Cara memastikan: di tempat persepuluhan berdiri angka 6, dan satu satuan di tempat itu bernilai 0,1. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 6 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,60.",
-      "penerapan_nyata": "Coba tulis None di kertas, lalu tulis nilai tiap angkanya di bawahnya - bukan angkanya, melainkan nilainya di tempat itu. Jumlahkan seluruh nilai yang kamu tulis; hasilnya harus kembali menjadi None.",
+      "penerapan_nyata": "Coba buat label panjang 0,65 meter untuk pita di rumah. Pada label, lingkari tempat persepuluhan dan tulis angka itu sebagai pembilang dengan penyebut 10. Orang tua memeriksa pembilangnya sama dengan angka yang dilingkari.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,65; lingkari hanya angka 6 pada digit pertama setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "III",
@@ -1402,7 +1402,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "5e4353491c8cc698eeb6a38e994ce70c55e7ebf0ff0db1ba8ae60368725c8155"
+        "source_hash": "8ff5ebf4084c51be0ca838fcbf2efa779e943dbdf7b692a24b7d462aed4c262c"
       }
     },
     {
@@ -1415,7 +1415,7 @@
       "pertanyaan": "Berapa nilai angka pada tempat persepuluhan? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "0,50",
       "panduan": "Yang diminta: nilai angka di tempat persepuluhan, bukan angkanya sendiri. Cara memastikan: di tempat persepuluhan berdiri angka 5, dan satu satuan di tempat itu bernilai 0,1. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 5 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,50.",
-      "penerapan_nyata": "Coba tulis None di kertas, lalu tulis nilai tiap angkanya di bawahnya - bukan angkanya, melainkan nilainya di tempat itu. Jumlahkan seluruh nilai yang kamu tulis; hasilnya harus kembali menjadi None.",
+      "penerapan_nyata": "Coba buat label panjang 0,56 meter untuk pita di rumah. Pada label, lingkari tempat persepuluhan dan tulis angka itu sebagai pembilang dengan penyebut 10. Orang tua memeriksa pembilangnya sama dengan angka yang dilingkari.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,56; lingkari hanya angka 5 pada digit pertama setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "III",
@@ -1451,7 +1451,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "c828cb66b5aa8166674d9838de37ae8b26e67967387b971e94077c6934883720"
+        "source_hash": "73e1e850fa29d29ef218950fbd2a9694f6208aef26899bcb71b27ccdc423997e"
       }
     },
     {
@@ -1464,7 +1464,7 @@
       "pertanyaan": "Berapa nilai angka pada tempat perseratusan? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "0,01",
       "panduan": "Yang diminta: nilai angka di tempat perseratusan, bukan angkanya sendiri. Cara memastikan: di tempat perseratusan berdiri angka 1, dan satu satuan di tempat itu bernilai 0,01. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 1 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,01.",
-      "penerapan_nyata": "Coba tulis None di kertas, lalu tulis nilai tiap angkanya di bawahnya - bukan angkanya, melainkan nilainya di tempat itu. Jumlahkan seluruh nilai yang kamu tulis; hasilnya harus kembali menjadi None.",
+      "penerapan_nyata": "Coba buat label panjang 0,61 meter untuk pita di rumah. Pada label, lingkari tempat perseratusan dan tulis angka itu sebagai pembilang dengan penyebut 100. Orang tua memeriksa pembilangnya sama dengan angka yang dilingkari.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,61; lingkari hanya angka 1 pada digit kedua setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "III",
@@ -1500,7 +1500,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "f4a54449bdbf3cfe9d1186d91b53ab9c3259ee204bc283e017b986f6946c9188"
+        "source_hash": "7b98495cc4562ee6de44490e121b762d6ce0df503a768d6b30b7cc9583c46e49"
       }
     },
     {

@@ -41,6 +41,17 @@ def _angka(n):
 # ── keluarga tugas: bilangan dan nilai tempat ───────────────────────────────
 
 def _nama_tempat(soal):
+    desimal = soal.get('desimal')
+    if desimal:
+        return {
+            'anak': (f"Pada {desimal}, mulailah dari koma dan bergerak ke kanan. "
+                     "Tempat pertama adalah persepuluhan dan tempat kedua "
+                     "perseratusan. Ikuti urutan itu sampai angka bertanda."),
+            'terapan': (f"Coba tulis {desimal} sebagai ukuran dalam meter pada "
+                        "secarik kertas. Tunjuk kedua angka setelah koma secara "
+                        "berurutan. Orang tua memeriksa bahwa angka pertama "
+                        "disebut persepuluhan dan angka kedua perseratusan."),
+        }
     n = soal.get('n')
     angka = soal.get('angka_ditanya', soal.get('angka'))
     posisi = soal.get('posisi') or soal.get('tempat')
@@ -48,12 +59,13 @@ def _nama_tempat(soal):
         'anak': (f"Setiap angka dalam sebuah bilangan berdiri di tempatnya "
                  f"sendiri, dan tempat itu punya nama. Kita menghitungnya dari "
                  f"kanan: satuan, puluhan, ratusan, lalu ribuan. Pada "
-                 f"{_angka(n)}, angka {angka} berdiri di tempat {posisi}. "
+                 f"{_angka(n)}, hitung langkah dari satuan sampai angka yang "
+                 f"ditandai ({angka}). "
                  f"Nama tempat berbeda dengan nilainya - nama menyebut "
                  f"posisinya, nilai menyebut besarnya."),
         'terapan': (f"Coba tulis {_angka(n)} besar-besar di kertas, lalu tunjuk "
                     f"tiap angkanya satu per satu dari kanan sambil menyebut "
-                    f"nama tempatnya. Setelah itu cari bilangan sepanjang itu "
+                    f"nama tempatnya, termasuk tempat {posisi}. Setelah itu cari bilangan sepanjang itu "
                     f"di rumah, misalnya nomor rumah, dan ulangi. Minta orang "
                     f"tuamu memeriksa urutan penyebutanmu."),
     }
@@ -62,6 +74,21 @@ def _nama_tempat(soal):
 def _nilai_tempat(soal):
     n = soal.get('n')
     posisi = soal.get('posisi') or soal.get('tempat')
+    desimal = soal.get('desimal')
+    if desimal and posisi in PS.TEMPAT_DESIMAL:
+        idx = PS.TEMPAT_DESIMAL.index(posisi)
+        pembagi = 10 ** (idx + 1)
+        return {
+            'anak': (f"Pada {desimal}, mulai dari koma lalu cari tempat "
+                     f"{posisi}. Setiap satu bagian di tempat itu adalah "
+                     f"1 dari {pembagi} bagian yang sama besar. Gunakan "
+                     "angka di tempat itu untuk menghitung banyak bagiannya."),
+            'terapan': (f"Coba buat label panjang {desimal} meter untuk pita "
+                        f"di rumah. Pada label, lingkari tempat {posisi} dan "
+                        f"tulis angka itu sebagai pembilang dengan penyebut "
+                        f"{pembagi}. Orang tua memeriksa pembilangnya sama "
+                        "dengan angka yang dilingkari."),
+        }
     return {
         'anak': (f"Nilai sebuah angka bergantung pada tempatnya berdiri. Angka "
                  f"yang sama bernilai berbeda bila tempatnya berbeda: pada "
@@ -69,7 +96,8 @@ def _nilai_tempat(soal):
                  f"angkanya sendiri, melainkan angka itu dikalikan nilai "
                  f"tempatnya. Satuan bernilai 1, puluhan 10, ratusan 100, "
                  f"ribuan 1.000."),
-        'terapan': (f"Coba tulis {_angka(n)} di kertas, lalu tulis nilai tiap "
+        'terapan': (f"Coba tulis {_angka(n)} sebagai harga pada label kertas, "
+                    f"lingkari angka di tempat {posisi}, lalu tulis nilai tiap "
                     f"angkanya di bawahnya - bukan angkanya, melainkan nilainya "
                     f"di tempat itu. Jumlahkan seluruh nilai yang kamu tulis; "
                     f"hasilnya harus kembali menjadi {_angka(n)}."),
