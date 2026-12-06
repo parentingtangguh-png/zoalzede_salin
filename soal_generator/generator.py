@@ -50,6 +50,18 @@ class KunciTidakTerterjemahkan(Exception):
     """
 
 
+class DeskripsiGambarTidakTerdaftar(Exception):
+    """Diangkat bila `soal_type` tidak punya `deskripsi_gambar` terdaftar.
+
+    Sebelumnya ada cadangan generik berbunyi "Gambar stimulus untuk soal
+    <soal_type>; lihat dokumen hierarki, Lampiran B, untuk detail." Cadangan itu
+    mengisi 5.720 soal (82%) tanpa suara, sehingga prompt ke pembuat gambar
+    identik untuk seluruh 40 soal satu indikator dan tidak memuat kekhususan
+    soal apa pun. Dari situ lahir soal kembar dan penandaan angka yang ambigu.
+    Sekarang kekosongan itu menjadi galat, seperti SoalTypeTidakTerdaftar.
+    """
+
+
 class TeksDidaktisTidakTerdaftar(Exception):
     """Diangkat bila `soal_type` tidak punya teks `penjelasan_konsep` (PGT)
     atau `penerapan_nyata` (PYN) yang terdaftar.
@@ -4938,7 +4950,11 @@ def _deskripsi_gambar(soal, st):
     hasil = _deskripsi_fase_bc(soal, st)
     if hasil:
         return hasil
-    return f"Gambar stimulus untuk soal {st}; lihat dokumen hierarki, Lampiran B, untuk detail."
+    raise DeskripsiGambarTidakTerdaftar(
+        f"soal_type {st!r} tidak punya deskripsi_gambar terdaftar "
+        f"(soal {soal.get('id')}). Tambahkan cabangnya di _deskripsi_fase_bc(); "
+        f"jangan memakai teks pengganti, sebab pembuat gambar tidak dapat "
+        f"menebak isi yang tidak disebutkan (dokumen induk bagian 1).")
 
 
 _SALAH_PENGGARIS = {
@@ -5215,6 +5231,112 @@ def _deskripsi_fase_bc(soal, st):
         return (f"Kartu cerita yang memuat persis tulisan: {teks} Gambarkan "
                 f"benda yang disebut cerita dalam jumlah yang disebutkan, tanpa "
                 f"mengelompokkannya. {_LARANG_HASIL}")
+
+    if st == 'c_fraction_compare':
+        if '___' in teks:
+            kiri, kanan = [x.strip() for x in teks.split('___', 1)]
+            return (f"Dua kartu pecahan berdampingan: {kiri} di kiri dan {kanan} "
+                    f"di kanan, dengan satu kotak kosong bergaris putus-putus di "
+                    f"antaranya untuk simbol pembanding. {_LARANG_HASIL}")
+        isi = teks.split(':', 1)[1].strip() if ':' in teks else teks
+        return (f"Kartu-kartu pecahan terpisah berjajar mendatar dalam urutan "
+                f"acak seperti tertulis: {isi}. Setiap pecahan ditulis bertingkat "
+                f"dengan garis pecahan mendatar. {_LARANG_HASIL}")
+
+    if st in ('c_ratio_language', 'c_part_part_whole_ratio'):
+        return (f"Dua kelompok benda identik berdampingan pada latar polos, "
+                f"jumlah masing-masing sesuai keterangan: {teks} Benda disusun "
+                f"berbaris rapi agar mudah dihitung satu per satu. "
+                f"{_LARANG_HASIL}")
+
+    if st == 'c_equivalent_ratio_table':
+        if teks.startswith('Tabel rasio dasar'):
+            return (f"Kartu keterangan yang memuat persis tulisan: {teks} "
+                    f"{_LARANG_HASIL}")
+        baris = [b.strip() for b in teks.split(':', 1)[1].split('\n') if b.strip()]
+        return (f"Tabel rasio dua kolom tanpa judul kolom, berisi {len(baris)} "
+                f"baris berurutan: {'; '.join(baris)}. Setiap garis bawah "
+                f"digambar sebagai sel kosong bergaris putus-putus. "
+                f"{_LARANG_HASIL}")
+
+    if st in ('c_ratio_word_problems', 'c_proportion', 'c_unit_rate', 'c_money'):
+        return (f"Kartu cerita yang memuat persis tulisan: {teks} Tampilkan "
+                f"ceritanya apa adanya tanpa tabel bantu atau langkah "
+                f"perhitungan. {_LARANG_HASIL}")
+
+    if st in ('c_probability_scale', 'c_probability_compare'):
+        if teks.startswith('Label skala'):
+            isi = teks.split(':', 1)[1].strip()
+            return (f"Lima kartu label terpisah tersebar pada latar polos dalam "
+                    f"urutan acak seperti tertulis: {isi}. Jangan menyusunnya "
+                    f"berurutan dan jangan menggambar garis skala.")
+        return (f"Gambar sesuai keterangan: {teks} Setiap benda digambar "
+                f"terpisah dan mudah dihitung, kelompoknya diberi label. "
+                f"{_LARANG_HASIL}")
+
+    if st == 'c_spatial_views':
+        return (f"Gambar sesuai keterangan: {teks} Bangun digambar dalam "
+                f"pandangan miring dengan rusuk belakang putus-putus. Jangan "
+                f"menampilkan tampak depan, atas, atau samping sebagai gambar "
+                f"terpisah, dan jangan menuliskan nama bangunnya.")
+
+    if st == 'c_shape_characteristics':
+        return (f"Dua bangun ruang berdampingan pada latar polos sesuai "
+                f"keterangan: {teks} Keduanya digambar miring dengan rusuk "
+                f"belakang putus-putus dan diberi label A dan B. Jangan "
+                f"menuliskan nama, jumlah sisi, rusuk, atau titik sudutnya.")
+
+    if st == 'c_grid_map':
+        tempat = teks.replace('Peta berpetak dengan', '').replace(
+            'ditampilkan.', '').strip()
+        return (f"Peta berpetak persegi dengan huruf di tepi mendatar dan angka "
+                f"di tepi tegak. Satu ikon {tempat} berada tepat di dalam satu "
+                f"petak. Jangan menuliskan koordinat petaknya.")
+
+    if st in ('c_duration_concept', 'c_clock_reading', 'c_measure_angles',
+              'c_angle_concept', 'c_angle_types', 'c_angle_draw'):
+        if teks.startswith('Jenis sudut yang diminta'):
+            return (f"Bidang gambar kosong dengan satu garis mendatar sebagai "
+                    f"kaki awal sudut dan satu titik sudut bertanda di ujung "
+                    f"kirinya. Kaki kedua belum digambar. Jangan menggambar "
+                    f"sudut yang diminta.")
+        if 'busur derajat' in teks:
+            return (f"Sebuah busur derajat setengah lingkaran berskala terbaca "
+                    f"diletakkan tepat pada sebuah sudut, titik pusat busur "
+                    f"berimpit dengan titik sudut dan garis nol berimpit dengan "
+                    f"salah satu kakinya. Jangan menuliskan besar sudutnya.")
+        if teks.startswith('Besar sudut') or teks.startswith('Sudut'):
+            return (f"Gambar sudut sesuai keterangan: {teks} Setiap sudut "
+                    f"digambar dengan dua kaki lurus dan busur penanda pada "
+                    f"bukaannya. Jangan menuliskan besar sudut dalam derajat.")
+        if teks.startswith('Lihat gambar jam'):
+            return (f"Sebuah jam analog bundar dengan angka 1 sampai 12, jarum "
+                    f"pendek dan jarum panjang terlihat jelas berbeda panjang. "
+                    f"Jangan menuliskan waktu dalam angka.")
+        if teks.startswith('Jam '):
+            return (f"Dua jam analog bundar berdampingan berlabel Jam 1 dan Jam "
+                    f"2, masing-masing menunjuk waktu sesuai keterangan: {teks} "
+                    f"Jangan menuliskan selisih waktunya.")
+        return (f"Kartu keterangan waktu yang memuat persis tulisan: {teks} "
+                f"{_LARANG_HASIL}")
+
+    if st == 'b_mult_div_100':
+        return (f"Model perkalian sesuai keterangan: {teks} Setiap kelompok "
+                f"digambar terpisah dengan jarak jelas, isinya keping hitung "
+                f"identik yang mudah dihitung. {_LARANG_HASIL}")
+
+    if st in ('b_data_analyze', 'c_data_construct'):
+        pas = list(zip(soal.get('kategori') or [], soal.get('jumlah') or []))
+        rincian = '; '.join(f"{k}: {v}" for k, v in pas) or teks
+        return (f"Tabel data dua kolom berjudul Kategori dan Jumlah dengan "
+                f"{len(pas) or 4} baris, isi berurutan: {rincian}. Tampilkan "
+                f"hanya tabelnya, tanpa diagram, urutan, atau perhitungan.")
+
+    if st == 'b_unit_conversion':
+        isi = teks.replace('...', '___')
+        return (f"Satu kartu konversi mendatar yang memuat persis tulisan: "
+                f"{isi}, dengan garis bawah digambar sebagai kotak kosong "
+                f"bergaris putus-putus. {_LARANG_HASIL}")
 
     return None
 

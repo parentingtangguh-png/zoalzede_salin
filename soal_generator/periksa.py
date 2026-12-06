@@ -407,7 +407,15 @@ def periksa_hasil(data, cfg=None):
             else:
                 if '...' in deskripsi or '…' in deskripsi:
                     masalah.append(f"{sid}: deskripsi_gambar memotong isi dengan elipsis")
-                if re.search(r'\banak\b|ciri yang ditanyakan', deskripsi, re.I):
+                # Larangan ini menahan instruksi yang ditujukan kepada anak,
+                # bukan penggambaran anak sebagai objek. Sebagian stimulus
+                # memang berisi "anak laki" dan "anak perempuan" sebagai benda
+                # yang dihitung, dan deskripsi wajib menyebutnya agar pembuat
+                # gambar tidak menebak. Yang diperiksa karena itu kata kerja
+                # yang mengarahkan anak, bukan kata "anak" itu sendiri.
+                if re.search(r'\b(?:minta|suruh|ajak|bantu|biarkan|agar|untuk|oleh)\s+anak\b'
+                             r'|\banak\s+(?:diminta|menghitung|menentukan|menjawab|menandai)\b'
+                             r'|ciri yang ditanyakan', deskripsi, re.I):
                     masalah.append(f"{sid}: deskripsi_gambar memuat instruksi/tugas, bukan isi visual")
 
             # Soal sortir menguji satu dimensi atribut per butir. Menggabungkan
