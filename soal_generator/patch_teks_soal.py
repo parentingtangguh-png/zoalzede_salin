@@ -34,6 +34,7 @@ from generator import (  # noqa: E402
     terapkan_panduan_berslot,
 )
 from visual_spec import source_hash  # noqa: E402
+import didaktis_slot  # noqa: E402
 
 ROOT = pathlib.Path(__file__).parent.parent
 SOAL_DIR = ROOT / 'soal'
@@ -75,24 +76,39 @@ def siapkan(path, peta):
         svg_backup = {k: soal[k] for k in SVG_FIELDS if k in soal}
 
         if jenis == 'PGT':
-            try:
-                baru = _penjelasan_pgt(soal, st, operasi)
-            except TeksDidaktisTidakTerdaftar:
-                kurang.add((st, 'penjelasan_konsep'))
-            else:
-                if soal.get('penjelasan_konsep') != baru:
-                    soal['penjelasan_konsep'] = baru
+            # Isi berbasis keluarga tugas didahulukan: ia terikat pada stimulus
+            # konkret tiap soal, sedangkan teks lama berlaku sama untuk seluruh
+            # soal satu soal_type (TARGET_AKHIR.md butir B2, B3, B4).
+            berslot = didaktis_slot.penjelasan_untuk(soal)
+            if berslot:
+                if soal.get('penjelasan_konsep') != berslot:
+                    soal['penjelasan_konsep'] = berslot
                     berubah += 1
+            else:
+                try:
+                    baru = _penjelasan_pgt(soal, st, operasi)
+                except TeksDidaktisTidakTerdaftar:
+                    kurang.add((st, 'penjelasan_konsep'))
+                else:
+                    if soal.get('penjelasan_konsep') != baru:
+                        soal['penjelasan_konsep'] = baru
+                        berubah += 1
 
         if jenis == 'PYN':
-            try:
-                baru = _penerapan_nyata_pyn(soal, st, operasi)
-            except TeksDidaktisTidakTerdaftar:
-                kurang.add((st, 'penerapan_nyata'))
-            else:
-                if soal.get('penerapan_nyata') != baru:
-                    soal['penerapan_nyata'] = baru
+            berslot = didaktis_slot.penerapan_untuk(soal)
+            if berslot:
+                if soal.get('penerapan_nyata') != berslot:
+                    soal['penerapan_nyata'] = berslot
                     berubah += 1
+            else:
+                try:
+                    baru = _penerapan_nyata_pyn(soal, st, operasi)
+                except TeksDidaktisTidakTerdaftar:
+                    kurang.add((st, 'penerapan_nyata'))
+                else:
+                    if soal.get('penerapan_nyata') != baru:
+                        soal['penerapan_nyata'] = baru
+                        berubah += 1
 
         if kategori in ('II', 'III'):
             panduan_lama = soal.get('panduan', '')

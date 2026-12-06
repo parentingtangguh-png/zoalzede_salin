@@ -538,7 +538,7 @@
       },
       "jawaban": "c",
       "panduan": "Yang diminta: nilai angka di tempat perseratusan, bukan angkanya sendiri. Cara memastikan: di tempat perseratusan berdiri angka 3, dan satu satuan di tempat itu bernilai 0,01. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 3 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,03.",
-      "penjelasan_konsep": "Bilangan desimal ditulis dengan koma. Angka di kanan koma menyatakan bagian dari satu: tempat pertama adalah persepuluhan (0,1), tempat kedua adalah perseratusan (0,01).",
+      "penjelasan_konsep": "Nilai sebuah angka bergantung pada tempatnya berdiri. Angka yang sama bernilai berbeda bila tempatnya berbeda: pada None, angka di tempat perseratusan tidak bernilai angkanya sendiri, melainkan angka itu dikalikan nilai tempatnya. Satuan bernilai 1, puluhan 10, ratusan 100, ribuan 1.000.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,33; lingkari hanya angka 3 pada digit kedua setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "II",
@@ -571,7 +571,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "aae67598fd2e6a195126817ca5f0f80fd52530b1cf0d859e57a8c22d26188c75"
+        "source_hash": "10f0df810065ba72bca8a0ce3f3775f4fe1efadd5affe1f9d9f6c8b3d0095593"
       },
       "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM02-I02-PGT-01\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"340.0\" y=\"295.0\" width=\"520.0\" height=\"310.0\" rx=\"22\" fill=\"#ede9fe\" stroke=\"#7c3aed\" stroke-width=\"5\"/><text x=\"510.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">0,</text><text x=\"630.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">3</text><text x=\"750.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">3</text><circle cx=\"750\" cy=\"450\" r=\"60\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"8\"/></svg>",
       "ilustrasi_svg_source_hash": "ba808257cf033f240cc539da02060762a95646862423567d76a791d9c62484a7"
@@ -591,7 +591,7 @@
       },
       "jawaban": "b",
       "panduan": "Yang diminta: nilai angka di tempat persepuluhan, bukan angkanya sendiri. Cara memastikan: di tempat persepuluhan berdiri angka 3, dan satu satuan di tempat itu bernilai 0,1. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 3 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,30.",
-      "penjelasan_konsep": "Bilangan desimal ditulis dengan koma. Angka di kanan koma menyatakan bagian dari satu: tempat pertama adalah persepuluhan (0,1), tempat kedua adalah perseratusan (0,01).",
+      "penjelasan_konsep": "Nilai sebuah angka bergantung pada tempatnya berdiri. Angka yang sama bernilai berbeda bila tempatnya berbeda: pada None, angka di tempat persepuluhan tidak bernilai angkanya sendiri, melainkan angka itu dikalikan nilai tempatnya. Satuan bernilai 1, puluhan 10, ratusan 100, ribuan 1.000.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,34; lingkari hanya angka 3 pada digit pertama setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "II",
@@ -624,7 +624,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "45271a1407c0eeafb54db50d65449ae8b3d272cc9a4881d0ba324c03eaba234f"
+        "source_hash": "96cd6bb4541657b861472172f3642079ae61159efa8d6232fb83c5cdf92d510a"
       },
       "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM02-I02-PGT-02\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"340.0\" y=\"295.0\" width=\"520.0\" height=\"310.0\" rx=\"22\" fill=\"#ecfccb\" stroke=\"#4d7c0f\" stroke-width=\"5\"/><text x=\"510.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">0,</text><text x=\"630.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">3</text><text x=\"750.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">4</text><circle cx=\"630\" cy=\"450\" r=\"60\" fill=\"none\" stroke=\"#4d7c0f\" stroke-width=\"8\"/></svg>",
       "ilustrasi_svg_source_hash": "12d60121036246f1a298773c50caa51a2ae45295062133e881c789af0137ece6"
@@ -644,7 +644,7 @@
       },
       "jawaban": "c",
       "panduan": "Yang diminta: nilai angka di tempat persepuluhan, bukan angkanya sendiri. Cara memastikan: di tempat persepuluhan berdiri angka 4, dan satu satuan di tempat itu bernilai 0,1. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 4 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,40.",
-      "penjelasan_konsep": "Bilangan desimal ditulis dengan koma. Angka di kanan koma menyatakan bagian dari satu: tempat pertama adalah persepuluhan (0,1), tempat kedua adalah perseratusan (0,01).",
+      "penjelasan_konsep": "Nilai sebuah angka bergantung pada tempatnya berdiri. Angka yang sama bernilai berbeda bila tempatnya berbeda: pada None, angka di tempat persepuluhan tidak bernilai angkanya sendiri, melainkan angka itu dikalikan nilai tempatnya. Satuan bernilai 1, puluhan 10, ratusan 100, ribuan 1.000.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,41; lingkari hanya angka 4 pada digit pertama setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "II",
@@ -677,7 +677,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "61054a3715082dc1a5da438b0990bcd7a248b64da0f878f80438355625b276d1"
+        "source_hash": "e0dd66ccb672d76dd7556032493a54d53dd1e85e82fea209141778bc3e49950f"
       },
       "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM02-I02-PGT-03\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"340.0\" y=\"295.0\" width=\"520.0\" height=\"310.0\" rx=\"22\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"5\"/><text x=\"510.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">0,</text><text x=\"630.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">4</text><text x=\"750.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">1</text><circle cx=\"630\" cy=\"450\" r=\"60\" fill=\"none\" stroke=\"#0369a1\" stroke-width=\"8\"/></svg>",
       "ilustrasi_svg_source_hash": "f0d6b3a33c862c6c37e8c49cba8edf32ebc67ecc31d50f5adb7adfbdcd7c3e1c"
@@ -697,7 +697,7 @@
       },
       "jawaban": "c",
       "panduan": "Yang diminta: nilai angka di tempat persepuluhan, bukan angkanya sendiri. Cara memastikan: di tempat persepuluhan berdiri angka 2, dan satu satuan di tempat itu bernilai 0,1. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 2 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,20.",
-      "penjelasan_konsep": "Bilangan desimal ditulis dengan koma. Angka di kanan koma menyatakan bagian dari satu: tempat pertama adalah persepuluhan (0,1), tempat kedua adalah perseratusan (0,01).",
+      "penjelasan_konsep": "Nilai sebuah angka bergantung pada tempatnya berdiri. Angka yang sama bernilai berbeda bila tempatnya berbeda: pada None, angka di tempat persepuluhan tidak bernilai angkanya sendiri, melainkan angka itu dikalikan nilai tempatnya. Satuan bernilai 1, puluhan 10, ratusan 100, ribuan 1.000.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,27; lingkari hanya angka 2 pada digit pertama setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "II",
@@ -730,7 +730,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "1c1547c1996d4e9fb0c44aeef9c0e883eee7ed4e4cdb4327fb4ae13f52573622"
+        "source_hash": "c7b12a133b9117cf31d89e71f324d08e26122c8504cb902b60616eaea0aede43"
       },
       "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM02-I02-PGT-04\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"340.0\" y=\"295.0\" width=\"520.0\" height=\"310.0\" rx=\"22\" fill=\"#ecfccb\" stroke=\"#4d7c0f\" stroke-width=\"5\"/><text x=\"510.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">0,</text><text x=\"630.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">2</text><text x=\"750.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">7</text><circle cx=\"630\" cy=\"450\" r=\"60\" fill=\"none\" stroke=\"#4d7c0f\" stroke-width=\"8\"/></svg>",
       "ilustrasi_svg_source_hash": "9cfbefeceadcdd32c65c835a655a741bc8476d1543c70e5751e86ab674322268"
@@ -750,7 +750,7 @@
       },
       "jawaban": "c",
       "panduan": "Yang diminta: nilai angka di tempat persepuluhan, bukan angkanya sendiri. Cara memastikan: di tempat persepuluhan berdiri angka 3, dan satu satuan di tempat itu bernilai 0,1. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 3 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,30.",
-      "penjelasan_konsep": "Bilangan desimal ditulis dengan koma. Angka di kanan koma menyatakan bagian dari satu: tempat pertama adalah persepuluhan (0,1), tempat kedua adalah perseratusan (0,01).",
+      "penjelasan_konsep": "Nilai sebuah angka bergantung pada tempatnya berdiri. Angka yang sama bernilai berbeda bila tempatnya berbeda: pada None, angka di tempat persepuluhan tidak bernilai angkanya sendiri, melainkan angka itu dikalikan nilai tempatnya. Satuan bernilai 1, puluhan 10, ratusan 100, ribuan 1.000.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,32; lingkari hanya angka 3 pada digit pertama setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "II",
@@ -783,7 +783,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "5f0ddc55442ed4e3d1f66e08c38dfa36bf70e6a43af0e4f1728a2772d3902ebb"
+        "source_hash": "d10cec7afeefdd06f7e60eca06b90df2c27dcdb1acadc2d65d28a09379cad373"
       },
       "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM02-I02-PGT-05\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"340.0\" y=\"295.0\" width=\"520.0\" height=\"310.0\" rx=\"22\" fill=\"#fef3c7\" stroke=\"#a16207\" stroke-width=\"5\"/><text x=\"510.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">0,</text><text x=\"630.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">3</text><text x=\"750.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">2</text><circle cx=\"630\" cy=\"450\" r=\"60\" fill=\"none\" stroke=\"#a16207\" stroke-width=\"8\"/></svg>",
       "ilustrasi_svg_source_hash": "a1ba02d9cbf883b130f2ec30b13154fd691660acd00e0df1cdd62f49e96fe1dd"
@@ -803,7 +803,7 @@
       },
       "jawaban": "b",
       "panduan": "Yang diminta: nilai angka di tempat perseratusan, bukan angkanya sendiri. Cara memastikan: di tempat perseratusan berdiri angka 6, dan satu satuan di tempat itu bernilai 0,01. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 6 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,06.",
-      "penjelasan_konsep": "Bilangan desimal ditulis dengan koma. Angka di kanan koma menyatakan bagian dari satu: tempat pertama adalah persepuluhan (0,1), tempat kedua adalah perseratusan (0,01).",
+      "penjelasan_konsep": "Nilai sebuah angka bergantung pada tempatnya berdiri. Angka yang sama bernilai berbeda bila tempatnya berbeda: pada None, angka di tempat perseratusan tidak bernilai angkanya sendiri, melainkan angka itu dikalikan nilai tempatnya. Satuan bernilai 1, puluhan 10, ratusan 100, ribuan 1.000.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,36; lingkari hanya angka 6 pada digit kedua setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "II",
@@ -836,7 +836,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "3bb3b5ce4755b52021db144728905c81dc2b789c92592befb0a12fec66fcc404"
+        "source_hash": "7fc4f5faaef6214ef6bb157d76a0ecc99218300c23bad4f65924ffc4f0fa962f"
       },
       "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM02-I02-PGT-06\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"340.0\" y=\"295.0\" width=\"520.0\" height=\"310.0\" rx=\"22\" fill=\"#ffedd5\" stroke=\"#c2410c\" stroke-width=\"5\"/><text x=\"510.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">0,</text><text x=\"630.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">3</text><text x=\"750.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">6</text><circle cx=\"750\" cy=\"450\" r=\"60\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"8\"/></svg>",
       "ilustrasi_svg_source_hash": "55787a36a26e375614f38948bf3d331c257d31140a9c37b088b7da0248838bcb"
@@ -856,7 +856,7 @@
       },
       "jawaban": "b",
       "panduan": "Yang diminta: nilai angka di tempat perseratusan, bukan angkanya sendiri. Cara memastikan: di tempat perseratusan berdiri angka 6, dan satu satuan di tempat itu bernilai 0,01. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 6 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,06.",
-      "penjelasan_konsep": "Bilangan desimal ditulis dengan koma. Angka di kanan koma menyatakan bagian dari satu: tempat pertama adalah persepuluhan (0,1), tempat kedua adalah perseratusan (0,01).",
+      "penjelasan_konsep": "Nilai sebuah angka bergantung pada tempatnya berdiri. Angka yang sama bernilai berbeda bila tempatnya berbeda: pada None, angka di tempat perseratusan tidak bernilai angkanya sendiri, melainkan angka itu dikalikan nilai tempatnya. Satuan bernilai 1, puluhan 10, ratusan 100, ribuan 1.000.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,26; lingkari hanya angka 6 pada digit kedua setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "II",
@@ -889,7 +889,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "ed77ff5f57ded7c70715022dc654eb61b46513d276eecdb488b0cdc53004ac25"
+        "source_hash": "202325468af9858808c6d06bc1a94b809a24ddd067ab13260169e380f65f90ad"
       },
       "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM02-I02-PGT-07\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"340.0\" y=\"295.0\" width=\"520.0\" height=\"310.0\" rx=\"22\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"5\"/><text x=\"510.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">0,</text><text x=\"630.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">2</text><text x=\"750.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">6</text><circle cx=\"750\" cy=\"450\" r=\"60\" fill=\"none\" stroke=\"#0369a1\" stroke-width=\"8\"/></svg>",
       "ilustrasi_svg_source_hash": "c7cf7443b3219a672a748467025978d419aa75063857b85e43c065b22c7a0538"
@@ -909,7 +909,7 @@
       },
       "jawaban": "c",
       "panduan": "Yang diminta: nilai angka di tempat persepuluhan, bukan angkanya sendiri. Cara memastikan: di tempat persepuluhan berdiri angka 4, dan satu satuan di tempat itu bernilai 0,1. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 4 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,40.",
-      "penjelasan_konsep": "Bilangan desimal ditulis dengan koma. Angka di kanan koma menyatakan bagian dari satu: tempat pertama adalah persepuluhan (0,1), tempat kedua adalah perseratusan (0,01).",
+      "penjelasan_konsep": "Nilai sebuah angka bergantung pada tempatnya berdiri. Angka yang sama bernilai berbeda bila tempatnya berbeda: pada None, angka di tempat persepuluhan tidak bernilai angkanya sendiri, melainkan angka itu dikalikan nilai tempatnya. Satuan bernilai 1, puluhan 10, ratusan 100, ribuan 1.000.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,40; lingkari hanya angka 4 pada digit pertama setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "II",
@@ -942,7 +942,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "7706c998e14310f6ff6d068b6f61cc2a875b32876419bce714ec20bf5b6110f6"
+        "source_hash": "0092b9baa3219a39556bf32ae23fc52e227cb1909343b5e787bf25a53fa67c89"
       },
       "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM02-I02-PGT-08\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"340.0\" y=\"295.0\" width=\"520.0\" height=\"310.0\" rx=\"22\" fill=\"#ffedd5\" stroke=\"#c2410c\" stroke-width=\"5\"/><text x=\"510.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">0,</text><text x=\"630.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">4</text><text x=\"750.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">0</text><circle cx=\"630\" cy=\"450\" r=\"60\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"8\"/></svg>",
       "ilustrasi_svg_source_hash": "6ce7092d6e0e6d93894c9137964b8cf3685a5a5042057aacce81098206778f3b"
@@ -962,7 +962,7 @@
       },
       "jawaban": "a",
       "panduan": "Yang diminta: nilai angka di tempat perseratusan, bukan angkanya sendiri. Cara memastikan: di tempat perseratusan berdiri angka 4, dan satu satuan di tempat itu bernilai 0,01. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 4 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,04.",
-      "penjelasan_konsep": "Bilangan desimal ditulis dengan koma. Angka di kanan koma menyatakan bagian dari satu: tempat pertama adalah persepuluhan (0,1), tempat kedua adalah perseratusan (0,01).",
+      "penjelasan_konsep": "Nilai sebuah angka bergantung pada tempatnya berdiri. Angka yang sama bernilai berbeda bila tempatnya berbeda: pada None, angka di tempat perseratusan tidak bernilai angkanya sendiri, melainkan angka itu dikalikan nilai tempatnya. Satuan bernilai 1, puluhan 10, ratusan 100, ribuan 1.000.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,44; lingkari hanya angka 4 pada digit kedua setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "II",
@@ -995,7 +995,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "58eeb037c61d4c3b8ce95fe3db5bc48f5499bbae130088442b394c42e9e0a25e"
+        "source_hash": "6e54863fc12b189bc1b9504dc083e8c0d953cfd784e2331800ce26a9e446bb1e"
       },
       "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM02-I02-PGT-09\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"340.0\" y=\"295.0\" width=\"520.0\" height=\"310.0\" rx=\"22\" fill=\"#fef3c7\" stroke=\"#a16207\" stroke-width=\"5\"/><text x=\"510.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">0,</text><text x=\"630.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">4</text><text x=\"750.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">4</text><circle cx=\"750\" cy=\"450\" r=\"60\" fill=\"none\" stroke=\"#a16207\" stroke-width=\"8\"/></svg>",
       "ilustrasi_svg_source_hash": "03c75f6c77ec0e7c44527c47a514e5fb97b90c844cf13c1faa53728967fed286"
@@ -1015,7 +1015,7 @@
       },
       "jawaban": "c",
       "panduan": "Yang diminta: nilai angka di tempat persepuluhan, bukan angkanya sendiri. Cara memastikan: di tempat persepuluhan berdiri angka 4, dan satu satuan di tempat itu bernilai 0,1. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 4 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,40.",
-      "penjelasan_konsep": "Bilangan desimal ditulis dengan koma. Angka di kanan koma menyatakan bagian dari satu: tempat pertama adalah persepuluhan (0,1), tempat kedua adalah perseratusan (0,01).",
+      "penjelasan_konsep": "Nilai sebuah angka bergantung pada tempatnya berdiri. Angka yang sama bernilai berbeda bila tempatnya berbeda: pada None, angka di tempat persepuluhan tidak bernilai angkanya sendiri, melainkan angka itu dikalikan nilai tempatnya. Satuan bernilai 1, puluhan 10, ratusan 100, ribuan 1.000.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,49; lingkari hanya angka 4 pada digit pertama setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "II",
@@ -1048,7 +1048,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "f14dca177704c7a3b501adba74e160e0eab2b366182f78dddeae4fbd54ad2017"
+        "source_hash": "305ba56e03bfee597d4f2f428d0ebbfdf6ed0ed5a5223efc77f276bdc8298832"
       },
       "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM02-I02-PGT-10\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"340.0\" y=\"295.0\" width=\"520.0\" height=\"310.0\" rx=\"22\" fill=\"#fef3c7\" stroke=\"#a16207\" stroke-width=\"5\"/><text x=\"510.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">0,</text><text x=\"630.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">4</text><text x=\"750.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">9</text><circle cx=\"630\" cy=\"450\" r=\"60\" fill=\"none\" stroke=\"#a16207\" stroke-width=\"8\"/></svg>",
       "ilustrasi_svg_source_hash": "ab173d5761ca90d7169d600ead29996e77e9149995476e1f15ed18e93cce23d2"
@@ -1063,7 +1063,7 @@
       "pertanyaan": "Berapa nilai angka pada tempat persepuluhan? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "0,50",
       "panduan": "Yang diminta: nilai angka di tempat persepuluhan, bukan angkanya sendiri. Cara memastikan: di tempat persepuluhan berdiri angka 5, dan satu satuan di tempat itu bernilai 0,1. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 5 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,50.",
-      "penerapan_nyata": "Desimal ada di mana-mana: harga Rp12.500 berarti 12 ribu lebih setengah ribu. Suhu 36,5 derajat, berat 2,3 kg, tinggi 1,25 m - semuanya memakai desimal. Kamu sudah bisa membaca angka-angka penting dalam kehidupan nyata!",
+      "penerapan_nyata": "Coba tulis None di kertas, lalu tulis nilai tiap angkanya di bawahnya - bukan angkanya, melainkan nilainya di tempat itu. Jumlahkan seluruh nilai yang kamu tulis; hasilnya harus kembali menjadi None.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,53; lingkari hanya angka 5 pada digit pertama setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "III",
@@ -1099,7 +1099,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "0844b885b6700a798d24d5dcb4282b9579a9db14f0997baa44f2051b36216dd6"
+        "source_hash": "35203027ff37a57157767574b197dd1306d7d06aef80150a32696eea911107e2"
       },
       "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM02-I02-PYN-01\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"340.0\" y=\"295.0\" width=\"520.0\" height=\"310.0\" rx=\"22\" fill=\"#ffe4e6\" stroke=\"#be123c\" stroke-width=\"5\"/><text x=\"510.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">0,</text><text x=\"630.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">5</text><text x=\"750.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">3</text><circle cx=\"630\" cy=\"450\" r=\"60\" fill=\"none\" stroke=\"#be123c\" stroke-width=\"8\"/></svg>",
       "ilustrasi_svg_source_hash": "4c2e19b5b0ea152e79e9b973786ac91ba430be1d537421ee4dc6291a79a27381"
@@ -1114,7 +1114,7 @@
       "pertanyaan": "Berapa nilai angka pada tempat perseratusan? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "0,05",
       "panduan": "Yang diminta: nilai angka di tempat perseratusan, bukan angkanya sendiri. Cara memastikan: di tempat perseratusan berdiri angka 5, dan satu satuan di tempat itu bernilai 0,01. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 5 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,05.",
-      "penerapan_nyata": "Desimal ada di mana-mana: harga Rp12.500 berarti 12 ribu lebih setengah ribu. Suhu 36,5 derajat, berat 2,3 kg, tinggi 1,25 m - semuanya memakai desimal. Kamu sudah bisa membaca angka-angka penting dalam kehidupan nyata!",
+      "penerapan_nyata": "Coba tulis None di kertas, lalu tulis nilai tiap angkanya di bawahnya - bukan angkanya, melainkan nilainya di tempat itu. Jumlahkan seluruh nilai yang kamu tulis; hasilnya harus kembali menjadi None.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,65; lingkari hanya angka 5 pada digit kedua setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "III",
@@ -1150,7 +1150,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "169ff1138667f5ae7edb5aaa40d6f83123a79f1f36c338b968d712d1cc77d76e"
+        "source_hash": "1aa7819cadf3a290f7da5c7f114e4e066ca8c5f3454909b1c17a999309a6e086"
       },
       "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM02-I02-PYN-02\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"340.0\" y=\"295.0\" width=\"520.0\" height=\"310.0\" rx=\"22\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"5\"/><text x=\"510.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">0,</text><text x=\"630.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">6</text><text x=\"750.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">5</text><circle cx=\"750\" cy=\"450\" r=\"60\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"8\"/></svg>",
       "ilustrasi_svg_source_hash": "fffb47933919c18e68efb72a7e1268a59d108bf1fe26f8a989baccf9774376a7"
@@ -1165,7 +1165,7 @@
       "pertanyaan": "Berapa nilai angka pada tempat perseratusan? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "0,03",
       "panduan": "Yang diminta: nilai angka di tempat perseratusan, bukan angkanya sendiri. Cara memastikan: di tempat perseratusan berdiri angka 3, dan satu satuan di tempat itu bernilai 0,01. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 3 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,03.",
-      "penerapan_nyata": "Desimal ada di mana-mana: harga Rp12.500 berarti 12 ribu lebih setengah ribu. Suhu 36,5 derajat, berat 2,3 kg, tinggi 1,25 m - semuanya memakai desimal. Kamu sudah bisa membaca angka-angka penting dalam kehidupan nyata!",
+      "penerapan_nyata": "Coba tulis None di kertas, lalu tulis nilai tiap angkanya di bawahnya - bukan angkanya, melainkan nilainya di tempat itu. Jumlahkan seluruh nilai yang kamu tulis; hasilnya harus kembali menjadi None.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,73; lingkari hanya angka 3 pada digit kedua setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "III",
@@ -1201,7 +1201,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "f26d81b8d58ff6711c07a6844e2934930d0bcbff5132e152559c8c1e33645032"
+        "source_hash": "0e36a8afa571b71ef43038e88346c50ad4834772de2744ddedcfdae48814cdc0"
       },
       "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM02-I02-PYN-03\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"340.0\" y=\"295.0\" width=\"520.0\" height=\"310.0\" rx=\"22\" fill=\"#fef3c7\" stroke=\"#a16207\" stroke-width=\"5\"/><text x=\"510.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">0,</text><text x=\"630.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">7</text><text x=\"750.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">3</text><circle cx=\"750\" cy=\"450\" r=\"60\" fill=\"none\" stroke=\"#a16207\" stroke-width=\"8\"/></svg>",
       "ilustrasi_svg_source_hash": "c9b3203627540a6e66a0aec632438d6e8a97546d2fee335aaac56f53a72f5295"
@@ -1216,7 +1216,7 @@
       "pertanyaan": "Berapa nilai angka pada tempat persepuluhan? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "0,60",
       "panduan": "Yang diminta: nilai angka di tempat persepuluhan, bukan angkanya sendiri. Cara memastikan: di tempat persepuluhan berdiri angka 6, dan satu satuan di tempat itu bernilai 0,1. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 6 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,60.",
-      "penerapan_nyata": "Desimal ada di mana-mana: harga Rp12.500 berarti 12 ribu lebih setengah ribu. Suhu 36,5 derajat, berat 2,3 kg, tinggi 1,25 m - semuanya memakai desimal. Kamu sudah bisa membaca angka-angka penting dalam kehidupan nyata!",
+      "penerapan_nyata": "Coba tulis None di kertas, lalu tulis nilai tiap angkanya di bawahnya - bukan angkanya, melainkan nilainya di tempat itu. Jumlahkan seluruh nilai yang kamu tulis; hasilnya harus kembali menjadi None.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,64; lingkari hanya angka 6 pada digit pertama setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "III",
@@ -1252,7 +1252,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "c9e0d3226d59a35a33dc4d2625253f4122f5e2aefaa496a7b76424112833914e"
+        "source_hash": "b6cf1fe8a145fcd0854529fc7740151a82b919fe02e0060b6bd4050e42322bcb"
       },
       "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM02-I02-PYN-04\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"340.0\" y=\"295.0\" width=\"520.0\" height=\"310.0\" rx=\"22\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"5\"/><text x=\"510.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">0,</text><text x=\"630.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">6</text><text x=\"750.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">4</text><circle cx=\"630\" cy=\"450\" r=\"60\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"8\"/></svg>",
       "ilustrasi_svg_source_hash": "6eb5a598857a9b23695b07bb044ac737681c79c46883e8bbd508884fc8eca5b3"
@@ -1267,7 +1267,7 @@
       "pertanyaan": "Berapa nilai angka pada tempat perseratusan? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "0,09",
       "panduan": "Yang diminta: nilai angka di tempat perseratusan, bukan angkanya sendiri. Cara memastikan: di tempat perseratusan berdiri angka 9, dan satu satuan di tempat itu bernilai 0,01. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 9 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,09.",
-      "penerapan_nyata": "Desimal ada di mana-mana: harga Rp12.500 berarti 12 ribu lebih setengah ribu. Suhu 36,5 derajat, berat 2,3 kg, tinggi 1,25 m - semuanya memakai desimal. Kamu sudah bisa membaca angka-angka penting dalam kehidupan nyata!",
+      "penerapan_nyata": "Coba tulis None di kertas, lalu tulis nilai tiap angkanya di bawahnya - bukan angkanya, melainkan nilainya di tempat itu. Jumlahkan seluruh nilai yang kamu tulis; hasilnya harus kembali menjadi None.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,59; lingkari hanya angka 9 pada digit kedua setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "III",
@@ -1303,7 +1303,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "ef4f5b8aa065cf27f1567094aa31867080895a47e98145282fa41cba631b5b31"
+        "source_hash": "13ba381eb0a21a2ebcf8105a22c5e44333b88d8b71b7a7f2e1c0a9784a256b6a"
       },
       "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM02-I02-PYN-05\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"340.0\" y=\"295.0\" width=\"520.0\" height=\"310.0\" rx=\"22\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"5\"/><text x=\"510.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">0,</text><text x=\"630.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">5</text><text x=\"750.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">9</text><circle cx=\"750\" cy=\"450\" r=\"60\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"8\"/></svg>",
       "ilustrasi_svg_source_hash": "eb9721197f225985d309b36abaa5f5166d3293616f18aebfdaccb2ed5c0a60ae"
@@ -1318,7 +1318,7 @@
       "pertanyaan": "Berapa nilai angka pada tempat persepuluhan? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "0,50",
       "panduan": "Yang diminta: nilai angka di tempat persepuluhan, bukan angkanya sendiri. Cara memastikan: di tempat persepuluhan berdiri angka 5, dan satu satuan di tempat itu bernilai 0,1. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 5 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,50.",
-      "penerapan_nyata": "Desimal ada di mana-mana: harga Rp12.500 berarti 12 ribu lebih setengah ribu. Suhu 36,5 derajat, berat 2,3 kg, tinggi 1,25 m - semuanya memakai desimal. Kamu sudah bisa membaca angka-angka penting dalam kehidupan nyata!",
+      "penerapan_nyata": "Coba tulis None di kertas, lalu tulis nilai tiap angkanya di bawahnya - bukan angkanya, melainkan nilainya di tempat itu. Jumlahkan seluruh nilai yang kamu tulis; hasilnya harus kembali menjadi None.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,55; lingkari hanya angka 5 pada digit pertama setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "III",
@@ -1354,7 +1354,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "8ed4f4e00537d68bef6b0b1b36516ba28d76825a27d17c5a8f7cb8cf1a944e3f"
+        "source_hash": "5843b2a39c9de00d7a866ff9c107867665b32b996289195f36106185a928cd4d"
       },
       "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM02-I02-PYN-06\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"340.0\" y=\"295.0\" width=\"520.0\" height=\"310.0\" rx=\"22\" fill=\"#ffedd5\" stroke=\"#c2410c\" stroke-width=\"5\"/><text x=\"510.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">0,</text><text x=\"630.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">5</text><text x=\"750.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">5</text><circle cx=\"630\" cy=\"450\" r=\"60\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"8\"/></svg>",
       "ilustrasi_svg_source_hash": "4857206c521577ec397fec67a442c35083133d8fe15701179706d726d834c34a"
@@ -1369,7 +1369,7 @@
       "pertanyaan": "Berapa nilai angka pada tempat persepuluhan? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "0,60",
       "panduan": "Yang diminta: nilai angka di tempat persepuluhan, bukan angkanya sendiri. Cara memastikan: di tempat persepuluhan berdiri angka 6, dan satu satuan di tempat itu bernilai 0,1. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 6 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,60.",
-      "penerapan_nyata": "Desimal ada di mana-mana: harga Rp12.500 berarti 12 ribu lebih setengah ribu. Suhu 36,5 derajat, berat 2,3 kg, tinggi 1,25 m - semuanya memakai desimal. Kamu sudah bisa membaca angka-angka penting dalam kehidupan nyata!",
+      "penerapan_nyata": "Coba tulis None di kertas, lalu tulis nilai tiap angkanya di bawahnya - bukan angkanya, melainkan nilainya di tempat itu. Jumlahkan seluruh nilai yang kamu tulis; hasilnya harus kembali menjadi None.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,62; lingkari hanya angka 6 pada digit pertama setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "III",
@@ -1405,7 +1405,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "677f2b6587ed263c219ff51f9bab68f2f340e14139b93d5e61086cce20ac840f"
+        "source_hash": "98ce85dc90a4a3ed994c726a6d39a8b85700d4062dcf9ff3cfd321935408bacf"
       },
       "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM02-I02-PYN-07\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"340.0\" y=\"295.0\" width=\"520.0\" height=\"310.0\" rx=\"22\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"5\"/><text x=\"510.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">0,</text><text x=\"630.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">6</text><text x=\"750.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">2</text><circle cx=\"630\" cy=\"450\" r=\"60\" fill=\"none\" stroke=\"#0369a1\" stroke-width=\"8\"/></svg>",
       "ilustrasi_svg_source_hash": "bb919e626db0de7ba51b46b67b3351cf98e798a1177a4b83d172f874b5741866"
@@ -1420,7 +1420,7 @@
       "pertanyaan": "Berapa nilai angka pada tempat persepuluhan? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "0,60",
       "panduan": "Yang diminta: nilai angka di tempat persepuluhan, bukan angkanya sendiri. Cara memastikan: di tempat persepuluhan berdiri angka 6, dan satu satuan di tempat itu bernilai 0,1. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 6 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,60.",
-      "penerapan_nyata": "Desimal ada di mana-mana: harga Rp12.500 berarti 12 ribu lebih setengah ribu. Suhu 36,5 derajat, berat 2,3 kg, tinggi 1,25 m - semuanya memakai desimal. Kamu sudah bisa membaca angka-angka penting dalam kehidupan nyata!",
+      "penerapan_nyata": "Coba tulis None di kertas, lalu tulis nilai tiap angkanya di bawahnya - bukan angkanya, melainkan nilainya di tempat itu. Jumlahkan seluruh nilai yang kamu tulis; hasilnya harus kembali menjadi None.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,65; lingkari hanya angka 6 pada digit pertama setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "III",
@@ -1456,7 +1456,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "5c2fc9775499e9f2f9663f4d5924f642aff042c5a3ec57050c956b4e63d1c89b"
+        "source_hash": "5e4353491c8cc698eeb6a38e994ce70c55e7ebf0ff0db1ba8ae60368725c8155"
       },
       "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM02-I02-PYN-08\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"340.0\" y=\"295.0\" width=\"520.0\" height=\"310.0\" rx=\"22\" fill=\"#ffedd5\" stroke=\"#c2410c\" stroke-width=\"5\"/><text x=\"510.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">0,</text><text x=\"630.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">6</text><text x=\"750.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">5</text><circle cx=\"630\" cy=\"450\" r=\"60\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"8\"/></svg>",
       "ilustrasi_svg_source_hash": "67aeffb5754344165feaa10c11719ddd06c09ba676e80f913aa623a54423083e"
@@ -1471,7 +1471,7 @@
       "pertanyaan": "Berapa nilai angka pada tempat persepuluhan? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "0,50",
       "panduan": "Yang diminta: nilai angka di tempat persepuluhan, bukan angkanya sendiri. Cara memastikan: di tempat persepuluhan berdiri angka 5, dan satu satuan di tempat itu bernilai 0,1. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 5 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,50.",
-      "penerapan_nyata": "Desimal ada di mana-mana: harga Rp12.500 berarti 12 ribu lebih setengah ribu. Suhu 36,5 derajat, berat 2,3 kg, tinggi 1,25 m - semuanya memakai desimal. Kamu sudah bisa membaca angka-angka penting dalam kehidupan nyata!",
+      "penerapan_nyata": "Coba tulis None di kertas, lalu tulis nilai tiap angkanya di bawahnya - bukan angkanya, melainkan nilainya di tempat itu. Jumlahkan seluruh nilai yang kamu tulis; hasilnya harus kembali menjadi None.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,56; lingkari hanya angka 5 pada digit pertama setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "III",
@@ -1507,7 +1507,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "59b9ea9c0ba15c11d9a36cecaed627851dbb64023ca012d3e69836dc7522630e"
+        "source_hash": "c828cb66b5aa8166674d9838de37ae8b26e67967387b971e94077c6934883720"
       },
       "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM02-I02-PYN-09\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"340.0\" y=\"295.0\" width=\"520.0\" height=\"310.0\" rx=\"22\" fill=\"#e0f2fe\" stroke=\"#0369a1\" stroke-width=\"5\"/><text x=\"510.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">0,</text><text x=\"630.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">5</text><text x=\"750.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">6</text><circle cx=\"630\" cy=\"450\" r=\"60\" fill=\"none\" stroke=\"#0369a1\" stroke-width=\"8\"/></svg>",
       "ilustrasi_svg_source_hash": "81782dda36634890426598b6cc6b71b8ae1dd53b34f4a3cf5a56a1fd824cd187"
@@ -1522,7 +1522,7 @@
       "pertanyaan": "Berapa nilai angka pada tempat perseratusan? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "0,01",
       "panduan": "Yang diminta: nilai angka di tempat perseratusan, bukan angkanya sendiri. Cara memastikan: di tempat perseratusan berdiri angka 1, dan satu satuan di tempat itu bernilai 0,01. Menuntun: minta anak menyebut angka itu, lalu bertanya \"satu bagian di tempat ini bernilai berapa?\". 1 adalah angkanya; nilainya mengecil mengikuti tempatnya di belakang koma. Jawaban yang diharapkan: 0,01.",
-      "penerapan_nyata": "Desimal ada di mana-mana: harga Rp12.500 berarti 12 ribu lebih setengah ribu. Suhu 36,5 derajat, berat 2,3 kg, tinggi 1,25 m - semuanya memakai desimal. Kamu sudah bisa membaca angka-angka penting dalam kehidupan nyata!",
+      "penerapan_nyata": "Coba tulis None di kertas, lalu tulis nilai tiap angkanya di bawahnya - bukan angkanya, melainkan nilainya di tempat itu. Jumlahkan seluruh nilai yang kamu tulis; hasilnya harus kembali menjadi None.",
       "stimulus": "Gambar",
       "deskripsi_gambar": "Kartu bilangan desimal bertuliskan 0,61; lingkari hanya angka 1 pada digit kedua setelah tanda koma. Jangan menambahkan nama nilai tempat atau nilai angka.",
       "kategori_kecakapan": "III",
@@ -1558,7 +1558,7 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "aca15089c54ec7f130addba79ffd4f172dba7f6c567e7ce9c089be79900f6375"
+        "source_hash": "f4a54449bdbf3cfe9d1186d91b53ab9c3259ee204bc283e017b986f6946c9188"
       },
       "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K4-B.9-KM02-I02-PYN-10\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#ffffff\"/><rect x=\"340.0\" y=\"295.0\" width=\"520.0\" height=\"310.0\" rx=\"22\" fill=\"#fef3c7\" stroke=\"#a16207\" stroke-width=\"5\"/><text x=\"510.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">0,</text><text x=\"630.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">6</text><text x=\"750.0\" y=\"450.0\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"110\" font-weight=\"700\" fill=\"#1f2937\">1</text><circle cx=\"750\" cy=\"450\" r=\"60\" fill=\"none\" stroke=\"#a16207\" stroke-width=\"8\"/></svg>",
       "ilustrasi_svg_source_hash": "f63eb8c3c86a4e83783f5893a2b8acf217373634f525c7b69834fbe4d2ccd05b"
