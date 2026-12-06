@@ -22,14 +22,14 @@
       "jawaban": "b",
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 17.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 22 − ___ = 5, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "I",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_I",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 22 − ___ = 5, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "daa77571aaa4a51dfc2c723a7f14043174ece1c39d62030a395a404c8aa23030",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -50,7 +50,7 @@
           "c": 5,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 22 − ___ = 5, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -58,10 +58,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "48a28d233adf6d05047b3c9003760ee6de62971926a5281907efaaa597ef8f50"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-DIA-01\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#ffedd5\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#ea580c\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#ffedd5\" stroke=\"#ea580c\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">22 − ___ = 5</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "fe4f56ee59052e73c0b8e463bed85b6548b833a065a55252ac1204053d988687"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-DIA-02",
@@ -82,14 +80,14 @@
       "jawaban": "c",
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 10.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 18 − ___ = 8, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "I",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_I",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 18 − ___ = 8, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b8641d5b78e5f282c37085d6d6986b313fe7dd7375c6969d187ca959dc5cd81a",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -110,7 +108,7 @@
           "c": 8,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 18 − ___ = 8, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -118,10 +116,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "deb7d9aa03f51af07cb31353c3a1fcc5f26ea8f961c7b8ee669eb0d19ac81e7b"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-DIA-02\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#f3e8ff\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#9333ea\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#f3e8ff\" stroke=\"#9333ea\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">18 − ___ = 8</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "4dcec957eeaa7547f1a271902f9a04ae68df63b207ae354632fc487f48fc41a6"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-DIA-03",
@@ -142,14 +138,14 @@
       "jawaban": "a",
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 13.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 3 = 10, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "I",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_I",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: ___ − 3 = 10, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "ac654fd2692f861304e50e849dd12ec4dc8b95926e6a659cd29ccecd0c634ad7",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -170,7 +166,7 @@
           "c": 10,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 3 = 10, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -178,10 +174,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "4bc3f8985a1e24b0dee66bfbce7a295867ad86d8908dc0b386224c6dd91e2e40"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-DIA-03\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#f3e8ff\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#9333ea\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#f3e8ff\" stroke=\"#9333ea\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">___ − 3 = 10</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "d83e52965260669223cb212fec3d977bb5a2ce8ed562b8f5a72419f6d0f04306"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-DIA-04",
@@ -202,14 +196,14 @@
       "jawaban": "a",
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 2.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 25 − ___ = 23, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "I",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_I",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 25 − ___ = 23, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a0b972b89125a1f742b44b535c3c256916cae47fc68796a2e4a22787276751b4",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -230,7 +224,7 @@
           "c": 23,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 25 − ___ = 23, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -238,10 +232,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "04384b1acb8308b11b1cea18821f8b4fab37ab5af5d943d35b7367339b96a6ff"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-DIA-04\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#e0e7ff\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#4f46e5\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#e0e7ff\" stroke=\"#4f46e5\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">25 − ___ = 23</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "215c910f5beda3d1dd04bf0881abc38a756e43d67d1228ded1c1b015f826850c"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-DIA-05",
@@ -262,14 +254,14 @@
       "jawaban": "a",
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 22.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 9 = 13, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "I",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_I",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: ___ − 9 = 13, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "eb026e0fab03ec2e16388c6e38566132b9c371d128d79a00720c69902bd3b17e",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -290,7 +282,7 @@
           "c": 13,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 9 = 13, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -298,10 +290,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "d9fb75eed33b8659e21af1d356c9e122ea018780bf7fa22f7f86570d990c251a"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-DIA-05\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#e0e7ff\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#4f46e5\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#e0e7ff\" stroke=\"#4f46e5\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">___ − 9 = 13</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "b2aedac260cff5966272c7aa04094ed15f838599c01d6617638bc745442201dd"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-DIA-06",
@@ -322,14 +312,14 @@
       "jawaban": "a",
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 17.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 2 = 15, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "I",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_I",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: ___ − 2 = 15, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b9d272c9b38413d2380e30ad77efe76ac66e619b7fdedf1c2ad8702c352c4147",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -350,7 +340,7 @@
           "c": 15,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 2 = 15, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -358,10 +348,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "a21ad31f8341a580cf1f067b394ff7665503a4774491286aae865ebb7c9688cd"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-DIA-06\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#f3e8ff\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#9333ea\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#f3e8ff\" stroke=\"#9333ea\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">___ − 2 = 15</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "26bc325d5457d498c3bddfa1d2a7276cfba5043494b6706552c11c67c643b28d"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-DIA-07",
@@ -382,14 +370,14 @@
       "jawaban": "c",
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 3.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 21 − ___ = 18, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "I",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_I",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 21 − ___ = 18, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8f6ddc776aa4526d96613d1a49b01db0394e053225e18ce52ba73c1305423131",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -410,7 +398,7 @@
           "c": 18,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 21 − ___ = 18, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -418,10 +406,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "46c6118cf11a62c6a9b9b8f95ce284856736e12c628a965f9128e3cb6352080b"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-DIA-07\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#dbeafe\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">21 − ___ = 18</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "9bdaae2a6a49e6c806cd021b3dd1441dc23ac458a8ef373c4a8b41421de4e888"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-DIA-08",
@@ -442,14 +428,14 @@
       "jawaban": "b",
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 16.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 17 − ___ = 1, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "I",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_I",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 17 − ___ = 1, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "4ed0f282f5be36eb0910f53d4f09dd4b70d4f6ec2afd9ca8ba3c43e18c2d7e3f",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -470,7 +456,7 @@
           "c": 1,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 17 − ___ = 1, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -478,10 +464,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "dd932ce711f01b0a45bb8121e906fd7028dad1e3f48ac35ba1d930fea4b5968d"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-DIA-08\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#ecfccb\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#65a30d\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#ecfccb\" stroke=\"#65a30d\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">17 − ___ = 1</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "5091b68654e046216b00c0b9824301d020f6cc60b9f171cf402faee1b6f2cd1d"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-DIA-09",
@@ -502,14 +486,14 @@
       "jawaban": "c",
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 27.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 3 = 24, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "I",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_I",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: ___ − 3 = 24, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e7ca67e483139a554b3b2c207658e9466f61785a489fd52965af35b1e068cab8",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -530,7 +514,7 @@
           "c": 24,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 3 = 24, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -538,10 +522,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "b9ce21efdf4c37ab7cce212fb2a1ec3d97ef1fa364a30b6c0da6bb11e5707e92"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-DIA-09\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#fce7f3\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#db2777\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#fce7f3\" stroke=\"#db2777\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">___ − 3 = 24</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "77373295dc55e153cc5b0ad1faa80299c58d609545ed7aaa30ccc3eb965e72c7"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-DIA-10",
@@ -562,14 +544,14 @@
       "jawaban": "a",
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 8.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 17 − ___ = 9, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "I",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_I",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 17 − ___ = 9, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c3312ccedb13c35af65bd9d2a03bca3b5dad2dcf25a2c59716667b70af430f94",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -590,7 +572,7 @@
           "c": 9,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 17 − ___ = 9, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -598,10 +580,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "75ba74d88c1c4b6bce2dd9acf669da215b3a1672a19db8c4844894110165d420"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-DIA-10\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#f3e8ff\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#9333ea\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#f3e8ff\" stroke=\"#9333ea\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">17 − ___ = 9</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "ee5961b484ddc0f6b6925c9bbf3c66cff58c2256e82eba0c25259f44b926be0a"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-PGT-01",
@@ -623,14 +603,14 @@
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 12.",
       "penjelasan_konsep": "Kalimat matematika dengan kotak kosong berarti ada satu bilangan yang belum diketahui. Gunakan hubungan penjumlahan atau pengurangan: jika a + ___ = b, maka ___ = b - a.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 14 − ___ = 2, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 14 − ___ = 2, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "992bc0a7198736ea165031708d6f001900b09fc124fc641ada4050f5716187cc",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -651,7 +631,7 @@
           "c": 2,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 14 − ___ = 2, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -659,10 +639,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "9be3b8c12cf17e9b7f96d6a98999d67dcc879ce5a02cd6d5704b1851c3559fcb"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-PGT-01\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#fee2e2\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">14 − ___ = 2</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "1b487509230331c307f9196ea4cbfc2f52613fc7cdf991bea9be9cdc15eab9de"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-PGT-02",
@@ -684,14 +662,14 @@
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 4.",
       "penjelasan_konsep": "Kalimat matematika dengan kotak kosong berarti ada satu bilangan yang belum diketahui. Gunakan hubungan penjumlahan atau pengurangan: jika a + ___ = b, maka ___ = b - a.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 38 − ___ = 34, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 38 − ___ = 34, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c65bb184fefe12e1496ecfe147029594b6511a280ea10aa4ca6a35a3b2b063ae",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -712,7 +690,7 @@
           "c": 34,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 38 − ___ = 34, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -720,10 +698,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "f7d254f632ab89dd23ef9f5607bcb6ec66444b3141713c44e35b787df7202895"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-PGT-02\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#cffafe\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#0891b2\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#cffafe\" stroke=\"#0891b2\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">38 − ___ = 34</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "af97a40d128046605bd23e661622c8f1152e7ec76e0e0ea2c93e9276916919fa"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-PGT-03",
@@ -745,14 +721,14 @@
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 30.",
       "penjelasan_konsep": "Kalimat matematika dengan kotak kosong berarti ada satu bilangan yang belum diketahui. Gunakan hubungan penjumlahan atau pengurangan: jika a + ___ = b, maka ___ = b - a.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 45 − ___ = 15, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 45 − ___ = 15, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "60224aa0d49eb4828a7bf937fc204f4746a5ee82c0443567646e6fe0f1f12c3d",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -773,7 +749,7 @@
           "c": 15,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 45 − ___ = 15, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -781,10 +757,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "9a375123591a78da9eeb1637a84b9452e88cacc18f0531e97491ab467e0b26b5"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-PGT-03\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#ffedd5\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#ea580c\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#ffedd5\" stroke=\"#ea580c\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">45 − ___ = 15</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "9f4759c0a3143df28ca92a98d2789cc531b9ea438c89a3442410f40aee4037ef"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-PGT-04",
@@ -806,14 +780,14 @@
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 21.",
       "penjelasan_konsep": "Kalimat matematika dengan kotak kosong berarti ada satu bilangan yang belum diketahui. Gunakan hubungan penjumlahan atau pengurangan: jika a + ___ = b, maka ___ = b - a.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 39 − ___ = 18, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 39 − ___ = 18, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "96324f3399c2b9f1bac2d8f3f66535413274c89f527bab2b61e2162560ab5797",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -834,7 +808,7 @@
           "c": 18,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 39 − ___ = 18, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -842,10 +816,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "0dfb8de2cd8996ce3ec6f67035da24e9f535886e52c529a1f3b26fba1a3637d1"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-PGT-04\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#d1fae5\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#059669\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#d1fae5\" stroke=\"#059669\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">39 − ___ = 18</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "41024dbf23b1d50eba928a25d18594349181951abd65b8959e0f5b751f5e8877"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-PGT-05",
@@ -867,14 +839,14 @@
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 47.",
       "penjelasan_konsep": "Kalimat matematika dengan kotak kosong berarti ada satu bilangan yang belum diketahui. Gunakan hubungan penjumlahan atau pengurangan: jika a + ___ = b, maka ___ = b - a.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 2 = 45, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: ___ − 2 = 45, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "03118f0424054b69587df45d8a05bcb7a24f957486d529401d2ae54775d26722",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -895,7 +867,7 @@
           "c": 45,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 2 = 45, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -903,10 +875,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "a11a1c990289056be4bd40eac167d27fb7f0907462eb6d4b0e92ad6d4d866b2d"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-PGT-05\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#fee2e2\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">___ − 2 = 45</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "5ede6231f5028245eaf51bee65fda775fe7201d2f0ce84abfa1092ef1c313c68"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-PGT-06",
@@ -928,14 +898,14 @@
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 50.",
       "penjelasan_konsep": "Kalimat matematika dengan kotak kosong berarti ada satu bilangan yang belum diketahui. Gunakan hubungan penjumlahan atau pengurangan: jika a + ___ = b, maka ___ = b - a.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 17 = 33, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: ___ − 17 = 33, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "dad652ce27a85a4853e5a3d42d7bb3254f310d3d6e25bc0e94b0b12faa13666a",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -956,7 +926,7 @@
           "c": 33,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 17 = 33, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -964,10 +934,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "72c1df5fda2ff124974369735830d31c7a3ee2090137c05b670ffeb9f360383b"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-PGT-06\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#e0e7ff\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#4f46e5\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#e0e7ff\" stroke=\"#4f46e5\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">___ − 17 = 33</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "9d54bbd8302324a389ed6a567cdd8c2984f9e78513e62921f7b7a7210b3a6c48"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-PGT-07",
@@ -989,14 +957,14 @@
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 11.",
       "penjelasan_konsep": "Kalimat matematika dengan kotak kosong berarti ada satu bilangan yang belum diketahui. Gunakan hubungan penjumlahan atau pengurangan: jika a + ___ = b, maka ___ = b - a.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 10 = 1, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: ___ − 10 = 1, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c1467508d5271080199e5a7b34a20fa9cbd57b9c31d950d136c5347afef3436c",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -1017,7 +985,7 @@
           "c": 1,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 10 = 1, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1025,10 +993,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "6dc5894d54205b48f25e254fb4fe7e6798449f5273d2e1e5d124a2b5a502babc"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-PGT-07\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#cffafe\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#0891b2\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#cffafe\" stroke=\"#0891b2\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">___ − 10 = 1</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "e387bac71274e14dcd1b4ed38af96be5d884c83b1a43b7a19552ce2cf58975a8"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-PGT-08",
@@ -1050,14 +1016,14 @@
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 12.",
       "penjelasan_konsep": "Kalimat matematika dengan kotak kosong berarti ada satu bilangan yang belum diketahui. Gunakan hubungan penjumlahan atau pengurangan: jika a + ___ = b, maka ___ = b - a.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 26 − ___ = 14, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 26 − ___ = 14, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b5e11d44c816f740c04a04ce6e2573ad78fe9c0170c7012debc29af7af960e00",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -1078,7 +1044,7 @@
           "c": 14,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 26 − ___ = 14, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1086,10 +1052,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "54caf43d83eb1ed403a142dd6ca42dcc842647ff7cbf718e1f37173cf6c2c15f"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-PGT-08\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#ffedd5\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#ea580c\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#ffedd5\" stroke=\"#ea580c\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">26 − ___ = 14</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "35f44b677d08ba666adce93aa8435ed0662fb38545a627827f95074e6035c628"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-PGT-09",
@@ -1111,14 +1075,14 @@
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 46.",
       "penjelasan_konsep": "Kalimat matematika dengan kotak kosong berarti ada satu bilangan yang belum diketahui. Gunakan hubungan penjumlahan atau pengurangan: jika a + ___ = b, maka ___ = b - a.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 4 = 42, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: ___ − 4 = 42, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f906d24ae5600cfa46275b2cf5de34e8567a567127776362ea42bdd9af44e61b",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -1139,7 +1103,7 @@
           "c": 42,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 4 = 42, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1147,10 +1111,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "f1ce154894085ad4f70e6d4614df5637f3f42745a16b55f488e2965b11efc9bd"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-PGT-09\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#ffedd5\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#ea580c\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#ffedd5\" stroke=\"#ea580c\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">___ − 4 = 42</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "f5f72d587cfed17ca8bd49e750fba9a562794d26d09730e06b4a2019148ce5c6"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-PGT-10",
@@ -1172,14 +1134,14 @@
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 42.",
       "penjelasan_konsep": "Kalimat matematika dengan kotak kosong berarti ada satu bilangan yang belum diketahui. Gunakan hubungan penjumlahan atau pengurangan: jika a + ___ = b, maka ___ = b - a.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 10 = 32, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: ___ − 10 = 32, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "bdf702c6dc81f8d7bf35f4b75b577435c2143465b85f0b780813d0846cbbd47e",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -1200,7 +1162,7 @@
           "c": 32,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 10 = 32, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1208,10 +1170,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "81d45fc4817ac8893d5c26b2e16a05b4beb97d8a7327733f5fc3c667bcf898be"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-PGT-10\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#ffedd5\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#ea580c\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#ffedd5\" stroke=\"#ea580c\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">___ − 10 = 32</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "37dc067cc5f16d1cee3107e0213db24747ce0eb81945762da4d7daf841c3e9b2"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-PYN-01",
@@ -1228,17 +1188,17 @@
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 32.",
       "penerapan_nyata": "Mencari bilangan yang tidak diketahui adalah dasar aljabar. Di toko, kita sering berpikir: uang saya Rp50.000, harganya Rp29.000, kembalian saya berapa? - itu persis cara kerja kalimat ___ + 29 = 50!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 73 − ___ = 41, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 32."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 73 − ___ = 41, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3178532137a186fe9ccbea38b9f9c70ad367bc22f93143ce3b457d2500138bee",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -1259,7 +1219,7 @@
           "c": 41,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 73 − ___ = 41, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1267,10 +1227,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "1afab9815095721a0b0c3ef46c410eb0024771d040459be69d4e95163e8b9cf4"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-PYN-01\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#fee2e2\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">73 − ___ = 41</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "a2e4f41f1072e34018d6e49ba370beab4f63a80a01eaa56e2c429714c1b5d6f9"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-PYN-02",
@@ -1287,17 +1245,17 @@
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 43.",
       "penerapan_nyata": "Mencari bilangan yang tidak diketahui adalah dasar aljabar. Di toko, kita sering berpikir: uang saya Rp50.000, harganya Rp29.000, kembalian saya berapa? - itu persis cara kerja kalimat ___ + 29 = 50!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 42 = 1, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 43."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: ___ − 42 = 1, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b97b3c01bbc0e7dbb2da8be871b0b1bde40367c6dc01278799787982c1d8c0b5",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -1318,7 +1276,7 @@
           "c": 1,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 42 = 1, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1326,10 +1284,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "7f69f3abb244cacac9b29663cdba0fb787811ec65c31a6456a23e99388717683"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-PYN-02\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#cffafe\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#0891b2\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#cffafe\" stroke=\"#0891b2\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">___ − 42 = 1</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "cea1345bce3696dc370cb86d36a757af05f6080045f47cc8abcc554869110630"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-PYN-03",
@@ -1346,17 +1302,17 @@
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 1.",
       "penerapan_nyata": "Mencari bilangan yang tidak diketahui adalah dasar aljabar. Di toko, kita sering berpikir: uang saya Rp50.000, harganya Rp29.000, kembalian saya berapa? - itu persis cara kerja kalimat ___ + 29 = 50!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 41 − ___ = 40, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 1."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 41 − ___ = 40, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a03fcb91da3cf8298cbc3e9b697ef50b3ccc9b35d93b9081234493554102de96",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -1377,7 +1333,7 @@
           "c": 40,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 41 − ___ = 40, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1385,10 +1341,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "edbfc50c6406c68fa630d27255af7a17c96f43b98352d247b6046f44dc31f0e2"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-PYN-03\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#fee2e2\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">41 − ___ = 40</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "28f5096712e5c3a709c18474808a730d64dbfbc24856cc84180b3f8be71e4992"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-PYN-04",
@@ -1405,17 +1359,17 @@
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 58.",
       "penerapan_nyata": "Mencari bilangan yang tidak diketahui adalah dasar aljabar. Di toko, kita sering berpikir: uang saya Rp50.000, harganya Rp29.000, kembalian saya berapa? - itu persis cara kerja kalimat ___ + 29 = 50!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 32 = 26, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 58."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: ___ − 32 = 26, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "34f2dca1b936dda0fe23f76a1af14aa1ed29c4c880a51edf776eba93e925064c",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -1436,7 +1390,7 @@
           "c": 26,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 32 = 26, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1444,10 +1398,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "c83b40d6085a7f0293edcddb2ccb4125bb43b41ea80b97171b5f30ba1cf7c03e"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-PYN-04\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#f3e8ff\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#9333ea\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#f3e8ff\" stroke=\"#9333ea\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">___ − 32 = 26</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "4f254aec36d050c5dc97ee9d96f870efca9cca07435f7032ed9ec2634bb0caab"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-PYN-05",
@@ -1464,17 +1416,17 @@
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 43.",
       "penerapan_nyata": "Mencari bilangan yang tidak diketahui adalah dasar aljabar. Di toko, kita sering berpikir: uang saya Rp50.000, harganya Rp29.000, kembalian saya berapa? - itu persis cara kerja kalimat ___ + 29 = 50!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 1 = 42, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 43."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: ___ − 1 = 42, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "cef4b94563c29f0da68d3023e5dfa77f31d77edec160c9f88e6e6ff2936e9381",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -1495,7 +1447,7 @@
           "c": 42,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 1 = 42, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1503,10 +1455,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "e3d32e9f5f42495c14dd84bddd82fd0fb38509f2253774cd2e262449e23841d6"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-PYN-05\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#e2e8f0\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">___ − 1 = 42</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "e9771eaec9d382167ff40c2aef25ad38989c739ceeba18dfb02d55827f14fdfe"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-PYN-06",
@@ -1523,17 +1473,17 @@
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 34.",
       "penerapan_nyata": "Mencari bilangan yang tidak diketahui adalah dasar aljabar. Di toko, kita sering berpikir: uang saya Rp50.000, harganya Rp29.000, kembalian saya berapa? - itu persis cara kerja kalimat ___ + 29 = 50!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 74 − ___ = 40, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 34."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 74 − ___ = 40, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "5ebbaebba32435e30da47b2dbbf63d353b6183e30f9e563c1e9943650630a5da",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -1554,7 +1504,7 @@
           "c": 40,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 74 − ___ = 40, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1562,10 +1512,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "dcd975134a9d0976f09b3d626a52a42b952c5759180834eedf45f6c0fd9df2a3"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-PYN-06\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#cffafe\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#0891b2\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#cffafe\" stroke=\"#0891b2\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">74 − ___ = 40</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "d9bcd856a3feea151b62386de27a5b0383f284f9571da92b6f27dff42bc0825e"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-PYN-07",
@@ -1582,17 +1530,17 @@
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 24.",
       "penerapan_nyata": "Mencari bilangan yang tidak diketahui adalah dasar aljabar. Di toko, kita sering berpikir: uang saya Rp50.000, harganya Rp29.000, kembalian saya berapa? - itu persis cara kerja kalimat ___ + 29 = 50!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 74 − ___ = 50, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 24."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 74 − ___ = 50, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "93354c07f15100133adbf6f71a09d0cb75123fbabaf22dcaa0563aa41a2b2529",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -1613,7 +1561,7 @@
           "c": 50,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 74 − ___ = 50, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1621,10 +1569,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "20c86500b52d87b3983cd1fd6cb0e57769265c32444777609719745119b7897b"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-PYN-07\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#ffedd5\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#ea580c\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#ffedd5\" stroke=\"#ea580c\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">74 − ___ = 50</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "793b79e3904ea20b16cf9beeea72b2fea64c059cc50d010f9d46eab881eb069b"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-PYN-08",
@@ -1641,17 +1587,17 @@
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 12.",
       "penerapan_nyata": "Mencari bilangan yang tidak diketahui adalah dasar aljabar. Di toko, kita sering berpikir: uang saya Rp50.000, harganya Rp29.000, kembalian saya berapa? - itu persis cara kerja kalimat ___ + 29 = 50!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 63 − ___ = 51, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 12."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 63 − ___ = 51, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "56c63255a0c867a60bee9d953c65c65935f4d5d748b5fc82acbd47890d9ed94d",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -1672,7 +1618,7 @@
           "c": 51,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 63 − ___ = 51, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1680,10 +1626,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "16e072cb69f4a68999df83211bcdfbf03ca347a74196b97c59d252875ece51d5"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-PYN-08\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#dbeafe\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">63 − ___ = 51</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "be5c4db488929f7a401ff3f5f4b50c6223c78cece488883ef67e031bde06619a"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-PYN-09",
@@ -1700,17 +1644,17 @@
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 7.",
       "penerapan_nyata": "Mencari bilangan yang tidak diketahui adalah dasar aljabar. Di toko, kita sering berpikir: uang saya Rp50.000, harganya Rp29.000, kembalian saya berapa? - itu persis cara kerja kalimat ___ + 29 = 50!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 44 − ___ = 37, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 7."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 44 − ___ = 37, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "441cf426c8ffe471e88a499b20c6828c8e7e2dec3bbe8de7ed885ebccd45ff70",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -1731,7 +1675,7 @@
           "c": 37,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 44 − ___ = 37, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1739,10 +1683,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "e7d4e29e716fae04f78b8e5b2c8dce6417ea65493f5733eb776068ea8e18539f"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-PYN-09\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#dbeafe\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">44 − ___ = 37</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "36157657666cf802e5769d7468cfe0a528d883ca65e60f9b5d0ace29ed97de30"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-PYN-10",
@@ -1759,17 +1701,17 @@
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 8.",
       "penerapan_nyata": "Mencari bilangan yang tidak diketahui adalah dasar aljabar. Di toko, kita sering berpikir: uang saya Rp50.000, harganya Rp29.000, kembalian saya berapa? - itu persis cara kerja kalimat ___ + 29 = 50!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 21 − ___ = 13, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
         "Anak menghasilkan jawaban yang sesuai dengan kunci: 8."
       ],
       "varian_tugas": "respons_terbuka_kategori_III",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 21 − ___ = 13, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6082818c0f022336587ae54de329889ef6cc75093e3a551ce605e4cb0c5d03cd",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -1790,7 +1732,7 @@
           "c": 13,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 21 − ___ = 13, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1798,10 +1740,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "2f5d818679a30684a19dd2071c5f94b646de3271fa01492b18389e6566e1f7e9"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-PYN-10\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#f3e8ff\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#9333ea\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#f3e8ff\" stroke=\"#9333ea\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">21 − ___ = 13</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "7bab752840e1bdb971e93d2648ac51aea153a0a89127157c1cbf1d197669799c"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-CU-01",
@@ -1822,14 +1762,14 @@
       "jawaban": "a",
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 31.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 9 = 22, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: ___ − 9 = 22, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0ca9962d95d6cd2cb109e02888b84d600dfe7a0f82de5c5af7392cfde27031b1",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -1850,7 +1790,7 @@
           "c": 22,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 9 = 22, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1858,10 +1798,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "e149fe4d9befcde7363b6ae34b1fcfc85686e4698c055da330fb9bddda70eb52"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-CU-01\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#ecfccb\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#65a30d\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#ecfccb\" stroke=\"#65a30d\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">___ − 9 = 22</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "6be11a30c1dfff60871c0b2032ee2627b1be283ac1acbcad583c1c6f4ebdd9eb"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-CU-02",
@@ -1882,14 +1820,14 @@
       "jawaban": "a",
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 48.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 40 = 8, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: ___ − 40 = 8, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2c44dd40d514710650016571b6445e368e5befe0afd052b0383e0228afeb6178",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -1910,7 +1848,7 @@
           "c": 8,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 40 = 8, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1918,10 +1856,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "a8c7982d8fe65d5cb1f1ddea069137cca37133136f908f3bb680e61b50fbd814"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-CU-02\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#dbeafe\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">___ − 40 = 8</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "0fdcff4f60e91f9a1c467510df975de7d272478c70e7717d7c9c6d1fe075b49b"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-CU-03",
@@ -1942,14 +1878,14 @@
       "jawaban": "b",
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 47.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 35 = 12, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: ___ − 35 = 12, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "140ee75a83172fbdefe5335117b987d678824fb1d0594a83a37ab6e2a5caed17",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -1970,7 +1906,7 @@
           "c": 12,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 35 = 12, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1978,10 +1914,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "3d3b33b41562354e82fe5cda90d532bde79ca6fccfef71aa711e4870ffff3b65"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-CU-03\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#e2e8f0\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">___ − 35 = 12</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "ac9af4acbe12c0ab764c29d72684dbea76612b56946c295f6ff87a5b10e23fb6"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-CU-04",
@@ -2002,14 +1936,14 @@
       "jawaban": "a",
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 2.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 30 − ___ = 28, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 30 − ___ = 28, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "58288d3f05d9298a7b3dfec86a88f85ff5a68edb2ebb952a7879912847a9ace9",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -2030,7 +1964,7 @@
           "c": 28,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 30 − ___ = 28, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -2038,10 +1972,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "fc250037070947e8138f900952110bc3207f15b2aded105a687ef83495d4bad8"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-CU-04\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#d1fae5\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#059669\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#d1fae5\" stroke=\"#059669\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">30 − ___ = 28</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "2047f79a891675bfd001507654c3f0ca20ab1401e5a81dfdca695b848d0c8b50"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-CU-05",
@@ -2062,14 +1994,14 @@
       "jawaban": "a",
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 41.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 20 = 21, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: ___ − 20 = 21, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "19bb9e05e08fe49002b4f62cd22b482671834728e56374abd9d4bbfda8f4fdfa",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -2090,7 +2022,7 @@
           "c": 21,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 20 = 21, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -2098,10 +2030,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "833cca6d25d4488dd1b87e29b0833ae36ff66e70a23963a03144582870518a22"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-CU-05\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#e0e7ff\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#4f46e5\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#e0e7ff\" stroke=\"#4f46e5\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">___ − 20 = 21</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "03cefbb2935a2bbed27b390cb0ae2362ccceb53d4694f0de350833765ee7b2da"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-CU-06",
@@ -2122,14 +2052,14 @@
       "jawaban": "c",
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 38.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 47 − ___ = 9, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 47 − ___ = 9, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3008c93cb781584f89e3dda6ebe9ff9f6187d21876a45d98514b585f1db3dba9",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -2150,7 +2080,7 @@
           "c": 9,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 47 − ___ = 9, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -2158,10 +2088,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "9faef465279c2b4a920c030a9d080522b72e1eea73fea107c2c41972e08ab517"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-CU-06\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#d1fae5\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#059669\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#d1fae5\" stroke=\"#059669\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">47 − ___ = 9</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "915d85db80235ad443fbf8262189d880eb59d1c6fd3d2c602365defeb2b319ca"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-CU-07",
@@ -2182,14 +2110,14 @@
       "jawaban": "b",
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 24.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 31 − ___ = 7, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: 31 − ___ = 7, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a024f6a86b54ccc132328319224c91fbf86f6bd87fb95acfb1b24e5dfc64076f",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -2210,7 +2138,7 @@
           "c": 7,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: 31 − ___ = 7, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -2218,10 +2146,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "4da40b5695bd2e62e60e757f71a004e74c81899e04e429d7447ebb5ebccbd30f"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-CU-07\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#ffedd5\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#ea580c\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#ffedd5\" stroke=\"#ea580c\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">31 − ___ = 7</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "7be4ac33e2827603c95438e94b60562890581bfbabd6a78b2e446db90f062f5b"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-CU-08",
@@ -2242,14 +2168,14 @@
       "jawaban": "a",
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 13.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 9 = 4, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: ___ − 9 = 4, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "881efb8dd2d876e287372214d55aaf5282460d349d1dd00c4647b0ae493cf23c",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -2270,7 +2196,7 @@
           "c": 4,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 9 = 4, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -2278,10 +2204,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "bcf351a8d7a5b444283f41667a945f467c78aa32357c0845b8e6fe243f334561"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-CU-08\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#e2e8f0\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">___ − 9 = 4</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "16a53c6b148dc12a1885c6838e1ac579e3e06378b240a29971e2b14f064754f1"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-CU-09",
@@ -2302,14 +2226,14 @@
       "jawaban": "a",
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 42.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 35 = 7, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: ___ − 35 = 7, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "7dde34c98f0bbf4ff65bfcba5b66fcedb016c7dfe3f51f41122340aad186699f",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -2330,7 +2254,7 @@
           "c": 7,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 35 = 7, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -2338,10 +2262,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "f4fdd9738c2874ef5d7b8d00a6d9ab99c69fbc2a78b637f9631dc20ad0f10700"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-CU-09\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#fee2e2\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">___ − 35 = 7</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "19b18d72bcd27fc491699ec469dcd7b714c06246d976e5072ab87ac6589e86e7"
+      }
     },
     {
       "id": "SOA-MTK-B-K3-A.1-KM02-I01-CU-10",
@@ -2362,14 +2284,14 @@
       "jawaban": "c",
       "panduan": "Yang diminta: bilangan yang membuat kalimat matematika itu benar. Cara memastikan: kurangi kedua bilangan yang diketahui, lalu uji dengan memasukkannya kembali. Menuntun: minta anak menutup kotak dengan jari dan bertanya \"berapa lagi yang dibutuhkan agar sama?\". Kotak pada a − ___ = b tidak dicari dengan operasi yang sama seperti tanda yang terlihat; periksa ulang dengan memasukkan jawabannya. Jawaban yang diharapkan: 35.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+      "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 34 = 1, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
-      "prompt_gambar_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu kalimat matematika besar yang memuat persis tulisan: ___ − 34 = 1, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "cd41de81908cc0e077c904b05ab9bf0165dfdc346d42669ce7dca277b1871768",
       "prompt_aset": [],
-      "status_visual": "DISETUJUI_CHATGPT_SITES",
+      "status_visual": "MENUNGGU_CHATGPT_SITES",
       "cp_id": "CP-MTK-B-1.2",
       "atp_id": "ATP-MTK-B-K3",
       "tp_id": "TP-MTK-B-K3-A.1",
@@ -2390,7 +2312,7 @@
           "c": 1,
           "operasi": "kur"
         },
-        "deskripsi_gambar": "Gambar stimulus untuk soal b_unknown_add_sub_100; lihat dokumen hierarki, Lampiran B, untuk detail.",
+        "deskripsi_gambar": "Satu kalimat matematika besar yang memuat persis tulisan: ___ − 34 = 1, dengan setiap garis bawah digambar sebagai kotak kosong bergaris putus-putus. Jangan menuliskan hasil, jawaban, atau penanda benar-salah.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -2398,10 +2320,8 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "e27f53c9abd05bd5d5a94b2e88604a06074fbb2d4d0665dbf5ef97187ae469ae"
-      },
-      "ilustrasi_svg": "<svg id=\"SOA-MTK-B-K3-A-1-KM02-I01-CU-10\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"900\" viewBox=\"0 0 1200 900\" role=\"img\" aria-label=\"Ilustrasi stimulus matematika\"><rect width=\"1200\" height=\"900\" fill=\"#fbfdff\"/><rect x=\"45\" y=\"45\" width=\"1110\" height=\"810\" rx=\"44\" fill=\"#ecfccb\"/><rect x=\"75\" y=\"75\" width=\"1050\" height=\"750\" rx=\"36\" fill=\"#ffffff\" stroke=\"#65a30d\" stroke-width=\"6\"/><rect x=\"140\" y=\"310\" width=\"920\" height=\"280\" rx=\"35\" fill=\"#ecfccb\" stroke=\"#65a30d\" stroke-width=\"5\"/><text x=\"600\" y=\"450\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-family=\"Arial,DejaVu Sans,sans-serif\" font-size=\"112\" font-weight=\"700\" fill=\"#172033\">___ − 34 = 1</text></svg>",
-      "ilustrasi_svg_source_hash": "ba1026fc5989eb0a5798f0921185a30d931803f6be1324b8b9115d78dc8ea921"
+        "source_hash": "f7ca7f64900f5d86a5048f43ce2adfa91952079addf9bcad60d6dec06a7f0458"
+      }
     }
   ]
 }

@@ -5153,6 +5153,69 @@ def _deskripsi_fase_bc(soal, st):
                 f"persis tulisan: {teks} Gambarkan jam hanya untuk waktu yang "
                 f"disebutkan pada cerita. {_LARANG_HASIL}")
 
+    if st == 'c_unknown_angles':
+        return (f"Gambar bangun sesuai keterangan: {teks} Setiap sudut yang "
+                f"diketahui diberi busur penanda beserta angka derajatnya, dan "
+                f"sudut yang ditanyakan diberi busur bertanda tanya. Jangan "
+                f"menuliskan besar sudut yang ditanyakan.")
+
+    if st in ('b_unknown_add_sub_100', 'b_add_sub_1000'):
+        isi = teks.replace('...', '___')
+        return (f"Satu kalimat matematika besar yang memuat persis tulisan: "
+                f"{isi}, dengan setiap garis bawah digambar sebagai kotak "
+                f"kosong bergaris putus-putus. {_LARANG_HASIL}")
+
+    if st == 'b_compose_decompose_shapes':
+        if teks.startswith('Tersedia:'):
+            keping = teks.split(':', 1)[1].split('(')[0].strip()
+            return (f"Keping-keping bangun datar terpisah tersebar pada latar "
+                    f"polos: {keping}. Setiap keping bergaris tepi tegas dan "
+                    f"tidak saling bersentuhan. Jangan menampilkan bangun hasil "
+                    f"gabungannya.")
+        bangun = teks.replace('Gambar:', '').split('(')[0].strip()
+        return (f"Gambar sebuah {bangun} utuh dengan garis tepi tegas pada latar "
+                f"polos, tanpa garis bantu di dalamnya. Jangan menampilkan cara "
+                f"menguraikannya menjadi bangun yang lebih kecil.")
+
+    if st == 'c_pattern_neighbors':
+        deret = teks.split(':', 1)[1].strip() if ':' in teks else teks
+        depan = deret.lstrip().startswith('___')
+        rinci = deret.replace('___', '').strip().strip(',').strip()
+        posisi = ("satu kartu kosong bergaris putus-putus di ujung kiri, diikuti"
+                  if depan else "diakhiri satu kartu kosong bergaris putus-putus "
+                                "sesudah")
+        return (f"Kartu-kartu angka berjajar mendatar dengan jarak sama: "
+                f"{posisi} kartu berisi berurutan {rinci}. {_LARANG_HASIL}")
+
+    if st == 'c_read_write_1000000':
+        if teks.startswith('Nama bilangan'):
+            nama = teks.split(':', 1)[1].strip()
+            return (f"Satu kartu yang memuat persis nama bilangan dalam huruf: "
+                    f"{nama}. Jangan menuliskan lambang angkanya.")
+        return (f"Satu kartu bilangan yang memuat persis angka "
+                f"{_angka_id(soal.get('n'))}, ditulis besar dan jelas. Jangan "
+                f"menuliskan nama bilangannya dalam huruf.")
+
+    # Bentuk daftar dan pembandingan pada nilai tempat tidak punya field `n`
+    # tunggal, sehingga _deskripsi_nilai_tempat melewatinya; keduanya ditangani
+    # bersama bentuk serupa pada desimal dan KPK/FPB.
+    if st in ('c_decimal_compare', 'c_lcm_gcf', 'b_place_value',
+              'c_place_value_1000000'):
+        if '___' in teks:
+            kiri, kanan = [x.strip() for x in teks.split('___', 1)]
+            return (f"Dua kartu bilangan berdampingan: {kiri} di kiri dan "
+                    f"{kanan} di kanan, dengan satu kotak kosong bergaris "
+                    f"putus-putus di antaranya untuk simbol pembanding. "
+                    f"{_LARANG_HASIL}")
+        isi = teks.split(':', 1)[1].strip() if ':' in teks else teks
+        return (f"Kartu-kartu bilangan terpisah berjajar mendatar dalam urutan "
+                f"acak seperti tertulis: {isi}. {_LARANG_HASIL}")
+
+    if st == 'c_lcm_gcf_problems':
+        return (f"Kartu cerita yang memuat persis tulisan: {teks} Gambarkan "
+                f"benda yang disebut cerita dalam jumlah yang disebutkan, tanpa "
+                f"mengelompokkannya. {_LARANG_HASIL}")
+
     return None
 
 
