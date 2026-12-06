@@ -1164,7 +1164,247 @@ def _slot_kemungkinan_urut(soal):
     }
 
 
+def _jam_dari_teks(soal, urutan=0):
+    waktu = re.findall(r'(\d{1,2})[.:](\d{2})', str(soal.get('teks') or ''))
+    return waktu[urutan] if urutan < len(waktu) else None
+
+
+def _slot_peluang_banding(soal):
+    return {
+        'ditanyakan': 'kantong mana yang peluang bola merahnya lebih besar',
+        'memastikan': 'bandingkan bagian bola merah terhadap seluruh isi tiap '
+                      'kantong, bukan jumlah merahnya saja',
+        'menuntun': 'minta anak menyebut berapa merah dari berapa seluruhnya '
+                    'pada tiap kantong, lalu membandingkan kedua bagian itu',
+        'miskonsepsi': 'Kantong dengan merah lebih banyak belum tentu berpeluang '
+                       'lebih besar bila isinya juga lebih banyak.',
+    }
+
+
+def _slot_tampak_bangun(soal):
+    return {
+        'ditanyakan': 'dari arah mana bangun itu dilihat, bukan nama bangunnya',
+        'memastikan': 'tampak atas memperlihatkan bentuk alas, tampak depan dan '
+                      'samping memperlihatkan tinggi dari dua arah berbeda',
+        'menuntun': 'minta anak membayangkan dirinya berpindah mengelilingi '
+                    'benda itu, lalu menebak dari posisi mana bentuknya begitu',
+        'miskonsepsi': 'Tampak samping dan tampak depan sering tertukar - '
+                       'bedanya pada sisi mana yang menghadap pengamat.',
+    }
+
+
+def _slot_keliling_bangun(soal):
+    teks = str(soal.get('teks') or '')
+    bentuk = teks.split(':', 1)[0].strip().lower()
+    ukuran = teks.split(':', 1)[1].strip().rstrip('.') if ':' in teks else ''
+    return {
+        'ditanyakan': f'keliling {bentuk} itu, bukan luasnya',
+        'memastikan': f'jumlahkan panjang seluruh sisi yang mengelilinginya; '
+                      f'ukurannya {ukuran}',
+        'menuntun': 'minta anak menelusuri tepi bangun dengan jari sambil '
+                    'menyebut panjang tiap sisi yang dilewatinya',
+        'miskonsepsi': 'Mengalikan panjang dengan lebar menghasilkan luas, bukan '
+                       'keliling. Sisi yang tidak berlabel tetap ikut dihitung.',
+    }
+
+
+def _slot_keliling_gabungan(soal):
+    return {
+        'ditanyakan': 'keliling bangun gabungan itu, yaitu seluruh tepi luarnya',
+        'memastikan': 'telusuri tepi luar bangun satu putaran penuh dan jumlahkan '
+                      'panjangnya; garis sambungan di dalam tidak ikut',
+        'menuntun': 'minta anak menebalkan tepi luarnya dengan jari lebih dahulu, '
+                    'baru menghitung panjang tiap ruas',
+        'miskonsepsi': 'Menjumlahkan keliling kedua bagian terpisah akan '
+                       'berlebih, sebab sisi yang berimpit terhitung dua kali.',
+    }
+
+
+def _slot_waktu_atau_durasi(soal):
+    return {
+        'ditanyakan': 'apakah pertanyaan itu menanyakan saat kejadian atau lamanya',
+        'memastikan': '"pukul berapa" menanyakan saat, "berapa lama" menanyakan '
+                      'durasi; perhatikan kata tanyanya',
+        'menuntun': 'minta anak membacakan pertanyaannya nyaring, lalu bertanya '
+                    '"ini menanyakan jam berapa, atau berapa lamanya?"',
+        'miskonsepsi': 'Keduanya sama-sama tentang waktu, tetapi jawabannya '
+                       'berbeda bentuk: satu berupa pukul, satu berupa lama.',
+    }
+
+
+def _slot_durasi_dari_dua_jam(soal):
+    mulai = _jam_dari_teks(soal, 0)
+    selesai = _jam_dari_teks(soal, 1)
+    rinci = (f'dari pukul {mulai[0]}.{mulai[1]} ke pukul {selesai[0]}.{selesai[1]}'
+             if mulai and selesai else 'dari waktu mulai ke waktu selesai')
+    return {
+        'ditanyakan': 'lamanya kegiatan dalam menit, bukan jam selesainya',
+        'memastikan': f'hitung selisih {rinci}; setiap satu jam bernilai 60 menit',
+        'menuntun': 'minta anak menghitung maju dari waktu mulai, per jam penuh '
+                    'dahulu, baru sisa menitnya',
+        'miskonsepsi': 'Mengurangi angka jam dan menit secara terpisah keliru '
+                       'bila menitnya tidak cukup - satu jam harus dipecah '
+                       'menjadi 60 menit lebih dahulu.',
+    }
+
+
+def _slot_baca_jam(soal):
+    return {
+        'ditanyakan': 'waktu yang ditunjuk kedua jarum, dibaca sebagai pukul',
+        'memastikan': 'jarum pendek menunjuk jam, jarum panjang menunjuk menit; '
+                      'satu angka pada jam bernilai 5 menit bagi jarum panjang',
+        'menuntun': 'minta anak menyebut jarum pendek lebih dahulu, baru '
+                    'menghitung menit dengan loncatan lima dari angka 12',
+        'miskonsepsi': 'Jarum pendek yang sudah melewati angka tetap dibaca '
+                       'angka sebelumnya, bukan angka berikutnya.',
+    }
+
+
+def _slot_selisih_dua_jam(soal):
+    return {
+        'ditanyakan': 'selisih kedua waktu itu dalam menit',
+        'memastikan': 'hitung maju dari waktu yang lebih awal ke yang lebih '
+                      'akhir; setiap satu jam bernilai 60 menit',
+        'menuntun': 'minta anak menyebut kedua waktu nyaring, lalu menghitung '
+                    'maju per lima menit bila selisihnya kecil',
+        'miskonsepsi': 'Mengurangi angka menitnya saja keliru bila jamnya '
+                       'berbeda - jamnya ikut dihitung sebagai 60 menit.',
+    }
+
+
+def _slot_waktu_mulai(soal):
+    return {
+        'ditanyakan': 'pukul berapa kegiatan dimulai, bukan lamanya',
+        'memastikan': 'hitung mundur dari waktu selesai sebanyak durasi yang '
+                      'disebutkan',
+        'menuntun': 'minta anak meletakkan jari pada waktu selesai, lalu '
+                    'menghitung mundur per lima menit',
+        'miskonsepsi': 'Menambahkan durasi akan memberi waktu sesudahnya; di '
+                       'sini arahnya mundur, bukan maju.',
+    }
+
+
+def _slot_total_durasi(soal):
+    return {
+        'ditanyakan': 'jumlah seluruh waktu kegiatan dalam menit',
+        'memastikan': 'jumlahkan lama tiap kegiatan yang disebutkan pada cerita',
+        'menuntun': 'minta anak menyebut lama tiap kegiatan satu per satu, baru '
+                    'menjumlahkannya',
+        'miskonsepsi': 'Bila hasilnya lebih dari 60, jawabannya tetap boleh '
+                       'ditulis dalam menit - tidak harus diubah ke jam.',
+    }
+
+
+def _slot_sudut_lebih_besar(soal):
+    return {
+        'ditanyakan': 'sudut mana yang lebih besar bukaannya',
+        'memastikan': 'bandingkan angka derajatnya; makin besar derajat, makin '
+                      'lebar bukaannya',
+        'menuntun': 'minta anak membandingkan bukaan kedua sudut dengan pojok '
+                    'kertas yang besarnya 90 derajat',
+        'miskonsepsi': 'Kaki sudut yang digambar lebih panjang tidak membuat '
+                       'sudutnya lebih besar; yang menentukan hanya bukaannya.',
+    }
+
+
+def _slot_sudut_simbol(soal):
+    return {
+        'ditanyakan': 'simbol pembanding untuk kedua besar sudut itu',
+        'memastikan': 'bandingkan kedua angka derajatnya seperti membandingkan '
+                      'bilangan biasa',
+        'menuntun': 'minta anak menyebut kedua besar sudut nyaring, lalu memilih '
+                    'simbol yang menganga ke yang lebih besar',
+        'miskonsepsi': 'Yang dibandingkan besar sudutnya, bukan panjang kaki '
+                       'atau posisi gambarnya.',
+    }
+
+
+def _slot_ukur_sudut(soal):
+    return {
+        'ditanyakan': 'besar sudut yang terbaca pada busur derajat',
+        'memastikan': 'baca angka pada busur tepat di tempat kaki kedua '
+                      'memotongnya, mulai dari deret yang bernilai nol pada kaki '
+                      'pertama',
+        'menuntun': 'minta anak menelusuri kaki pertama sampai angka nol, lalu '
+                    'membaca deret angka yang sama sampai kaki kedua',
+        'miskonsepsi': 'Busur derajat punya dua deret angka; membaca deret yang '
+                       'salah menghasilkan selisihnya terhadap 180.',
+    }
+
+
+def _slot_posisi_busur(soal):
+    return {
+        'ditanyakan': 'posisi busur derajat yang benar, bukan besar sudutnya',
+        'memastikan': 'titik pusat busur harus berimpit dengan titik sudut, dan '
+                      'garis nol berimpit dengan salah satu kakinya',
+        'menuntun': 'minta anak memeriksa dua hal pada tiap gambar: letak titik '
+                    'pusat, lalu letak garis nol',
+        'miskonsepsi': 'Busur yang tampak rapi tetapi titik pusatnya meleset '
+                       'akan memberi angka yang salah.',
+    }
+
+
+def _slot_sudut_ketiga(soal):
+    dua = re.findall(r'(\d+)\s*°', str(soal.get('teks') or ''))
+    jumlah = ' + '.join(dua) if dua else 'kedua sudut yang diketahui'
+    return {
+        'ditanyakan': 'besar sudut ketiga pada segitiga itu',
+        'memastikan': f'jumlah ketiga sudut segitiga selalu 180 derajat, jadi '
+                      f'kurangkan 180 dengan {jumlah}',
+        'menuntun': 'minta anak menjumlahkan dua sudut yang diketahui dahulu, '
+                    'baru bertanya "berapa lagi supaya genap 180?"',
+        'miskonsepsi': 'Jumlahnya selalu 180 berapa pun bentuk segitiganya - '
+                       'tidak berubah mengikuti panjang sisinya.',
+    }
+
+
+def _slot_sudut_keempat(soal):
+    tiga = re.findall(r'(\d+)\s*°', str(soal.get('teks') or ''))
+    jumlah = ' + '.join(tiga) if tiga else 'ketiga sudut yang diketahui'
+    return {
+        'ditanyakan': 'besar sudut keempat pada segiempat itu',
+        'memastikan': f'jumlah keempat sudut segiempat selalu 360 derajat, jadi '
+                      f'kurangkan 360 dengan {jumlah}',
+        'menuntun': 'minta anak menjumlahkan tiga sudut yang diketahui dahulu, '
+                    'baru bertanya "berapa lagi supaya genap 360?"',
+        'miskonsepsi': 'Angkanya 360, bukan 180 - segiempat dapat dibagi menjadi '
+                       'dua segitiga, sehingga jumlahnya dua kali lipat.',
+    }
+
+
+def _slot_sudut_berpelurus(soal):
+    satu = re.search(r'(\d+)\s*°', str(soal.get('teks') or ''))
+    nilai = satu.group(1) if satu else 'sudut pertama'
+    return {
+        'ditanyakan': 'besar sudut pasangannya pada garis lurus',
+        'memastikan': f'dua sudut berpelurus selalu berjumlah 180 derajat, jadi '
+                      f'kurangkan 180 dengan {nilai}',
+        'menuntun': 'minta anak melihat bahwa kedua sudut bersama-sama membentuk '
+                    'satu garis lurus, lalu bertanya "berapa lagi sampai 180?"',
+        'miskonsepsi': 'Berpelurus berjumlah 180; yang berjumlah 90 adalah '
+                       'berpenyiku - keduanya sering tertukar.',
+    }
+
+
 _SLOT = {
+    'Jika diambil satu bola, dari kantong mana peluang mendapat bola merah lebih besar?': _slot_peluang_banding,
+    'Tampak manakah yang ditunjukkan gambar tersebut?': _slot_tampak_bangun,
+    'Tentukan keliling bangun datar tersebut.': _slot_keliling_bangun,
+    'Tentukan keliling bangun gabungan tersebut.': _slot_keliling_gabungan,
+    'Apakah pertanyaan tersebut menanyakan waktu kejadian atau durasi?': _slot_waktu_atau_durasi,
+    'Berapa menit durasi kegiatan tersebut?': _slot_durasi_dari_dua_jam,
+    'Berapa menit durasinya?': _slot_durasi_dari_dua_jam,
+    'Pukul berapa waktu yang ditunjukkan jarum jam?': _slot_baca_jam,
+    'Berapa selisih waktu antara kedua jam tersebut (dalam menit)?': _slot_selisih_dua_jam,
+    'Pukul berapa kegiatan tersebut dimulai?': _slot_waktu_mulai,
+    'Berapa total menit kegiatan tersebut?': _slot_total_durasi,
+    'Sudut manakah yang lebih besar?': _slot_sudut_lebih_besar,
+    'Pilih simbol perbandingan yang tepat: <, >, atau =.': _slot_sudut_simbol,
+    'Berapa besar sudut yang diukur (dalam derajat)?': _slot_ukur_sudut,
+    'Pilih posisi busur derajat yang benar untuk mengukur sudut tersebut.': _slot_posisi_busur,
+    'Berapa besar sudut ketiga?': _slot_sudut_ketiga,
+    'Berapa besar sudut keempat?': _slot_sudut_keempat,
+    'Berapa besar sudut yang belum diketahui?': _slot_sudut_berpelurus,
     'Urutkan bilangan-bilangan desimal tersebut dari yang terkecil.': _slot_urut_desimal,
     'Tentukan hasil penjumlahan tersebut.': _slot_tambah_besar,
     'Tentukan hasil pengurangan tersebut.': _slot_kurang_besar,
