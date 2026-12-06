@@ -6737,7 +6737,8 @@ def build_c_place_value_1000000(ind_id, jenis, no, combo):
             str(s) if s else "",
         ] if x) or "0"
         rubrik = [f"Anak menguraikan {_fmt(n)} menjadi penjumlahan nilai tempat: {urai}.",
-                  "Anak menyertakan setiap nilai tempat yang berlaku secara lengkap."]
+                  f"Uraian anak memuat seluruh suku pada {urai}, tanpa melewatkan "
+                  f"satu tempat pun."]
         return {"id": sid, "jenis": jenis, "no": no, "n": n,
                 "teks": f"Bilangan: {_fmt(n)}",
                 "pertanyaan": "Uraikan bilangan tersebut menurut nilai tempatnya.",
@@ -7254,7 +7255,8 @@ def build_c_operation_properties(ind_id, jenis, no, combo):
         rubrik = [
             f"Anak menuliskan kalimat pasangan: {kalimat_pasangan}.",
             f"Anak menjelaskan bahwa nilainya tidak berubah ({hasil}) karena sifat komutatif.",
-            f"Anak menunjukkan bagaimana penukaran urutan mempermudah perhitungan (bila berlaku).",
+            f"Anak menunjukkan bahwa {kalimat_asal} dan {kalimat_pasangan} "
+            f"sama-sama bernilai {hasil}.",
         ]
         panduan = (f"Tampilkan: {kalimat_asal}. "
                    f"Minta anak menuliskan pasangan komutatifnya dan menjelaskan. "
@@ -7305,9 +7307,10 @@ def build_c_operation_properties(ind_id, jenis, no, combo):
             kanan = f"{a} × ({b} × {c})"
             hasil = a * b * c
         rubrik = [
-            f"Anak menentukan pengelompokan alternatif menggunakan sifat asosiatif.",
+            f"Anak menuliskan pengelompokan {kanan} sebagai bentuk lain dari {kiri}.",
             f"Anak menjelaskan bahwa kedua bentuk menghasilkan nilai yang sama ({hasil}).",
-            f"Anak menunjukkan bagaimana pengelompokan baru memudahkan perhitungan.",
+            f"Anak menunjukkan bahwa {kanan} lebih mudah dihitung daripada {kiri}, "
+            f"dan keduanya tetap bernilai {hasil}.",
         ]
         panduan = (f"Tampilkan: {kiri} = {hasil}. "
                    f"Minta anak menentukan pengelompokan baru yang lebih mudah. "
@@ -7356,6 +7359,7 @@ def build_c_operation_properties(ind_id, jenis, no, combo):
                    f"Minta anak mengekspansi menggunakan sifat distributif. "
                    f"Jawaban: {a} × {b} + {a} × {c} = {hasil}. Nilai sesuai rubrik.")
         return {"id": sid, "jenis": jenis, "no": no,
+                "a": a, "b": b, "c": c, "hasil": hasil,
                 "teks": f"{a} × ({b} + {c})",
                 "pertanyaan": "Tuliskan langkah ekspansi distributif secara eksplisit dan tentukan hasilnya.",
                 "jawaban": f"{a} × ({b} + {c}) = {a} × {b} + {a} × {c} = {hasil}",
@@ -7835,7 +7839,8 @@ def build_b_data_analyze(ind_id, jenis, no, combo):
         k_maks = kat[list(jml).index(maks_v)]
         rubrik = [
             f"Anak menyebut satu fakta spesifik dari data, misalnya '{k_maks} memiliki jumlah tertinggi ({maks_v})'.",
-            "Anak menyertakan kategori dan nilainya sebagai pendukung kesimpulan, bukan hanya pernyataan umum.",
+            f"Anak menyebut angka pendukungnya dari data, bukan pernyataan umum - "
+            f"misalnya {maks_v} untuk {k_maks}.",
         ]
         data_teks = "; ".join(f"{k}: {v}" for k, v in zip(kat, jml))
         panduan = (f"Tampilkan data: {data_teks}. "
@@ -7937,9 +7942,11 @@ def build_b_shape_properties(ind_id, jenis, no, combo):
         ukuran = _ukuran_pool[(_v - 1) % len(_ukuran_pool)]
         u_str = f"{ukuran[0]} cm, {ukuran[1]} cm, {ukuran[2]} cm"
         rubrik = [
-            f"Anak menyebutkan jenis segitiga: {nama}.",
-            f"Anak mendeskripsikan ciri sisinya: {ciri_sisi}.",
-            "Anak menyebut jumlah sisi (3) dan setidaknya satu hubungan panjang sisi.",
+            f"Anak menyebutkan bahwa bangun ini segitiga {nama}.",
+            f"Anak mendeskripsikan ciri sisinya: {ciri_sisi}, sesuai ukuran "
+            f"{u_str} pada gambar.",
+            f"Anak menyebut bahwa segitiga ini bersisi tiga, dan menunjuk "
+            f"hubungan panjang di antara {u_str}.",
         ]
         panduan = (f"Tampilkan gambar segitiga {nama} dengan ukuran sisi {u_str}. "
                    f"Minta anak mendeskripsikan jumlah sisi dan hubungan panjangnya. "
@@ -7947,7 +7954,7 @@ def build_b_shape_properties(ind_id, jenis, no, combo):
         return {"id": sid, "jenis": jenis, "no": no, "jenis_bangun": f"segitiga {nama}",
                 "teks": f"Gambar: segitiga {nama} (sisi: {u_str})",
                 "pertanyaan": q,
-                "jawaban": f"Segitiga {nama}: {ciri_sisi}.",
+                "jawaban": f"segitiga {nama}",
                 "panduan": panduan, "rubrik": rubrik}
 
     if sub == 'segitiga_sudut':
@@ -7957,9 +7964,11 @@ def build_b_shape_properties(ind_id, jenis, no, combo):
         _besar_pool = [30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 20, 25, 15]
         besar = _besar_pool[(_v - 1) % len(_besar_pool)]
         rubrik = [
-            f"Anak mengidentifikasi jenis sudut segitiga: {nama}.",
-            f"Anak mendeskripsikan cirinya: {ciri}.",
-            f"Anak menyertakan detail: {detail}.",
+            f"Anak mengidentifikasi bangun ini sebagai segitiga {nama}.",
+            f"Anak mendeskripsikan cirinya: {ciri}, sesuai sudut sekitar "
+            f"{besar} derajat pada gambar.",
+            f"Anak menyertakan detail: {detail}, dan membandingkan {besar} "
+            f"derajat itu dengan sudut siku-siku.",
         ]
         panduan = (f"Tampilkan gambar segitiga {nama} dengan salah satu sudut ≈{besar}°. "
                    f"Minta anak mendeskripsikan ciri sudutnya. "
@@ -7967,7 +7976,7 @@ def build_b_shape_properties(ind_id, jenis, no, combo):
         return {"id": sid, "jenis": jenis, "no": no, "jenis_bangun": f"segitiga {nama}",
                 "teks": f"Gambar: segitiga {nama} (sudut ≈{besar}°)",
                 "pertanyaan": q,
-                "jawaban": f"Segitiga {nama}: {ciri}.",
+                "jawaban": f"segitiga {nama}",
                 "panduan": panduan, "rubrik": rubrik}
 
     if sub == 'segiempat':
@@ -7977,8 +7986,9 @@ def build_b_shape_properties(ind_id, jenis, no, combo):
         _p_pool = [4, 5, 6, 7, 8, 9, 10, 12, 3, 15, 6, 8, 5, 7, 11]
         p = _p_pool[(_v - 1) % len(_p_pool)]
         rubrik = [
-            f"Anak menyebutkan nama bangun: {nama}.",
-            f"Anak mendeskripsikan ciri sisi dan sudutnya: {ciri_sisi}.",
+            f"Anak menyebutkan bahwa nama bangun ini {nama}.",
+            f"Anak mendeskripsikan ciri sisi dan sudutnya: {ciri_sisi}, pada "
+            f"gambar berukuran sekitar {p} cm.",
             f"Anak menyebutkan properti tambahan: {ciri_lain}.",
         ]
         panduan = (f"Tampilkan gambar {nama} dengan sisi/ukuran sekitar {p} cm. "
@@ -7987,7 +7997,7 @@ def build_b_shape_properties(ind_id, jenis, no, combo):
         return {"id": sid, "jenis": jenis, "no": no, "jenis_bangun": nama,
                 "teks": f"Gambar: {nama} (ukuran ≈{p} cm)",
                 "pertanyaan": q,
-                "jawaban": f"{nama}: {ciri_sisi}; {ciri_lain}.",
+                "jawaban": nama,
                 "panduan": panduan, "rubrik": rubrik}
 
     if sub == 'segibanyak':
@@ -8102,8 +8112,10 @@ def build_b_compose_decompose_shapes(ind_id, jenis, no, combo):
         q = _q_decompose[(_v - 1) % len(_q_decompose)]
         rubrik = [
             f"Anak menguraikan {bangun_besar} menjadi dua atau lebih bangun yang lebih kecil.",
-            "Anak menggambar atau menunjukkan garis penguraian secara tepat.",
-            f"Bagian-bagian yang dihasilkan berupa bangun datar yang dikenali (misal {nama_bagian}).",
+            f"Garis penguraian yang digambar anak membagi {bangun_besar} tanpa "
+            f"menyisakan bagian di luarnya.",
+            f"Bagian hasil uraian {bangun_besar} berupa bangun datar yang dikenali, "
+            f"yaitu {nama_bagian}.",
         ]
         panduan = (f"Tampilkan gambar {bangun_besar} varian {_v}. "
                    f"Minta anak mengurainya. Contoh: {cara}. "
@@ -8556,7 +8568,8 @@ def build_b_data_construct(ind_id, jenis, no, combo):
     data_teks = "; ".join(f"{k}: {v}" for k, v in zip(kat, jml))
     rubrik = [
         f"Anak menyajikan semua {len(kat)} kategori dengan nilai yang benar pada {bentuk}.",
-        "Judul, label kategori, dan nilai ditampilkan secara lengkap.",
+        f"Judul, label {len(kat)} kategori, dan nilainya ditampilkan lengkap: "
+        f"{data_teks}.",
         f"Skala atau simbol pada {bentuk} dipilih secara tepat dan konsisten.",
     ]
     panduan = (f"Berikan data: {data_teks}. "
@@ -8686,8 +8699,10 @@ def build_c_read_write_1000000(ind_id, jenis, no, combo):
                 "pilihan": pil, "jawaban": jaw, "panduan": panduan}
     else:  # ldc
         nama = _angka_ke_kata6(n)
-        rubrik = [f"Anak menuliskan lambang bilangan yang tepat: {_fmt6(n)}.",
-                  "Anak menempatkan setiap angka pada nilai tempat yang benar."]
+        rubrik = [f"Anak menuliskan lambang bilangan yang tepat: {n} "
+                  f"(dibaca {_fmt6(n)}).",
+                  f"Setiap angka pada {_fmt6(n)} berada di nilai tempat yang benar, "
+                  f"dan jumlah angkanya tepat {len(str(abs(n)))}."]
         panduan = (f"Tampilkan nama bilangan: '{nama}'. "
                    f"Minta anak menuliskan lambangnya. Jawaban: {_fmt6(n)}. Nilai sesuai rubrik.")
         return {"id": sid, "jenis": jenis, "no": no, "n": n,
@@ -10348,10 +10363,12 @@ def build_c_angle_draw(ind_id, jenis, no, combo):
     tpl_tanya, tpl_panduan = _DRAW_TEMPLATES[tidx % len(_DRAW_TEMPLATES)]
     pertanyaan = tpl_tanya.format(j=jenis_target)
     panduan_txt = tpl_panduan.format(j=jenis_target)
-    rubrik = [f"Anak menggambar dua sinar garis yang bertemu dengan bukaan {jenis_target}.",
+    rubrik = [f"Anak menggambar sudut {jenis_target}: dua sinar garis bertemu "
+              f"di satu titik dengan bukaan {jenis_target}.",
               f"Besar sudut yang digambar masuk kategori {jenis_target}: "
               f"{_JENIS_SUDUT[jenis_target][0]}°–{_JENIS_SUDUT[jenis_target][1]}°.",
-              "Titik sudut jelas terlihat."]
+              f"Titik pertemuan kedua sinar pada sudut {jenis_target} itu "
+              f"terlihat jelas."]
     panduan = (f"Minta anak menggambar sudut {jenis_target}. "
                f"{panduan_txt} Nilai sesuai rubrik.")
     return {"id": sid, "jenis": jenis, "no": no,
@@ -10455,7 +10472,8 @@ def build_c_compose_decompose_3d(ind_id, jenis, no, combo):
                      "tabung": "3 bagian (2 lingkaran + 1 persegi panjang melengkung)"}
         rubrik = [f"Anak menggambar jaring-jaring {bangun} yang terdiri dari sisi-sisi yang benar.",
                   f"Jaring-jaring menunjukkan {_sisi_map.get(bangun, 'semua sisi yang tepat')}.",
-                  "Jaring-jaring dapat dilipat menjadi bangun yang diminta."]
+                  f"Jaring-jaring yang digambar anak dapat dilipat kembali menjadi "
+                  f"{bangun}, tanpa sisi bertumpuk atau bagian kosong."]
         panduan = (f"Tampilkan gambar {bangun}. "
                    f"Minta anak menggambar jaring-jaringnya ({pertanyaan}). Nilai sesuai rubrik.")
         return {"id": sid, "jenis": jenis, "no": no,
@@ -10619,11 +10637,13 @@ def build_c_spatial_views(ind_id, jenis, no, combo):
                 "pilihan": pil, "jawaban": jaw, "panduan": panduan}
     else:  # gambar_tampak
         rubrik = [f"Anak menggambar tampak {view} dari {benda} dengan benar.",
-                  "Bentuk dan proporsi tampak sesuai dengan benda aslinya.",
-                  "Garis yang terlihat digambar dengan tegas."]
+                  f"Bentuk dan perbandingan ukuran pada gambar anak sesuai dengan "
+                  f"{benda} yang ditampilkan.",
+                  f"Garis tepi tampak {view} digambar tegas, bukan samar."]
         panduan = (f"Tampilkan gambar 3D {benda}. "
                    f"Minta anak menggambar tampak {view}. Nilai sesuai rubrik.")
         return {"id": sid, "jenis": jenis, "no": no,
+                "benda": benda, "tampak": view,
                 "teks": f"Gambar 3D {benda} ditampilkan.",
                 "pertanyaan": f"Gambarlah tampak {view} dari {benda} tersebut.",
                 "jawaban": f"gambar tampak {view}", "panduan": panduan, "rubrik": rubrik}
@@ -10782,7 +10802,8 @@ def build_c_data_construct(ind_id, jenis, no, combo):
     selisih = max_v - min_v
     rubrik = [f"Anak mengidentifikasi kategori terbesar: {max_k} = {max_v}.",
               f"Anak menghitung selisih terbesar dan terkecil: {max_v} - {min_v} = {selisih}.",
-              "Anak menarik kesimpulan yang sesuai dengan data."]
+              f"Kesimpulan anak sesuai data: {max_k} tertinggi dengan {max_v}, "
+              f"dan selisihnya {selisih}."]
     data_str = "; ".join(f"{k}: {v}" for k, v in zip(kats, vals))
     panduan = (f"Tampilkan data/diagram: {data_str}. "
                f"Minta anak menganalisis dan menarik kesimpulan. Nilai sesuai rubrik.")
@@ -10888,8 +10909,9 @@ def build_c_probability_scale(ind_id, jenis, no, combo):
                 "pilihan": pil, "jawaban": jaw, "panduan": panduan}
     else:  # urutan_skala
         _, diacak = combo[:2]
-        rubrik = [f"Anak mengurutkan lima tingkat kemungkinan dari paling tidak mungkin ke paling pasti.",
-                  f"Urutan yang benar: {' < '.join(_SKALA_KEMUNGKINAN)}."]
+        rubrik = [f"Anak menyusun kelima label yang diacak ({", ".join(diacak)}) "
+                  f"menjadi {' < '.join(_SKALA_KEMUNGKINAN)}.",
+                  f"Label \"mungkin\" ditempatkan di tengah, bukan di ujung."]
         diacak_str = ", ".join(diacak)
         panduan = (f"Tampilkan label diacak: {diacak_str}. "
                    f"Urutan benar: {' < '.join(_SKALA_KEMUNGKINAN)}. Nilai sesuai rubrik.")
