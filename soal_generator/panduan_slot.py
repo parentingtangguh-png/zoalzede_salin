@@ -1619,6 +1619,23 @@ def _slot_konversi_satuan(soal):
     }
 
 
+def _slot_konversi_satuan_waktu(soal):
+    cocok = re.search(r'(\d+)\s*(\w+)\s*=\s*_+\s*(\w+)', str(soal.get('teks') or ''))
+    if not cocok:
+        raise ValueError('bentuk konversi tidak terbaca')
+    n, asal, target = cocok.groups()
+    faktor = {'hari': 7, 'menit': 60, 'detik': 60, 'jam': 60}.get(asal, 60)
+    return {
+        'ditanyakan': f'{n} {asal} diubah menjadi {target}',
+        'memastikan': f'satu {target} sama dengan {faktor} {asal}, jadi bagi '
+                      f'{n} dengan {faktor}',
+        'menuntun': f'minta anak mengurangi {faktor} berulang dari {n} sambil '
+                    f'menghitung berapa kali',
+        'miskonsepsi': f'Dari satuan kecil ke satuan besar angkanya mengecil; '
+                       f'bila hasilnya justru membesar, arahnya terbalik.',
+    }
+
+
 def _slot_ke_persen(soal):
     isi = str(soal.get('teks') or '').split(':', 1)[-1].strip()
     return {
@@ -1658,6 +1675,104 @@ def _slot_pecahan_senilai(soal):
     }
 
 
+def _slot_makna_rasio(soal):
+    teks = str(soal.get('teks') or '')
+    cocok = re.search(r'(\d+)\s*:\s*(\d+)', teks)
+    a, b = (cocok.group(1), cocok.group(2)) if cocok else ('bagian pertama',
+                                                           'bagian kedua')
+    return {
+        'ditanyakan': f'arti rasio {a}:{b} itu dalam kata-kata, bukan jumlahnya',
+        'memastikan': f'rasio {a}:{b} berarti setiap {a} benda jenis pertama '
+                      f'berpasangan dengan {b} benda jenis kedua',
+        'menuntun': 'minta anak menggambar satu kelompok berisi perbandingan '
+                    'itu, lalu menyebutkannya dengan kalimat sendiri',
+        'miskonsepsi': 'Rasio bukan jumlah sebenarnya - ia perbandingan yang '
+                       'tetap walau jumlah bendanya dilipatgandakan.',
+    }
+
+
+def _slot_tulis_rasio(soal):
+    teks = str(soal.get('teks') or '')
+    angka = re.findall(r'(\d+)', teks)
+    ke_seluruh = 'keseluruhan' in str(soal.get('pertanyaan') or '')
+    if ke_seluruh:
+        total = sum(int(x) for x in angka) if angka else None
+        cara = (f'bandingkan jumlah jenis yang ditanya dengan seluruh benda; '
+                f'seluruhnya ada {total}' if total else
+                'bandingkan jumlah jenis yang ditanya dengan seluruh benda')
+        salah = ('Rasio terhadap keseluruhan memakai total, bukan jumlah jenis '
+                 'yang lain.')
+    else:
+        cara = 'hitung tiap jenis, lalu tulis jumlahnya berurutan dipisah titik dua'
+        salah = ('Urutan mengikuti urutan yang ditanyakan; menukarnya mengubah '
+                 'arti rasionya.')
+    return {
+        'ditanyakan': 'rasio dalam bentuk a:b, bukan jumlah bendanya',
+        'memastikan': cara,
+        'menuntun': 'minta anak menghitung tiap kelompok satu per satu dan '
+                    'menyebut angkanya sebelum menulis rasionya',
+        'miskonsepsi': salah,
+    }
+
+
+def _slot_banding_unsur_bangun(soal):
+    q = str(soal.get('pertanyaan') or '')
+    unsur = ('titik sudut' if 'titik_sudut' in q else
+             'rusuk' if 'rusuk' in q else
+             'sudut' if 'sudut' in q else 'sisi')
+    return {
+        'ditanyakan': f'bangun mana yang {unsur}-nya lebih banyak',
+        'memastikan': f'hitung {unsur} tiap bangun satu per satu, termasuk yang '
+                      f'tersembunyi di belakang pada gambar bangun ruang',
+        'menuntun': f'minta anak menelusuri bangun sambil menandai setiap '
+                    f'{unsur} yang sudah dihitung agar tidak terlewat',
+        'miskonsepsi': f'Bangun melengkung seperti bola dan tabung bisa tidak '
+                       f'punya {unsur} sama sekali - jumlahnya nol, bukan '
+                       f'berarti tidak dapat dibandingkan.',
+    }
+
+
+def _slot_koordinat_peta(soal):
+    tempat = str(soal.get('teks') or '').replace('Peta berpetak dengan',
+                                                 '').replace('ditampilkan.', '').strip()
+    return {
+        'ditanyakan': f'koordinat petak tempat {tempat} berada',
+        'memastikan': 'baca huruf pada tepi mendatar lebih dahulu, lalu angka '
+                      'pada tepi tegak, dan gabungkan keduanya',
+        'menuntun': 'minta anak menelusuri dengan satu jari ke bawah dari huruf '
+                    'dan satu jari ke samping dari angka sampai bertemu',
+        'miskonsepsi': 'Urutannya huruf dahulu baru angka; menukarnya menunjuk '
+                       'petak yang berbeda.',
+    }
+
+
+def _slot_total_data(soal):
+    jumlah = soal.get('jumlah') or []
+    rinci = ' + '.join(str(x) for x in jumlah) if jumlah else 'seluruh nilai'
+    return {
+        'ditanyakan': 'jumlah seluruh nilai pada data',
+        'memastikan': f'jumlahkan nilai setiap kategori: {rinci}',
+        'menuntun': 'minta anak menyebut nilai tiap kategori sambil menjumlahkan '
+                    'bertahap, bukan sekaligus',
+        'miskonsepsi': 'Yang dijumlahkan nilainya, bukan banyaknya kategori.',
+    }
+
+
+def _slot_sajikan_data(soal):
+    q = str(soal.get('pertanyaan') or '')
+    bentuk = 'diagram batang' if 'diagram batang' in q else 'tabel'
+    pas = list(zip(soal.get('kategori') or [], soal.get('jumlah') or []))
+    rinci = '; '.join(f'{k}: {v}' for k, v in pas) or 'seluruh data'
+    return {
+        'ditanyakan': f'menyajikan data itu sebagai {bentuk} yang lengkap',
+        'memastikan': f'setiap kategori harus muncul dengan nilainya tepat: {rinci}',
+        'menuntun': 'minta anak menyalin satu kategori dahulu beserta nilainya, '
+                    'lalu memeriksanya sebelum lanjut',
+        'miskonsepsi': f'{bentuk.capitalize()} belum lengkap tanpa label '
+                       f'kategori; nilai saja tidak cukup.',
+    }
+
+
 # Ekor varian berisi banyak parafrase untuk tugas yang sama - "Tuliskan kalimat
 # perkalian ...", "Nyatakan model gambar ini ...", "Bagaimana kalimat perkalian
 # ..." adalah satu tugas dengan empat rumusan. Pencocokan berpola menangkap
@@ -1685,6 +1800,20 @@ _SLOT_POLA = [
     (re.compile(r'senilai dengan N/N|pembilang dan penyebut', re.I),
      _slot_pecahan_senilai),
     (re.compile(r'^Urutkan kategori.*(terkecil|terbesar)', re.I), _slot_data_urut),
+    (re.compile(r'makna rasio', re.I), _slot_makna_rasio),
+    (re.compile(r'^Nyatakan rasio', re.I), _slot_tulis_rasio),
+    (re.compile(r'lebih banyak (sisi|sudut|rusuk|titik_sudut)', re.I),
+     _slot_banding_unsur_bangun),
+    (re.compile(r'koordinat dari \w+ pada peta', re.I), _slot_koordinat_peta),
+    (re.compile(r'jumlah total semua data', re.I), _slot_total_data),
+    (re.compile(r'^Sajikan data di atas', re.I), _slot_sajikan_data),
+    (re.compile(r'(jaring|dilipat).*(kubus|balok)|membentuk kubus', re.I),
+     _slot_jaring_kubus),
+    (re.compile(r'hasil perkalian pecahan|Hitung hasil perkalian', re.I),
+     _slot_pecahan_kali),
+    (re.compile(r'N% sebagai bilangan desimal', re.I), _slot_persen_ke_desimal),
+    (re.compile(r'^Berapa nilai N \w+ jika dikonversi ke', re.I),
+     _slot_konversi_satuan_waktu),
 ]
 
 
