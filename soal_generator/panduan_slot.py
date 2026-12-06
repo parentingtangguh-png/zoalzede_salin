@@ -1480,10 +1480,166 @@ _SLOT = {
     'Tentukan semua faktor positif dari N.': _slot_faktor,
 }
 
-# Varian "Berapa nilai angka pada tempat <nama>?" berbeda kata per nama tempat,
-# tetapi panduannya satu bentuk; didaftarkan lewat pola agar tidak diulang.
+def _slot_kalimat_perkalian(soal):
+    a, b = soal.get('a'), soal.get('b')
+    return {
+        'ditanyakan': 'kalimat perkalian yang sesuai gambar, bukan hasilnya saja',
+        'memastikan': f'hitung banyak kelompok, lalu isi tiap kelompok: {a} '
+                      f'kelompok berisi {b}, jadi ditulis {a} x {b}',
+        'menuntun': 'minta anak menunjuk tiap kelompok sambil menghitungnya, '
+                    'baru menghitung isi satu kelompok',
+        'miskonsepsi': 'Urutan ditulis banyak kelompok dahulu, baru isinya; '
+                       'menukar keduanya mengubah arti kalimatnya.',
+    }
+
+
+def _slot_kalimat_pembagian(soal):
+    c, b = soal.get('c'), soal.get('b')
+    return {
+        'ditanyakan': 'kalimat pembagian yang sesuai gambar, bukan hasilnya saja',
+        'memastikan': f'hitung seluruh benda, lalu banyak kelompok: {c} benda '
+                      f'dibagi {b} kelompok, jadi ditulis {c} : {b}',
+        'menuntun': 'minta anak menghitung seluruh benda lebih dahulu, baru '
+                    'menghitung ada berapa kelompok',
+        'miskonsepsi': 'Yang dibagi adalah jumlah seluruhnya; menuliskan banyak '
+                       'kelompok di depan membalik arti kalimatnya.',
+    }
+
+
+def _slot_urut_bilangan(soal):
+    teks = str(soal.get('teks') or '')
+    isi = teks.split(':', 1)[1].strip() if ':' in teks else teks
+    turun = 'terbesar ke' in str(soal.get('pertanyaan') or '')
+    arah = 'terbesar lebih dahulu' if turun else 'terkecil lebih dahulu'
+    return {
+        'ditanyakan': f'mengurutkan {isi}, {arah}',
+        'memastikan': 'bandingkan dari nilai tempat tertinggi; angka pertama '
+                      'yang berbeda menentukan mana yang lebih besar',
+        'menuntun': 'minta anak menunjuk bilangan terbesar dan terkecil lebih '
+                    'dahulu, baru menyusun yang di antaranya',
+        'miskonsepsi': 'Bilangan dengan angka lebih banyak memang lebih besar, '
+                       'tetapi bila banyaknya sama, bandingkan dari kiri.',
+    }
+
+
+def _slot_konversi_bersisa(soal):
+    cocok = re.search(r'(\d+)\s*(detik|menit|jam|hari)\s*=\s*_+\s*(\w+)',
+                      str(soal.get('teks') or ''))
+    if not cocok:
+        raise ValueError('bentuk konversi tidak terbaca')
+    n, asal, besar = cocok.group(1), cocok.group(2), cocok.group(3)
+    per = {'detik': ('menit', 60), 'menit': ('jam', 60), 'hari': ('minggu', 7)}
+    satuan, faktor = per.get(asal, (besar, 60))
+    return {
+        'ditanyakan': f'{n} {asal} dinyatakan sebagai {satuan} penuh beserta sisanya',
+        'memastikan': f'bagi {n} dengan {faktor}: hasil baginya jumlah {satuan}, '
+                      f'sisanya tetap dalam {asal}',
+        'menuntun': f'minta anak mengurangi {faktor} berulang dari {n} sambil '
+                    f'mencatat berapa kali, lalu melihat sisanya',
+        'miskonsepsi': f'Sisa harus lebih kecil dari {faktor}; bila masih sama '
+                       f'atau lebih, berarti ada satu {satuan} yang belum dihitung.',
+    }
+
+
+def _slot_rasio_banyak(soal):
+    return {
+        'ditanyakan': 'banyaknya satu jenis benda, dihitung dari rasio dan totalnya',
+        'memastikan': 'jumlahkan kedua angka rasio menjadi banyak bagian, bagi '
+                      'total dengan itu, lalu kalikan dengan angka rasio yang '
+                      'ditanyakan',
+        'menuntun': 'minta anak menggambar kotak sebanyak jumlah bagian, lalu '
+                    'membagi total merata ke dalamnya',
+        'miskonsepsi': 'Total dibagi menurut jumlah seluruh bagian, bukan dibagi '
+                       'dua begitu saja.',
+    }
+
+
+def _slot_banding_sisi(soal):
+    return {
+        'ditanyakan': 'bangun mana yang sisinya lebih banyak, bukan yang lebih besar',
+        'memastikan': 'hitung sisi tiap bangun satu per satu; nama segi banyak '
+                      'menyebutkan jumlah sisinya',
+        'menuntun': 'minta anak menelusuri tepi tiap bangun dengan jari sambil '
+                    'menghitung setiap ruas lurusnya',
+        'miskonsepsi': 'Bangun yang digambar lebih besar belum tentu lebih '
+                       'banyak sisinya.',
+    }
+
+
+def _slot_jaring_kubus(soal):
+    return {
+        'ditanyakan': 'apakah jaring-jaring itu dapat dilipat menjadi kubus',
+        'memastikan': 'jaring kubus selalu terdiri atas enam persegi sama besar '
+                      'yang bila dilipat tidak ada sisi bertumpuk atau kosong',
+        'menuntun': 'minta anak menghitung persegi lebih dahulu, lalu '
+                    'membayangkan melipatnya satu per satu dari sisi tengah',
+        'miskonsepsi': 'Enam persegi belum menjamin jaring kubus; susunannya '
+                       'harus memungkinkan semuanya terlipat tanpa bertumpuk.',
+    }
+
+
+def _slot_pembagi_kelompok(soal):
+    n = soal.get('n')
+    return {
+        'ditanyakan': f'kemungkinan isi tiap kelompok bila {n} dibagi sama rata',
+        'memastikan': f'cari semua bilangan yang membagi {n} tanpa sisa; tiap '
+                      f'pembagi itu satu kemungkinan isi kelompok',
+        'menuntun': f'minta anak mencoba membagi {n} dengan 2, 3, 4, dan '
+                    f'seterusnya, lalu mencatat yang tidak bersisa',
+        'miskonsepsi': 'Pembagian yang menyisakan benda tidak sah di sini - '
+                       'setiap kelompok harus sama banyak.',
+    }
+
+
+def _slot_kelipatan_batas(soal):
+    n, batas = soal.get('n'), soal.get('batas')
+    return {
+        'ditanyakan': f'banyak benda yang habis ditata dalam kelompok {n}',
+        'memastikan': f'cari kelipatan {n} yang tidak melewati {batas}; itulah '
+                      f'jumlah yang dapat ditata tanpa sisa',
+        'menuntun': f'minta anak menambah {n} berulang sambil memeriksa apakah '
+                    f'masih di bawah {batas}',
+        'miskonsepsi': f'Jumlah yang bukan kelipatan {n} akan menyisakan benda, '
+                       f'jadi tidak memenuhi syarat.',
+    }
+
+
+def _slot_konversi_satuan(soal):
+    asal, hasil = soal.get('asal'), soal.get('hasil')
+    naik = str(soal.get('arah', '')).startswith('m2')
+    cara = ('satu meter sama dengan 100 sentimeter, jadi dikalikan 100'
+            if naik else 'seratus sentimeter sama dengan satu meter, jadi dibagi 100')
+    return {
+        'ditanyakan': f'{asal} diubah ke satuan yang diminta',
+        'memastikan': cara,
+        'menuntun': 'minta anak menyebut mana satuan yang lebih besar lebih '
+                    'dahulu, baru memutuskan dikali atau dibagi',
+        'miskonsepsi': 'Dari satuan besar ke satuan kecil angkanya bertambah; '
+                       'bila hasilnya justru mengecil, arahnya terbalik.',
+    }
+
+
+# Ekor varian berisi banyak parafrase untuk tugas yang sama - "Tuliskan kalimat
+# perkalian ...", "Nyatakan model gambar ini ...", "Bagaimana kalimat perkalian
+# ..." adalah satu tugas dengan empat rumusan. Pencocokan berpola menangkap
+# keluarga tugasnya sekaligus, alih-alih menuntut satu entri per rumusan.
 _SLOT_POLA = [
     (re.compile(r'^Berapa nilai angka pada tempat [a-z ]+\?$'), _slot_nilai_tempat),
+    (re.compile(r'kalimat (matematika )?perkalian|sebagai kalimat perkalian',
+                re.I), _slot_kalimat_perkalian),
+    (re.compile(r'kalimat (matematika )?pembagian|sebagai kalimat pembagian',
+                re.I), _slot_kalimat_pembagian),
+    (re.compile(r'^Urutkan bilangan.*(terkecil|terbesar)', re.I), _slot_urut_bilangan),
+    (re.compile(r'^Urutkan pecahan.*(terkecil|terbesar)', re.I), _slot_urut_pecahan),
+    (re.compile(r'^Berapa N (menit|detik|jam|hari) jika dinyatakan dalam', re.I),
+     _slot_konversi_bersisa),
+    (re.compile(r'^Berapa banyak (merah|biru|apel|jeruk|anak|bola)\?$', re.I),
+     _slot_rasio_banyak),
+    (re.compile(r'lebih banyak sisi', re.I), _slot_banding_sisi),
+    (re.compile(r'jaring ini adalah (kubus|balok)', re.I), _slot_jaring_kubus),
+    (re.compile(r'kemungkinan jumlah \w+ per kelompok', re.I), _slot_pembagi_kelompok),
+    (re.compile(r'ditata dalam kelipatan N tanpa sisa', re.I), _slot_kelipatan_batas),
+    (re.compile(r'^Berapa N (m|cm|kg|g|km) dalam satuan', re.I), _slot_konversi_satuan),
 ]
 
 
