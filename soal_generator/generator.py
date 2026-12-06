@@ -5304,11 +5304,42 @@ def _deskripsi_fase_bc(soal, st):
                 f"menuliskan nama, jumlah sisi, rusuk, atau titik sudutnya.")
 
     if st == 'c_grid_map':
-        tempat = teks.replace('Peta berpetak dengan', '').replace(
-            'ditampilkan.', '').strip()
-        return (f"Peta berpetak persegi dengan huruf di tepi mendatar dan angka "
-                f"di tepi tegak. Satu ikon {tempat} berada tepat di dalam satu "
-                f"petak. Jangan menuliskan koordinat petaknya.")
+        isi = '; '.join(
+            f"ikon {o['tempat']} berlabel '{o['tempat']}' di kolom "
+            f"{o['kolom']} baris {o['baris']}" for o in soal['objek_peta'])
+        return ("Peta persegi 5 kolom dan 5 baris. Label kolom A, B, C, D, E "
+                "di tepi atas dari kiri ke kanan; label baris 1, 2, 3, 4, 5 "
+                "di tepi kiri dari atas ke bawah. Di bawah peta tertulis "
+                "'Urutan koordinat: (kolom, baris)'. Isi petak: "
+                f"{isi}. Setiap ikon dan label utuh di tengah petaknya; "
+                "petak lain kosong. Jangan mencetak pasangan koordinat pada "
+                "ikon atau petak dan jangan menandai petak jawaban.")
+
+    if st == 'c_clock_reading' and 'jam' in soal:
+        jam, menit = soal['jam'], soal['menit']
+        sudut_jam = (jam % 12) * 30 + menit / 2
+        return ("Jam analog bundar dengan angka 1 sampai 12 dan 60 tanda menit "
+                "berjarak sama; angka 12 di atas, 3 di kanan, 6 di bawah, "
+                "dan 9 di kiri. Kedua jarum berpusat pada titik yang sama. "
+                f"Jarum panjang berputar {menit * 6} derajat searah jarum jam "
+                f"dari angka 12; jarum pendek berputar {sudut_jam:g} derajat "
+                "searah jarum jam dari angka 12, dengan posisi pecahan jam "
+                "yang tepat. Jarum pendek jelas lebih pendek. Tidak ada jarum "
+                "detik, tampilan waktu digital, tulisan besar sudut, atau "
+                "penanda tambahan pada angka yang ditunjuk.")
+
+    if st == 'c_measure_angles' and 'busur derajat' in teks:
+        return ("Busur derajat setengah lingkaran berada di atas garis mendatar. "
+                "Titik pusatnya berimpit dengan titik sudut. Kaki pertama "
+                "mengarah mendatar ke kanan, tepat pada 0 derajat skala dalam. "
+                f"Kaki kedua membentuk bukaan {soal['besar_sudut']} derajat "
+                "berlawanan arah jarum jam dari kaki pertama. Kedua kaki "
+                "memanjang melewati tepi busur. Skala dalam naik dari 0 di "
+                "kanan ke 180 di kiri; skala luar naik dari 0 di kiri ke 180 "
+                "di kanan. Tanda skala setiap 1 derajat, garis lebih panjang "
+                "setiap 5 derajat, angka utuh setiap 10 derajat pada kedua "
+                "skala. Jangan menambahkan tulisan nilai sudut yang diukur "
+                "atau sorotan pada tanda skala jawabannya.")
 
     if st in ('c_duration_concept', 'c_clock_reading', 'c_measure_angles',
               'c_angle_concept', 'c_angle_types', 'c_angle_draw'):
@@ -10672,6 +10703,21 @@ def space_c_grid_map(ind_id, ind_cfg, jp):
     return combos[:200]
 
 
+def _data_peta_t10(tempat, kolom, baris):
+    """Posisi bersumber dari combo, bukan ditebak dari teks atau kunci."""
+    if kolom not in 'ABCDE' or baris not in range(1, 6):
+        raise ValueError(f'Peta T10 di luar grid 5x5: {kolom}, {baris}')
+    indeks = (baris - 1) * 5 + 'ABCDE'.index(kolom)
+    objek = [{'tempat': tempat, 'kolom': kolom, 'baris': baris}]
+    nama_lain = [n for n in ('taman', 'perpustakaan', 'kantor pos') if n != tempat]
+    for nama, offset in zip(nama_lain, (7, 13)):
+        posisi = (indeks + offset) % 25
+        objek.append({'tempat': nama, 'kolom': 'ABCDE'[posisi % 5],
+                      'baris': posisi // 5 + 1})
+    return {'tempat_peta': tempat, 'kolom_peta': kolom,
+            'baris_peta': baris, 'objek_peta': objek}
+
+
 def build_c_grid_map(ind_id, jenis, no, combo):
     sub = combo[0]
     sid = soal_id(ind_id, jenis, no)
@@ -10680,6 +10726,8 @@ def build_c_grid_map(ind_id, jenis, no, combo):
     rng = random.Random(int(hashlib.md5(seed.encode()).hexdigest(), 16) % 2**32)
     if sub == "cari_tempat":
         _, koordinat, tempat, label = combo
+        kolom, baris = koordinat.strip('()').split(',')
+        data_peta = _data_peta_t10(tempat, kolom, int(baris))
         opts = [tempat, "lapangan", "masjid"]
         rng.shuffle(opts)
         pil = {"a": opts[0], "b": opts[1], "c": opts[2]}
@@ -10687,11 +10735,14 @@ def build_c_grid_map(ind_id, jenis, no, combo):
         panduan = (f"Tampilkan peta berpetak dengan {tempat} di koordinat {koordinat}. "
                    f"Jawaban: {tempat}.")
         return {"id": sid, "jenis": jenis, "no": no,
+                **data_peta,
                 "teks": f"Peta berpetak ditampilkan. Koordinat: {koordinat}.",
                 "pertanyaan": f"Tempat apa yang berada di koordinat {koordinat}?",
                 "pilihan": pil, "jawaban": jaw, "panduan": panduan}
     else:  # cari_koordinat
         _, tempat, baris, kolom, koordinat = combo
+        # Nama variabel combo lama terbalik: huruf adalah kolom mendatar.
+        data_peta = _data_peta_t10(tempat, baris, kolom)
         opts = [koordinat, f"({baris},{kolom + 1})", f"({chr(ord(baris) + 1)},{kolom})"]
         rng.shuffle(opts)
         pil = {"a": opts[0], "b": opts[1], "c": opts[2]}
@@ -10699,6 +10750,7 @@ def build_c_grid_map(ind_id, jenis, no, combo):
         panduan = (f"Tampilkan peta berpetak dengan {tempat} di baris {baris} kolom {kolom}. "
                    f"Koordinat: {koordinat}. Jawaban: {koordinat}.")
         return {"id": sid, "jenis": jenis, "no": no,
+                **data_peta,
                 "teks": f"Peta berpetak dengan {tempat} ditampilkan.",
                 "pertanyaan": f"Apa koordinat dari {tempat} pada peta tersebut?",
                 "pilihan": pil, "jawaban": jaw, "panduan": panduan}
